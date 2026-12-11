@@ -49,13 +49,13 @@ ${extra}`;
     const body = `<nav class="crumbs"><a href="../">Home</a>${t.categories[0] ? ` › <a href="../category/${t.categories[0]}/">${esc(title(t.categories[0]))}</a>` : ''} › ${esc(t.name)}</nav>
 <div class="head ${tint(t.slug)}"><img src="../assets/icons/${t.slug}.svg" alt=""><div><h1>${esc(t.name)}</h1></div></div>
 <p class="lead">${esc(t.description)}</p>
-<div class="card tool-box"><div id="tool"></div><noscript>Please enable JavaScript to use this tool.</noscript></div>
-<h2>About this tool</h2><p>${esc(t.intro || t.description)}</p>
+${t.legacy ? `<div class="card tool-box"><iframe class="tool-frame" id="toolframe" src="../assets/legacy/${t.slug}.html" title="${esc(t.name)}" loading="lazy"></iframe></div>` : `<div class="card tool-box"><div id="tool"></div><noscript>Please enable JavaScript to use this tool.</noscript></div>
+<h2>About this tool</h2><p>${esc(t.intro || t.description)}</p>`}
 ${t.howto?.length ? `<h2>How to use</h2><ol>${t.howto.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}
 ${t.faq?.length ? `<h2>Frequently asked questions</h2>${t.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}` : ''}
 ${t.aliases.length ? `<p class="lead also">Also searched as: ${t.aliases.map(esc).join(', ')}.</p>` : ''}
 ${related.length ? `<h2>Related tools</h2><div class="grid">${related.map((x) => tile(x, rel)).join('')}</div>` : ''}
-<script type="module">import { mount } from '../assets/core/ui.js'; import spec from '../assets/tools/${t.slug}/tool.js'; mount(document.getElementById('tool'), spec);</script>`;
+${t.legacy ? `<script>addEventListener('message',function(e){if(e.data&&e.data.tool==='${t.slug}'){document.getElementById('toolframe').style.height=Math.max(300,e.data.h)+'px'}})</script>` : `<script type="module">import { mount } from '../assets/core/ui.js'; import spec from '../assets/tools/${t.slug}/tool.js'; mount(document.getElementById('tool'), spec);</script>`}`;
     return layout({ rel, head: meta(t, ld(schema)), body });
   }
 

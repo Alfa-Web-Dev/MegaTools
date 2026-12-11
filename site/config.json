@@ -31,5 +31,6 @@
     "yards-to-meters-converter",
     "meter-to-mile-converter"
   ],
-  "homeTools": 24
+  "homeTools": 24,
+  "legacyRoot": ".."
 }

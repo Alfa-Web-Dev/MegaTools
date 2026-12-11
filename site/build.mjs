@@ -24,16 +24,41 @@ const tools = fs.readdirSync(path.join(SRC, 'tools')).filter((d) => fs.existsSyn
   const meta = JSON.parse(fs.readFileSync(path.join(SRC, 'tools', slug, 'meta.json'), 'utf8'));
   return { slug, ...meta, aliases: meta.aliases || [], categories: meta.categories || [] };
 });
+// Tools that are not rewritten yet run their existing code inside a sandboxed frame (temporary bridge).
+const nativeSlugs = new Set(tools.map((t) => t.slug));
+const legacyRoot = path.join(here, cfg.legacyRoot || '..');
+const legacy = [];
+if (cfg.legacyBridge !== false) {
+  for (const t of inv) {
+    if (nativeSlugs.has(t.slug) || !fs.existsSync(path.join(legacyRoot, t.slug, 'index.html'))) continue;
+    legacy.push({ slug: t.slug, name: t.name, title: `${t.name} – Free Online Tool`, description: t.description || `Free online ${t.name.toLowerCase()}.`, categories: t.categories || [], aliases: [t.name.toLowerCase()], legacy: true, draft: true });
+  }
+  tools.push(...legacy);
+  tools.sort((a, b) => (a.slug < b.slug ? -1 : 1));
+}
 const siteLogo = path.join(SRC, 'assets/logo.svg');
 for (const t of tools) {
   const ic = path.join(here, cfg.iconsDir, t.slug, 'logo.svg');
   fs.copyFileSync(fs.existsSync(ic) ? ic : siteLogo, path.join(OUT, 'assets/icons', t.slug + '.svg'));
-  copyDir(path.join(SRC, 'tools', t.slug), path.join(OUT, 'assets/tools', t.slug));
-  fs.rmSync(path.join(OUT, 'assets/tools', t.slug, 'meta.json'));
+  if (!t.legacy) { copyDir(path.join(SRC, 'tools', t.slug), path.join(OUT, 'assets/tools', t.slug)); fs.rmSync(path.join(OUT, 'assets/tools', t.slug, 'meta.json')); }
 }
 fs.copyFileSync(siteLogo, path.join(OUT, 'assets/logo.svg'));
 const cats = {};
 for (const t of tools) for (const c of t.categories) (cats[c] ||= []).push(t);
+
+function hostPage(slug) {
+  const html = fs.readFileSync(path.join(legacyRoot, slug, 'index.html'), 'utf8');
+  const fix = (u) => u.replace(/^\/[^/]+\/build\//, '../../build/');
+  const links = [...html.matchAll(/<link rel="stylesheet" href="([^"]+)"[^>]*>/g)].map((m) => (m[1].includes('/build/') ? `<link rel="stylesheet" href="${fix(m[1])}">` : m[0].replace(' data-navigate-track="reload"', '')));
+  const scripts = [...html.matchAll(/<script type="module" src="([^"]+\/build\/[^"]+)"/g)].map((m) => `<script type="module" src="${fix(m[1])}"></script>`);
+  const ext = [...html.matchAll(/<script defer src="(https:\/\/cdn\.jsdelivr\.net[^"]+)"[^>]*>/g)].map((m) => `<script defer src="${m[1]}" crossorigin="anonymous"></script>`);
+  const root = (html.match(/<div id="tool-root"[\s\S]*?data-props='[\s\S]*?'>/) || [''])[0];
+  if (!root) return null;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">${links.join('')}<style>html,body{margin:0;background:transparent}</style></head><body>${root}</div>${scripts.join('')}${ext.join('')}<script>new ResizeObserver(function(){parent.postMessage({tool:'${slug}',h:document.documentElement.scrollHeight},'*')}).observe(document.documentElement)</script></body></html>`;
+}
+let hosts = 0;
+for (const t of legacy) { const h = hostPage(t.slug); if (h) { fs.mkdirSync(path.join(OUT, 'assets/legacy'), { recursive: true }); fs.writeFileSync(path.join(OUT, 'assets/legacy', t.slug + '.html'), h); hosts++; } else t.hostMissing = true; }
+if (legacy.length) copyDir(path.join(legacyRoot, 'build'), path.join(OUT, 'build'));
 
 const T = makeTemplates({ cfg, tools, cats, title, esc, abs });
 const write = (p, s) => { fs.mkdirSync(path.dirname(path.join(OUT, p)), { recursive: true }); fs.writeFileSync(path.join(OUT, p), s); };
@@ -46,4 +71,5 @@ write('assets/search-index.json', JSON.stringify(tools.map((t) => ({ s: t.slug, 
 write('robots.txt', `User-agent: *\nAllow: /\n${cfg.siteUrl ? `Sitemap: ${cfg.siteUrl.replace(/\/$/, '')}/sitemap.xml\n` : ''}`);
 if (cfg.siteUrl) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...tools.filter((t) => !t.draft).map((t) => t.slug + '/'), ...Object.keys(cats).map((c) => `category/${c}/`)].map((p) => `<url><loc>${abs(p)}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`${tools.filter((t) => t.draft).length} tools still have draft copy (noindex until draft is removed from meta.json)`);
+console.log(`${legacy.length} tools run through the legacy bridge (${hosts} frames, ${legacy.filter((t) => t.hostMissing).length} without a tool root)`);
 console.log(`Built ${tools.length} tools, ${Object.keys(cats).length} categories (${catPages} category pages) into dist/ (inventory: ${inv.length} tools total)`);
