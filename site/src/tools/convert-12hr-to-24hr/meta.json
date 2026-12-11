@@ -1,21 +1,33 @@
 {
   "name": "Convert Regular Time to Military Time",
-  "title": "Convert Regular Time to Military Time – Free Online Tool",
-  "draft": true,
+  "title": "12-Hour to 24-Hour Time Converter",
   "aliases": [
-    "convert regular time to military time",
-    "convert regular time to military time online",
-    "free convert regular time to military time",
-    "convert regular time to military time calculation"
+    "12 hour to 24 hour",
+    "am pm to military time",
+    "regular time to military time",
+    "standard time to 24 hour clock"
   ],
   "categories": [
     "time-date"
   ],
-  "description": "Free convert regular time to military time that shows 24-hour time and military style. Enter time and get the answer instantly.",
-  "intro": "The convert regular time to military time works out 24-hour time and military style from the values you enter (time). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Convert a 12-hour clock time with AM or PM to 24-hour (military) time.",
+  "intro": "Type a time such as 3:45 PM and get 15:45 straight away. The military style 1545 hours is shown as well. Midnight (12 AM) becomes 00:00 and noon (12 PM) stays 12:00.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Type the time with AM or PM.",
+    "Read the 24-hour result below."
+  ],
+  "faq": [
+    [
+      "What is 12 AM in 24-hour time?",
+      "00:00 (midnight)."
+    ],
+    [
+      "What is 12 PM in 24-hour time?",
+      "12:00 (noon)."
+    ],
+    [
+      "How do I convert PM times by hand?",
+      "Add 12 to the hour, except for 12 PM."
+    ]
   ]
 }

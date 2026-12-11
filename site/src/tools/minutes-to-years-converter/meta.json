@@ -1,21 +1,34 @@
 {
   "name": "Minutes to Years Converter",
-  "title": "Minutes to Years Converter – Free Online Converter",
-  "draft": true,
+  "title": "Minutes to Years Converter",
   "aliases": [
-    "minutes to years converter",
-    "minutes to years online",
-    "free minutes to years converter",
-    "minutes to years conversion"
+    "min to years",
+    "minutes to yrs",
+    "convert minutes into years",
+    "how many years in minutes"
   ],
   "categories": [
     "time-date"
   ],
-  "description": "Convert Millisecond, Second, Minute, Hour, Day and Week and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the minutes to years converter to convert a value between Millisecond, Second, Minute, Hour, Day and Week and other units. The result and a full table of equivalent values update as you type. A year is taken as 365.25 days.",
+  "description": "Convert minutes to years using an average year of 365.25 days.",
+  "intro": "Large amounts of minutes are hard to picture. This converter turns minutes into years (and days, hours, weeks) using the average Julian year of 365.25 days, which is 525,960 minutes.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the number of minutes.",
+    "Keep minutes as From and years as To.",
+    "Read the result and the day/week equivalents."
+  ],
+  "faq": [
+    [
+      "How many minutes are in a year?",
+      "525,960 in an average year of 365.25 days (525,600 in a 365-day year)."
+    ],
+    [
+      "Why 365.25 days?",
+      "It averages in the leap years."
+    ],
+    [
+      "How many years is one million minutes?",
+      "About 1.9 years."
+    ]
   ]
 }

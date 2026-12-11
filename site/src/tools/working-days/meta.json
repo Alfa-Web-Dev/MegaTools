@@ -1,21 +1,35 @@
 {
   "name": "Working Days",
-  "title": "Working Days – Free Online Tool",
-  "draft": true,
+  "title": "Working Days Calculator – Business Days Between Dates",
   "aliases": [
-    "working days",
-    "working days online",
-    "free working days",
-    "working days calculation"
+    "business days calculator",
+    "workdays between dates",
+    "how many working days",
+    "net working days"
   ],
   "categories": [
     "time-date"
   ],
-  "description": "Free working days that shows working days, weekend days and holidays excluded (on working days). Enter start date, end date and count the end date and get the answer instantly.",
-  "intro": "The working days works out working days, weekend days and holidays excluded (on working days) from the values you enter (start date, end date and count the end date). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Count working days between two dates, excluding weekends and the holidays you list.",
+  "intro": "Deadlines are usually set in working days, not calendar days. Enter a date range, choose which days are the weekend in your country, and paste any public holidays. The calculator returns the number of working days, weekend days and holidays removed.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose the start and end dates.",
+    "Select your weekend days (Saturday–Sunday, Friday–Saturday, Sunday only or none).",
+    "Optionally list holiday dates, one per line, in YYYY-MM-DD format.",
+    "Read the number of working days."
+  ],
+  "faq": [
+    [
+      "Is the end date included?",
+      "Yes by default; you can switch that off."
+    ],
+    [
+      "Do holidays that fall on a weekend count twice?",
+      "No. A holiday on a weekend day is only counted as a weekend."
+    ],
+    [
+      "Can I use it for a 6-day week?",
+      "Yes, choose Sunday only as the weekend."
+    ]
   ]
 }

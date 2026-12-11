@@ -1,21 +1,34 @@
 {
   "name": "Projectile Motion Calculator",
-  "title": "Projectile Motion Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Projectile Motion Calculator",
   "aliases": [
-    "projectile motion calculator",
-    "projectile motion online",
-    "free projectile motion calculator",
-    "projectile motion calculation"
+    "projectile range calculator",
+    "trajectory calculator",
+    "launch angle calculator",
+    "physics projectile"
   ],
   "categories": [
     "physics-chemistry"
   ],
-  "description": "Free projectile motion calculator that shows time of flight, range and maximum height. Enter launch speed, launch angle and initial height and get the answer instantly.",
-  "intro": "The projectile motion calculator works out time of flight, range and maximum height from the values you enter (launch speed, launch angle and initial height). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Find range, maximum height, time of flight and impact speed from launch speed, angle and height.",
+  "intro": "Enter the launch speed, the angle above the horizontal and the starting height. The calculator uses the equations of motion with constant gravity and no air drag to give the range, peak height, flight time and impact speed.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the launch speed and angle.",
+    "Set the initial height and gravity if different.",
+    "Read range, height and time."
+  ],
+  "faq": [
+    [
+      "Which angle gives the longest range?",
+      "45° on level ground without air drag."
+    ],
+    [
+      "Is air resistance included?",
+      "No."
+    ],
+    [
+      "Can I use other planets?",
+      "Yes, change gravity (Moon 1.62, Mars 3.71 m/s²)."
+    ]
   ]
 }

@@ -1,21 +1,35 @@
 {
   "name": "Calendar Countdown",
-  "title": "Calendar Countdown – Free Online Tool",
-  "draft": true,
+  "title": "Days Between Two Dates – Calendar Countdown",
   "aliases": [
-    "calendar countdown",
-    "calendar countdown online",
-    "free calendar countdown",
-    "calendar countdown calculation"
+    "days between two dates",
+    "date difference calculator",
+    "how many days until",
+    "countdown to date"
   ],
   "categories": [
     "time-date"
   ],
-  "description": "Free calendar countdown that shows days, weeks and days and years, months, days. Enter start date, end date and include the end date and get the answer instantly.",
-  "intro": "The calendar countdown works out days, weeks and days and years, months, days from the values you enter (start date, end date and include the end date). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Count the days, weeks, months and hours between two dates, with an option to include the end date.",
+  "intro": "Pick a start and an end date to see exactly how many days separate them. The result is also shown as weeks and days, as years-months-days and as hours and minutes, which helps when counting down to an event, a deadline or a trip.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose the start date.",
+    "Choose the end date.",
+    "Tick the box if the last day should be counted too.",
+    "Read the totals in days, weeks, months and hours."
+  ],
+  "faq": [
+    [
+      "Are leap years counted?",
+      "Yes. The calculation uses real calendar dates, so 29 February is included when it falls in the range."
+    ],
+    [
+      "What if the end date is earlier?",
+      "The tool still shows the gap and tells you the start is after the end."
+    ],
+    [
+      "Does it skip weekends?",
+      "No. Use the working days calculator for business days only."
+    ]
   ]
 }

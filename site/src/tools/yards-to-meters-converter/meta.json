@@ -1,21 +1,34 @@
 {
   "name": "Yards to Meters Converter",
-  "title": "Yards to Meters Converter – Free Online Converter",
-  "draft": true,
+  "title": "Yards to Meters Converter (yd to m)",
   "aliases": [
-    "yards to meters converter",
-    "yards to meters online",
-    "free yards to meters converter",
-    "yards to meters conversion"
+    "yd to m",
+    "yards to metres",
+    "convert yards to meters",
+    "yard to meter"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the yards to meters converter to convert a value between Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and other units. The result and a full table of equivalent values update as you type. 1 yard = 0.9144 m exactly.",
+  "description": "Convert yards to meters instantly. One yard is exactly 0.9144 meters.",
+  "intro": "Enter a length in yards and the converter shows meters. Useful for sports pitches, fabric and construction measurements. Swap units to convert meters to yards or check feet, inches and centimeters in the table.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Type the length in yards.",
+    "Keep yards as From and meters as To.",
+    "Read the result and table."
+  ],
+  "faq": [
+    [
+      "How many meters are in a yard?",
+      "0.9144 meters exactly."
+    ],
+    [
+      "How many yards in a meter?",
+      "About 1.0936 yards."
+    ],
+    [
+      "Is 100 yards close to 100 meters?",
+      "A little shorter: 100 yards is 91.44 meters."
+    ]
   ]
 }

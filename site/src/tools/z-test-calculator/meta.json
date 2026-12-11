@@ -1,21 +1,35 @@
 {
   "name": "Z Test Calculator",
-  "title": "Z Test Calculator – Free Online Tool",
-  "draft": true,
+  "title": "One-Sample Z-Test Calculator",
   "aliases": [
     "z test calculator",
-    "z test online",
-    "free z test calculator",
-    "z test calculation"
+    "hypothesis test calculator",
+    "one sample z test",
+    "z score p value"
   ],
   "categories": [
     "statistics-data-analysis"
   ],
-  "description": "Free z test calculator that shows standard error, z statistic and p-value. Enter sample mean, hypothesized mean and population standard deviation and get the answer instantly.",
-  "intro": "The z test calculator works out standard error, z statistic and p-value from the values you enter (sample mean, hypothesized mean and population standard deviation). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Run a one-sample z-test when the population standard deviation is known and get the z statistic, p-value, critical value and confidence interval.",
+  "intro": "A z-test checks whether a sample mean differs from a value you expect (the hypothesized mean). Use it when the population standard deviation is known. Enter your sample mean, sample size and significance level, choose a two-tailed or one-tailed test and read the p-value and the decision.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the sample mean, the hypothesized mean and the population standard deviation.",
+    "Enter the sample size and the significance level α (often 0.05).",
+    "Choose two-tailed, right-tailed or left-tailed.",
+    "Compare the p-value with α to see whether H₀ is rejected."
+  ],
+  "faq": [
+    [
+      "When should I use a t-test instead?",
+      "When the population standard deviation is unknown and you only have the sample’s."
+    ],
+    [
+      "What does the p-value mean?",
+      "It is the probability of a result at least this extreme if the null hypothesis were true."
+    ],
+    [
+      "Which α should I choose?",
+      "0.05 is the usual default; use 0.01 for stricter evidence."
+    ]
   ]
 }

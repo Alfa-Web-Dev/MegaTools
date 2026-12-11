@@ -1,21 +1,35 @@
 {
   "name": "DC Wire Size Calculator",
-  "title": "DC Wire Size Calculator – Free Online Tool",
-  "draft": true,
+  "title": "DC Wire Size Calculator (12V, 24V, 48V) – AWG Gauge",
   "aliases": [
-    "dc wire size calculator",
-    "dc wire size online",
-    "free dc wire size calculator",
-    "dc wire size calculation"
+    "12v wire size calculator",
+    "dc cable size calculator",
+    "awg calculator",
+    "voltage drop wire gauge"
   ],
   "categories": [
     "electrical-electronics"
   ],
-  "description": "Free dc wire size calculator that shows recommended wire gauge, wire diameter and resistance. Enter current, one-way cable length and system voltage and get the answer instantly.",
-  "intro": "The dc wire size calculator works out recommended wire gauge, wire diameter and resistance from the values you enter (current, one-way cable length and system voltage). Results update as you type, so you can compare different inputs quickly. Round-trip (2 × length), copper at 20 °C unless aluminum is selected. Check ampacity and local electrical codes before installing.",
+  "description": "Find the right AWG wire gauge for a DC circuit from current, cable length, voltage and the voltage drop you can accept.",
+  "intro": "Using wire that is too thin makes a low-voltage DC circuit lose power and run hot. Enter the current, the one-way length of the cable, the system voltage and the maximum voltage drop. The calculator picks the thinnest standard AWG size that stays within the limit and shows the real drop and the power lost in the cable.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the current in amps and the one-way cable length.",
+    "Set the system voltage (12, 24, 48 V and so on).",
+    "Choose the allowed voltage drop, 3% is common.",
+    "Pick copper or aluminum and read the recommended AWG."
+  ],
+  "faq": [
+    [
+      "Why is the length doubled?",
+      "Current flows out and back, so the resistance of both conductors is used."
+    ],
+    [
+      "Does this check the current rating of the wire?",
+      "No. It only limits voltage drop. Check the ampacity of the wire and local electrical rules too."
+    ],
+    [
+      "Which voltage drop is acceptable?",
+      "3% for most circuits, 1–2% for sensitive electronics."
+    ]
   ]
 }

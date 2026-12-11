@@ -1,21 +1,34 @@
 {
   "name": "Cups to Teaspoons Converter",
-  "title": "Cups to Teaspoons Converter – Free Online Converter",
-  "draft": true,
+  "title": "Cups to Teaspoons Converter",
   "aliases": [
-    "cups to teaspoons converter",
-    "cups to teaspoons online",
-    "free cups to teaspoons converter",
-    "cups to teaspoons conversion"
+    "cup to tsp",
+    "cups to tsp",
+    "how many teaspoons in a cup",
+    "cup to teaspoon"
   ],
   "categories": [
     "food-cooking"
   ],
-  "description": "Convert Milliliter, Centiliter, Liter, Cubic meter, Teaspoon and Tablespoon and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the cups to teaspoons converter to convert a value between Milliliter, Centiliter, Liter, Cubic meter, Teaspoon and Tablespoon and other units. The result and a full table of equivalent values update as you type. US customary: 1 cup = 48 teaspoons.",
+  "description": "Convert US cups to teaspoons (and tablespoons, milliliters). One US cup equals 48 teaspoons.",
+  "intro": "Cooking measurements are easy to mix up. Enter a number of cups and this tool shows teaspoons, plus tablespoons, fluid ounces and milliliters. It uses US customary measures.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the number of cups.",
+    "Keep cups as From and teaspoons as To.",
+    "Read the result and the table."
+  ],
+  "faq": [
+    [
+      "How many teaspoons are in a cup?",
+      "48 teaspoons in a US cup."
+    ],
+    [
+      "How many tablespoons is that?",
+      "16 tablespoons in a cup."
+    ],
+    [
+      "Are UK cups different?",
+      "Yes. A metric cup is 250 mL, a US cup is about 236.6 mL."
+    ]
   ]
 }

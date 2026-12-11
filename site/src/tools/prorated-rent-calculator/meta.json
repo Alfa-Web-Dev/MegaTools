@@ -1,21 +1,35 @@
 {
   "name": "Prorated Rent Calculator",
-  "title": "Prorated Rent Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Prorated Rent Calculator",
   "aliases": [
-    "prorated rent calculator",
-    "prorated rent online",
-    "free prorated rent calculator",
-    "prorated rent calculation"
+    "partial month rent",
+    "rent proration",
+    "move in rent calculator",
+    "daily rent calculator"
   ],
   "categories": [
     "real-estate-finance"
   ],
-  "description": "Free prorated rent calculator that shows days in month, days charged and daily rate. Enter monthly rent and move-in / move-out date and get the answer instantly.",
-  "intro": "The prorated rent calculator works out days in month, days charged and daily rate from the values you enter (monthly rent and move-in / move-out date). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Work out rent for a partial month when you move in or out mid-month.",
+  "intro": "When a lease starts or ends part-way through a month, rent is split by the number of days. Enter the monthly rent and the move-in or move-out date; the tool counts the days, finds the daily rate and shows the prorated amount, using actual days or a 30-day month.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the full monthly rent.",
+    "Choose the date and whether it is a move-in or move-out.",
+    "Pick actual days in the month or a 30-day month.",
+    "Read the prorated rent."
+  ],
+  "faq": [
+    [
+      "How is prorated rent calculated?",
+      "Monthly rent ÷ days in the month × days you occupy."
+    ],
+    [
+      "Is the move-in day counted?",
+      "Yes, the day you move in counts as a day."
+    ],
+    [
+      "Which method should I use?",
+      "Whatever your lease states. Many leases use actual days."
+    ]
   ]
 }

@@ -1,21 +1,34 @@
 {
   "name": "Ounces to Pounds Converter",
-  "title": "Ounces to Pounds Converter – Free Online Converter",
-  "draft": true,
+  "title": "Ounces to Pounds Converter (oz to lb)",
   "aliases": [
-    "ounces to pounds converter",
-    "ounces to pounds online",
-    "free ounces to pounds converter",
-    "ounces to pounds conversion"
+    "oz to lbs",
+    "ounces to lbs",
+    "ounce to pound",
+    "convert oz to lb"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the ounces to pounds converter to convert a value between Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and other units. The result and a full table of equivalent values update as you type. 1 lb = 16 oz.",
+  "description": "Convert ounces to pounds or pounds to ounces. There are exactly 16 ounces in a pound.",
+  "intro": "Type a weight in ounces and the converter shows pounds. It is handy for kitchen and postal scales. For example 40 oz is 2.5 lb. Use the table to see the same weight in grams and kilograms too.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the number of ounces.",
+    "Make sure From is ounces and To is pounds.",
+    "Read the result and the extra units in the table."
+  ],
+  "faq": [
+    [
+      "How many ounces make a pound?",
+      "16 ounces."
+    ],
+    [
+      "How do I turn ounces into pounds by hand?",
+      "Divide the ounces by 16."
+    ],
+    [
+      "Is a fluid ounce the same?",
+      "No. Fluid ounces measure volume, this tool is for weight."
+    ]
   ]
 }

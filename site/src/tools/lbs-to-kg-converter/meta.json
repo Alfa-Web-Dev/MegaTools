@@ -1,21 +1,34 @@
 {
   "name": "Pounds to Kilograms Converter",
-  "title": "Pounds to Kilograms Converter – Free Online Converter",
-  "draft": true,
+  "title": "Pounds to Kilograms Converter (lbs to kg)",
   "aliases": [
-    "pounds to kilograms converter",
-    "pounds to kilograms online",
-    "free pounds to kilograms converter",
-    "pounds to kilograms conversion"
+    "lbs to kg",
+    "pounds to kg",
+    "lb to kg",
+    "convert pounds to kilograms"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the pounds to kilograms converter to convert a value between Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert pounds to kilograms and back. 1 lb is exactly 0.45359237 kg.",
+  "intro": "Type a weight in pounds and see it in kilograms immediately. Swap the units to go from kilograms to pounds, or read the table for grams, ounces and stone. The conversion uses the exact international value of 0.45359237 kg per pound.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the weight.",
+    "Choose pounds as the From unit and kilograms as the To unit.",
+    "Use Swap to reverse the conversion."
+  ],
+  "faq": [
+    [
+      "How many kilograms is 1 pound?",
+      "0.45359237 kg."
+    ],
+    [
+      "How do I convert lbs to kg quickly?",
+      "Divide by 2.2 for an easy estimate, or multiply by 0.4536 for more accuracy."
+    ],
+    [
+      "How many pounds is 1 kg?",
+      "About 2.20462 lb."
+    ]
   ]
 }

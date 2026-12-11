@@ -1,21 +1,35 @@
 {
   "name": "Mortgage Calculator with Taxes and Insurance",
-  "title": "Mortgage Calculator with Taxes and Insurance – Free Online Tool",
-  "draft": true,
+  "title": "Mortgage Calculator with Taxes, Insurance and PMI",
   "aliases": [
-    "mortgage calculator with taxes and insurance",
-    "mortgage calculator with taxes and insurance online",
-    "free mortgage calculator with taxes and insurance",
-    "mortgage calculator with taxes and insurance calculation"
+    "mortgage payment with taxes and insurance",
+    "piti calculator",
+    "monthly mortgage payment with pmi",
+    "home loan emi with property tax"
   ],
   "categories": [
     "real-estate-finance"
   ],
-  "description": "Free mortgage calculator with taxes and insurance that shows loan amount, principal and interest and property tax. Enter home price, down payment and interest rate.",
-  "intro": "The mortgage calculator with taxes and insurance works out loan amount, principal and interest and property tax from the values you enter (home price, down payment and interest rate). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Estimate your full monthly home payment: principal and interest, property tax, homeowners insurance, PMI and HOA fees.",
+  "intro": "A mortgage payment is more than the loan repayment. Lenders usually collect property tax and insurance in the same monthly bill, and add PMI when the down payment is under 20%. This calculator adds every part together so you can see what a home will really cost each month, plus the total interest you would pay over the loan.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the home price and your down payment.",
+    "Add the interest rate and the loan term in years.",
+    "Fill in the yearly property tax rate, yearly insurance cost and any monthly HOA fees.",
+    "Read the total monthly payment and the breakdown below it."
+  ],
+  "faq": [
+    [
+      "What is PMI?",
+      "Private mortgage insurance is charged on many loans with less than 20% down. This tool adds it at the rate you enter, as a percentage of the loan per year."
+    ],
+    [
+      "How is the monthly principal and interest worked out?",
+      "With the standard amortization formula: loan × r ÷ (1 − (1 + r)^−n), where r is the monthly rate and n the number of payments."
+    ],
+    [
+      "Are the taxes and insurance exact?",
+      "They are estimates based on the percentages you enter. Your lender’s escrow figures can differ."
+    ]
   ]
 }

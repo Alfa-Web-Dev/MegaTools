@@ -1,21 +1,34 @@
 {
   "name": "50-30-20 Rule Budget Calculator",
-  "title": "50-30-20 Rule Budget Calculator – Free Online Tool",
-  "draft": true,
+  "title": "50/30/20 Budget Calculator",
   "aliases": [
-    "50-30-20 rule budget calculator",
-    "50-30-20 rule budget online",
-    "free 50-30-20 rule budget calculator",
-    "50-30-20 rule budget calculation"
+    "50 30 20 budget",
+    "budget rule calculator",
+    "50/30/20 rule",
+    "monthly budget planner"
   ],
   "categories": [
     "finance-calculators"
   ],
-  "description": "Free 50-30-20 rule budget calculator that shows needs, wants and savings / debt. Enter monthly after-tax income, needs and wants and get the answer instantly.",
-  "intro": "The 50-30-20 rule budget calculator works out needs, wants and savings / debt from the values you enter (monthly after-tax income, needs and wants). Results update as you type, so you can compare different inputs quickly. Classic 50/30/20 rule: needs / wants / savings.",
+  "description": "Split your monthly after-tax income into needs, wants and savings using the 50/30/20 rule, or adjust the percentages.",
+  "intro": "The 50/30/20 rule is a simple way to budget: half of your take-home pay for needs, 30% for wants and 20% for saving or paying down debt. Enter your income to see the three amounts, and change the percentages if your situation is different.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter your monthly income after tax.",
+    "Keep the 50, 30 and 20 percentages or change them.",
+    "Read how much to assign to needs, wants and savings."
+  ],
+  "faq": [
+    [
+      "What counts as a need?",
+      "Costs you cannot easily skip: rent, groceries, utilities, transport to work, insurance and minimum debt payments."
+    ],
+    [
+      "Does the rule work for every income?",
+      "It is a starting point. In high-cost cities needs may take more than 50%, and then wants usually have to shrink."
+    ],
+    [
+      "Should I use gross or net income?",
+      "Use net (after-tax) income, the money that actually reaches your account."
+    ]
   ]
 }

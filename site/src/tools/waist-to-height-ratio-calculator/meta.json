@@ -1,21 +1,34 @@
 {
   "name": "Waist to Height Ratio Calculator",
-  "title": "Waist to Height Ratio Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Waist-to-Height Ratio Calculator",
   "aliases": [
-    "waist to height ratio calculator",
-    "waist to height ratio online",
-    "free waist to height ratio calculator",
-    "waist to height ratio calculation"
+    "whtr calculator",
+    "waist height ratio",
+    "waist to height",
+    "belly fat ratio calculator"
   ],
   "categories": [
     "health-fitness"
   ],
-  "description": "Free waist to height ratio calculator that shows waist-to-height ratio, category and waist to keep ratio below 0.5. Enter waist circumference, height and units and get the answer instantly.",
-  "intro": "The waist to height ratio calculator works out waist-to-height ratio, category and waist to keep ratio below 0.5 from the values you enter (waist circumference, height and units). Results update as you type, so you can compare different inputs quickly. General guideline (keep your waist under half your height). Not medical advice.",
+  "description": "Divide your waist by your height to get your waist-to-height ratio and see which general range it falls in.",
+  "intro": "The waist-to-height ratio compares the size of your waist with your height. A simple rule says to keep your waist less than half your height. Enter both measurements in the same unit and the tool shows the ratio and the range it sits in.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Measure your waist at the navel level after breathing out.",
+    "Enter waist and height and choose centimeters or inches.",
+    "Read your ratio and the matching range."
+  ],
+  "faq": [
+    [
+      "What ratio is considered healthy?",
+      "A ratio between 0.40 and 0.49 is generally seen as a healthy range for adults."
+    ],
+    [
+      "Is this the same as BMI?",
+      "No. BMI uses weight, this ratio looks at where body fat is carried."
+    ],
+    [
+      "Is it medical advice?",
+      "No. It is a general guide. Speak to a doctor about your health."
+    ]
   ]
 }

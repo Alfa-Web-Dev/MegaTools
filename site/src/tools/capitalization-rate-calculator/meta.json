@@ -1,21 +1,34 @@
 {
   "name": "Capitalization Rate Calculator",
-  "title": "Capitalization Rate Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Cap Rate Calculator",
   "aliases": [
-    "capitalization rate calculator",
-    "capitalization rate online",
-    "free capitalization rate calculator",
-    "capitalization rate calculation"
+    "cap rate",
+    "real estate cap rate calculator",
+    "net operating income calculator",
+    "capitalization rate formula"
   ],
   "categories": [
     "real-estate-finance"
   ],
-  "description": "Free capitalization rate calculator that shows net operating income and capitalization rate. Enter gross annual income, annual operating expenses and property value.",
-  "intro": "The capitalization rate calculator works out net operating income and capitalization rate from the values you enter (gross annual income, annual operating expenses and property value). Results update as you type, so you can compare different inputs quickly. Cap rate = NOI / property value. NOI excludes mortgage payments and depreciation.",
+  "description": "Calculate the capitalization rate of an investment property, or the value from a target cap rate.",
+  "intro": "Cap rate shows the yearly return of a property before financing. Enter the income, the operating expenses and the price to get net operating income and the cap rate, or switch to value mode to find the price for a target cap rate.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter gross annual income and operating expenses.",
+    "Enter the property value or the target cap rate.",
+    "Read NOI and the cap rate or value."
+  ],
+  "faq": [
+    [
+      "What is NOI?",
+      "Income minus operating expenses, excluding mortgage payments."
+    ],
+    [
+      "What is a good cap rate?",
+      "It depends on the market and risk; higher usually means higher risk."
+    ],
+    [
+      "Is cap rate the same as ROI?",
+      "No. It ignores loan costs and growth."
+    ]
   ]
 }

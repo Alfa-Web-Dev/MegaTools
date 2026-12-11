@@ -1,21 +1,35 @@
 {
   "name": "Stopping Distance Calculator",
-  "title": "Stopping Distance Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Stopping Distance Calculator",
   "aliases": [
-    "stopping distance calculator",
-    "stopping distance online",
-    "free stopping distance calculator",
-    "stopping distance calculation"
+    "braking distance calculator",
+    "car stopping distance",
+    "reaction distance calculator",
+    "stopping distance formula"
   ],
   "categories": [
     "travel-automotive"
   ],
-  "description": "Free stopping distance calculator that shows speed, thinking (reaction) distance and braking distance. Enter speed, reaction time and braking deceleration and get the answer instantly.",
-  "intro": "The stopping distance calculator works out speed, thinking (reaction) distance and braking distance from the values you enter (speed, reaction time and braking deceleration). Results update as you type, so you can compare different inputs quickly. About 7 m/s² on dry asphalt, 3–4 m/s² on wet roads, 1–2 m/s² on ice.",
+  "description": "Estimate the thinking, braking and total stopping distance for a vehicle from its speed and road conditions.",
+  "intro": "Stopping a vehicle takes two steps: the distance travelled while you react, and the distance needed to brake. Enter speed, reaction time and braking deceleration to see both parts and the total in meters and feet.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter speed and choose km/h or mph.",
+    "Set your reaction time (about 1.5 s).",
+    "Enter the braking deceleration for the road surface.",
+    "Read the stopping distance."
+  ],
+  "faq": [
+    [
+      "What deceleration should I use?",
+      "About 7 m/s² on dry asphalt, 3–4 on wet, 1–2 on ice."
+    ],
+    [
+      "Why does speed matter so much?",
+      "Braking distance grows with the square of speed."
+    ],
+    [
+      "Is it exact?",
+      "No. Tyres, brakes and slope change the result."
+    ]
   ]
 }

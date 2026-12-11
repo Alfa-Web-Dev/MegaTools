@@ -1,21 +1,34 @@
 {
   "name": "Uncooked to Cooked Rice Calculator",
-  "title": "Uncooked to Cooked Rice Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Uncooked to Cooked Rice Calculator",
   "aliases": [
-    "uncooked to cooked rice calculator",
-    "uncooked to cooked rice online",
-    "free uncooked to cooked rice calculator",
-    "uncooked to cooked rice calculation"
+    "dry rice to cooked rice",
+    "rice yield calculator",
+    "how much rice to cook",
+    "cooked rice calculator"
   ],
   "categories": [
     "food-cooking"
   ],
-  "description": "Free uncooked to cooked rice calculator that shows cooked rice, conversion factor and servings (½ cup cooked). Enter amount and get the answer instantly.",
-  "intro": "The uncooked to cooked rice calculator works out cooked rice, conversion factor and servings (½ cup cooked) from the values you enter (amount). Results update as you type, so you can compare different inputs quickly. Typical ratios: 1 cup of dry rice makes about 3 cups cooked; 1 g of dry rice makes about 3 g cooked. Varies with water and method.",
+  "description": "Find how much cooked rice you get from dry rice, or how much dry rice to cook, by volume or weight.",
+  "intro": "Rice roughly triples in size when cooked. Choose the rice type, enter the amount and see the cooked yield (or reverse it to find how much to cook). Values are typical averages and vary a little with the water and method.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose uncooked to cooked or the reverse.",
+    "Pick the type of rice and whether you measure by volume or weight.",
+    "Enter the amount and read the answer."
+  ],
+  "faq": [
+    [
+      "How much cooked rice does 1 cup of dry rice make?",
+      "About 3 cups."
+    ],
+    [
+      "How many servings is that?",
+      "A serving is about ½ cup cooked, so around 6."
+    ],
+    [
+      "Does brown rice give the same?",
+      "Close; it is slightly less by weight."
+    ]
   ]
 }

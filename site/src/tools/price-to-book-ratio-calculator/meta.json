@@ -1,21 +1,34 @@
 {
   "name": "Price To Book Ratio Calculator",
-  "title": "Price To Book Ratio Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Price-to-Book (P/B) Ratio Calculator",
   "aliases": [
-    "price to book ratio calculator",
-    "price to book ratio online",
-    "free price to book ratio calculator",
-    "price to book ratio calculation"
+    "pb ratio",
+    "price to book value",
+    "book value per share calculator",
+    "p/b ratio calculator"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Free price to book ratio calculator that shows book value, book value per share and price-to-book (p/b). Enter share price, total assets and total liabilities and get the answer instantly.",
-  "intro": "The price to book ratio calculator works out book value, book value per share and price-to-book (p/b) from the values you enter (share price, total assets and total liabilities). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Calculate book value per share and the price-to-book ratio from assets, liabilities, shares and share price.",
+  "intro": "The P/B ratio compares a company’s market price with its book value. Enter total assets, liabilities, shares outstanding and the share price to see the book value per share and the ratio. A value below 1 means the stock trades under book value.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter total assets and total liabilities.",
+    "Enter shares outstanding and the share price.",
+    "Read book value per share and the P/B ratio."
+  ],
+  "faq": [
+    [
+      "What is book value?",
+      "Assets minus liabilities."
+    ],
+    [
+      "Is a low P/B always good?",
+      "No. It can also signal problems with the business."
+    ],
+    [
+      "Which companies suit P/B?",
+      "Asset-heavy ones such as banks or manufacturers."
+    ]
   ]
 }

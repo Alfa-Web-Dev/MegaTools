@@ -1,21 +1,34 @@
 {
   "name": "Return on Invested Capital Calculator",
-  "title": "Return on Invested Capital Calculator – Free Online Tool",
-  "draft": true,
+  "title": "ROIC Calculator – Return on Invested Capital",
   "aliases": [
-    "return on invested capital calculator",
-    "return on invested capital online",
-    "free return on invested capital calculator",
-    "return on invested capital calculation"
+    "roic",
+    "return on invested capital formula",
+    "nopat calculator",
+    "invested capital calculator"
   ],
   "categories": [
     "finance-calculators"
   ],
-  "description": "Free return on invested capital calculator that shows nopat, invested capital and roic. Enter ebit, tax rate and total debt and get the answer instantly.",
-  "intro": "The return on invested capital calculator works out nopat, invested capital and roic from the values you enter (ebit, tax rate and total debt). Results update as you type, so you can compare different inputs quickly. ROIC = NOPAT / invested capital, where invested capital = debt + equity − cash.",
+  "description": "Calculate NOPAT, invested capital and ROIC from EBIT, tax rate, debt, equity and cash.",
+  "intro": "ROIC shows how much profit a company makes on the money invested in it. Enter operating income (EBIT), the tax rate, debt, equity and cash. The tool computes NOPAT and invested capital and divides them.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter EBIT and the tax rate.",
+    "Enter total debt, shareholders’ equity and cash.",
+    "Read NOPAT, invested capital and ROIC."
+  ],
+  "faq": [
+    [
+      "What is NOPAT?",
+      "EBIT × (1 − tax rate)."
+    ],
+    [
+      "What ROIC is good?",
+      "Above the company’s cost of capital."
+    ],
+    [
+      "How is invested capital defined here?",
+      "Debt + equity − cash."
+    ]
   ]
 }

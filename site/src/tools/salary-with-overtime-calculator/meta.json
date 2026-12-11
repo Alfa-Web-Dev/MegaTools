@@ -1,21 +1,35 @@
 {
   "name": "Salary with Overtime Calculator",
-  "title": "Salary with Overtime Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Salary with Overtime Calculator",
   "aliases": [
-    "salary with overtime calculator",
-    "salary with overtime online",
-    "free salary with overtime calculator",
-    "salary with overtime calculation"
+    "overtime pay calculator",
+    "time and a half calculator",
+    "hourly to weekly pay with overtime",
+    "gross pay with overtime"
   ],
   "categories": [
     "paycheck-calculators"
   ],
-  "description": "Free salary with overtime calculator that shows regular pay, overtime pay and gross pay per week. Enter hourly rate, regular hours and overtime hours and get the answer instantly.",
-  "intro": "The salary with overtime calculator works out regular pay, overtime pay and gross pay per week from the values you enter (hourly rate, regular hours and overtime hours). Results update as you type, so you can compare different inputs quickly. Before taxes and deductions.",
+  "description": "Calculate weekly and yearly gross pay including overtime at 1.5× or any multiplier.",
+  "intro": "Overtime hours are paid at a higher rate. Enter your hourly pay, your regular and overtime hours and the multiplier. The calculator shows regular pay, overtime pay and total gross pay for the week and the year, before taxes.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter your hourly rate.",
+    "Add regular hours and overtime hours per week.",
+    "Set the overtime multiplier (1.5 is common).",
+    "Read the gross pay."
+  ],
+  "faq": [
+    [
+      "Is the result before tax?",
+      "Yes. It is gross pay."
+    ],
+    [
+      "What is time and a half?",
+      "Overtime paid at 1.5 times the normal hourly rate."
+    ],
+    [
+      "Does overtime rules vary?",
+      "Yes, by country and employer. Check your contract."
+    ]
   ]
 }

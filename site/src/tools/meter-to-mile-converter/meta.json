@@ -1,21 +1,34 @@
 {
   "name": "Meter to Mile Converter",
-  "title": "Meter to Mile Converter – Free Online Converter",
-  "draft": true,
+  "title": "Meters to Miles Converter (m to mi)",
   "aliases": [
-    "meter to mile converter",
-    "meter to mile online",
-    "free meter to mile converter",
-    "meter to mile conversion"
+    "m to miles",
+    "meters to mi",
+    "convert meters to miles",
+    "metres to miles"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the meter to mile converter to convert a value between Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and other units. The result and a full table of equivalent values update as you type. 1 mile = 1,609.344 m exactly.",
+  "description": "Convert meters to miles and miles to meters. One mile is 1,609.344 meters.",
+  "intro": "Enter a distance in meters to see it in miles. Handy for running tracks and route planning. For example 5,000 m is about 3.107 miles. The table shows kilometers, feet and yards too.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Type the distance in meters.",
+    "Check From is meters and To is miles.",
+    "Read the result."
+  ],
+  "faq": [
+    [
+      "How many meters are in a mile?",
+      "1,609.344 meters exactly."
+    ],
+    [
+      "How do I convert meters to miles by hand?",
+      "Divide meters by 1,609.344."
+    ],
+    [
+      "How many miles is a 5K?",
+      "About 3.107 miles."
+    ]
   ]
 }
