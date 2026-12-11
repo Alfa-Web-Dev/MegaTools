@@ -1,0 +1,8 @@
+{
+  "siteName": "MegaTools",
+  "tagline": "Free online calculators, converters and tools",
+  "siteUrl": "",
+  "basePath": "",
+  "iconsDir": "../tools",
+  "inventory": "../data/inventory.json"
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Hydrogen Ion Concentration Calculator",
+  "title": "pH and Hydrogen Ion Concentration Calculator",
+  "description": "Convert between pH, pOH, hydrogen ion concentration [H+] and hydroxide concentration [OH-] at 25 °C.",
+  "categories": [
+    "chemistry-calculators"
+  ],
+  "aliases": [
+    "ph calculator",
+    "ph to h+ concentration",
+    "poh calculator",
+    "h+ concentration to ph"
+  ],
+  "intro": "Enter any one of pH, pOH, [H+] or [OH-] and the calculator returns the other three, plus whether the solution is acidic, neutral or basic. It assumes water at 25 °C where pH + pOH = 14.",
+  "howto": [
+    "Choose which value you know.",
+    "Type the value (concentrations in mol/L).",
+    "Read pH, pOH, [H+] and [OH-]."
+  ],
+  "faq": [
+    [
+      "What formula is used?",
+      "pH = −log10[H+], and pH + pOH = 14 at 25 °C."
+    ],
+    [
+      "What is a neutral pH?",
+      "7 at 25 °C."
+    ]
+  ]
+}

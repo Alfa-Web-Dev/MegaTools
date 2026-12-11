@@ -1,0 +1,29 @@
+{
+  "name": "Percentage Point Calculator",
+  "title": "Percentage Point Calculator – Difference vs Relative Change",
+  "description": "Calculate the percentage point difference between two percentages and compare it with the relative percent change.",
+  "categories": [
+    "math-calculators"
+  ],
+  "aliases": [
+    "percentage points difference",
+    "pp calculator",
+    "percent vs percentage point"
+  ],
+  "intro": "A percentage point is the plain subtraction of two percentages, while a percent change compares them as a proportion of the starting value. Enter two percentages to see both side by side.",
+  "howto": [
+    "Enter the starting percentage.",
+    "Enter the ending percentage.",
+    "Read the percentage point change and the relative change."
+  ],
+  "faq": [
+    [
+      "What is the difference between percent and percentage point?",
+      "Going from 10% to 15% is +5 percentage points, but a 50% relative increase."
+    ],
+    [
+      "Can the result be negative?",
+      "Yes, a drop shows as a negative number."
+    ]
+  ]
+}

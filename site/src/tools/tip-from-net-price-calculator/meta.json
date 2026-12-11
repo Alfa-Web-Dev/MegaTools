@@ -1,0 +1,30 @@
+{
+  "name": "Tip From Net Price Calculator",
+  "title": "Tip From Net Price Calculator – Tip Before Tax",
+  "description": "Work out the tip on the pre-tax price, add sales tax and split the total bill between people.",
+  "categories": [
+    "finance-calculators"
+  ],
+  "aliases": [
+    "tip before tax",
+    "tip on pre tax amount",
+    "restaurant tip calculator",
+    "tip on net price"
+  ],
+  "intro": "Some people tip on the price before tax. Enter the net price, tip percentage and tax rate to see the tip, the tax, the final bill and each person’s share.",
+  "howto": [
+    "Enter the net price (before tax).",
+    "Set the tip and tax percentages.",
+    "Enter how many people share the bill."
+  ],
+  "faq": [
+    [
+      "Is tip calculated on the tax too?",
+      "Not here. The tip is calculated on the net price only."
+    ],
+    [
+      "What tip is common?",
+      "15–20% is common in the US; custom varies by country."
+    ]
+  ]
+}

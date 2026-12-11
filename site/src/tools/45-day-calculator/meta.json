@@ -1,0 +1,35 @@
+{
+  "name": "45 Day Calculator",
+  "title": "45 Day Calculator – Add or Subtract 45 Days from a Date",
+  "description": "Find the date 45 days from today or from any start date, or count 45 days back. Shows the weekday and the number of weeks.",
+  "categories": [
+    "time-date"
+  ],
+  "aliases": [
+    "45 days from today",
+    "date plus 45 days",
+    "what is 45 days from now",
+    "45 days ago"
+  ],
+  "intro": "Pick a start date and this calculator tells you the calendar date exactly 45 days later, or 45 days earlier. It is handy for return windows, notice periods, project milestones and follow-up reminders.",
+  "howto": [
+    "Choose the start date (it defaults to today).",
+    "Select whether to add or subtract days.",
+    "Leave the number at 45 or change it to any other value.",
+    "Read the result date, the weekday and the number of weeks."
+  ],
+  "faq": [
+    [
+      "Does it count the start day?",
+      "No. The start day is day 0, so day 1 is the next calendar day."
+    ],
+    [
+      "Does it skip weekends?",
+      "No, it counts every calendar day. Use a working-days calculator to skip weekends."
+    ],
+    [
+      "Can I use a number other than 45?",
+      "Yes, change the Days box to any value."
+    ]
+  ]
+}

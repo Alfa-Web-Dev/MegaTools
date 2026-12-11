@@ -1,0 +1,30 @@
+{
+  "name": "Inch to Meter Converter",
+  "title": "Inch to Meter Converter (in to m)",
+  "description": "Convert inches to meters and back instantly, with a table of other length units.",
+  "categories": [
+    "unit-converters"
+  ],
+  "aliases": [
+    "inches to meters",
+    "in to m",
+    "inch to metre",
+    "convert inches to meters"
+  ],
+  "intro": "Type a length in inches and get meters straight away. Use the swap button to convert meters to inches, or read the table for millimeters, centimeters, feet, yards and more.",
+  "howto": [
+    "Enter the value.",
+    "Keep From as inches and To as meters, or change either unit.",
+    "Read the result and the full table below."
+  ],
+  "faq": [
+    [
+      "How many meters are in one inch?",
+      "Exactly 0.0254 meters."
+    ],
+    [
+      "How do I convert inches to meters by hand?",
+      "Multiply the inches by 0.0254."
+    ]
+  ]
+}
