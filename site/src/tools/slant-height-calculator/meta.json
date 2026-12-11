@@ -1,0 +1,21 @@
+{
+  "name": "Slant Height Calculator",
+  "title": "Slant Height Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "slant height calculator",
+    "slant height online",
+    "free slant height calculator",
+    "slant height calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free slant height calculator that shows radius, height and slant height. Enter radius, height and slant height and get the answer instantly.",
+  "intro": "The slant height calculator works out radius, height and slant height from the values you enter (radius, height and slant height). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

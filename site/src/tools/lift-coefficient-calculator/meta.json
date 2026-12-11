@@ -1,0 +1,21 @@
+{
+  "name": "Lift Coefficient Calculator",
+  "title": "Lift Coefficient Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "lift coefficient calculator",
+    "lift coefficient online",
+    "free lift coefficient calculator",
+    "lift coefficient calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free lift coefficient calculator that shows lift coefficient. Enter lift force, air density and velocity and get the answer instantly.",
+  "intro": "The lift coefficient calculator works out lift coefficient from the values you enter (lift force, air density and velocity). Results update as you type, so you can compare different inputs quickly. L = ½ ρ v² S Cₗ",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

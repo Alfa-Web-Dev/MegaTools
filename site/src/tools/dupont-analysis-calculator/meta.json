@@ -1,0 +1,21 @@
+{
+  "name": "DuPont Analysis Calculator",
+  "title": "DuPont Analysis Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "dupont analysis calculator",
+    "dupont analysis online",
+    "free dupont analysis calculator",
+    "dupont analysis calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free dupont analysis calculator that shows net profit margin, asset turnover and equity multiplier. Enter net income, earnings before tax and ebit and get the answer instantly.",
+  "intro": "The dupont analysis calculator works out net profit margin, asset turnover and equity multiplier from the values you enter (net income, earnings before tax and ebit). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "PSI to ATM Converter",
+  "title": "PSI to ATM Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "psi to atm converter",
+    "psi to atm online",
+    "free psi to atm converter",
+    "psi to atm conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the psi to atm converter to convert a value between Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and other units. The result and a full table of equivalent values update as you type.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

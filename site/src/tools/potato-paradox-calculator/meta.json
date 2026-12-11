@@ -1,0 +1,21 @@
+{
+  "name": "Potato Paradox Calculator",
+  "title": "Potato Paradox Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "potato paradox calculator",
+    "potato paradox online",
+    "free potato paradox calculator",
+    "potato paradox calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free potato paradox calculator that shows dry matter, final mass and water lost. Enter initial mass, initial water content and final water content and get the answer instantly.",
+  "intro": "The potato paradox calculator works out dry matter, final mass and water lost from the values you enter (initial mass, initial water content and final water content). Results update as you type, so you can compare different inputs quickly. The dry matter stays constant. Going from 99% to 98% water halves the weight.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

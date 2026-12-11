@@ -1,0 +1,21 @@
+{
+  "name": "Website Ad Revenue Calculator",
+  "title": "Website Ad Revenue Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "website ad revenue calculator",
+    "website ad revenue online",
+    "free website ad revenue calculator",
+    "website ad revenue calculation"
+  ],
+  "categories": [
+    "finance-calculators"
+  ],
+  "description": "Free website ad revenue calculator that shows ad clicks per month, monthly revenue (ctr × cpc) and yearly revenue (ctr × cpc). Enter monthly page views, ads per page and click-through rate.",
+  "intro": "The website ad revenue calculator works out ad clicks per month, monthly revenue (ctr × cpc) and yearly revenue (ctr × cpc) from the values you enter (monthly page views, ads per page and click-through rate). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

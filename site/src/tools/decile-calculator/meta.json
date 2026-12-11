@@ -1,0 +1,21 @@
+{
+  "name": "Decile Calculator",
+  "title": "Decile Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "decile calculator",
+    "decile online",
+    "free decile calculator",
+    "decile calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free decile calculator that shows d1 (10th percentile), d2 (20th percentile) and d3 (30th percentile). Enter data and get the answer instantly.",
+  "intro": "The decile calculator works out d1 (10th percentile), d2 (20th percentile) and d3 (30th percentile) from the values you enter (data). Results update as you type, so you can compare different inputs quickly. Linear interpolation (Excel PERCENTILE.INC).",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

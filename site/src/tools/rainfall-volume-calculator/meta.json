@@ -1,0 +1,21 @@
+{
+  "name": "Rainfall Volume Calculator",
+  "title": "Rainfall Volume Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "rainfall volume calculator",
+    "rainfall volume online",
+    "free rainfall volume calculator",
+    "rainfall volume calculation"
+  ],
+  "categories": [
+    "weather-environment"
+  ],
+  "description": "Free rainfall volume calculator that shows water collected, water collected and water collected. Enter roof / catchment area, rainfall and collection efficiency and get the answer instantly.",
+  "intro": "The rainfall volume calculator works out water collected, water collected and water collected from the values you enter (roof / catchment area, rainfall and collection efficiency). Results update as you type, so you can compare different inputs quickly. 1 mm of rain on 1 m² = 1 liter.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

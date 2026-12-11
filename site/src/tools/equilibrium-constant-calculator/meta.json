@@ -1,0 +1,21 @@
+{
+  "name": "Equilibrium Constant Calculator",
+  "title": "Equilibrium Constant Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "equilibrium constant calculator",
+    "equilibrium constant online",
+    "free equilibrium constant calculator",
+    "equilibrium constant calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free equilibrium constant calculator that shows equilibrium constant k. Enter coefficient of reactant a, concentration of a and coefficient of reactant b and get the answer instantly.",
+  "intro": "The equilibrium constant calculator works out equilibrium constant k from the values you enter (coefficient of reactant a, concentration of a and coefficient of reactant b). Results update as you type, so you can compare different inputs quickly. K = [C]^c [D]^d / ([A]^a [B]^b). Set a coefficient to 0 to omit a species.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

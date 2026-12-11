@@ -1,0 +1,21 @@
+{
+  "name": "Simple Harmonic Motion Calculator",
+  "title": "Simple Harmonic Motion Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "simple harmonic motion calculator",
+    "simple harmonic motion online",
+    "free simple harmonic motion calculator",
+    "simple harmonic motion calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free simple harmonic motion calculator that shows displacement x, velocity v and acceleration a. Enter amplitude, angular frequency and phase and get the answer instantly.",
+  "intro": "The simple harmonic motion calculator works out displacement x, velocity v and acceleration a from the values you enter (amplitude, angular frequency and phase). Results update as you type, so you can compare different inputs quickly. x = A cos(ωt + φ)",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

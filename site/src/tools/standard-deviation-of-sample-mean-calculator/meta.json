@@ -1,0 +1,21 @@
+{
+  "name": "Standard Deviation of Sample Mean Calculator",
+  "title": "Standard Deviation of Sample Mean Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "standard deviation of sample mean calculator",
+    "standard deviation of sample mean online",
+    "free standard deviation of sample mean calculator",
+    "standard deviation of sample mean calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free standard deviation of sample mean calculator that shows standard deviation of the sample mean and variance of the sample mean. Enter population standard deviation, sample size and population size.",
+  "intro": "The standard deviation of sample mean calculator works out standard deviation of the sample mean and variance of the sample mean from the values you enter (population standard deviation, sample size and population size). Results update as you type, so you can compare different inputs quickly. σ_x̄ = σ / √n",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Orbital Velocity Calculator",
+  "title": "Orbital Velocity Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "orbital velocity calculator",
+    "orbital velocity online",
+    "free orbital velocity calculator",
+    "orbital velocity calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free orbital velocity calculator that shows orbital radius, orbital velocity and orbital velocity. Enter central body and altitude above surface and get the answer instantly.",
+  "intro": "The orbital velocity calculator works out orbital radius, orbital velocity and orbital velocity from the values you enter (central body and altitude above surface). Results update as you type, so you can compare different inputs quickly. v = √(GM / r), T = 2π √(r³ / GM) for a circular orbit.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

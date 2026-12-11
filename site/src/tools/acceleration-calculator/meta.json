@@ -1,0 +1,21 @@
+{
+  "name": "Acceleration Calculator",
+  "title": "Acceleration Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "acceleration calculator",
+    "acceleration online",
+    "free acceleration calculator",
+    "acceleration calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free acceleration calculator that shows acceleration and in g-units. Enter initial velocity, final velocity and acceleration and get the answer instantly.",
+  "intro": "The acceleration calculator works out acceleration and in g-units from the values you enter (initial velocity, final velocity and acceleration). Results update as you type, so you can compare different inputs quickly. a = (v − u) / t",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

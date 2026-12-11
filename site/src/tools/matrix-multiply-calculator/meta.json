@@ -1,0 +1,21 @@
+{
+  "name": "Matrix Multiply Calculator",
+  "title": "Matrix Multiply Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "matrix multiply calculator",
+    "matrix multiply online",
+    "free matrix multiply calculator",
+    "matrix multiply calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free matrix multiply calculator that shows dimensions. Enter matrix a and matrix b and get the answer instantly.",
+  "intro": "The matrix multiply calculator works out dimensions from the values you enter (matrix a and matrix b). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

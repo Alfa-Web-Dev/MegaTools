@@ -1,0 +1,21 @@
+{
+  "name": "Percent Solution Calculator",
+  "title": "Percent Solution Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "percent solution calculator",
+    "percent solution online",
+    "free percent solution calculator",
+    "percent solution calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free percent solution calculator that shows percent, concentration and concentration (w/v). Enter type, amount of solute and total amount of solution and get the answer instantly.",
+  "intro": "The percent solution calculator works out percent, concentration and concentration (w/v) from the values you enter (type, amount of solute and total amount of solution). Results update as you type, so you can compare different inputs quickly. 1% = 10,000 ppm. For w/v the solution amount is in mL; ppm ≈ mg/L only for dilute aqueous solutions.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

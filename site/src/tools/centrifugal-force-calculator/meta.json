@@ -1,0 +1,21 @@
+{
+  "name": "Centrifugal Force Calculator",
+  "title": "Centrifugal Force Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "centrifugal force calculator",
+    "centrifugal force online",
+    "free centrifugal force calculator",
+    "centrifugal force calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free centrifugal force calculator that shows angular velocity, centrifugal force and acceleration. Enter mass, angular velocity and radius and get the answer instantly.",
+  "intro": "The centrifugal force calculator works out angular velocity, centrifugal force and acceleration from the values you enter (mass, angular velocity and radius). Results update as you type, so you can compare different inputs quickly. F = m ω² r",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

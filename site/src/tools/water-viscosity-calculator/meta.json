@@ -1,0 +1,21 @@
+{
+  "name": "Water Viscosity Calculator",
+  "title": "Water Viscosity Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "water viscosity calculator",
+    "water viscosity online",
+    "free water viscosity calculator",
+    "water viscosity calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free water viscosity calculator that shows dynamic viscosity, dynamic viscosity and kinematic viscosity. Enter temperature and unit and get the answer instantly.",
+  "intro": "The water viscosity calculator works out dynamic viscosity, dynamic viscosity and kinematic viscosity from the values you enter (temperature and unit). Results update as you type, so you can compare different inputs quickly. Vogel equation μ = 2.414×10⁻⁵ · 10^(247.8 / (T − 140)).",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Base of a Triangle Calculator",
+  "title": "Base of a Triangle Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "base of a triangle calculator",
+    "base of a triangle online",
+    "free base of a triangle calculator",
+    "base of a triangle calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free base of a triangle calculator that shows base. Enter area, height and hypotenuse and get the answer instantly.",
+  "intro": "The base of a triangle calculator works out base from the values you enter (area, height and hypotenuse). Results update as you type, so you can compare different inputs quickly. b = 2A / h",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

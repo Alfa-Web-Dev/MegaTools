@@ -1,0 +1,21 @@
+{
+  "name": "Pounds to Kilograms Converter",
+  "title": "Pounds to Kilograms Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "pounds to kilograms converter",
+    "pounds to kilograms online",
+    "free pounds to kilograms converter",
+    "pounds to kilograms conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the pounds to kilograms converter to convert a value between Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and other units. The result and a full table of equivalent values update as you type.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Upper Control Limit Calculator",
+  "title": "Upper Control Limit Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "upper control limit calculator",
+    "upper control limit online",
+    "free upper control limit calculator",
+    "upper control limit calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free upper control limit calculator that shows upper control limit, center line and lower control limit. Enter process mean, standard deviation and sigma multiplier.",
+  "intro": "The upper control limit calculator works out upper control limit, center line and lower control limit from the values you enter (process mean, standard deviation and sigma multiplier). Results update as you type, so you can compare different inputs quickly. UCL/LCL = mean ± k · σ/√n",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

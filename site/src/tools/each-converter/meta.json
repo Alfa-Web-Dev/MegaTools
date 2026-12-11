@@ -1,0 +1,21 @@
+{
+  "name": "Each Converter",
+  "title": "Each Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "each converter",
+    "each online",
+    "free each converter",
+    "each conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert Each, Pair, Half dozen, Dozen, Score and Gross and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the each converter to convert a value between Each, Pair, Half dozen, Dozen, Score and Gross and other units. The result and a full table of equivalent values update as you type.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

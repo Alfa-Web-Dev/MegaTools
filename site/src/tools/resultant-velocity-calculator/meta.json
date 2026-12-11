@@ -1,0 +1,21 @@
+{
+  "name": "Resultant Velocity Calculator",
+  "title": "Resultant Velocity Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "resultant velocity calculator",
+    "resultant velocity online",
+    "free resultant velocity calculator",
+    "resultant velocity calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free resultant velocity calculator that shows resultant magnitude, direction (from +x axis) and x component. Enter vector 1 magnitude, vector 1 angle and vector 2 magnitude.",
+  "intro": "The resultant velocity calculator works out resultant magnitude, direction (from +x axis) and x component from the values you enter (vector 1 magnitude, vector 1 angle and vector 2 magnitude). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Kruskal-Wallis Test Calculator",
+  "title": "Kruskal-Wallis Test Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "kruskal-wallis test calculator",
+    "kruskal-wallis test online",
+    "free kruskal-wallis test calculator",
+    "kruskal-wallis test calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free kruskal-wallis test calculator that shows groups (k), total observations (n) and group 1: n = 6. Enter groups — one per line, values separated by commas or spaces.",
+  "intro": "The kruskal-wallis test calculator works out groups (k), total observations (n) and group 1: n = 6 from the values you enter (groups — one per line, values separated by commas or spaces). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

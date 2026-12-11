@@ -1,0 +1,21 @@
+{
+  "name": "Meter to Mile Converter",
+  "title": "Meter to Mile Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "meter to mile converter",
+    "meter to mile online",
+    "free meter to mile converter",
+    "meter to mile conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the meter to mile converter to convert a value between Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and other units. The result and a full table of equivalent values update as you type. 1 mile = 1,609.344 m exactly.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

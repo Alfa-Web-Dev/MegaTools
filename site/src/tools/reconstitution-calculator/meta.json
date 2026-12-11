@@ -1,0 +1,21 @@
+{
+  "name": "Reconstitution Calculator",
+  "title": "Reconstitution Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "reconstitution calculator",
+    "reconstitution online",
+    "free reconstitution calculator",
+    "reconstitution calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free reconstitution calculator that shows concentration and concentration. Enter amount of powder in the vial, diluent added and desired dose and get the answer instantly.",
+  "intro": "The reconstitution calculator works out concentration and concentration from the values you enter (amount of powder in the vial, diluent added and desired dose). Results update as you type, so you can compare different inputs quickly. Concentration = amount ÷ volume. Math helper only — follow the product label and your clinician.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

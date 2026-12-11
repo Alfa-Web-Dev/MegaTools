@@ -1,0 +1,21 @@
+{
+  "name": "Laser Spot Size Calculator",
+  "title": "Laser Spot Size Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "laser spot size calculator",
+    "laser spot size online",
+    "free laser spot size calculator",
+    "laser spot size calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free laser spot size calculator that shows focused spot diameter (1/e²), spot radius w₀ and rayleigh range. Enter wavelength, focal length and input beam diameter.",
+  "intro": "The laser spot size calculator works out focused spot diameter (1/e²), spot radius w₀ and rayleigh range from the values you enter (wavelength, focal length and input beam diameter). Results update as you type, so you can compare different inputs quickly. d = 4 M² λ f / (π D)",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

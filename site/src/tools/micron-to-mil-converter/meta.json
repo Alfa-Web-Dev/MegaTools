@@ -1,0 +1,21 @@
+{
+  "name": "Micron to Mil Converter",
+  "title": "Micron to Mil Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "micron to mil converter",
+    "micron to mil online",
+    "free micron to mil converter",
+    "micron to mil conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the micron to mil converter to convert a value between Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and other units. The result and a full table of equivalent values update as you type. 1 mil = 0.001 inch = 25.4 µm.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

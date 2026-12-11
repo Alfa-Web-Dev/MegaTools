@@ -1,0 +1,21 @@
+{
+  "name": "Magnetic Moment Calculator",
+  "title": "Magnetic Moment Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "magnetic moment calculator",
+    "magnetic moment online",
+    "free magnetic moment calculator",
+    "magnetic moment calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free magnetic moment calculator that shows torque (τ = μ b sin θ), potential energy (u = −μ b cos θ) and maximum torque. Enter magnetic moment, magnetic field and angle between μ and b.",
+  "intro": "The magnetic moment calculator works out torque (τ = μ b sin θ), potential energy (u = −μ b cos θ) and maximum torque from the values you enter (magnetic moment, magnetic field and angle between μ and b). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

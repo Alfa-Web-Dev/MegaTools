@@ -1,0 +1,21 @@
+{
+  "name": "Time Percentage Calculator",
+  "title": "Time Percentage Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "time percentage calculator",
+    "time percentage online",
+    "free time percentage calculator",
+    "time percentage calculation"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Free time percentage calculator that shows percentage of total, duration in seconds and total in seconds. Enter duration – hours, duration – minutes and duration – seconds.",
+  "intro": "The time percentage calculator works out percentage of total, duration in seconds and total in seconds from the values you enter (duration – hours, duration – minutes and duration – seconds). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

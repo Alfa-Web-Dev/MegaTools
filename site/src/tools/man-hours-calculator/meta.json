@@ -1,0 +1,21 @@
+{
+  "name": "Man Hours Calculator",
+  "title": "Man Hours Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "man hours calculator",
+    "man hours online",
+    "free man hours calculator",
+    "man hours calculation"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Free man hours calculator that shows total man-hours, man-days and man-weeks (40 h). Enter number of workers, hours per worker per day and number of days and get the answer instantly.",
+  "intro": "The man hours calculator works out total man-hours, man-days and man-weeks (40 h) from the values you enter (number of workers, hours per worker per day and number of days). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

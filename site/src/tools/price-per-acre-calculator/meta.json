@@ -1,0 +1,21 @@
+{
+  "name": "Price Per Acre Calculator",
+  "title": "Price Per Acre Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "price per acre calculator",
+    "price per acre online",
+    "free price per acre calculator",
+    "price per acre calculation"
+  ],
+  "categories": [
+    "utilities"
+  ],
+  "description": "Free price per acre calculator that shows property a, property b and cheaper per acre. Enter property a price, property a area and property b price and get the answer instantly.",
+  "intro": "The price per acre calculator works out property a, property b and cheaper per acre from the values you enter (property a price, property a area and property b price). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

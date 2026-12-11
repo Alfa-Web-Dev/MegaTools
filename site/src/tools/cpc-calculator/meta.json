@@ -1,0 +1,21 @@
+{
+  "name": "CPC Calculator",
+  "title": "CPC Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "cpc calculator",
+    "cpc online",
+    "free cpc calculator",
+    "cpc calculation"
+  ],
+  "categories": [
+    "web-seo-tools"
+  ],
+  "description": "Free cpc calculator that shows cost per click. Enter total ad cost, total clicks and cost per click and get the answer instantly.",
+  "intro": "The cpc calculator works out cost per click from the values you enter (total ad cost, total clicks and cost per click). Results update as you type, so you can compare different inputs quickly. CPC = cost / clicks",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

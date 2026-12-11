@@ -1,0 +1,21 @@
+{
+  "name": "Photoelectric Effect Calculator",
+  "title": "Photoelectric Effect Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "photoelectric effect calculator",
+    "photoelectric effect online",
+    "free photoelectric effect calculator",
+    "photoelectric effect calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free photoelectric effect calculator that shows photon energy, frequency and threshold frequency. Enter wavelength, frequency and work function and get the answer instantly.",
+  "intro": "The photoelectric effect calculator works out photon energy, frequency and threshold frequency from the values you enter (wavelength, frequency and work function). Results update as you type, so you can compare different inputs quickly. K_max = hf − φ",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

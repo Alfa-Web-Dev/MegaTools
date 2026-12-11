@@ -1,0 +1,21 @@
+{
+  "name": "Five-Number Summary Calculator",
+  "title": "Five-Number Summary Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "five-number summary calculator",
+    "five-number summary online",
+    "free five-number summary calculator",
+    "five-number summary calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free five-number summary calculator that shows minimum, first quartile (q1) and median. Enter data and get the answer instantly.",
+  "intro": "The five-number summary calculator works out minimum, first quartile (q1) and median from the values you enter (data). Results update as you type, so you can compare different inputs quickly. Quartiles by linear interpolation (Excel QUARTILE.INC).",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

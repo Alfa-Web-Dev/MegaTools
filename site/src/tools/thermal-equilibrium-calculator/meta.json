@@ -1,0 +1,21 @@
+{
+  "name": "Thermal Equilibrium Calculator",
+  "title": "Thermal Equilibrium Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "thermal equilibrium calculator",
+    "thermal equilibrium online",
+    "free thermal equilibrium calculator",
+    "thermal equilibrium calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free thermal equilibrium calculator that shows final equilibrium temperature and heat transferred. Enter mass of substance 1, initial temperature 1 and mass of substance 2.",
+  "intro": "The thermal equilibrium calculator works out final equilibrium temperature and heat transferred from the values you enter (mass of substance 1, initial temperature 1 and mass of substance 2). Results update as you type, so you can compare different inputs quickly. T_f = (m₁c₁T₁ + m₂c₂T₂) / (m₁c₁ + m₂c₂), no heat loss. Specific heats in J/(g·K).",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

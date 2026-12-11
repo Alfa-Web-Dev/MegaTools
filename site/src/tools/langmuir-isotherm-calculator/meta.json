@@ -1,0 +1,21 @@
+{
+  "name": "Langmuir Isotherm Calculator",
+  "title": "Langmuir Isotherm Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "langmuir isotherm calculator",
+    "langmuir isotherm online",
+    "free langmuir isotherm calculator",
+    "langmuir isotherm calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free langmuir isotherm calculator that shows surface coverage (θ), coverage and free sites. Enter adsorption equilibrium constant and pressure / concentration and get the answer instantly.",
+  "intro": "The langmuir isotherm calculator works out surface coverage (θ), coverage and free sites from the values you enter (adsorption equilibrium constant and pressure / concentration). Results update as you type, so you can compare different inputs quickly. θ = K·P / (1 + K·P)",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

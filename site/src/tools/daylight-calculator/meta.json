@@ -1,0 +1,21 @@
+{
+  "name": "Daylight Calculator",
+  "title": "Daylight Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "daylight calculator",
+    "daylight online",
+    "free daylight calculator",
+    "daylight calculation"
+  ],
+  "categories": [
+    "weather-environment"
+  ],
+  "description": "Free daylight calculator that shows hours of daylight, as hh:mm and solar declination. Enter latitude and date and get the answer instantly.",
+  "intro": "The daylight calculator works out hours of daylight, as hh:mm and solar declination from the values you enter (latitude and date). Results update as you type, so you can compare different inputs quickly. Approximation from solar declination, including 0.833° refraction and solar disc. Accurate to a few minutes.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

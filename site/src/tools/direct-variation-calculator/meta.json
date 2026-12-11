@@ -1,0 +1,21 @@
+{
+  "name": "Direct Variation Calculator",
+  "title": "Direct Variation Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "direct variation calculator",
+    "direct variation online",
+    "free direct variation calculator",
+    "direct variation calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free direct variation calculator that shows k = y / x and equation. Enter x, y and k and get the answer instantly.",
+  "intro": "The direct variation calculator works out k = y / x and equation from the values you enter (x, y and k). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

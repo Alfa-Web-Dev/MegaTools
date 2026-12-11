@@ -1,0 +1,21 @@
+{
+  "name": "Diffusion Coefficient Calculator",
+  "title": "Diffusion Coefficient Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "diffusion coefficient calculator",
+    "diffusion coefficient online",
+    "free diffusion coefficient calculator",
+    "diffusion coefficient calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free diffusion coefficient calculator that shows diffusion coefficient and diffusion coefficient. Enter temperature, dynamic viscosity and particle radius and get the answer instantly.",
+  "intro": "The diffusion coefficient calculator works out diffusion coefficient and diffusion coefficient from the values you enter (temperature, dynamic viscosity and particle radius). Results update as you type, so you can compare different inputs quickly. Stokes–Einstein equation: D = k_B T / (6 π η r)",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

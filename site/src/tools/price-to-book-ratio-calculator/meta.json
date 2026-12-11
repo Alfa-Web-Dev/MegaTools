@@ -1,0 +1,21 @@
+{
+  "name": "Price To Book Ratio Calculator",
+  "title": "Price To Book Ratio Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "price to book ratio calculator",
+    "price to book ratio online",
+    "free price to book ratio calculator",
+    "price to book ratio calculation"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Free price to book ratio calculator that shows book value, book value per share and price-to-book (p/b). Enter share price, total assets and total liabilities and get the answer instantly.",
+  "intro": "The price to book ratio calculator works out book value, book value per share and price-to-book (p/b) from the values you enter (share price, total assets and total liabilities). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

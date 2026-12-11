@@ -1,0 +1,21 @@
+{
+  "name": "Triangle Inequality Theorem Calculator",
+  "title": "Triangle Inequality Theorem Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "triangle inequality theorem calculator",
+    "triangle inequality theorem online",
+    "free triangle inequality theorem calculator",
+    "triangle inequality theorem calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free triangle inequality theorem calculator that shows a + b > c, a + c > b and b + c > a. Enter side a, side b and side c and get the answer instantly.",
+  "intro": "The triangle inequality theorem calculator works out a + b > c, a + c > b and b + c > a from the values you enter (side a, side b and side c). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

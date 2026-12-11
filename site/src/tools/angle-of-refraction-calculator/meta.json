@@ -1,0 +1,21 @@
+{
+  "name": "Angle of Refraction Calculator",
+  "title": "Angle of Refraction Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "angle of refraction calculator",
+    "angle of refraction online",
+    "free angle of refraction calculator",
+    "angle of refraction calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free angle of refraction calculator that shows angle of refraction, critical angle and speed of light in medium 2. Enter refractive index of medium 1, refractive index of medium 2 and angle of incidence.",
+  "intro": "The angle of refraction calculator works out angle of refraction, critical angle and speed of light in medium 2 from the values you enter (refractive index of medium 1, refractive index of medium 2 and angle of incidence). Results update as you type, so you can compare different inputs quickly. Snell's law: n₁ sin θ₁ = n₂ sin θ₂",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

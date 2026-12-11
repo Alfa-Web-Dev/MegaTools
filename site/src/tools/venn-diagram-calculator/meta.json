@@ -1,0 +1,21 @@
+{
+  "name": "Venn Diagram Calculator",
+  "title": "Venn Diagram Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "venn diagram calculator",
+    "venn diagram online",
+    "free venn diagram calculator",
+    "venn diagram calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free venn diagram calculator that shows a ∪ b (union), a ∩ b (intersection) and a − b. Enter set a, set b and universal set and get the answer instantly.",
+  "intro": "The venn diagram calculator works out a ∪ b (union), a ∩ b (intersection) and a − b from the values you enter (set a, set b and universal set). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

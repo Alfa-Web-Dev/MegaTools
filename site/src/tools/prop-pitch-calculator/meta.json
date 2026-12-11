@@ -1,0 +1,21 @@
+{
+  "name": "Prop Pitch Calculator",
+  "title": "Prop Pitch Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "prop pitch calculator",
+    "prop pitch online",
+    "free prop pitch calculator",
+    "prop pitch calculation"
+  ],
+  "categories": [
+    "travel-automotive"
+  ],
+  "description": "Free prop pitch calculator that shows propeller shaft rpm, theoretical pitch and pitch with 0% slip. Enter boat speed, engine rpm and gear ratio and get the answer instantly.",
+  "intro": "The prop pitch calculator works out propeller shaft rpm, theoretical pitch and pitch with 0% slip from the values you enter (boat speed, engine rpm and gear ratio). Results update as you type, so you can compare different inputs quickly. Pitch = speed (knots) × 1215.2 / (prop RPM × (1 − slip)). Round to the nearest available pitch.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

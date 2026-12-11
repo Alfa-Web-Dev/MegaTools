@@ -1,0 +1,21 @@
+{
+  "name": "Triangle Slope Calculator",
+  "title": "Triangle Slope Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "triangle slope calculator",
+    "triangle slope online",
+    "free triangle slope calculator",
+    "triangle slope calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free triangle slope calculator that shows slope (rise / run), grade and angle. Enter rise, run and slope and get the answer instantly.",
+  "intro": "The triangle slope calculator works out slope (rise / run), grade and angle from the values you enter (rise, run and slope). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

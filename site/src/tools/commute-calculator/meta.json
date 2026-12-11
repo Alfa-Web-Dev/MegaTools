@@ -1,0 +1,21 @@
+{
+  "name": "Commute Calculator",
+  "title": "Commute Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "commute calculator",
+    "commute online",
+    "free commute calculator",
+    "commute calculation"
+  ],
+  "categories": [
+    "travel-automotive"
+  ],
+  "description": "Free commute calculator that shows miles per month, fuel cost per month and parking and tolls per month. Enter one-way distance, commute days per month and fuel economy.",
+  "intro": "The commute calculator works out miles per month, fuel cost per month and parking and tolls per month from the values you enter (one-way distance, commute days per month and fuel economy). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

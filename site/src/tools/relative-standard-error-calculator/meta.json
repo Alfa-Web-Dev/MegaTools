@@ -1,0 +1,21 @@
+{
+  "name": "Relative Standard Error Calculator",
+  "title": "Relative Standard Error Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "relative standard error calculator",
+    "relative standard error online",
+    "free relative standard error calculator",
+    "relative standard error calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free relative standard error calculator that shows standard error, relative standard error and coefficient of variation. Enter sample mean, sample standard deviation and sample size.",
+  "intro": "The relative standard error calculator works out standard error, relative standard error and coefficient of variation from the values you enter (sample mean, sample standard deviation and sample size). Results update as you type, so you can compare different inputs quickly. RSE = (s / √n) / |mean| × 100",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

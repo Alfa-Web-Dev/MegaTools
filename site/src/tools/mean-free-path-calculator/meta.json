@@ -1,0 +1,21 @@
+{
+  "name": "Mean Free Path Calculator",
+  "title": "Mean Free Path Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "mean free path calculator",
+    "mean free path online",
+    "free mean free path calculator",
+    "mean free path calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free mean free path calculator that shows mean free path, mean free path and mean free path. Enter temperature, pressure and molecular diameter and get the answer instantly.",
+  "intro": "The mean free path calculator works out mean free path, mean free path and mean free path from the values you enter (temperature, pressure and molecular diameter). Results update as you type, so you can compare different inputs quickly. λ = k_B T / (√2 π d² P). Default 0.37 nm is roughly N₂.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

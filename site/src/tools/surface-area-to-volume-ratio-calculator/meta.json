@@ -1,0 +1,21 @@
+{
+  "name": "Surface Area to Volume Ratio Calculator",
+  "title": "Surface Area to Volume Ratio Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "surface area to volume ratio calculator",
+    "surface area to volume ratio online",
+    "free surface area to volume ratio calculator",
+    "surface area to volume ratio calculation"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Free surface area to volume ratio calculator that shows surface area, volume and sa : v ratio. Enter edge / length, width and radius and get the answer instantly.",
+  "intro": "The surface area to volume ratio calculator works out surface area, volume and sa : v ratio from the values you enter (edge / length, width and radius). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

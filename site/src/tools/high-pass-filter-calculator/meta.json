@@ -1,0 +1,21 @@
+{
+  "name": "High Pass Filter Calculator",
+  "title": "High Pass Filter Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "high pass filter calculator",
+    "high pass filter online",
+    "free high pass filter calculator",
+    "high pass filter calculation"
+  ],
+  "categories": [
+    "electrical-electronics"
+  ],
+  "description": "Free high pass filter calculator that shows cutoff frequency. Enter resistance, capacitance and cutoff frequency and get the answer instantly.",
+  "intro": "The high pass filter calculator works out cutoff frequency from the values you enter (resistance, capacitance and cutoff frequency). Results update as you type, so you can compare different inputs quickly. f_c = 1 / (2π R C)",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

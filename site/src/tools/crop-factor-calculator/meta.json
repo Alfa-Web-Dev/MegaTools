@@ -1,0 +1,21 @@
+{
+  "name": "Crop Factor Calculator",
+  "title": "Crop Factor Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "crop factor calculator",
+    "crop factor online",
+    "free crop factor calculator",
+    "crop factor calculation"
+  ],
+  "categories": [
+    "utilities"
+  ],
+  "description": "Free crop factor calculator that shows sensor diagonal, crop factor and 35 mm equivalent focal length. Enter sensor width, sensor height and lens focal length and get the answer instantly.",
+  "intro": "The crop factor calculator works out sensor diagonal, crop factor and 35 mm equivalent focal length from the values you enter (sensor width, sensor height and lens focal length). Results update as you type, so you can compare different inputs quickly. Crop factor = full-frame diagonal (43.27 mm) ÷ sensor diagonal.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

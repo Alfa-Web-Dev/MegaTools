@@ -1,0 +1,21 @@
+{
+  "name": "Waist to Height Ratio Calculator",
+  "title": "Waist to Height Ratio Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "waist to height ratio calculator",
+    "waist to height ratio online",
+    "free waist to height ratio calculator",
+    "waist to height ratio calculation"
+  ],
+  "categories": [
+    "health-fitness"
+  ],
+  "description": "Free waist to height ratio calculator that shows waist-to-height ratio, category and waist to keep ratio below 0.5. Enter waist circumference, height and units and get the answer instantly.",
+  "intro": "The waist to height ratio calculator works out waist-to-height ratio, category and waist to keep ratio below 0.5 from the values you enter (waist circumference, height and units). Results update as you type, so you can compare different inputs quickly. General guideline (keep your waist under half your height). Not medical advice.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

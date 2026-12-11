@@ -1,0 +1,21 @@
+{
+  "name": "Calendar Countdown",
+  "title": "Calendar Countdown – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "calendar countdown",
+    "calendar countdown online",
+    "free calendar countdown",
+    "calendar countdown calculation"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Free calendar countdown that shows days, weeks and days and years, months, days. Enter start date, end date and include the end date and get the answer instantly.",
+  "intro": "The calendar countdown works out days, weeks and days and years, months, days from the values you enter (start date, end date and include the end date). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

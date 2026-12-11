@@ -1,0 +1,21 @@
+{
+  "name": "Von Mises Stress Calculator",
+  "title": "Von Mises Stress Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "von mises stress calculator",
+    "von mises stress online",
+    "free von mises stress calculator",
+    "von mises stress calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free von mises stress calculator that shows von mises stress, factor of safety and yielding?. Enter principal stress σ₁, principal stress σ₂ and principal stress σ₃.",
+  "intro": "The von mises stress calculator works out von mises stress, factor of safety and yielding? from the values you enter (principal stress σ₁, principal stress σ₂ and principal stress σ₃). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

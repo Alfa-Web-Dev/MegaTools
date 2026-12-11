@@ -1,0 +1,21 @@
+{
+  "name": "Atomic Mass Calculator",
+  "title": "Atomic Mass Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "atomic mass calculator",
+    "atomic mass online",
+    "free atomic mass calculator",
+    "atomic mass calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free atomic mass calculator that shows mass number (a), sum of particle masses (neutral atom) and molar mass (approx.). Enter protons and neutrons and get the answer instantly.",
+  "intro": "The atomic mass calculator works out mass number (a), sum of particle masses (neutral atom) and molar mass (approx.) from the values you enter (protons and neutrons). Results update as you type, so you can compare different inputs quickly. Sum of proton, neutron and electron masses; real atomic masses are slightly lower because of nuclear binding energy (mass defect).",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

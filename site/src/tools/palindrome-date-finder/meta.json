@@ -1,0 +1,21 @@
+{
+  "name": "Palindrome Date Finder",
+  "title": "Palindrome Date Finder – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "palindrome date finder",
+    "palindrome date online",
+    "free palindrome date finder",
+    "palindrome date calculation"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Free palindrome date finder that shows palindrome dates found, #1 and #2. Enter start date, end date and date format and get the answer instantly.",
+  "intro": "The palindrome date finder works out palindrome dates found, #1 and #2 from the values you enter (start date, end date and date format). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Drift Velocity Calculator",
+  "title": "Drift Velocity Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "drift velocity calculator",
+    "drift velocity online",
+    "free drift velocity calculator",
+    "drift velocity calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free drift velocity calculator that shows drift velocity and drift velocity. Enter current, charge carrier density and cross-sectional area and get the answer instantly.",
+  "intro": "The drift velocity calculator works out drift velocity and drift velocity from the values you enter (current, charge carrier density and cross-sectional area). Results update as you type, so you can compare different inputs quickly. v = I / (n A q). Default density is copper (8.5×10²⁸ m⁻³).",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

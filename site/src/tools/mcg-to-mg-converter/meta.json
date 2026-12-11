@@ -1,0 +1,21 @@
+{
+  "name": "Mcg To Mg Converter",
+  "title": "Mcg To Mg Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "mcg to mg converter",
+    "mcg to mg online",
+    "free mcg to mg converter",
+    "mcg to mg conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the mcg to mg converter to convert a value between Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and other units. The result and a full table of equivalent values update as you type. 1 mg = 1,000 mcg.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

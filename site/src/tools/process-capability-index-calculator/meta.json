@@ -1,0 +1,21 @@
+{
+  "name": "Process Capability Index Calculator",
+  "title": "Process Capability Index Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "process capability index calculator",
+    "process capability index online",
+    "free process capability index calculator",
+    "process capability index calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free process capability index calculator that shows cp, cpu and cpl. Enter upper spec limit, lower spec limit and process mean and get the answer instantly.",
+  "intro": "The process capability index calculator works out cp, cpu and cpl from the values you enter (upper spec limit, lower spec limit and process mean). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

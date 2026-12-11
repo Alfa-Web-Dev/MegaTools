@@ -1,0 +1,21 @@
+{
+  "name": "Age Adjusted D Dimer Calculator",
+  "title": "Age Adjusted D Dimer Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "age adjusted d dimer calculator",
+    "age adjusted d dimer online",
+    "free age adjusted d dimer calculator",
+    "age adjusted d dimer calculation"
+  ],
+  "categories": [
+    "health-fitness"
+  ],
+  "description": "Free age adjusted d dimer calculator that shows age-adjusted cutoff, standard cutoff and measured value is. Enter patient age, d-dimer assay unit and measured d-dimer.",
+  "intro": "The age adjusted d dimer calculator works out age-adjusted cutoff, standard cutoff and measured value is from the values you enter (patient age, d-dimer assay unit and measured d-dimer). Results update as you type, so you can compare different inputs quickly. Age × 10 ng/mL (FEU) for patients over 50, otherwise 500 ng/mL. Decision-support only — not a diagnosis.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

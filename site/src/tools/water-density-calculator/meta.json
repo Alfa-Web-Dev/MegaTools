@@ -1,0 +1,21 @@
+{
+  "name": "Water Density Calculator",
+  "title": "Water Density Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "water density calculator",
+    "water density online",
+    "free water density calculator",
+    "water density calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free water density calculator that shows density, density and density. Enter temperature and unit and get the answer instantly.",
+  "intro": "The water density calculator works out density, density and density from the values you enter (temperature and unit). Results update as you type, so you can compare different inputs quickly. Kell (1975) polynomial for air-free water.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

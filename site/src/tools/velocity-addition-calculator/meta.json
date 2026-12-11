@@ -1,0 +1,21 @@
+{
+  "name": "Velocity Addition Calculator",
+  "title": "Velocity Addition Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "velocity addition calculator",
+    "velocity addition online",
+    "free velocity addition calculator",
+    "velocity addition calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free velocity addition calculator that shows relativistic sum, relativistic sum and classical sum. Enter enter speeds as, speed u and speed v and get the answer instantly.",
+  "intro": "The velocity addition calculator works out relativistic sum, relativistic sum and classical sum from the values you enter (enter speeds as, speed u and speed v). Results update as you type, so you can compare different inputs quickly. Einstein velocity addition: w = (u + v) / (1 + uv/c²)",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

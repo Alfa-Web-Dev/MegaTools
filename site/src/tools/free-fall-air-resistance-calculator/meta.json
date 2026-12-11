@@ -1,0 +1,21 @@
+{
+  "name": "Free Fall Air Resistance Calculator",
+  "title": "Free Fall Air Resistance Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "free fall air resistance calculator",
+    "free fall air resistance online",
+    "free free fall air resistance calculator",
+    "free fall air resistance calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free free fall air resistance calculator that shows terminal velocity, terminal velocity and fall time with drag. Enter mass, cross-sectional area and drag coefficient.",
+  "intro": "The free fall air resistance calculator works out terminal velocity, terminal velocity and fall time with drag from the values you enter (mass, cross-sectional area and drag coefficient). Results update as you type, so you can compare different inputs quickly. v_t = √(2mg / ρ C_d A); quadratic drag model.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Find Leap Years",
+  "title": "Find Leap Years – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "find leap years",
+    "find leap years online",
+    "free find leap years",
+    "find leap years calculation"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Free find leap years that shows leap years found, years in range and list. Enter from year and to year and get the answer instantly.",
+  "intro": "The find leap years works out leap years found, years in range and list from the values you enter (from year and to year). Results update as you type, so you can compare different inputs quickly. Divisible by 4, except century years not divisible by 400.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

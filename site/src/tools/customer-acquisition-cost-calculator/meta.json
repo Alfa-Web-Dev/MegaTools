@@ -1,0 +1,21 @@
+{
+  "name": "Customer Acquisition Cost Calculator",
+  "title": "Customer Acquisition Cost Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "customer acquisition cost calculator",
+    "customer acquisition cost online",
+    "free customer acquisition cost calculator",
+    "customer acquisition cost calculation"
+  ],
+  "categories": [
+    "finance-calculators"
+  ],
+  "description": "Free customer acquisition cost calculator that shows customer acquisition cost (cac), customer lifetime value (ltv) and ltv : cac ratio. Enter sales and marketing spend, new customers acquired and average monthly revenue per customer.",
+  "intro": "The customer acquisition cost calculator works out customer acquisition cost (cac), customer lifetime value (ltv) and ltv : cac ratio from the values you enter (sales and marketing spend, new customers acquired and average monthly revenue per customer). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Inches to Fraction Calculator",
+  "title": "Inches to Fraction Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "inches to fraction calculator",
+    "inches to fraction online",
+    "free inches to fraction calculator",
+    "inches to fraction calculation"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Free inches to fraction calculator that shows fraction, decimal of fraction and difference. Enter decimal inches, largest denominator and reduce the fraction and get the answer instantly.",
+  "intro": "The inches to fraction calculator works out fraction, decimal of fraction and difference from the values you enter (decimal inches, largest denominator and reduce the fraction). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

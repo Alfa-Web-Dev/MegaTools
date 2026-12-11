@@ -1,0 +1,21 @@
+{
+  "name": "Decimal to Time Converter",
+  "title": "Decimal to Time Converter – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "decimal to time converter",
+    "decimal to time online",
+    "free decimal to time converter",
+    "decimal to time calculation"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Free decimal to time converter that shows hh:mm:ss, days, hours, minutes, seconds and total seconds. Enter decimal value and unit and get the answer instantly.",
+  "intro": "The decimal to time converter works out hh:mm:ss, days, hours, minutes, seconds and total seconds from the values you enter (decimal value and unit). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

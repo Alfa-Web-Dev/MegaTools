@@ -1,0 +1,21 @@
+{
+  "name": "Sitemap To Csv",
+  "title": "Sitemap To Csv – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "sitemap to csv",
+    "sitemap to csv online",
+    "free sitemap to csv",
+    "sitemap to csv calculation"
+  ],
+  "categories": [
+    "web-seo-tools"
+  ],
+  "description": "Free sitemap to csv that shows urls found. Enter paste sitemap xml and get the answer instantly.",
+  "intro": "The sitemap to csv works out urls found from the values you enter (paste sitemap xml). Results update as you type, so you can compare different inputs quickly. Copy the CSV above into a spreadsheet. Paste the sitemap XML text; fetching a live URL from the browser is not supported.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

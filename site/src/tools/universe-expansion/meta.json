@@ -1,0 +1,21 @@
+{
+  "name": "Universe Expansion",
+  "title": "Universe Expansion – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "universe expansion",
+    "universe expansion online",
+    "free universe expansion",
+    "universe expansion calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free universe expansion that shows recession velocity (cz), recession velocity (relativistic doppler) and comoving distance. Enter redshift, hubble constant h₀ and matter density ωm.",
+  "intro": "The universe expansion works out recession velocity (cz), recession velocity (relativistic doppler) and comoving distance from the values you enter (redshift, hubble constant h₀ and matter density ωm). Results update as you type, so you can compare different inputs quickly. ΛCDM model with curvature Ωk = 1 − Ωm − ΩΛ; distances from numerical integration of 1/E(z).",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

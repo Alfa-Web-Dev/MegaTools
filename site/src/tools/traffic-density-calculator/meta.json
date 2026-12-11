@@ -1,0 +1,21 @@
+{
+  "name": "Traffic Density Calculator",
+  "title": "Traffic Density Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "traffic density calculator",
+    "traffic density online",
+    "free traffic density calculator",
+    "traffic density calculation"
+  ],
+  "categories": [
+    "travel-automotive"
+  ],
+  "description": "Free traffic density calculator that shows flow rate, average spacing and time headway. Enter traffic density and average speed and get the answer instantly.",
+  "intro": "The traffic density calculator works out flow rate, average spacing and time headway from the values you enter (traffic density and average speed). Results update as you type, so you can compare different inputs quickly. q = k · v",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

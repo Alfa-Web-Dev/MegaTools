@@ -1,0 +1,21 @@
+{
+  "name": "Watt To Lux Calculator",
+  "title": "Watt To Lux Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "watt to lux calculator",
+    "watt to lux online",
+    "free watt to lux calculator",
+    "watt to lux calculation"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Free watt to lux calculator that shows luminous flux, illuminance and illuminance. Enter power, illuminated area and utilization factor and get the answer instantly.",
+  "intro": "The watt to lux calculator works out luminous flux, illuminance and illuminance from the values you enter (power, illuminated area and utilization factor). Results update as you type, so you can compare different inputs quickly. lux = lumens × utilization / area. Efficacy values are typical averages.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

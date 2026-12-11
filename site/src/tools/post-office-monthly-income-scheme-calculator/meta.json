@@ -1,0 +1,21 @@
+{
+  "name": "Post Office Monthly Income Scheme Calculator",
+  "title": "Post Office Monthly Income Scheme Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "post office monthly income scheme calculator",
+    "post office monthly income scheme online",
+    "free post office monthly income scheme calculator",
+    "post office monthly income scheme calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free post office monthly income scheme calculator that shows monthly interest payout, total interest over the term and principal returned at maturity. Enter amount invested, annual interest rate and maturity period.",
+  "intro": "The post office monthly income scheme calculator works out monthly interest payout, total interest over the term and principal returned at maturity from the values you enter (amount invested, annual interest rate and maturity period). Results update as you type, so you can compare different inputs quickly. Simple interest paid monthly (annual rate ÷ 12). Check the current rate and investment limits with India Post.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Thermal Conductivity Calculator",
+  "title": "Thermal Conductivity Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "thermal conductivity calculator",
+    "thermal conductivity online",
+    "free thermal conductivity calculator",
+    "thermal conductivity calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free thermal conductivity calculator that shows heat flow and heat flux. Enter thermal conductivity, area and temperature difference and get the answer instantly.",
+  "intro": "The thermal conductivity calculator works out heat flow and heat flux from the values you enter (thermal conductivity, area and temperature difference). Results update as you type, so you can compare different inputs quickly. Fourier's law: Q = k A ΔT / L",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

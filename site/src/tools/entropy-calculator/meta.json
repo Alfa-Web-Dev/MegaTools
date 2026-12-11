@@ -1,0 +1,21 @@
+{
+  "name": "Entropy Calculator",
+  "title": "Entropy Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "entropy calculator",
+    "entropy online",
+    "free entropy calculator",
+    "entropy calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free entropy calculator that shows shannon entropy, maximum entropy (uniform) and normalized entropy. Enter probabilities or counts and log base and get the answer instantly.",
+  "intro": "The entropy calculator works out shannon entropy, maximum entropy (uniform) and normalized entropy from the values you enter (probabilities or counts and log base). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

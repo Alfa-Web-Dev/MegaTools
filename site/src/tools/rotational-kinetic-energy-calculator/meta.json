@@ -1,0 +1,21 @@
+{
+  "name": "Rotational Kinetic Energy Calculator",
+  "title": "Rotational Kinetic Energy Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "rotational kinetic energy calculator",
+    "rotational kinetic energy online",
+    "free rotational kinetic energy calculator",
+    "rotational kinetic energy calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free rotational kinetic energy calculator that shows angular velocity, rotational kinetic energy and angular momentum. Enter moment of inertia, angular velocity and unit.",
+  "intro": "The rotational kinetic energy calculator works out angular velocity, rotational kinetic energy and angular momentum from the values you enter (moment of inertia, angular velocity and unit). Results update as you type, so you can compare different inputs quickly. KE = ½ I ω²",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

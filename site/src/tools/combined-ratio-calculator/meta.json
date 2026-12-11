@@ -1,0 +1,21 @@
+{
+  "name": "Combined Ratio Calculator",
+  "title": "Combined Ratio Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "combined ratio calculator",
+    "combined ratio online",
+    "free combined ratio calculator",
+    "combined ratio calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free combined ratio calculator that shows loss ratio (incl. lae), expense ratio and combined ratio. Enter incurred losses, loss adjustment expenses and underwriting expenses.",
+  "intro": "The combined ratio calculator works out loss ratio (incl. lae), expense ratio and combined ratio from the values you enter (incurred losses, loss adjustment expenses and underwriting expenses). Results update as you type, so you can compare different inputs quickly. Below 100% means the insurer earns an underwriting profit.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

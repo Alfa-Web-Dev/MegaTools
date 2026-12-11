@@ -1,0 +1,21 @@
+{
+  "name": "Cell Phone Plan Calculator",
+  "title": "Cell Phone Plan Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "cell phone plan calculator",
+    "cell phone plan online",
+    "free cell phone plan calculator",
+    "cell phone plan calculation"
+  ],
+  "categories": [
+    "utilities"
+  ],
+  "description": "Free cell phone plan calculator that shows monthly subtotal, monthly total with taxes and cost per line. Enter number of lines, plan price per line and device payment per line.",
+  "intro": "The cell phone plan calculator works out monthly subtotal, monthly total with taxes and cost per line from the values you enter (number of lines, plan price per line and device payment per line). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

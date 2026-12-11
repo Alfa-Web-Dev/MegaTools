@@ -1,0 +1,21 @@
+{
+  "name": "Magnetic Permeability Calculator",
+  "title": "Magnetic Permeability Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "magnetic permeability calculator",
+    "magnetic permeability online",
+    "free magnetic permeability calculator",
+    "magnetic permeability calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free magnetic permeability calculator that shows permeability (μ), relative permeability (μᵣ) and magnetic susceptibility (χ). Enter magnetic flux density b, magnetic field strength h and relative permeability μᵣ.",
+  "intro": "The magnetic permeability calculator works out permeability (μ), relative permeability (μᵣ) and magnetic susceptibility (χ) from the values you enter (magnetic flux density b, magnetic field strength h and relative permeability μᵣ). Results update as you type, so you can compare different inputs quickly. B = μ H, μᵣ = μ / μ₀, χ = μᵣ − 1",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

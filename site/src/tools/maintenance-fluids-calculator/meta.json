@@ -1,0 +1,21 @@
+{
+  "name": "Maintenance Fluids Calculator",
+  "title": "Maintenance Fluids Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "maintenance fluids calculator",
+    "maintenance fluids online",
+    "free maintenance fluids calculator",
+    "maintenance fluids calculation"
+  ],
+  "categories": [
+    "health-fitness"
+  ],
+  "description": "Free maintenance fluids calculator that shows maintenance fluids per day (holliday–segar), hourly rate (4-2-1 rule) and rate per kg per hour. Enter child weight and get the answer instantly.",
+  "intro": "The maintenance fluids calculator works out maintenance fluids per day (holliday–segar), hourly rate (4-2-1 rule) and rate per kg per hour from the values you enter (child weight). Results update as you type, so you can compare different inputs quickly. Holliday–Segar method for maintenance only. Clinical decisions must be made by a qualified clinician.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

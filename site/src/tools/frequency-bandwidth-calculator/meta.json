@@ -1,0 +1,21 @@
+{
+  "name": "Frequency Bandwidth Calculator",
+  "title": "Frequency Bandwidth Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "frequency bandwidth calculator",
+    "frequency bandwidth online",
+    "free frequency bandwidth calculator",
+    "frequency bandwidth calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free frequency bandwidth calculator that shows bandwidth, q factor and lower cutoff (f₁). Enter center frequency, q factor and bandwidth and get the answer instantly.",
+  "intro": "The frequency bandwidth calculator works out bandwidth, q factor and lower cutoff (f₁) from the values you enter (center frequency, q factor and bandwidth). Results update as you type, so you can compare different inputs quickly. BW = f₀ / Q",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

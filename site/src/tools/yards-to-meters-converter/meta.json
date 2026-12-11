@@ -1,0 +1,21 @@
+{
+  "name": "Yards to Meters Converter",
+  "title": "Yards to Meters Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "yards to meters converter",
+    "yards to meters online",
+    "free yards to meters converter",
+    "yards to meters conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the yards to meters converter to convert a value between Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and other units. The result and a full table of equivalent values update as you type. 1 yard = 0.9144 m exactly.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

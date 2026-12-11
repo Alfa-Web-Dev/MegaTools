@@ -1,0 +1,21 @@
+{
+  "name": "Gallons to Grams Converter",
+  "title": "Gallons to Grams Converter – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "gallons to grams converter",
+    "gallons to grams online",
+    "free gallons to grams converter",
+    "gallons to grams calculation"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Free gallons to grams converter that shows grams, kilograms and pounds. Enter amount and custom density and get the answer instantly.",
+  "intro": "The gallons to grams converter works out grams, kilograms and pounds from the values you enter (amount and custom density). Results update as you type, so you can compare different inputs quickly. US gallons (3.785 L). Mass = volume × density.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

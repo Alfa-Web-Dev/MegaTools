@@ -1,0 +1,21 @@
+{
+  "name": "Fish Weight",
+  "title": "Fish Weight – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "fish weight",
+    "fish weight online",
+    "free fish weight",
+    "fish weight calculation"
+  ],
+  "categories": [
+    "utilities"
+  ],
+  "description": "Free fish weight that shows estimated weight, estimated weight and estimated weight. Enter length, girth and unit and get the answer instantly.",
+  "intro": "The fish weight works out estimated weight, estimated weight and estimated weight from the values you enter (length, girth and unit). Results update as you type, so you can compare different inputs quickly. Weight (lb) ≈ length × girth² / 800 (inches). A rule-of-thumb estimate, usually within 10%.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

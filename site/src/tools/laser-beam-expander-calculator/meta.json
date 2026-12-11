@@ -1,0 +1,21 @@
+{
+  "name": "Laser Beam Expander Calculator",
+  "title": "Laser Beam Expander Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "laser beam expander calculator",
+    "laser beam expander online",
+    "free laser beam expander calculator",
+    "laser beam expander calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free laser beam expander calculator that shows output beam diameter and output full divergence. Enter input beam diameter, input full divergence and expansion power.",
+  "intro": "The laser beam expander calculator works out output beam diameter and output full divergence from the values you enter (input beam diameter, input full divergence and expansion power). Results update as you type, so you can compare different inputs quickly. D_out = M · D_in and θ_out = θ_in / M (beam-parameter product is conserved).",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

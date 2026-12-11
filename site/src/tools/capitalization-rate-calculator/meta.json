@@ -1,0 +1,21 @@
+{
+  "name": "Capitalization Rate Calculator",
+  "title": "Capitalization Rate Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "capitalization rate calculator",
+    "capitalization rate online",
+    "free capitalization rate calculator",
+    "capitalization rate calculation"
+  ],
+  "categories": [
+    "real-estate-finance"
+  ],
+  "description": "Free capitalization rate calculator that shows net operating income and capitalization rate. Enter gross annual income, annual operating expenses and property value.",
+  "intro": "The capitalization rate calculator works out net operating income and capitalization rate from the values you enter (gross annual income, annual operating expenses and property value). Results update as you type, so you can compare different inputs quickly. Cap rate = NOI / property value. NOI excludes mortgage payments and depreciation.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

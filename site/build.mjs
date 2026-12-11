@@ -6,7 +6,7 @@ const cfg = JSON.parse(fs.readFileSync(path.join(here, 'config.json'), 'utf8'));
 const SRC = path.join(here, 'src');
 const OUT = path.join(here, 'dist');
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-const title = (slug) => slug.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ').replace(' And ', ' & ');
+const title = (slug) => slug.split('-').map((w) => w[0].toUpperCase() + w.slice(1)).join(' ').replace(' And ', ' & ').replace('Time Date', 'Time & Date').replace('Physics Chemistry', 'Physics & Chemistry').replace('Electrical Electronics', 'Electrical & Electronics');
 const abs = (p) => (cfg.siteUrl ? cfg.siteUrl.replace(/\/$/, '') + '/' + p : null);
 
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -58,6 +58,7 @@ ${body}
 const meta = (t, rel, extra = '') => `<title>${esc(t.title)}</title>
 <meta name="description" content="${esc(t.description)}">
 ${abs(t.path) ? `<link rel="canonical" href="${abs(t.path)}">` : ''}
+${t.draft ? '<meta name="robots" content="noindex">' : ''}
 <meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.description)}"><meta property="og:type" content="website">
 ${extra}`;
 const tile = (t, rel) => `<a class="tile" href="${rel}${t.slug}/"><img src="${rel}assets/icons/${t.slug}.svg" alt="" loading="lazy"><div><b>${esc(t.name)}</b><span>${esc(t.description.slice(0, 60))}…</span></div></a>`;
@@ -98,5 +99,6 @@ write('index.html', listPage('', cfg.siteName + ' – ' + cfg.tagline, `${cfg.ta
 write('404.html', layout({ rel: '/', head: '<title>Page not found</title>', body: '<h1>Page not found</h1><p><a href="/">Back to home</a></p>' }));
 write('assets/search-index.json', JSON.stringify(tools.map((t) => ({ s: t.slug, n: t.name, d: t.description, a: t.aliases }))));
 write('robots.txt', `User-agent: *\nAllow: /\n${cfg.siteUrl ? `Sitemap: ${cfg.siteUrl.replace(/\/$/, '')}/sitemap.xml\n` : ''}`);
-if (cfg.siteUrl) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...tools.map((t) => t.slug + '/'), ...Object.keys(cats).map((c) => `category/${c}/`)].map((p) => `<url><loc>${abs(p)}</loc></url>`).join('\n')}\n</urlset>\n`);
+if (cfg.siteUrl) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...tools.filter((t) => !t.draft).map((t) => t.slug + '/'), ...Object.keys(cats).map((c) => `category/${c}/`)].map((p) => `<url><loc>${abs(p)}</loc></url>`).join('\n')}\n</urlset>\n`);
+console.log(`${tools.filter((t) => t.draft).length} tools still have draft copy (noindex until draft is removed from meta.json)`);
 console.log(`Built ${tools.length} tools, ${Object.keys(cats).length} categories into dist/ (inventory: ${inv.length} tools total)`);

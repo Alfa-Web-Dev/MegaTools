@@ -1,0 +1,21 @@
+{
+  "name": "Polynomial Division Calculator",
+  "title": "Polynomial Division Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "polynomial division calculator",
+    "polynomial division online",
+    "free polynomial division calculator",
+    "polynomial division calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free polynomial division calculator that shows dividend, divisor and quotient. Enter dividend coefficients and divisor coefficients and get the answer instantly.",
+  "intro": "The polynomial division calculator works out dividend, divisor and quotient from the values you enter (dividend coefficients and divisor coefficients). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

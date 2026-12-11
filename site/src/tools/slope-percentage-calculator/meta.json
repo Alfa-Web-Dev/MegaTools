@@ -1,0 +1,21 @@
+{
+  "name": "Slope Percentage Calculator",
+  "title": "Slope Percentage Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "slope percentage calculator",
+    "slope percentage online",
+    "free slope percentage calculator",
+    "slope percentage calculation"
+  ],
+  "categories": [
+    "travel-automotive"
+  ],
+  "description": "Free slope percentage calculator that shows slope (rise / run), grade and angle. Enter rise, run and slope and get the answer instantly.",
+  "intro": "The slope percentage calculator works out slope (rise / run), grade and angle from the values you enter (rise, run and slope). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

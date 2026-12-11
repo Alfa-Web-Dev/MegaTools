@@ -1,0 +1,21 @@
+{
+  "name": "HTAccess Redirect Generator",
+  "title": "HTAccess Redirect Generator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "htaccess redirect generator",
+    "htaccess redirect online",
+    "free htaccess redirect generator",
+    "htaccess redirect calculation"
+  ],
+  "categories": [
+    "web-seo-tools"
+  ],
+  "description": "Free htaccess redirect generator that shows add to. Enter old path or domain, new url and your domain and get the answer instantly.",
+  "intro": "The htaccess redirect generator works out add to from the values you enter (old path or domain, new url and your domain). Results update as you type, so you can compare different inputs quickly. Copy the rules above and test them on a staging site first. Requires Apache with mod_alias / mod_rewrite.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

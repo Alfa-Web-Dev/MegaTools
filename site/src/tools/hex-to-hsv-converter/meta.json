@@ -1,0 +1,21 @@
+{
+  "name": "Hex to HSV Converter",
+  "title": "Hex to HSV Converter – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "hex to hsv converter",
+    "hex to hsv online",
+    "free hex to hsv converter",
+    "hex to hsv calculation"
+  ],
+  "categories": [
+    "color-tools"
+  ],
+  "description": "Free hex to hsv converter that shows rgb, hue and saturation. Enter hex color and get the answer instantly.",
+  "intro": "The hex to hsv converter works out rgb, hue and saturation from the values you enter (hex color). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

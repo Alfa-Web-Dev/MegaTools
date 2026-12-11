@@ -1,0 +1,21 @@
+{
+  "name": "Mass Percent Calculator",
+  "title": "Mass Percent Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "mass percent calculator",
+    "mass percent online",
+    "free mass percent calculator",
+    "mass percent calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free mass percent calculator that shows mass percent and solution mass. Enter solute mass, solvent mass and mass percent and get the answer instantly.",
+  "intro": "The mass percent calculator works out mass percent and solution mass from the values you enter (solute mass, solvent mass and mass percent). Results update as you type, so you can compare different inputs quickly. Mass % = solute / (solute + solvent) × 100",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

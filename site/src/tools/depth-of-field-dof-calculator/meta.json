@@ -1,0 +1,21 @@
+{
+  "name": "Depth of Field DoF Calculator",
+  "title": "Depth of Field DoF Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "depth of field dof calculator",
+    "depth of field dof online",
+    "free depth of field dof calculator",
+    "depth of field dof calculation"
+  ],
+  "categories": [
+    "image-manipulation"
+  ],
+  "description": "Free depth of field dof calculator that shows hyperfocal distance, near limit and far limit. Enter focal length, aperture and focus distance and get the answer instantly.",
+  "intro": "The depth of field dof calculator works out hyperfocal distance, near limit and far limit from the values you enter (focal length, aperture and focus distance). Results update as you type, so you can compare different inputs quickly. Use 0.029 mm for full frame and 0.019 mm for APS-C as typical circles of confusion.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Seconds to Hours Converter",
+  "title": "Seconds to Hours Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "seconds to hours converter",
+    "seconds to hours online",
+    "free seconds to hours converter",
+    "seconds to hours conversion"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Convert Millisecond, Second, Minute, Hour, Day and Week and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the seconds to hours converter to convert a value between Millisecond, Second, Minute, Hour, Day and Week and other units. The result and a full table of equivalent values update as you type.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

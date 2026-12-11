@@ -1,0 +1,21 @@
+{
+  "name": "Kinetic Energy Chicken Cooker",
+  "title": "Kinetic Energy Chicken Cooker – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "kinetic energy chicken cooker",
+    "kinetic energy chicken cooker online",
+    "free kinetic energy chicken cooker",
+    "kinetic energy chicken cooker calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free kinetic energy chicken cooker that shows heat needed to cook, kinetic energy of one slap and slaps needed (if 100% efficient). Enter chicken mass, starting temperature and target core temperature.",
+  "intro": "The kinetic energy chicken cooker works out heat needed to cook, kinetic energy of one slap and slaps needed (if 100% efficient) from the values you enter (chicken mass, starting temperature and target core temperature). Results update as you type, so you can compare different inputs quickly. A just-for-fun estimate: Q = m c ΔT, KE = ½ m v².",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

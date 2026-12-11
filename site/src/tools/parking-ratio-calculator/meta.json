@@ -1,0 +1,21 @@
+{
+  "name": "Parking Ratio Calculator",
+  "title": "Parking Ratio Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "parking ratio calculator",
+    "parking ratio online",
+    "free parking ratio calculator",
+    "parking ratio calculation"
+  ],
+  "categories": [
+    "real-estate-finance"
+  ],
+  "description": "Free parking ratio calculator that shows spaces per 1,000 sq ft, spaces per 1,000 sq m and area per space. Enter parking spaces, gross building area and area unit.",
+  "intro": "The parking ratio calculator works out spaces per 1,000 sq ft, spaces per 1,000 sq m and area per space from the values you enter (parking spaces, gross building area and area unit). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

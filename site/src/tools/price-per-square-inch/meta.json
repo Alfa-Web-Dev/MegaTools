@@ -1,0 +1,21 @@
+{
+  "name": "Price Per Square Inch",
+  "title": "Price Per Square Inch – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "price per square inch",
+    "price per square inch online",
+    "free price per square inch",
+    "price per square inch calculation"
+  ],
+  "categories": [
+    "utilities"
+  ],
+  "description": "Free price per square inch that shows item 1 area, item 2 area and item 1 price per sq in. Enter item 1 – width / diameter, item 1 – height and item 1 – price and get the answer instantly.",
+  "intro": "The price per square inch works out item 1 area, item 2 area and item 1 price per sq in from the values you enter (item 1 – width / diameter, item 1 – height and item 1 – price). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

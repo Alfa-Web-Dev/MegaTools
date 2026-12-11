@@ -1,0 +1,21 @@
+{
+  "name": "Z Test Calculator",
+  "title": "Z Test Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "z test calculator",
+    "z test online",
+    "free z test calculator",
+    "z test calculation"
+  ],
+  "categories": [
+    "statistics-data-analysis"
+  ],
+  "description": "Free z test calculator that shows standard error, z statistic and p-value. Enter sample mean, hypothesized mean and population standard deviation and get the answer instantly.",
+  "intro": "The z test calculator works out standard error, z statistic and p-value from the values you enter (sample mean, hypothesized mean and population standard deviation). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

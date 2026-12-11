@@ -1,0 +1,21 @@
+{
+  "name": "Date ± Calendar Units Calculator",
+  "title": "Date ± Calendar Units Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "date ± calendar units calculator",
+    "date ± calendar units online",
+    "free date ± calendar units calculator",
+    "date ± calendar units calculation"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Free date ± calendar units calculator that shows start, result and iso date. Enter start date, years and quarters and get the answer instantly.",
+  "intro": "The date ± calendar units calculator works out start, result and iso date from the values you enter (start date, years and quarters). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

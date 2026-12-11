@@ -1,0 +1,21 @@
+{
+  "name": "RPM Calculator",
+  "title": "RPM Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "rpm calculator",
+    "rpm online",
+    "free rpm calculator",
+    "rpm calculation"
+  ],
+  "categories": [
+    "travel-automotive"
+  ],
+  "description": "Free rpm calculator that shows engine rpm. Enter engine rpm, vehicle speed and total gear ratio and get the answer instantly.",
+  "intro": "The rpm calculator works out engine rpm from the values you enter (engine rpm, vehicle speed and total gear ratio). Results update as you type, so you can compare different inputs quickly. RPM = mph × gear ratio × 336.1 / tire diameter (in)",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

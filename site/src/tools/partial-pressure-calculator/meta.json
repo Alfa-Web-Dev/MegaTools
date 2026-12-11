@@ -1,0 +1,21 @@
+{
+  "name": "Partial Pressure Calculator",
+  "title": "Partial Pressure Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "partial pressure calculator",
+    "partial pressure online",
+    "free partial pressure calculator",
+    "partial pressure calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free partial pressure calculator that shows partial pressure. Enter mole fraction of gas, total pressure and moles of gas and get the answer instantly.",
+  "intro": "The partial pressure calculator works out partial pressure from the values you enter (mole fraction of gas, total pressure and moles of gas). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

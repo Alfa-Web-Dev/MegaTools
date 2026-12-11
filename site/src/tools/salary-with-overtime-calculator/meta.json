@@ -1,0 +1,21 @@
+{
+  "name": "Salary with Overtime Calculator",
+  "title": "Salary with Overtime Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "salary with overtime calculator",
+    "salary with overtime online",
+    "free salary with overtime calculator",
+    "salary with overtime calculation"
+  ],
+  "categories": [
+    "paycheck-calculators"
+  ],
+  "description": "Free salary with overtime calculator that shows regular pay, overtime pay and gross pay per week. Enter hourly rate, regular hours and overtime hours and get the answer instantly.",
+  "intro": "The salary with overtime calculator works out regular pay, overtime pay and gross pay per week from the values you enter (hourly rate, regular hours and overtime hours). Results update as you type, so you can compare different inputs quickly. Before taxes and deductions.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Lensmakers Equation Calculator",
+  "title": "Lensmakers Equation Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "lensmakers equation calculator",
+    "lensmakers equation online",
+    "free lensmakers equation calculator",
+    "lensmakers equation calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free lensmakers equation calculator that shows focal length, optical power and lens type. Enter refractive index of lens, radius of curvature r₁ and radius of curvature r₂.",
+  "intro": "The lensmakers equation calculator works out focal length, optical power and lens type from the values you enter (refractive index of lens, radius of curvature r₁ and radius of curvature r₂). Results update as you type, so you can compare different inputs quickly. Lensmaker's equation with the sign convention R > 0 when the center of curvature is on the outgoing side. Use thickness 0 for a thin lens.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

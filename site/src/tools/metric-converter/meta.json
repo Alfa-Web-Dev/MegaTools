@@ -1,0 +1,21 @@
+{
+  "name": "Metric Converter",
+  "title": "Metric Converter – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "metric converter",
+    "metric online",
+    "free metric converter",
+    "metric calculation"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Free online metric converter. Works in your browser; nothing is uploaded.",
+  "intro": "Metric Converter runs entirely in your browser. Enter your input, and the result is shown straight away.",
+  "howto": [
+    "Enter or paste your input.",
+    "Adjust the options if needed.",
+    "Copy the result."
+  ]
+}

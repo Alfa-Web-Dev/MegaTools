@@ -1,0 +1,21 @@
+{
+  "name": "Prorated Rent Calculator",
+  "title": "Prorated Rent Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "prorated rent calculator",
+    "prorated rent online",
+    "free prorated rent calculator",
+    "prorated rent calculation"
+  ],
+  "categories": [
+    "real-estate-finance"
+  ],
+  "description": "Free prorated rent calculator that shows days in month, days charged and daily rate. Enter monthly rent and move-in / move-out date and get the answer instantly.",
+  "intro": "The prorated rent calculator works out days in month, days charged and daily rate from the values you enter (monthly rent and move-in / move-out date). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

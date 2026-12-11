@@ -1,0 +1,21 @@
+{
+  "name": "Laser Brightness Calculator",
+  "title": "Laser Brightness Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "laser brightness calculator",
+    "laser brightness online",
+    "free laser brightness calculator",
+    "laser brightness calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free laser brightness calculator that shows beam area, solid angle and radiance (brightness). Enter laser power, beam diameter and full divergence angle and get the answer instantly.",
+  "intro": "The laser brightness calculator works out beam area, solid angle and radiance (brightness) from the values you enter (laser power, beam diameter and full divergence angle). Results update as you type, so you can compare different inputs quickly. L = P / (A · Ω), small-angle approximation.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

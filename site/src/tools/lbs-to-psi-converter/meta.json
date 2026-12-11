@@ -1,0 +1,21 @@
+{
+  "name": "Lbs To Psi Converter",
+  "title": "Lbs To Psi Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "lbs to psi converter",
+    "lbs to psi online",
+    "free lbs to psi converter",
+    "lbs to psi conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the lbs to psi converter to convert a value between Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and other units. The result and a full table of equivalent values update as you type. 1 psi = 144 psf.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

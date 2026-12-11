@@ -1,0 +1,21 @@
+{
+  "name": "Horizontal Projectile Motion Calculator",
+  "title": "Horizontal Projectile Motion Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "horizontal projectile motion calculator",
+    "horizontal projectile motion online",
+    "free horizontal projectile motion calculator",
+    "horizontal projectile motion calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free horizontal projectile motion calculator that shows time of flight, horizontal range and vertical speed at impact. Enter launch height, horizontal launch speed and gravity.",
+  "intro": "The horizontal projectile motion calculator works out time of flight, horizontal range and vertical speed at impact from the values you enter (launch height, horizontal launch speed and gravity). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

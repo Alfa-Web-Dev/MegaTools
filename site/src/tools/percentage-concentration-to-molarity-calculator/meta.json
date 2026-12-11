@@ -1,0 +1,21 @@
+{
+  "name": "Percentage Concentration to Molarity Calculator",
+  "title": "Percentage Concentration to Molarity Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "percentage concentration to molarity calculator",
+    "percentage concentration to molarity online",
+    "free percentage concentration to molarity calculator",
+    "percentage concentration to molarity calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free percentage concentration to molarity calculator that shows molarity. Enter concentration, molarity and solution density and get the answer instantly.",
+  "intro": "The percentage concentration to molarity calculator works out molarity from the values you enter (concentration, molarity and solution density). Results update as you type, so you can compare different inputs quickly. M = 10 · %w/w · ρ / molar mass",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

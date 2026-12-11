@@ -1,0 +1,21 @@
+{
+  "name": "Surface Area of a Rectangular Pyramid Calculator",
+  "title": "Surface Area of a Rectangular Pyramid Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "surface area of a rectangular pyramid calculator",
+    "surface area of a rectangular pyramid online",
+    "free surface area of a rectangular pyramid calculator",
+    "surface area of a rectangular pyramid calculation"
+  ],
+  "categories": [
+    "math-calculators"
+  ],
+  "description": "Free surface area of a rectangular pyramid calculator that shows base area, slant height (on length sides) and slant height (on width sides). Enter base length, base width and height.",
+  "intro": "The surface area of a rectangular pyramid calculator works out base area, slant height (on length sides) and slant height (on width sides) from the values you enter (base length, base width and height). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

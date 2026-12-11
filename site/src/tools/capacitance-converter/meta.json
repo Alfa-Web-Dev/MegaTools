@@ -1,0 +1,21 @@
+{
+  "name": "Capacitance Converter",
+  "title": "Capacitance Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "capacitance converter",
+    "capacitance online",
+    "free capacitance converter",
+    "capacitance conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert Farad, Millifarad, Microfarad, Nanofarad and Picofarad and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the capacitance converter to convert a value between Farad, Millifarad, Microfarad, Nanofarad and Picofarad and other units. The result and a full table of equivalent values update as you type.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

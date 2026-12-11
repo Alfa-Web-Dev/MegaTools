@@ -1,0 +1,21 @@
+{
+  "name": "Hydrogen-Like Atom Calculator",
+  "title": "Hydrogen-Like Atom Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "hydrogen-like atom calculator",
+    "hydrogen-like atom online",
+    "free hydrogen-like atom calculator",
+    "hydrogen-like atom calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free hydrogen-like atom calculator that shows energy of level n₁, energy of level n₂ and orbit radius of n₁. Enter atomic number, initial level and final level and get the answer instantly.",
+  "intro": "The hydrogen-like atom calculator works out energy of level n₁, energy of level n₂ and orbit radius of n₁ from the values you enter (atomic number, initial level and final level). Results update as you type, so you can compare different inputs quickly. Bohr model: Eₙ = −13.6057 Z² / n² eV, rₙ = a₀ n² / Z",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

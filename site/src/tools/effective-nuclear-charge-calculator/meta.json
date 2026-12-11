@@ -1,0 +1,21 @@
+{
+  "name": "Effective Nuclear Charge Calculator",
+  "title": "Effective Nuclear Charge Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "effective nuclear charge calculator",
+    "effective nuclear charge online",
+    "free effective nuclear charge calculator",
+    "effective nuclear charge calculation"
+  ],
+  "categories": [
+    "physics-chemistry"
+  ],
+  "description": "Free effective nuclear charge calculator that shows electron configuration, shielding constant (s) and effective nuclear charge (zeff). Enter atomic number and electron orbital.",
+  "intro": "The effective nuclear charge calculator works out electron configuration, shielding constant (s) and effective nuclear charge (zeff) from the values you enter (atomic number and electron orbital). Results update as you type, so you can compare different inputs quickly. Slater's rules (ideal Aufbau filling; exceptions such as Cr and Cu are not applied).",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

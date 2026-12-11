@@ -1,0 +1,21 @@
+{
+  "name": "Working Days",
+  "title": "Working Days – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "working days",
+    "working days online",
+    "free working days",
+    "working days calculation"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Free working days that shows working days, weekend days and holidays excluded (on working days). Enter start date, end date and count the end date and get the answer instantly.",
+  "intro": "The working days works out working days, weekend days and holidays excluded (on working days) from the values you enter (start date, end date and count the end date). Results update as you type, so you can compare different inputs quickly.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

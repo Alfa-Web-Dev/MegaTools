@@ -1,0 +1,21 @@
+{
+  "name": "Battery Capacity Calculator",
+  "title": "Battery Capacity Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "battery capacity calculator",
+    "battery capacity online",
+    "free battery capacity calculator",
+    "battery capacity calculation"
+  ],
+  "categories": [
+    "electrical-electronics"
+  ],
+  "description": "Free battery capacity calculator that shows energy needed, capacity needed (at 100% dod) and battery capacity to buy. Enter battery voltage, load current and desired runtime.",
+  "intro": "The battery capacity calculator works out energy needed, capacity needed (at 100% dod) and battery capacity to buy from the values you enter (battery voltage, load current and desired runtime). Results update as you type, so you can compare different inputs quickly. Ah = A × h, Wh = Ah × V. Divide by the depth of discharge to size the battery.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}

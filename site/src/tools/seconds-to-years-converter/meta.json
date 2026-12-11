@@ -1,0 +1,21 @@
+{
+  "name": "Seconds to Years Converter",
+  "title": "Seconds to Years Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "seconds to years converter",
+    "seconds to years online",
+    "free seconds to years converter",
+    "seconds to years conversion"
+  ],
+  "categories": [
+    "time-date"
+  ],
+  "description": "Convert Millisecond, Second, Minute, Hour, Day and Week and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the seconds to years converter to convert a value between Millisecond, Second, Minute, Hour, Day and Week and other units. The result and a full table of equivalent values update as you type. A year is taken as 365.25 days.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

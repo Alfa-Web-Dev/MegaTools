@@ -1,0 +1,21 @@
+{
+  "name": "Mbps to Gbps Converter",
+  "title": "Mbps to Gbps Converter – Free Online Converter",
+  "draft": true,
+  "aliases": [
+    "mbps to gbps converter",
+    "mbps to gbps online",
+    "free mbps to gbps converter",
+    "mbps to gbps conversion"
+  ],
+  "categories": [
+    "unit-converters"
+  ],
+  "description": "Convert bit/s, Kbps, Mbps, Gbps, Tbps and KB/s and more. Enter a value, choose the units and see the result instantly.",
+  "intro": "Use the mbps to gbps converter to convert a value between bit/s, Kbps, Mbps, Gbps, Tbps and KB/s and other units. The result and a full table of equivalent values update as you type. Decimal prefixes: 1 Gbps = 1,000 Mbps; 1 byte = 8 bits.",
+  "howto": [
+    "Type the value you want to convert.",
+    "Choose the unit to convert from and the unit to convert to.",
+    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+  ]
+}

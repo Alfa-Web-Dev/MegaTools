@@ -1,0 +1,21 @@
+{
+  "name": "DC Wire Size Calculator",
+  "title": "DC Wire Size Calculator – Free Online Tool",
+  "draft": true,
+  "aliases": [
+    "dc wire size calculator",
+    "dc wire size online",
+    "free dc wire size calculator",
+    "dc wire size calculation"
+  ],
+  "categories": [
+    "electrical-electronics"
+  ],
+  "description": "Free dc wire size calculator that shows recommended wire gauge, wire diameter and resistance. Enter current, one-way cable length and system voltage and get the answer instantly.",
+  "intro": "The dc wire size calculator works out recommended wire gauge, wire diameter and resistance from the values you enter (current, one-way cable length and system voltage). Results update as you type, so you can compare different inputs quickly. Round-trip (2 × length), copper at 20 °C unless aluminum is selected. Check ampacity and local electrical codes before installing.",
+  "howto": [
+    "Fill in the input fields with your values.",
+    "The results appear below the form and update automatically.",
+    "Change any value to see how the result changes."
+  ]
+}
