@@ -1,21 +1,29 @@
 {
   "name": "Decile Calculator",
-  "title": "Decile Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Decile Calculator",
   "aliases": [
-    "decile calculator",
-    "decile online",
-    "free decile calculator",
-    "decile calculation"
+    "deciles",
+    "decile calculator online",
+    "percentile calculator",
+    "split data into tenths"
   ],
   "categories": [
     "statistics-data-analysis"
   ],
-  "description": "Free decile calculator that shows d1 (10th percentile), d2 (20th percentile) and d3 (30th percentile). Enter data and get the answer instantly.",
-  "intro": "The decile calculator works out d1 (10th percentile), d2 (20th percentile) and d3 (30th percentile) from the values you enter (data). Results update as you type, so you can compare different inputs quickly. Linear interpolation (Excel PERCENTILE.INC).",
+  "description": "Find the nine deciles (10th to 90th percentiles) that split your data into ten equal parts.",
+  "intro": "Enter a list of numbers to see D1 to D9. A decile marks the value below which a given tenth of the data falls. The tool uses linear interpolation like Excel’s PERCENTILE.INC.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the numbers.",
+    "Read D1 to D9."
+  ],
+  "faq": [
+    [
+      "What is the 5th decile?",
+      "The median."
+    ],
+    [
+      "How many values do I need?",
+      "At least two; more data gives more meaningful deciles."
+    ]
   ]
 }

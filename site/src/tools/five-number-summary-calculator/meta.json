@@ -1,21 +1,30 @@
 {
   "name": "Five-Number Summary Calculator",
-  "title": "Five-Number Summary Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Five-Number Summary Calculator",
   "aliases": [
-    "five-number summary calculator",
-    "five-number summary online",
-    "free five-number summary calculator",
-    "five-number summary calculation"
+    "five number summary",
+    "box plot calculator",
+    "quartile calculator",
+    "min q1 median q3 max"
   ],
   "categories": [
     "statistics-data-analysis"
   ],
-  "description": "Free five-number summary calculator that shows minimum, first quartile (q1) and median. Enter data and get the answer instantly.",
-  "intro": "The five-number summary calculator works out minimum, first quartile (q1) and median from the values you enter (data). Results update as you type, so you can compare different inputs quickly. Quartiles by linear interpolation (Excel QUARTILE.INC).",
+  "description": "Get the minimum, Q1, median, Q3 and maximum of a data set, plus IQR and outlier fences.",
+  "intro": "Paste your numbers and the calculator sorts them and returns the five-number summary used for box plots. It also gives the interquartile range and the fences used to spot outliers.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Paste or type your numbers.",
+    "Separate them with commas, spaces or new lines.",
+    "Read the summary and the fences."
+  ],
+  "faq": [
+    [
+      "How are quartiles found?",
+      "By linear interpolation, the same as Excel’s QUARTILE.INC."
+    ],
+    [
+      "What is an outlier?",
+      "A value below Q1 − 1.5×IQR or above Q3 + 1.5×IQR."
+    ]
   ]
 }

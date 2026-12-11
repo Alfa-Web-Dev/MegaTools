@@ -1,21 +1,30 @@
 {
   "name": "Volume Converter",
-  "title": "Volume Converter – Free Online Converter",
-  "draft": true,
+  "title": "Liters to Gallons Converter",
   "aliases": [
-    "volume converter",
-    "volume online",
-    "free volume converter",
-    "volume conversion"
+    "liters to gallons",
+    "volume unit converter",
+    "l to gal",
+    "convert volume"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Milliliter, Centiliter, Liter, Cubic meter, Teaspoon and Tablespoon and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the volume converter to convert a value between Milliliter, Centiliter, Liter, Cubic meter, Teaspoon and Tablespoon and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert liters to gallons and back instantly. One US gallon is 3.785411784 liters.",
+  "intro": "Type a value in liters and the converter shows it in gallons straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Liters as the From unit and Gallons as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert liters to gallons?",
+      "One US gallon is 3.785411784 liters."
+    ],
+    [
+      "Is this a US or UK gallon?",
+      "US gallon. A UK (imperial) gallon is about 4.546 liters."
+    ]
   ]
 }

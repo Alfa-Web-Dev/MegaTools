@@ -1,21 +1,30 @@
 {
   "name": "PSI to ATM Converter",
-  "title": "PSI to ATM Converter – Free Online Converter",
-  "draft": true,
+  "title": "psi to Atmospheres Converter",
   "aliases": [
-    "psi to atm converter",
-    "psi to atm online",
-    "free psi to atm converter",
-    "psi to atm conversion"
+    "psi to atm",
+    "pounds per square inch to atmosphere",
+    "convert psi to atmospheres",
+    "psi atm"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the psi to atm converter to convert a value between Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert psi to atmospheres and back instantly. One atmosphere is 14.6959 psi.",
+  "intro": "Type a value in psi and the converter shows it in atmospheres straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep psi as the From unit and Atmospheres as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert psi to atmospheres?",
+      "One atmosphere is 14.6959 psi."
+    ],
+    [
+      "How do I convert psi to atm?",
+      "Divide psi by 14.6959."
+    ]
   ]
 }

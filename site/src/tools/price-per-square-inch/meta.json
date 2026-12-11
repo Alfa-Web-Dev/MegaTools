@@ -1,21 +1,30 @@
 {
   "name": "Price Per Square Inch",
-  "title": "Price Per Square Inch – Free Online Tool",
-  "draft": true,
+  "title": "Price per Square Inch Calculator",
   "aliases": [
-    "price per square inch",
-    "price per square inch online",
-    "free price per square inch",
-    "price per square inch calculation"
+    "pizza price per square inch",
+    "unit price calculator",
+    "best value calculator",
+    "cost per sq in"
   ],
   "categories": [
     "utilities"
   ],
-  "description": "Free price per square inch that shows item 1 area, item 2 area and item 1 price per sq in. Enter item 1 – width / diameter, item 1 – height and item 1 – price and get the answer instantly.",
-  "intro": "The price per square inch works out item 1 area, item 2 area and item 1 price per sq in from the values you enter (item 1 – width / diameter, item 1 – height and item 1 – price). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Compare the cost per square inch of two flat items such as pizzas, posters or boards.",
+  "intro": "Bigger is not always cheaper. Enter size and price for two items (rectangles or circles, in inches or centimeters) to see the cost per square inch and the better buy.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose rectangle or circle and the unit.",
+    "Enter size and price for both items.",
+    "Read the price per square inch."
+  ],
+  "faq": [
+    [
+      "How is a circle’s area found?",
+      "π × radius²."
+    ],
+    [
+      "Is it good for pizza?",
+      "Yes. A 16-inch pizza has much more area than a 12-inch one."
+    ]
   ]
 }

@@ -1,21 +1,30 @@
 {
   "name": "Capacitance Converter",
-  "title": "Capacitance Converter – Free Online Converter",
-  "draft": true,
+  "title": "Microfarads to Nanofarads Converter",
   "aliases": [
-    "capacitance converter",
-    "capacitance online",
-    "free capacitance converter",
-    "capacitance conversion"
+    "uf to nf",
+    "microfarad to nanofarad",
+    "capacitor unit converter",
+    "pf nf uf"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Farad, Millifarad, Microfarad, Nanofarad and Picofarad and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the capacitance converter to convert a value between Farad, Millifarad, Microfarad, Nanofarad and Picofarad and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert microfarads to nanofarads and back instantly. One microfarad is 1,000 nanofarads.",
+  "intro": "Type a value in microfarads and the converter shows it in nanofarads straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Microfarads as the From unit and Nanofarads as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert microfarads to nanofarads?",
+      "One microfarad is 1,000 nanofarads."
+    ],
+    [
+      "What is a picofarad?",
+      "One trillionth of a farad (10⁻¹² F)."
+    ]
   ]
 }

@@ -1,21 +1,30 @@
 {
   "name": "Fluid Ounces to Pounds Converter",
-  "title": "Fluid Ounces to Pounds Converter – Free Online Tool",
-  "draft": true,
+  "title": "Fluid Ounces to Pounds Converter",
   "aliases": [
-    "fluid ounces to pounds converter",
-    "fluid ounces to pounds online",
-    "free fluid ounces to pounds converter",
-    "fluid ounces to pounds calculation"
+    "fl oz to lbs",
+    "fluid ounces to pounds",
+    "how many ounces in a pound of water",
+    "liquid ounces to pounds"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Free fluid ounces to pounds converter that shows pounds, ounces (weight) and grams. Enter amount and custom density and get the answer instantly.",
-  "intro": "The fluid ounces to pounds converter works out pounds, ounces (weight) and grams from the values you enter (amount and custom density). Results update as you type, so you can compare different inputs quickly. US fluid ounces. Mass = volume × density; densities are typical room-temperature values.",
+  "description": "Convert US fluid ounces to pounds and back for water, milk, oil, honey and other liquids.",
+  "intro": "A fluid ounce measures volume and a pound measures weight, so the answer depends on the liquid. Choose the liquid (or enter its density) and the tool turns fluid ounces into pounds, ounces and grams.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose the direction.",
+    "Pick the liquid or enter a custom density.",
+    "Enter the amount and read the answer."
+  ],
+  "faq": [
+    [
+      "How many fluid ounces make a pound of water?",
+      "About 15.4 US fluid ounces."
+    ],
+    [
+      "Why does the liquid matter?",
+      "Denser liquids such as honey weigh more per fluid ounce."
+    ]
   ]
 }

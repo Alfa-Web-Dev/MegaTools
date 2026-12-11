@@ -1,21 +1,30 @@
 {
   "name": "Rotational Kinetic Energy Calculator",
-  "title": "Rotational Kinetic Energy Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Rotational Kinetic Energy Calculator",
   "aliases": [
-    "rotational kinetic energy calculator",
-    "rotational kinetic energy online",
-    "free rotational kinetic energy calculator",
-    "rotational kinetic energy calculation"
+    "rotational energy",
+    "spinning energy calculator",
+    "flywheel energy",
+    "kinetic energy of rotation"
   ],
   "categories": [
     "physics-chemistry"
   ],
-  "description": "Free rotational kinetic energy calculator that shows angular velocity, rotational kinetic energy and angular momentum. Enter moment of inertia, angular velocity and unit.",
-  "intro": "The rotational kinetic energy calculator works out angular velocity, rotational kinetic energy and angular momentum from the values you enter (moment of inertia, angular velocity and unit). Results update as you type, so you can compare different inputs quickly. KE = ½ I ω²",
+  "description": "Calculate the kinetic energy of a spinning object from its moment of inertia and angular velocity.",
+  "intro": "Rotational kinetic energy is ½ I ω². Enter the moment of inertia and the angular velocity (in rad/s or RPM) to get energy in joules and the angular momentum.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the moment of inertia.",
+    "Enter the speed in rad/s or RPM.",
+    "Read energy and angular momentum."
+  ],
+  "faq": [
+    [
+      "How do I convert RPM to rad/s?",
+      "Multiply by 2π/60."
+    ],
+    [
+      "What is moment of inertia?",
+      "How hard it is to change an object’s spin, in kg·m²."
+    ]
   ]
 }

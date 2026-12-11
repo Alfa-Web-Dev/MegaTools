@@ -1,21 +1,30 @@
 {
   "name": "Water Density Calculator",
-  "title": "Water Density Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Water Density Calculator",
   "aliases": [
-    "water density calculator",
-    "water density online",
-    "free water density calculator",
-    "water density calculation"
+    "density of water",
+    "water density at temperature",
+    "water density table",
+    "density of water at 25c"
   ],
   "categories": [
     "physics-chemistry"
   ],
-  "description": "Free water density calculator that shows density, density and density. Enter temperature and unit and get the answer instantly.",
-  "intro": "The water density calculator works out density, density and density from the values you enter (temperature and unit). Results update as you type, so you can compare different inputs quickly. Kell (1975) polynomial for air-free water.",
+  "description": "Find the density of liquid water at any temperature from 0 to 100 °C.",
+  "intro": "Water is densest at about 4 °C (1,000 kg/m³) and gets lighter as it warms. Enter a temperature and the calculator returns density in kg/m³, g/cm³ and lb/ft³ using the Kell polynomial for air-free water.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the temperature.",
+    "Choose °C, °F or K.",
+    "Read the density."
+  ],
+  "faq": [
+    [
+      "What is the density of water at 20 °C?",
+      "About 998.2 kg/m³."
+    ],
+    [
+      "At what temperature is water densest?",
+      "Around 3.98 °C."
+    ]
   ]
 }

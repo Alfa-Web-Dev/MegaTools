@@ -1,21 +1,30 @@
 {
   "name": "Standard Deviation of Sample Mean Calculator",
-  "title": "Standard Deviation of Sample Mean Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Standard Deviation of the Sample Mean Calculator",
   "aliases": [
-    "standard deviation of sample mean calculator",
-    "standard deviation of sample mean online",
-    "free standard deviation of sample mean calculator",
-    "standard deviation of sample mean calculation"
+    "standard error of the mean",
+    "sigma over root n",
+    "sampling distribution standard deviation",
+    "sem calculator"
   ],
   "categories": [
     "statistics-data-analysis"
   ],
-  "description": "Free standard deviation of sample mean calculator that shows standard deviation of the sample mean and variance of the sample mean. Enter population standard deviation, sample size and population size.",
-  "intro": "The standard deviation of sample mean calculator works out standard deviation of the sample mean and variance of the sample mean from the values you enter (population standard deviation, sample size and population size). Results update as you type, so you can compare different inputs quickly. σ_x̄ = σ / √n",
+  "description": "Compute σ/√n, the standard deviation (standard error) of the sampling distribution of the mean.",
+  "intro": "Enter the population standard deviation and the sample size. The calculator gives the standard deviation and variance of the sample mean, and applies a finite population correction if you give the population size.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter σ and n.",
+    "Optionally enter the population size.",
+    "Read the result."
+  ],
+  "faq": [
+    [
+      "Why does it shrink with n?",
+      "Larger samples average out random variation, by a factor of √n."
+    ],
+    [
+      "Is this the same as standard error?",
+      "Yes, when σ is known."
+    ]
   ]
 }

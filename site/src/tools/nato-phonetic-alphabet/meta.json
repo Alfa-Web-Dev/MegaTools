@@ -1,21 +1,30 @@
 {
   "name": "NATO Phonetic Alphabet",
-  "title": "NATO Phonetic Alphabet – Free Online Tool",
-  "draft": true,
+  "title": "NATO Phonetic Alphabet Converter",
   "aliases": [
-    "nato phonetic alphabet",
-    "nato phonetic alphabet online",
-    "free nato phonetic alphabet",
-    "nato phonetic alphabet calculation"
+    "phonetic alphabet",
+    "alpha bravo charlie",
+    "nato alphabet translator",
+    "spelling alphabet"
   ],
   "categories": [
     "text-processing"
   ],
-  "description": "Free nato phonetic alphabet that shows nato phonetic. Enter direction and input and get the answer instantly.",
-  "intro": "The nato phonetic alphabet works out nato phonetic from the values you enter (direction and input). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Convert text to NATO phonetic words such as Alfa, Bravo and Charlie, or decode them back.",
+  "intro": "Type a word, name or code and the tool spells it with the NATO alphabet, useful on phone calls. You can also paste NATO words to turn them back into text.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose encode or decode.",
+    "Type or paste your text.",
+    "Read the result."
+  ],
+  "faq": [
+    [
+      "Which spelling is used?",
+      "The ICAO spelling, with Alfa and Juliett."
+    ],
+    [
+      "How are numbers read?",
+      "Zero, One, Two, Three, Four, Five, Six, Seven, Eight, Niner."
+    ]
   ]
 }

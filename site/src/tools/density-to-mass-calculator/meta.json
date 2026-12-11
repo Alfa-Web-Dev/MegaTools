@@ -1,21 +1,30 @@
 {
   "name": "Density to Weight Calculator",
-  "title": "Density to Weight Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Density to Mass Calculator",
   "aliases": [
-    "density to weight calculator",
-    "density to weight online",
-    "free density to weight calculator",
-    "density to weight calculation"
+    "mass from density and volume",
+    "density mass volume",
+    "volume to weight calculator",
+    "weight calculator from density"
   ],
   "categories": [
     "physics-chemistry"
   ],
-  "description": "Free density to weight calculator that shows mass, mass and mass. Enter density, volume and mass and get the answer instantly.",
-  "intro": "The density to weight calculator works out mass, mass and mass from the values you enter (density, volume and mass). Results update as you type, so you can compare different inputs quickly. mass = density × volume",
+  "description": "Calculate mass or weight from density and volume, or find volume or density.",
+  "intro": "Mass equals density times volume. Enter two of the three values in any common unit and get the third. Steel at 7,850 kg/m³ and 2 liters, for example, has a mass of 15.7 kg.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose what to solve for.",
+    "Enter density, volume or mass with units.",
+    "Read the answer."
+  ],
+  "faq": [
+    [
+      "What is the formula?",
+      "mass = density × volume."
+    ],
+    [
+      "Is weight the same as mass?",
+      "No, weight is force; the tool also shows it in newtons."
+    ]
   ]
 }

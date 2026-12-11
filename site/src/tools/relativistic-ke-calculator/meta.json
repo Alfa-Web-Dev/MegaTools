@@ -1,21 +1,30 @@
 {
   "name": "Relativistic KE Calculator",
-  "title": "Relativistic KE Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Relativistic Kinetic Energy Calculator",
   "aliases": [
-    "relativistic ke calculator",
-    "relativistic ke online",
-    "free relativistic ke calculator",
-    "relativistic ke calculation"
+    "relativistic energy",
+    "lorentz factor calculator",
+    "kinetic energy near light speed",
+    "special relativity calculator"
   ],
   "categories": [
     "physics-chemistry"
   ],
-  "description": "Free relativistic ke calculator that shows lorentz factor (γ), relativistic kinetic energy and relativistic kinetic energy. Enter particle, mass and speed as fraction of c.",
-  "intro": "The relativistic ke calculator works out lorentz factor (γ), relativistic kinetic energy and relativistic kinetic energy from the values you enter (particle, mass and speed as fraction of c). Results update as you type, so you can compare different inputs quickly. KE = (γ − 1) m c²",
+  "description": "Calculate kinetic energy at speeds near light speed and compare it with the classical value.",
+  "intro": "At high speeds ½mv² is wrong. Enter the speed as a fraction of the speed of light and pick an electron, proton or custom mass to get the Lorentz factor and the relativistic kinetic energy (γ − 1)mc².",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose the particle or enter a mass.",
+    "Enter the speed as a fraction of c (below 1).",
+    "Compare relativistic and classical energy."
+  ],
+  "faq": [
+    [
+      "Can anything reach c?",
+      "No massive object can; the energy needed grows without limit."
+    ],
+    [
+      "What is γ?",
+      "The Lorentz factor, 1/√(1 − β²)."
+    ]
   ]
 }

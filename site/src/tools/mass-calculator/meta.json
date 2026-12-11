@@ -1,21 +1,30 @@
 {
   "name": "Density to Weight Calculator",
-  "title": "Density to Weight Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Mass Calculator (Density and Volume)",
   "aliases": [
-    "density to weight calculator",
-    "density to weight online",
-    "free density to weight calculator",
-    "density to weight calculation"
+    "calculate mass",
+    "mass formula",
+    "density times volume",
+    "find mass"
   ],
   "categories": [
     "physics-chemistry"
   ],
-  "description": "Free density to weight calculator that shows mass, mass and mass. Enter density, volume and mass and get the answer instantly.",
-  "intro": "The density to weight calculator works out mass, mass and mass from the values you enter (density, volume and mass). Results update as you type, so you can compare different inputs quickly. mass = density × volume",
+  "description": "Calculate mass from density and volume, or find volume or density from the other two values.",
+  "intro": "Mass equals density times volume. Choose what to solve for, enter the other two values with their units and get the result in kg, g, lb or oz.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose what to solve for.",
+    "Enter the known values and units.",
+    "Read the answer."
+  ],
+  "faq": [
+    [
+      "What is the formula?",
+      "mass = density × volume."
+    ],
+    [
+      "Which units are supported?",
+      "kg, g, lb, oz and metric tons for mass; common metric and US units for volume and density."
+    ]
   ]
 }

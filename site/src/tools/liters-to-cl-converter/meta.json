@@ -1,21 +1,30 @@
 {
   "name": "Liters To Cl Converter",
-  "title": "Liters To Cl Converter – Free Online Converter",
-  "draft": true,
+  "title": "Liters to Centiliters Converter",
   "aliases": [
-    "liters to cl converter",
-    "liters to cl online",
-    "free liters to cl converter",
-    "liters to cl conversion"
+    "liters to cl",
+    "l to cl",
+    "litres to centilitres",
+    "convert liters to centiliters"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Milliliter, Centiliter, Liter, Cubic meter, Teaspoon and Tablespoon and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the liters to cl converter to convert a value between Milliliter, Centiliter, Liter, Cubic meter, Teaspoon and Tablespoon and other units. The result and a full table of equivalent values update as you type. 1 L = 100 cL.",
+  "description": "Convert liters to centiliters and back instantly. One liter is 100 centiliters.",
+  "intro": "Type a value in liters and the converter shows it in centiliters straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Liters as the From unit and Centiliters as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert liters to centiliters?",
+      "One liter is 100 centiliters."
+    ],
+    [
+      "How many cl in 0.75 L?",
+      "75 cl, the size of a standard wine bottle."
+    ]
   ]
 }

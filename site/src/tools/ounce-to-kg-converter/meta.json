@@ -1,21 +1,30 @@
 {
   "name": "Ounce to Kg Converter",
-  "title": "Ounce to Kg Converter – Free Online Converter",
-  "draft": true,
+  "title": "Ounces to Kilograms Converter",
   "aliases": [
-    "ounce to kg converter",
-    "ounce to kg online",
-    "free ounce to kg converter",
-    "ounce to kg conversion"
+    "oz to kg",
+    "ounces to kilograms",
+    "convert oz to kg",
+    "ounce to kilogram"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the ounce to kg converter to convert a value between Milligram, Microgram, Gram, Kilogram, Metric ton and Ounce and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert ounces to kilograms and back instantly. One ounce is 0.028349523125 kg.",
+  "intro": "Type a value in ounces and the converter shows it in kilograms straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Ounces as the From unit and Kilograms as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert ounces to kilograms?",
+      "One ounce is 0.028349523125 kg."
+    ],
+    [
+      "How many ounces in a kilogram?",
+      "About 35.274 ounces."
+    ]
   ]
 }

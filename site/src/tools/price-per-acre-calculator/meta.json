@@ -1,21 +1,30 @@
 {
   "name": "Price Per Acre Calculator",
-  "title": "Price Per Acre Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Price per Acre Calculator",
   "aliases": [
-    "price per acre calculator",
-    "price per acre online",
-    "free price per acre calculator",
-    "price per acre calculation"
+    "land price per acre",
+    "acre price calculator",
+    "compare land prices",
+    "cost per acre"
   ],
   "categories": [
     "utilities"
   ],
-  "description": "Free price per acre calculator that shows property a, property b and cheaper per acre. Enter property a price, property a area and property b price and get the answer instantly.",
-  "intro": "The price per acre calculator works out property a, property b and cheaper per acre from the values you enter (property a price, property a area and property b price). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Compare the price per acre of two land listings.",
+  "intro": "Land is often sold in different units. Enter price and size for two properties (acres, hectares, square feet or square meters) and see the price per acre and which one is cheaper.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose the area unit.",
+    "Enter price and size for both properties.",
+    "Read price per acre and the difference."
+  ],
+  "faq": [
+    [
+      "How many square feet in an acre?",
+      "43,560."
+    ],
+    [
+      "Is cheaper per acre always better?",
+      "Not necessarily; access, soil, water and zoning matter."
+    ]
   ]
 }

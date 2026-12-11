@@ -1,21 +1,30 @@
 {
   "name": "Milliseconds to Seconds Converter",
-  "title": "Milliseconds to Seconds Converter – Free Online Converter",
-  "draft": true,
+  "title": "Milliseconds to Seconds Converter",
   "aliases": [
-    "milliseconds to seconds converter",
-    "milliseconds to seconds online",
-    "free milliseconds to seconds converter",
-    "milliseconds to seconds conversion"
+    "ms to seconds",
+    "milliseconds to s",
+    "convert ms to sec",
+    "millisecond to second"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Millisecond, Second, Minute, Hour, Day and Week and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the milliseconds to seconds converter to convert a value between Millisecond, Second, Minute, Hour, Day and Week and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert milliseconds to seconds and back instantly. 1,000 milliseconds make one second.",
+  "intro": "Type a value in milliseconds and the converter shows it in seconds straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Milliseconds as the From unit and Seconds as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert milliseconds to seconds?",
+      "1,000 milliseconds make one second."
+    ],
+    [
+      "How do I convert by hand?",
+      "Divide the milliseconds by 1,000."
+    ]
   ]
 }

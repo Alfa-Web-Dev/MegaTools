@@ -1,21 +1,30 @@
 {
   "name": "Inch Pounds to Foot Pounds Converter",
-  "title": "Inch Pounds to Foot Pounds Converter – Free Online Converter",
-  "draft": true,
+  "title": "Inch-pounds to Foot-pounds Converter",
   "aliases": [
-    "inch pounds to foot pounds converter",
-    "inch pounds to foot pounds online",
-    "free inch pounds to foot pounds converter",
-    "inch pounds to foot pounds conversion"
+    "in lb to ft lb",
+    "inch pounds to foot pounds",
+    "in-lbs to ft-lbs",
+    "torque inch pounds"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Newton-meter, Foot-pound, Inch-pound, Kilogram-force meter, Dyne-centimeter and Ounce-inch and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the inch pounds to foot pounds converter to convert a value between Newton-meter, Foot-pound, Inch-pound, Kilogram-force meter, Dyne-centimeter and Ounce-inch and other units. The result and a full table of equivalent values update as you type. 1 ft·lb = 12 in·lb.",
+  "description": "Convert inch-pounds to foot-pounds and back instantly. One foot-pound is 12 inch-pounds.",
+  "intro": "Type a value in inch-pounds and the converter shows it in foot-pounds straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Inch-pounds as the From unit and Foot-pounds as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert inch-pounds to foot-pounds?",
+      "One foot-pound is 12 inch-pounds."
+    ],
+    [
+      "How do I convert by hand?",
+      "Divide inch-pounds by 12."
+    ]
   ]
 }

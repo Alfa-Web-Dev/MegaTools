@@ -1,21 +1,30 @@
 {
   "name": "Gallons to Grams Converter",
-  "title": "Gallons to Grams Converter – Free Online Tool",
-  "draft": true,
+  "title": "Gallons to Grams Converter",
   "aliases": [
-    "gallons to grams converter",
-    "gallons to grams online",
-    "free gallons to grams converter",
-    "gallons to grams calculation"
+    "gallons to grams",
+    "gal to g",
+    "weight of a gallon",
+    "how many grams in a gallon"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Free gallons to grams converter that shows grams, kilograms and pounds. Enter amount and custom density and get the answer instantly.",
-  "intro": "The gallons to grams converter works out grams, kilograms and pounds from the values you enter (amount and custom density). Results update as you type, so you can compare different inputs quickly. US gallons (3.785 L). Mass = volume × density.",
+  "description": "Convert US gallons to grams (and kilograms, pounds) for water, milk, oil, gasoline and other liquids.",
+  "intro": "The weight of a gallon depends on what is in it. Pick a liquid or type its density and the converter shows the mass in grams, kilograms and pounds. A US gallon of water weighs about 3,778 grams.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose gallons to grams or the reverse.",
+    "Pick the liquid or a custom density.",
+    "Enter the amount and read the result."
+  ],
+  "faq": [
+    [
+      "How many grams is a gallon of water?",
+      "About 3,778 g."
+    ],
+    [
+      "Is it a US gallon?",
+      "Yes, 3.785 liters."
+    ]
   ]
 }

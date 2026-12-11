@@ -1,21 +1,30 @@
 {
   "name": "Potato Paradox Calculator",
-  "title": "Potato Paradox Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Potato Paradox Calculator",
   "aliases": [
-    "potato paradox calculator",
-    "potato paradox online",
-    "free potato paradox calculator",
-    "potato paradox calculation"
+    "potato puzzle",
+    "water content weight calculator",
+    "dehydration weight calculator",
+    "paradox of potatoes"
   ],
   "categories": [
     "statistics-data-analysis"
   ],
-  "description": "Free potato paradox calculator that shows dry matter, final mass and water lost. Enter initial mass, initial water content and final water content and get the answer instantly.",
-  "intro": "The potato paradox calculator works out dry matter, final mass and water lost from the values you enter (initial mass, initial water content and final water content). Results update as you type, so you can compare different inputs quickly. The dry matter stays constant. Going from 99% to 98% water halves the weight.",
+  "description": "Work out the new weight of a food after it loses water, using the potato paradox.",
+  "intro": "If 100 kg of potatoes are 99% water and dry until they are 98% water, they weigh only 50 kg. The dry matter stays the same, so a small change in water percent changes the weight a lot. Enter the start weight and both percentages.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the starting mass.",
+    "Enter the starting and final water content.",
+    "Read the final mass and the water lost."
+  ],
+  "faq": [
+    [
+      "Why does the weight halve?",
+      "The dry part is 1% then 2% of the total, so the total must halve."
+    ],
+    [
+      "Does it work for other foods?",
+      "Yes, for anything that loses only water."
+    ]
   ]
 }

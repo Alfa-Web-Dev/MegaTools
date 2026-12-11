@@ -1,21 +1,30 @@
 {
   "name": "Yard to Mile Converter",
-  "title": "Yard to Mile Converter – Free Online Converter",
-  "draft": true,
+  "title": "Yards to Miles Converter",
   "aliases": [
-    "yard to mile converter",
-    "yard to mile online",
-    "free yard to mile converter",
-    "yard to mile conversion"
+    "yards to miles",
+    "yd to mi",
+    "convert yards to miles",
+    "yard to mile"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the yard to mile converter to convert a value between Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and other units. The result and a full table of equivalent values update as you type. 1 mile = 1,760 yards.",
+  "description": "Convert yards to miles and back instantly. A mile has exactly 1,760 yards.",
+  "intro": "Type a value in yards and the converter shows it in miles straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Yards as the From unit and Miles as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert yards to miles?",
+      "A mile has exactly 1,760 yards."
+    ],
+    [
+      "How many yards in a mile?",
+      "1,760 yards."
+    ]
   ]
 }

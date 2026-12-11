@@ -1,21 +1,30 @@
 {
   "name": "Newton to Joules Converter",
-  "title": "Newton to Joules Converter – Free Online Tool",
-  "draft": true,
+  "title": "Newtons to Joules Converter",
   "aliases": [
-    "newton to joules converter",
-    "newton to joules online",
-    "free newton to joules converter",
-    "newton to joules calculation"
+    "n to j",
+    "newton meters to joules",
+    "force times distance",
+    "joules per meter"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Free newton to joules converter that shows joules, newton-meters and kilocalories. Enter force, distance and energy and get the answer instantly.",
-  "intro": "The newton to joules converter works out joules, newton-meters and kilocalories from the values you enter (force, distance and energy). Results update as you type, so you can compare different inputs quickly. W = F · d, so 1 J = 1 N·m and 1 N = 1 J/m.",
+  "description": "Relate newtons, joules and meters: energy = force × distance.",
+  "intro": "Newtons measure force and joules measure energy, so you need a distance to convert between them. Enter two of the three values (force, distance, energy) and get the third.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose what to solve for.",
+    "Enter the two known values.",
+    "Read the answer."
+  ],
+  "faq": [
+    [
+      "Is a joule the same as a newton meter?",
+      "Yes, 1 J = 1 N·m."
+    ],
+    [
+      "Can I convert newtons to joules without distance?",
+      "No, they measure different things."
+    ]
   ]
 }

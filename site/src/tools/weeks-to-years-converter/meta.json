@@ -1,21 +1,30 @@
 {
   "name": "Weeks to Years Converter",
-  "title": "Weeks to Years Converter – Free Online Converter",
-  "draft": true,
+  "title": "Weeks to Years Converter",
   "aliases": [
-    "weeks to years converter",
-    "weeks to years online",
-    "free weeks to years converter",
-    "weeks to years conversion"
+    "weeks to years",
+    "wk to yr",
+    "convert weeks into years",
+    "how many years in weeks"
   ],
   "categories": [
     "time-date"
   ],
-  "description": "Convert Millisecond, Second, Minute, Hour, Day and Week and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the weeks to years converter to convert a value between Millisecond, Second, Minute, Hour, Day and Week and other units. The result and a full table of equivalent values update as you type. A year is taken as 365.25 days (≈ 52.18 weeks).",
+  "description": "Convert weeks to years and back instantly. One year is about 52.18 weeks (365.25 ÷ 7).",
+  "intro": "Type a value in weeks and the converter shows it in years straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Weeks as the From unit and Years as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert weeks to years?",
+      "One year is about 52.18 weeks (365.25 ÷ 7)."
+    ],
+    [
+      "Why not exactly 52?",
+      "52 weeks is only 364 days, so a year is slightly longer."
+    ]
   ]
 }

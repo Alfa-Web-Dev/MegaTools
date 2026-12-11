@@ -1,21 +1,30 @@
 {
   "name": "Each Converter",
-  "title": "Each Converter – Free Online Converter",
-  "draft": true,
+  "title": "Each to Dozen Converter",
   "aliases": [
-    "each converter",
-    "each online",
-    "free each converter",
-    "each conversion"
+    "each to dozen",
+    "dozen to each",
+    "gross to each",
+    "count converter"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Each, Pair, Half dozen, Dozen, Score and Gross and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the each converter to convert a value between Each, Pair, Half dozen, Dozen, Score and Gross and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert each to dozen and back instantly. A dozen is 12 items.",
+  "intro": "Type a value in each and the converter shows it in dozen straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Each as the From unit and Dozen as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert each to dozen?",
+      "A dozen is 12 items."
+    ],
+    [
+      "How many items are in a gross?",
+      "144 (12 dozen)."
+    ]
   ]
 }

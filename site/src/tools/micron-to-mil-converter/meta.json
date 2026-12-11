@@ -1,21 +1,30 @@
 {
   "name": "Micron to Mil Converter",
-  "title": "Micron to Mil Converter – Free Online Converter",
-  "draft": true,
+  "title": "Microns to Mils Converter",
   "aliases": [
-    "micron to mil converter",
-    "micron to mil online",
-    "free micron to mil converter",
-    "micron to mil conversion"
+    "microns to mils",
+    "um to mil",
+    "micrometers to thou",
+    "convert micron to mil"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the micron to mil converter to convert a value between Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and other units. The result and a full table of equivalent values update as you type. 1 mil = 0.001 inch = 25.4 µm.",
+  "description": "Convert microns to mils and back instantly. One mil (one thousandth of an inch) is 25.4 microns.",
+  "intro": "Type a value in microns and the converter shows it in mils straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Microns as the From unit and Mils as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert microns to mils?",
+      "One mil (one thousandth of an inch) is 25.4 microns."
+    ],
+    [
+      "Is a mil the same as a millimeter?",
+      "No. A mil is 0.001 inch, a millimeter is much larger."
+    ]
   ]
 }

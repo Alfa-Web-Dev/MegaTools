@@ -1,21 +1,30 @@
 {
   "name": "MPA Converter",
-  "title": "MPA Converter – Free Online Converter",
-  "draft": true,
+  "title": "Megapascals to Bar Converter",
   "aliases": [
-    "mpa converter",
-    "mpa online",
-    "free mpa converter",
-    "mpa conversion"
+    "mpa to bar",
+    "megapascal to psi",
+    "pressure converter",
+    "convert mpa"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the mpa converter to convert a value between Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert megapascals to bar and back instantly. One MPa is 10 bar.",
+  "intro": "Type a value in megapascals and the converter shows it in bar straight away. You can swap the direction or look at the table for other units. The table also lists Pa, kPa, atm, psi and more.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Megapascals as the From unit and Bar as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert megapascals to bar?",
+      "One MPa is 10 bar."
+    ],
+    [
+      "How many psi is 1 MPa?",
+      "About 145.04 psi."
+    ]
   ]
 }

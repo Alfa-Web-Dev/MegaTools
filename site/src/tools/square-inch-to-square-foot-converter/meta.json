@@ -1,21 +1,30 @@
 {
   "name": "Square Inch to Square Foot Converter",
-  "title": "Square Inch to Square Foot Converter – Free Online Converter",
-  "draft": true,
+  "title": "Square inches to Square feet Converter",
   "aliases": [
-    "square inch to square foot converter",
-    "square inch to square foot online",
-    "free square inch to square foot converter",
-    "square inch to square foot conversion"
+    "sq in to sq ft",
+    "square inches to square feet",
+    "in2 to ft2",
+    "convert square inch to square foot"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Square millimeter, Square centimeter, Square meter, Square kilometer, Square inch and Square foot and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the square inch to square foot converter to convert a value between Square millimeter, Square centimeter, Square meter, Square kilometer, Square inch and Square foot and other units. The result and a full table of equivalent values update as you type. 1 ft² = 144 in².",
+  "description": "Convert square inches to square feet and back instantly. One square foot is 144 square inches.",
+  "intro": "Type a value in square inches and the converter shows it in square feet straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Square inches as the From unit and Square feet as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert square inches to square feet?",
+      "One square foot is 144 square inches."
+    ],
+    [
+      "How do I convert by hand?",
+      "Divide the square inches by 144."
+    ]
   ]
 }

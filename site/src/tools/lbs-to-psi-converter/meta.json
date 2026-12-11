@@ -1,21 +1,30 @@
 {
   "name": "Lbs To Psi Converter",
-  "title": "Lbs To Psi Converter – Free Online Converter",
-  "draft": true,
+  "title": "Pounds per square foot to psi Converter",
   "aliases": [
-    "lbs to psi converter",
-    "lbs to psi online",
-    "free lbs to psi converter",
-    "lbs to psi conversion"
+    "psf to psi",
+    "lbs to psi",
+    "pounds per square foot to psi",
+    "convert psf to psi"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the lbs to psi converter to convert a value between Pascal, Kilopascal, Megapascal, Bar, Atmosphere and psi and other units. The result and a full table of equivalent values update as you type. 1 psi = 144 psf.",
+  "description": "Convert pounds per square foot to psi and back instantly. One psi equals 144 pounds per square foot.",
+  "intro": "Type a value in pounds per square foot and the converter shows it in psi straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Pounds per square foot as the From unit and psi as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert pounds per square foot to psi?",
+      "One psi equals 144 pounds per square foot."
+    ],
+    [
+      "Can I convert pounds to psi?",
+      "Only pounds per area (pressure), not a weight; divide by the area first."
+    ]
   ]
 }

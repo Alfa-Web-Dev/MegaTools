@@ -1,21 +1,30 @@
 {
   "name": "Square Centimeters to Square Millimeters Converter",
-  "title": "Square Centimeters to Square Millimeters Converter – Free Online Converter",
-  "draft": true,
+  "title": "Square centimeters to Square millimeters Converter",
   "aliases": [
-    "square centimeters to square millimeters converter",
-    "square centimeters to square millimeters online",
-    "free square centimeters to square millimeters converter",
-    "square centimeters to square millimeters conversion"
+    "cm2 to mm2",
+    "sq cm to sq mm",
+    "square cm to square mm",
+    "convert cm² to mm²"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Square millimeter, Square centimeter, Square meter, Square kilometer, Square inch and Square foot and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the square centimeters to square millimeters converter to convert a value between Square millimeter, Square centimeter, Square meter, Square kilometer, Square inch and Square foot and other units. The result and a full table of equivalent values update as you type. 1 cm² = 100 mm².",
+  "description": "Convert square centimeters to square millimeters and back instantly. One square centimeter is 100 square millimeters.",
+  "intro": "Type a value in square centimeters and the converter shows it in square millimeters straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Square centimeters as the From unit and Square millimeters as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert square centimeters to square millimeters?",
+      "One square centimeter is 100 square millimeters."
+    ],
+    [
+      "Why 100 and not 10?",
+      "Area units scale with the square of the length: 10 × 10 = 100."
+    ]
   ]
 }

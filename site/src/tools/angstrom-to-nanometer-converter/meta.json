@@ -1,21 +1,30 @@
 {
   "name": "Angstrom to Nanometer Converter",
-  "title": "Angstrom to Nanometer Converter – Free Online Converter",
-  "draft": true,
+  "title": "Angstroms to Nanometers Converter",
   "aliases": [
-    "angstrom to nanometer converter",
-    "angstrom to nanometer online",
-    "free angstrom to nanometer converter",
-    "angstrom to nanometer conversion"
+    "angstrom to nm",
+    "å to nm",
+    "angstroms to nanometres",
+    "convert angstrom to nanometer"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the angstrom to nanometer converter to convert a value between Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and other units. The result and a full table of equivalent values update as you type. 1 Å = 0.1 nm = 10⁻¹⁰ m.",
+  "description": "Convert angstroms to nanometers and back instantly. One angstrom is 0.1 nanometer.",
+  "intro": "Type a value in angstroms and the converter shows it in nanometers straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Angstroms as the From unit and Nanometers as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert angstroms to nanometers?",
+      "One angstrom is 0.1 nanometer."
+    ],
+    [
+      "How many angstroms in a nanometer?",
+      "10 angstroms."
+    ]
   ]
 }

@@ -1,21 +1,30 @@
 {
   "name": "Seconds to Years Converter",
-  "title": "Seconds to Years Converter – Free Online Converter",
-  "draft": true,
+  "title": "Seconds to Years Converter",
   "aliases": [
-    "seconds to years converter",
-    "seconds to years online",
-    "free seconds to years converter",
-    "seconds to years conversion"
+    "seconds to years",
+    "sec to yr",
+    "convert seconds to years",
+    "how many years is seconds"
   ],
   "categories": [
     "time-date"
   ],
-  "description": "Convert Millisecond, Second, Minute, Hour, Day and Week and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the seconds to years converter to convert a value between Millisecond, Second, Minute, Hour, Day and Week and other units. The result and a full table of equivalent values update as you type. A year is taken as 365.25 days.",
+  "description": "Convert seconds to years and back instantly. A year of 365.25 days has 31,557,600 seconds.",
+  "intro": "Type a value in seconds and the converter shows it in years straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Seconds as the From unit and Years as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert seconds to years?",
+      "A year of 365.25 days has 31,557,600 seconds."
+    ],
+    [
+      "Which year length is used?",
+      "The average Julian year of 365.25 days."
+    ]
   ]
 }

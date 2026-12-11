@@ -1,21 +1,31 @@
 {
   "name": "Screen Size Calculator",
-  "title": "Screen Size Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Screen Size Calculator",
   "aliases": [
-    "screen size calculator",
-    "screen size online",
-    "free screen size calculator",
-    "screen size calculation"
+    "tv size calculator",
+    "monitor dimensions",
+    "screen width and height",
+    "diagonal to width height"
   ],
   "categories": [
     "utilities"
   ],
-  "description": "Free screen size calculator that shows width, height and width. Enter diagonal, aspect ratio – width and aspect ratio – height and get the answer instantly.",
-  "intro": "The screen size calculator works out width, height and width from the values you enter (diagonal, aspect ratio – width and aspect ratio – height). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Find the width, height, area and pixel density of a screen from its diagonal and aspect ratio.",
+  "intro": "Enter the diagonal size and the aspect ratio (such as 16:9) to get the width and height in inches and centimeters. Add the resolution to see pixels per inch.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter the diagonal in inches.",
+    "Enter the aspect ratio.",
+    "Optionally enter the resolution.",
+    "Read width, height and PPI."
+  ],
+  "faq": [
+    [
+      "How is width found?",
+      "Diagonal × width ratio ÷ √(width² + height²)."
+    ],
+    [
+      "What is PPI?",
+      "Pixels per inch, how sharp the screen is."
+    ]
   ]
 }

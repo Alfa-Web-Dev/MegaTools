@@ -1,21 +1,30 @@
 {
   "name": "Grams per cc Calculator",
-  "title": "Grams per cc Calculator – Free Online Converter",
-  "draft": true,
+  "title": "Grams per cc to kg/m³ Converter (Density)",
   "aliases": [
-    "grams per cc calculator",
-    "grams per cc online",
-    "free grams per cc calculator",
-    "grams per cc conversion"
+    "g/cc to kg/m3",
+    "density converter",
+    "g/cm3 to kg/m3",
+    "grams per cubic centimeter"
   ],
   "categories": [
     "physics-chemistry"
   ],
-  "description": "Convert kg/m³, g/cm³, g/mL, kg/L, lb/ft³ and lb/in³ and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the grams per cc calculator to convert a value between kg/m³, g/cm³, g/mL, kg/L, lb/ft³ and lb/in³ and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert density between g/cm³ (g/cc), kg/m³, g/mL, lb/ft³ and more.",
+  "intro": "Density is often given in grams per cubic centimeter (g/cc). Type a value and see it in kilograms per cubic meter, pounds per cubic foot and other common units. For example water is about 1 g/cc, or 1,000 kg/m³.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the density.",
+    "Choose the unit you have and the unit you want.",
+    "Read the result and the table."
+  ],
+  "faq": [
+    [
+      "Is g/cc the same as g/cm³?",
+      "Yes, cc means cubic centimeter."
+    ],
+    [
+      "How do I convert g/cc to kg/m³?",
+      "Multiply by 1,000."
+    ]
   ]
 }

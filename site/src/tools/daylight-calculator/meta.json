@@ -1,21 +1,30 @@
 {
   "name": "Daylight Calculator",
-  "title": "Daylight Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Daylight Hours Calculator",
   "aliases": [
-    "daylight calculator",
-    "daylight online",
-    "free daylight calculator",
-    "daylight calculation"
+    "day length calculator",
+    "hours of daylight",
+    "sunrise sunset duration",
+    "length of day by latitude"
   ],
   "categories": [
     "weather-environment"
   ],
-  "description": "Free daylight calculator that shows hours of daylight, as hh:mm and solar declination. Enter latitude and date and get the answer instantly.",
-  "intro": "The daylight calculator works out hours of daylight, as hh:mm and solar declination from the values you enter (latitude and date). Results update as you type, so you can compare different inputs quickly. Approximation from solar declination, including 0.833° refraction and solar disc. Accurate to a few minutes.",
+  "description": "Calculate the hours of daylight for any latitude and date.",
+  "intro": "Enter your latitude and a date to see how long the sun is up. The tool estimates the sun’s declination and the day length, including polar day and polar night, and is accurate to a few minutes.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter your latitude (north positive).",
+    "Choose the date.",
+    "Read the hours of daylight."
+  ],
+  "faq": [
+    [
+      "Why is daylight longer in summer?",
+      "The Earth’s axis tilts, so the sun spends longer above the horizon."
+    ],
+    [
+      "Is the result exact?",
+      "It is an approximation within a few minutes."
+    ]
   ]
 }

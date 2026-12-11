@@ -1,21 +1,30 @@
 {
   "name": "Apparent Power Converter",
-  "title": "Apparent Power Converter – Free Online Converter",
-  "draft": true,
+  "title": "VA to kVA Converter",
   "aliases": [
-    "apparent power converter",
-    "apparent power online",
-    "free apparent power converter",
-    "apparent power conversion"
+    "va to kva",
+    "apparent power units",
+    "kva to mva",
+    "convert volt amperes"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Volt-ampere, Kilovolt-ampere, Megavolt-ampere and Gigavolt-ampere and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the apparent power converter to convert a value between Volt-ampere, Kilovolt-ampere, Megavolt-ampere and Gigavolt-ampere and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert va to kva and back instantly. One kVA is 1,000 VA.",
+  "intro": "Type a value in va and the converter shows it in kva straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep VA as the From unit and kVA as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert va to kva?",
+      "One kVA is 1,000 VA."
+    ],
+    [
+      "What is apparent power?",
+      "The product of voltage and current, measured in volt-amperes."
+    ]
   ]
 }

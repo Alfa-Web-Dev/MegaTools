@@ -1,21 +1,30 @@
 {
   "name": "Orbital Velocity Calculator",
-  "title": "Orbital Velocity Calculator – Free Online Tool",
-  "draft": true,
+  "title": "Orbital Velocity Calculator",
   "aliases": [
-    "orbital velocity calculator",
-    "orbital velocity online",
-    "free orbital velocity calculator",
-    "orbital velocity calculation"
+    "orbital speed",
+    "satellite velocity calculator",
+    "orbit period calculator",
+    "escape velocity"
   ],
   "categories": [
     "physics-chemistry"
   ],
-  "description": "Free orbital velocity calculator that shows orbital radius, orbital velocity and orbital velocity. Enter central body and altitude above surface and get the answer instantly.",
-  "intro": "The orbital velocity calculator works out orbital radius, orbital velocity and orbital velocity from the values you enter (central body and altitude above surface). Results update as you type, so you can compare different inputs quickly. v = √(GM / r), T = 2π √(r³ / GM) for a circular orbit.",
+  "description": "Find the circular orbital speed, period and escape velocity at a given altitude around Earth, the Moon, Mars, Jupiter or the Sun.",
+  "intro": "Choose a body and an altitude above its surface. The calculator returns the orbital speed √(GM/r), the period and the escape velocity at that distance. A low Earth orbit at 400 km needs about 7.67 km/s.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Choose the central body.",
+    "Enter the altitude in km.",
+    "Read speed, period and escape velocity."
+  ],
+  "faq": [
+    [
+      "How fast is the ISS?",
+      "About 7.66 km/s at roughly 400 km."
+    ],
+    [
+      "Is the orbit circular?",
+      "Yes, the tool assumes a circular orbit."
+    ]
   ]
 }

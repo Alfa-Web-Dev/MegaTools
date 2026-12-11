@@ -1,21 +1,30 @@
 {
   "name": "Palindrome Date Finder",
-  "title": "Palindrome Date Finder – Free Online Tool",
-  "draft": true,
+  "title": "Palindrome Date Finder",
   "aliases": [
-    "palindrome date finder",
-    "palindrome date online",
-    "free palindrome date finder",
-    "palindrome date calculation"
+    "palindrome dates",
+    "palindrome day",
+    "date palindromes",
+    "symmetrical dates"
   ],
   "categories": [
     "time-date"
   ],
-  "description": "Free palindrome date finder that shows palindrome dates found, #1 and #2. Enter start date, end date and date format and get the answer instantly.",
-  "intro": "The palindrome date finder works out palindrome dates found, #1 and #2 from the values you enter (start date, end date and date format). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Find dates that read the same forwards and backwards in a date range.",
+  "intro": "Choose a date range and a format (MMDDYYYY, DDMMYYYY or YYYYMMDD) and the tool lists every palindrome date, such as 02/02/2020 in MMDDYYYY.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Pick the start and end dates.",
+    "Choose the date format.",
+    "Read the list."
+  ],
+  "faq": [
+    [
+      "Why does the format matter?",
+      "The digits are reordered, so different dates are palindromes."
+    ],
+    [
+      "How common are they?",
+      "A few per decade."
+    ]
   ]
 }

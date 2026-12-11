@@ -1,21 +1,30 @@
 {
   "name": "Hex to HSV Converter",
-  "title": "Hex to HSV Converter – Free Online Tool",
-  "draft": true,
+  "title": "Hex to HSV Color Converter",
   "aliases": [
-    "hex to hsv converter",
-    "hex to hsv online",
-    "free hex to hsv converter",
-    "hex to hsv calculation"
+    "hex to hsb",
+    "color code converter",
+    "hex to hsv",
+    "hex color to hue saturation value"
   ],
   "categories": [
     "color-tools"
   ],
-  "description": "Free hex to hsv converter that shows rgb, hue and saturation. Enter hex color and get the answer instantly.",
-  "intro": "The hex to hsv converter works out rgb, hue and saturation from the values you enter (hex color). Results update as you type, so you can compare different inputs quickly.",
+  "description": "Convert a hexadecimal color code to HSV (hue, saturation, value) and RGB, with a preview swatch.",
+  "intro": "Enter a hex color such as #3b82f6 and see its hue in degrees, saturation and value in percent, plus the RGB numbers and a color preview.",
   "howto": [
-    "Fill in the input fields with your values.",
-    "The results appear below the form and update automatically.",
-    "Change any value to see how the result changes."
+    "Enter a hex code.",
+    "Read HSV and RGB.",
+    "See the swatch."
+  ],
+  "faq": [
+    [
+      "What is HSV?",
+      "A way to describe color by hue, saturation and brightness."
+    ],
+    [
+      "Are 3-digit codes accepted?",
+      "Yes, #f80 is read as #ff8800."
+    ]
   ]
 }

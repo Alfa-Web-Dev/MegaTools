@@ -1,21 +1,30 @@
 {
   "name": "Millimeter Converter",
-  "title": "Millimeter Converter – Free Online Converter",
-  "draft": true,
+  "title": "Millimeters to Inches Converter",
   "aliases": [
-    "millimeter converter",
-    "millimeter online",
-    "free millimeter converter",
-    "millimeter conversion"
+    "mm to inches",
+    "millimeters to inch",
+    "convert mm to in",
+    "mm to cm"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the millimeter converter to convert a value between Millimeter, Centimeter, Meter, Kilometer, Inch and Foot and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert millimeters to inches and back instantly. One inch is exactly 25.4 millimeters.",
+  "intro": "Type a value in millimeters and the converter shows it in inches straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Millimeters as the From unit and Inches as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert millimeters to inches?",
+      "One inch is exactly 25.4 millimeters."
+    ],
+    [
+      "How many mm in a centimeter?",
+      "10 mm."
+    ]
   ]
 }

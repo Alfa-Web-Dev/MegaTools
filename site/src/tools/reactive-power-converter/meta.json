@@ -1,21 +1,30 @@
 {
   "name": "Reactive Power Converter",
-  "title": "Reactive Power Converter – Free Online Converter",
-  "draft": true,
+  "title": "VAR to kVAR Converter",
   "aliases": [
-    "reactive power converter",
-    "reactive power online",
-    "free reactive power converter",
-    "reactive power conversion"
+    "var to kvar",
+    "reactive power units",
+    "kvar to mvar",
+    "convert var"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Volt-ampere reactive, Kilovolt-ampere reactive and Megavolt-ampere reactive and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the reactive power converter to convert a value between Volt-ampere reactive, Kilovolt-ampere reactive and Megavolt-ampere reactive and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert var to kvar and back instantly. One kVAR is 1,000 VAR.",
+  "intro": "Type a value in var and the converter shows it in kvar straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep VAR as the From unit and kVAR as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert var to kvar?",
+      "One kVAR is 1,000 VAR."
+    ],
+    [
+      "What is reactive power?",
+      "Power that swings back and forth in an AC circuit and does no useful work."
+    ]
   ]
 }

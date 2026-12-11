@@ -1,21 +1,30 @@
 {
   "name": "Seconds to Days Converter",
-  "title": "Seconds to Days Converter – Free Online Converter",
-  "draft": true,
+  "title": "Seconds to Days Converter",
   "aliases": [
-    "seconds to days converter",
-    "seconds to days online",
-    "free seconds to days converter",
-    "seconds to days conversion"
+    "seconds to days",
+    "sec to days",
+    "convert seconds into days",
+    "s to d"
   ],
   "categories": [
     "time-date"
   ],
-  "description": "Convert Millisecond, Second, Minute, Hour, Day and Week and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the seconds to days converter to convert a value between Millisecond, Second, Minute, Hour, Day and Week and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert seconds to days and back instantly. One day has 86,400 seconds.",
+  "intro": "Type a value in seconds and the converter shows it in days straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Seconds as the From unit and Days as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert seconds to days?",
+      "One day has 86,400 seconds."
+    ],
+    [
+      "How many days is 1,000,000 seconds?",
+      "About 11.57 days."
+    ]
   ]
 }

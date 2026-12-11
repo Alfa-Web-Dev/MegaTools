@@ -1,21 +1,30 @@
 {
   "name": "Newton Meter Converter",
-  "title": "Newton Meter Converter – Free Online Converter",
-  "draft": true,
+  "title": "Newton meters to Foot-pounds Converter",
   "aliases": [
-    "newton meter converter",
-    "newton meter online",
-    "free newton meter converter",
-    "newton meter conversion"
+    "nm to ft lb",
+    "newton meters to foot pounds",
+    "torque converter",
+    "n·m to lbf·ft"
   ],
   "categories": [
     "unit-converters"
   ],
-  "description": "Convert Newton-meter, Foot-pound, Inch-pound, Kilogram-force meter, Dyne-centimeter and Ounce-inch and more. Enter a value, choose the units and see the result instantly.",
-  "intro": "Use the newton meter converter to convert a value between Newton-meter, Foot-pound, Inch-pound, Kilogram-force meter, Dyne-centimeter and Ounce-inch and other units. The result and a full table of equivalent values update as you type.",
+  "description": "Convert newton meters to foot-pounds and back instantly. One newton meter is about 0.7376 foot-pounds.",
+  "intro": "Type a value in newton meters and the converter shows it in foot-pounds straight away. You can swap the direction or look at the table for other units.",
   "howto": [
-    "Type the value you want to convert.",
-    "Choose the unit to convert from and the unit to convert to.",
-    "Read the result, or use the table for all other units. Use Swap to reverse the conversion."
+    "Enter the value you want to convert.",
+    "Keep Newton meters as the From unit and Foot-pounds as the To unit, or choose other units.",
+    "Read the result, or use Swap to reverse it."
+  ],
+  "faq": [
+    [
+      "How do I convert newton meters to foot-pounds?",
+      "One newton meter is about 0.7376 foot-pounds."
+    ],
+    [
+      "What is torque?",
+      "A turning force: force multiplied by the distance from the pivot."
+    ]
   ]
 }
