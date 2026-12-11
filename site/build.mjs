@@ -43,6 +43,7 @@ for (const t of tools) {
   if (!t.legacy) { copyDir(path.join(SRC, 'tools', t.slug), path.join(OUT, 'assets/tools', t.slug)); fs.rmSync(path.join(OUT, 'assets/tools', t.slug, 'meta.json')); }
 }
 fs.copyFileSync(siteLogo, path.join(OUT, 'assets/logo.svg'));
+fs.copyFileSync(path.join(SRC, 'assets/hero-shapes.svg'), path.join(OUT, 'assets/hero-shapes.svg'));
 const cats = {};
 for (const t of tools) for (const c of t.categories) (cats[c] ||= []).push(t);
 
@@ -64,12 +65,16 @@ const T = makeTemplates({ cfg, tools, cats, title, esc, abs });
 const write = (p, s) => { fs.mkdirSync(path.dirname(path.join(OUT, p)), { recursive: true }); fs.writeFileSync(path.join(OUT, p), s); };
 for (const t of tools) write(`${t.slug}/index.html`, T.toolPage(t));
 let catPages = 0;
+fs.mkdirSync(path.join(OUT, 'assets/cats'), { recursive: true });
+for (const c of Object.keys(cats)) { const ci = path.join(here, cfg.catIconsDir || '', c, 'logo-illustrated-v1.svg'); fs.copyFileSync(fs.existsSync(ci) ? ci : siteLogo, path.join(OUT, 'assets/cats', c + '.svg')); }
+write('categories/index.html', T.categoriesPage());
+for (const pg of T.pages()) write(pg.path, pg.html);
 for (const c of Object.keys(cats)) for (const pg of T.categoryPages(c)) { write(pg.path, pg.html); catPages++; }
 write('index.html', T.homePage());
 write('404.html', T.notFound());
 write('assets/search-index.json', JSON.stringify(tools.map((t) => ({ s: t.slug, n: t.name, d: t.description.slice(0, 60), a: t.aliases }))));
 write('robots.txt', `User-agent: *\nAllow: /\n${cfg.siteUrl ? `Sitemap: ${cfg.siteUrl.replace(/\/$/, '')}/sitemap.xml\n` : ''}`);
-if (cfg.siteUrl) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...tools.filter((t) => !t.draft).map((t) => t.slug + '/'), ...Object.keys(cats).map((c) => `category/${c}/`)].map((p) => `<url><loc>${abs(p)}</loc></url>`).join('\n')}\n</urlset>\n`);
+if (cfg.siteUrl) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...tools.filter((t) => !t.draft).map((t) => t.slug + '/'), 'categories/', 'about/', 'privacy/', 'contact/', ...Object.keys(cats).map((c) => `category/${c}/`)].map((p) => `<url><loc>${abs(p)}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`${tools.filter((t) => t.draft).length} tools still have draft copy (noindex until draft is removed from meta.json)`);
 console.log(`${legacy.length} tools run through the legacy bridge (${hosts} frames, ${legacy.filter((t) => t.hostMissing).length} without a tool root)`);
 console.log(`Built ${tools.length} tools, ${Object.keys(cats).length} categories (${catPages} category pages) into dist/ (inventory: ${inv.length} tools total)`);

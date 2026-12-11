@@ -1,13 +1,34 @@
 // All page HTML lives here. Change the markup in this file; build.mjs only prepares data.
 export function makeTemplates({ cfg, tools, cats, title, esc, abs }) {
   const PER_PAGE = 48;
-  const tint = (slug) => 'tint' + ([...slug].reduce((a, c) => a + c.charCodeAt(0), 0) % 5);
+  const COLORS = ['coral', 'sky', 'sun', 'mint', 'lilac'];
+  const hash = (s) => [...s].reduce((a, c) => a + c.charCodeAt(0), 0);
+  const tint = (slug) => 'tint' + (hash(slug) % 5);
   const ld = (o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`;
   const short = (s, n = 68) => (s.length > n + 2 ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s);
-
+  const topCats = () => Object.entries(cats).sort((a, b) => b[1].length - a[1].length);
+  const by = Object.fromEntries(tools.map((x) => [x.slug, x]));
+  const arrow = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   const searchBox = '<div class="search"><input id="q" type="search" placeholder="Search tools…" autocomplete="off" aria-label="Search tools"><div id="results" class="results"></div></div>';
 
-  const layout = ({ rel, head, body, heroSearch }) => `<!doctype html>
+  const header = (rel, heroSearch) => `<header class="site"><a class="skip" href="#main">Skip to content</a><div class="wrap bar">
+<a class="brand" href="${rel || './'}" aria-label="${esc(cfg.siteName)} home"><img src="${rel}assets/logo.svg" alt="" width="30" height="30"><span>${esc(cfg.siteName)}</span></a>
+<button class="nav-toggle" type="button" aria-label="Open or close menu" aria-controls="menu" aria-expanded="false"><svg class="i-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<nav id="menu" class="menu" aria-label="Main"><a href="${rel}categories/">Categories</a><a href="${rel || './'}#popular">Popular</a><a href="${rel}about/">About</a>${heroSearch ? '' : searchBox}<a class="btn small" href="${cfg.suggestUrl}" rel="noopener">Suggest a tool</a></nav>
+</div></header>`;
+
+  const footer = (rel) => `<footer class="site"><div class="wrap">
+<div class="foot-top">
+<div class="foot-brand"><a class="brand light" href="${rel || './'}"><img src="${rel}assets/logo.svg" alt="" width="30" height="30"><span>${esc(cfg.siteName)}</span></a><p>${esc(cfg.tagline)}. Fast, simple and free, with no sign-up.</p></div>
+<div><p class="foot-h">Topics</p><ul>${topCats().slice(0, 6).map(([c]) => `<li><a href="${rel}category/${c}/">${esc(title(c))}</a></li>`).join('')}<li><a href="${rel}categories/">All categories</a></li></ul></div>
+<div><p class="foot-h">Site</p><ul><li><a href="${rel}about/">About</a></li><li><a href="${rel}privacy/">Privacy</a></li><li><a href="${rel}contact/">Contact</a></li></ul></div>
+<div><p class="foot-h">Help us grow</p><ul><li><a href="${cfg.suggestUrl}" rel="noopener">Suggest a tool</a></li><li><a href="${cfg.suggestUrl}" rel="noopener">Report a problem</a></li></ul></div>
+</div>
+<p class="wordmark" aria-hidden="true">${esc(cfg.siteName)}</p>
+<div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(cfg.siteName)}. All rights reserved.</span><span>${tools.length.toLocaleString('en-US')} free tools</span></div>
+</div></footer>`;
+
+  const layout = ({ rel, head, body, heroSearch, bare }) => `<!doctype html>
 <html lang="en" data-root="${rel}">
 <head>
 <meta charset="utf-8">
@@ -17,18 +38,13 @@ ${head}
 <link rel="stylesheet" href="${rel}assets/site.css">
 </head>
 <body>
-<header class="site"><div class="wrap">
-<a class="brand" href="${rel || './'}"><img src="${rel}assets/logo.svg" alt=""><span>${esc(cfg.siteName)}</span></a>
-${heroSearch ? '' : searchBox}
-</div></header>
-<main><div class="wrap">
-${body}
-</div></main>
-<footer class="site"><div class="wrap"><span><b>${esc(cfg.siteName)}</b> · ${esc(cfg.tagline)}<br>© ${new Date().getFullYear()} ${esc(cfg.siteName)}</span><span>${topCats().slice(0, 6).map(([c]) => `<a href="${rel}category/${c}/">${esc(title(c))}</a>`).join(' · ')}</span></div></footer>
+${header(rel, heroSearch)}
+<main id="main">${bare ? body : `<div class="wrap page">${body}</div>`}</main>
+${footer(rel)}
 <script type="module" src="${rel}assets/core/search.js"></script>
+<script src="${rel}assets/core/nav.js" defer></script>
 </body></html>`;
 
-  const topCats = () => Object.entries(cats).sort((a, b) => b[1].length - a[1].length);
   const meta = (t, extra = '') => `<title>${esc(t.title)}</title>
 <meta name="description" content="${esc(t.description)}">
 ${abs(t.path) ? `<link rel="canonical" href="${abs(t.path)}">` : ''}
@@ -40,56 +56,97 @@ ${extra}`;
   function toolPage(t) {
     const rel = '../';
     t.path = t.slug + '/';
-    const related = [...new Set(t.categories.flatMap((c) => cats[c].slice(0, 12).map((x) => x.slug)))].filter((s) => s !== t.slug).slice(0, 6).map((s) => tools.find((x) => x.slug === s));
+    const related = [...new Set(t.categories.flatMap((c) => cats[c].slice(0, 12).map((x) => x.slug)))].filter((s) => s !== t.slug).slice(0, 6).map((s) => by[s]);
     const schema = [
       { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: t.name, description: t.description, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' } },
       { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: abs('') || '../' }, { '@type': 'ListItem', position: 2, name: t.name }] },
     ];
     if (t.faq?.length) schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: t.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
+    const toolBox = t.legacy
+      ? `<div class="card tool-box"><iframe class="tool-frame" id="toolframe" src="../assets/legacy/${t.slug}.html" title="${esc(t.name)}" loading="lazy"></iframe></div>`
+      : `<div class="card tool-box"><div id="tool"></div><noscript>Please enable JavaScript to use this tool.</noscript></div>\n<h2>About this tool</h2><p>${esc(t.intro || t.description)}</p>`;
+    const script = t.legacy
+      ? `<script>addEventListener('message',function(e){if(e.data&&e.data.tool==='${t.slug}'){document.getElementById('toolframe').style.height=Math.max(300,e.data.h)+'px'}})</script>`
+      : `<script type="module">import { mount } from '../assets/core/ui.js'; import spec from '../assets/tools/${t.slug}/tool.js'; mount(document.getElementById('tool'), spec);</script>`;
     const body = `<nav class="crumbs"><a href="../">Home</a>${t.categories[0] ? ` › <a href="../category/${t.categories[0]}/">${esc(title(t.categories[0]))}</a>` : ''} › ${esc(t.name)}</nav>
 <div class="head ${tint(t.slug)}"><img src="../assets/icons/${t.slug}.svg" alt=""><div><h1>${esc(t.name)}</h1></div></div>
 <p class="lead">${esc(t.description)}</p>
-${t.legacy ? `<div class="card tool-box"><iframe class="tool-frame" id="toolframe" src="../assets/legacy/${t.slug}.html" title="${esc(t.name)}" loading="lazy"></iframe></div>` : `<div class="card tool-box"><div id="tool"></div><noscript>Please enable JavaScript to use this tool.</noscript></div>
-<h2>About this tool</h2><p>${esc(t.intro || t.description)}</p>`}
+${toolBox}
 ${t.howto?.length ? `<h2>How to use</h2><ol>${t.howto.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}
 ${t.faq?.length ? `<h2>Frequently asked questions</h2>${t.faq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}` : ''}
 ${t.aliases.length ? `<p class="lead also">Also searched as: ${t.aliases.map(esc).join(', ')}.</p>` : ''}
 ${related.length ? `<h2>Related tools</h2><div class="grid">${related.map((x) => tile(x, rel)).join('')}</div>` : ''}
-${t.legacy ? `<script>addEventListener('message',function(e){if(e.data&&e.data.tool==='${t.slug}'){document.getElementById('toolframe').style.height=Math.max(300,e.data.h)+'px'}})</script>` : `<script type="module">import { mount } from '../assets/core/ui.js'; import spec from '../assets/tools/${t.slug}/tool.js'; mount(document.getElementById('tool'), spec);</script>`}`;
+${script}`;
     return layout({ rel, head: meta(t, ld(schema)), body });
   }
 
-  // Category pages are paginated so they stay light even with hundreds of tools.
   function categoryPages(c) {
     const list = cats[c]; const pages = Math.max(1, Math.ceil(list.length / PER_PAGE)); const out = [];
     for (let p = 1; p <= pages; p++) {
       const rel = p === 1 ? '../../' : '../../../';
-      const base = p === 1 ? '' : '../../';
       const name = title(c);
       const t = { title: `${name}${p > 1 ? ` – Page ${p}` : ''} – ${cfg.siteName}`, description: `Free online ${name.toLowerCase()} tools.`, path: p === 1 ? `category/${c}/` : `category/${c}/page/${p}/`, draft: false };
       const pager = pages > 1 ? `<nav class="pager" aria-label="Pages">${Array.from({ length: pages }, (_, i) => i + 1).map((n) => (n === p ? `<span class="on">${n}</span>` : `<a href="${n === 1 ? (p === 1 ? './' : '../../') : (p === 1 ? `page/${n}/` : `../${n}/`)}">${n}</a>`)).join('')}</nav>` : '';
-      const body = `<nav class="crumbs"><a href="${rel}">Home</a> › ${esc(name)}</nav><h1>${esc(name)}</h1><p class="lead">Free online ${esc(name.toLowerCase())} tools. <span class="count">${list.length} tools</span></p><div class="grid">${list.slice((p - 1) * PER_PAGE, p * PER_PAGE).map((x) => tile(x, rel)).join('')}</div>${pager}`;
+      const body = `<nav class="crumbs"><a href="${rel}">Home</a> › <a href="${rel}categories/">Categories</a> › ${esc(name)}</nav><h1>${esc(name)}</h1><p class="lead">Free online ${esc(name.toLowerCase())} tools. <span class="count">${list.length} tools</span></p><div class="grid">${list.slice((p - 1) * PER_PAGE, p * PER_PAGE).map((x) => tile(x, rel)).join('')}</div>${pager}`;
       out.push({ path: p === 1 ? `category/${c}/index.html` : `category/${c}/page/${p}/index.html`, html: layout({ rel, head: meta(t), body }) });
     }
     return out;
   }
 
+  const catIcon = (c, rel) => `${rel}assets/cats/${c}.svg`;
+  function categoriesPage() {
+    const rel = '../';
+    const t = { title: `All categories – ${cfg.siteName}`, description: `Browse every topic: calculators, converters and tools grouped by subject.`, path: 'categories/' };
+    const body = `<nav class="crumbs"><a href="../">Home</a> › Categories</nav><h1>All categories</h1><p class="lead">Pick a topic to see its tools.</p><ul class="rows">${topCats().map(([c, l], i) => catRow(c, l, i, rel)).join('')}</ul>`;
+    return layout({ rel, head: meta(t), body });
+  }
+  const catRow = (c, l, i, rel) => `<li><a class="row" href="${rel}category/${c}/"><span class="row-icon c-${COLORS[i % 5]}"><img src="${catIcon(c, rel)}" alt="" width="34" height="34" loading="lazy"></span><span class="row-name">${esc(title(c))}</span><span class="row-text">${esc(short(l.slice(0, 3).map((x) => x.name).join(', '), 70))}</span><span class="row-count"><b>${l.length.toLocaleString('en-US')}</b> tools</span></a></li>`;
+
   function homePage() {
     const rel = '';
     const t = { title: `${cfg.siteName} – ${cfg.tagline}`, description: `${cfg.tagline}. Fast, simple and free, with no sign-up.`, path: '' };
-    const colors = ['p-coral', 'p-sky', 'p-sun', 'p-mint', 'p-lilac'];
-    const by = Object.fromEntries(tools.map((x) => [x.slug, x]));
-    const featured = (cfg.featured || []).map((s) => by[s]).filter(Boolean);
-    const shown = (featured.length ? featured : tools).slice(0, cfg.homeTools || 24);
-    const body = `<section class="hero"><span class="sticker">Free · No sign-up · Works on phone</span>
+    const feat = (cfg.featured || []).map((s) => by[s]).filter(Boolean);
+    const shown = (feat.length ? feat : tools).slice(0, 24);
+    const mosaic = shown.slice(0, 6);
+    const cardsTools = shown.slice(6, 12);
+    const searches = shown.map((x) => x.aliases?.[0]).filter(Boolean).slice(0, 10);
+    const nTools = tools.length.toLocaleString('en-US');
+    const cList = topCats();
+    const body = `
+<section class="hero wrap"><span class="sticker">Free · No sign-up · Works on phone</span>
 <h1>Every <span class="pill p-coral">calculator</span> and <span class="pill p-sky">converter</span> you need, in one place.</h1>
 <p class="lead">Type what you are looking for, like “inches to meters” or “tip before tax”, and get the answer straight away.</p>
 ${searchBox}
-<div class="chips">${topCats().map(([c], i) => `<a class="chip ${colors[i % 5]}" href="category/${c}/">${esc(title(c))}</a>`).join('')}</div></section>
-<h2>Popular tools</h2><div class="grid">${shown.map((x) => tile(x, rel)).join('')}</div>`;
-    return layout({ rel, head: meta(t), body, heroSearch: true });
+<div class="actions"><a class="btn" href="categories/">Browse categories ${arrow}</a><a class="link" href="#popular">See popular tools</a></div>
+<img class="hero-art" src="assets/hero-shapes.svg" alt="" width="360" height="270">
+</section>
+<section id="popular" class="wrap block"><h2 class="vh">Popular tools</h2><div class="mosaic">${mosaic.map((x, i) => `<a class="m-tile c-${COLORS[i % 5]}" href="${x.slug}/"><img src="assets/icons/${x.slug}.svg" alt="" width="96" height="96" loading="lazy"><span class="m-cap"><b>${esc(x.name)}</b><small>${esc(title(x.categories[0] || 'tools'))}</small></span><span class="m-go" aria-hidden="true">${arrow}</span></a>`).join('')}</div>
+<p class="center"><a class="btn ghost" href="categories/">See all categories ${arrow}</a></p></section>
+<section class="soft"><div class="wrap block"><div class="head2"><div><h2>Find tools by <span class="pill p-sun">topic</span></h2><p class="lead">Every tool sits in a clear topic, so you can browse when you do not know the exact name.</p></div><a class="link" href="categories/">All categories ${arrow}</a></div>
+<ul class="rows">${cList.slice(0, 6).map(([c, l], i) => catRow(c, l, i, rel)).join('')}</ul></div></section>
+<section class="wrap block split"><div class="split-art"><img src="assets/hero-shapes.svg" alt="" width="420" height="315" loading="lazy"><span class="sticker alt">Built to be simple</span></div>
+<div><h2>Made for quick answers, <span class="pill p-mint">not clutter.</span></h2><p class="big">No sign-up, no popups and no waiting. Open a tool, type your numbers and read the result.</p><p class="muted">Calculations run in your browser, so what you type stays on your device. Every tool explains its formula so you can trust the answer.</p>
+<div class="facts"><div><b>${nTools}</b><span>free tools</span></div><div><b>${cList.length}</b><span>topics</span></div><div><b>0</b><span>sign-ups needed</span></div></div></div></section>
+<section class="wrap block"><div class="head2"><div><h2>Why people <span class="pill p-lilac">use it</span></h2></div></div>
+<div class="feats"><article class="feat c-sky"><h3>Fast</h3><p>Pages are light and results appear as you type, even on a slow phone.</p></article><article class="feat c-sun"><h3>Private</h3><p>Your numbers are processed in the browser and are not sent to a server.</p></article><article class="feat c-mint"><h3>Clear</h3><p>Each tool shows the formula and gives examples, so you know how the answer was found.</p></article></div></section>
+<section class="wrap block"><div class="strip"><p class="strip-label">Popular searches</p>${searches.map((s, i) => `<a class="chip c-${COLORS[i % 5]}" href="${shown.find((x) => x.aliases?.[0] === s).slug}/">${esc(s)}</a>`).join('')}</div></section>
+<section class="wrap block"><div class="head2"><div><h2>Handy tools to <span class="pill p-coral">try</span></h2><p class="lead">A few favourites for money, time and everyday maths.</p></div><a class="link" href="categories/">Browse all ${arrow}</a></div>
+<div class="cards">${cardsTools.map((x, i) => `<a class="pcard" href="${x.slug}/"><span class="pcard-img c-${COLORS[(i + 2) % 5]}"><img src="assets/icons/${x.slug}.svg" alt="" width="80" height="80" loading="lazy"></span><span class="badge c-sun">${esc(title(x.categories[0] || 'tools'))}</span><h3>${esc(x.name)}</h3><p>${esc(short(x.description, 90))}</p></a>`).join('')}</div></section>
+<section class="wrap block"><div class="cta"><span class="shape s1" aria-hidden="true"></span><span class="shape s2" aria-hidden="true"></span><div><h2>Missing a tool? Tell us.</h2><p>We add new tools every week. Suggest the one you need and we will build it.</p></div><div class="cta-actions"><a class="btn" href="${cfg.suggestUrl}" rel="noopener">Suggest a tool ${arrow}</a></div></div></section>`;
+    return layout({ rel, head: meta(t), body, heroSearch: true, bare: true });
   }
 
+  const textPage = (path, name, desc, html) => {
+    const rel = '../';
+    const t = { title: `${name} – ${cfg.siteName}`, description: desc, path };
+    return layout({ rel, head: meta(t), body: `<nav class="crumbs"><a href="../">Home</a> › ${esc(name)}</nav><h1>${esc(name)}</h1><div class="prose">${html}</div>` });
+  };
+  const pages = () => [
+    { path: 'about/index.html', html: textPage('about/', 'About', `About ${cfg.siteName}`, `<p>${esc(cfg.siteName)} is a collection of free online calculators, converters and everyday tools. The goal is simple: open a page, enter your numbers and get a clear answer without sign-ups or clutter.</p><p>Each tool explains how it works and shows the formula behind the result. Tools run in your browser, so the values you type are not sent to a server.</p><p>New tools are added regularly. If something is missing or a result looks wrong, please <a href="${cfg.suggestUrl}" rel="noopener">tell us</a>.</p>`) },
+    { path: 'privacy/index.html', html: textPage('privacy/', 'Privacy', `Privacy policy of ${cfg.siteName}`, `<p>Tools on ${esc(cfg.siteName)} calculate in your browser. The numbers and text you enter are not uploaded to our servers.</p><p>We may use privacy-friendly analytics to count page visits and improve the site. If advertising or analytics services are added, this page will list them and explain the cookies they use.</p><p>Questions about privacy can be sent through the <a href="../contact/">contact page</a>.</p>`) },
+    { path: 'contact/index.html', html: textPage('contact/', 'Contact', `Contact ${cfg.siteName}`, `<p>The fastest way to reach us is to <a href="${cfg.suggestUrl}" rel="noopener">open an issue</a> to suggest a tool or report a problem.</p>${cfg.contactEmail ? `<p>Email: <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a></p>` : ''}`) },
+  ];
+
   const notFound = () => layout({ rel: '/', head: '<title>Page not found</title>', body: '<h1>Page not found</h1><p><a href="/">Back to home</a></p>' });
-  return { toolPage, categoryPages, homePage, notFound };
+  return { toolPage, categoryPages, categoriesPage, homePage, pages, notFound };
 }

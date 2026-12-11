@@ -32,5 +32,8 @@
     "meter-to-mile-converter"
   ],
   "homeTools": 24,
-  "legacyRoot": ".."
+  "legacyRoot": "..",
+  "catIconsDir": "../categories",
+  "suggestUrl": "https://github.com/Alfa-Web-Dev/MegaTools/issues",
+  "contactEmail": ""
 }
