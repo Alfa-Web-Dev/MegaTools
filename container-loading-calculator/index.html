@@ -9,19 +9,19 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Calculate how many packages fit in a shipping container with layer breakdown, utilization percentage, and standard container presets. Use our free Container.">
 <title>Container Loading Calculator - Boxes Per Container</title>
-<link rel="canonical" href="/onlineminitools-mirror/container-loading-calculator" />
-<link rel="apple-touch-icon" sizes="180x180" href="/onlineminitools-mirror/images/favicon/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/onlineminitools-mirror/images/favicon/favicon-32x32.png/">
-<link rel="icon" type="image/png" sizes="16x16" href="/onlineminitools-mirror/images/favicon/favicon-16x16.png">
+<link rel="canonical" href="/MegaTools/container-loading-calculator" />
+<link rel="apple-touch-icon" sizes="180x180" href="/MegaTools/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/MegaTools/images/favicon/favicon-32x32.png/">
+<link rel="icon" type="image/png" sizes="16x16" href="/MegaTools/images/favicon/favicon-16x16.png">
 
 
 
-<style type="text/css">@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}</style>
+<style type="text/css">@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/MegaTools/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/MegaTools/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}</style>
 
 
 <meta property="og:title" content="Container Loading Calculator - Boxes Per Container" />
 <meta property="og:description" content="Calculate how many packages fit in a shipping container with layer breakdown, utilization percentage, and standard container presets. Use our free Container." />
-<meta property="og:url" content="/onlineminitools-mirror/container-loading-calculator" />
+<meta property="og:url" content="/MegaTools/container-loading-calculator" />
 <meta property="og:type" content="website">
 
 
@@ -30,10 +30,10 @@
 <meta name="twitter:description" content="Calculate how many packages fit in a shipping container with layer breakdown, utilization percentage, and standard container presets. Use our free Container.">
 
     <meta property="og:image:type" content="image/svg+xml">
-    <meta property="og:image" content="/onlineminitools-mirror/tools/container-loading-calculator/logo.svg" />
-    <meta name="twitter:image" content="/onlineminitools-mirror/tools/container-loading-calculator/logo.svg">
+    <meta property="og:image" content="/MegaTools/tools/container-loading-calculator/logo.svg" />
+    <meta name="twitter:image" content="/MegaTools/tools/container-loading-calculator/logo.svg">
 
-<link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
+<link rel="preload" as="style" href="/MegaTools/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/MegaTools/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
             <script async src="https://www.googletagmanager.com/gtag/js?id=G-2MXCWXNEV4"></script>
 <script>
     window.dataLayer = window.dataLayer || [];
@@ -138,19 +138,19 @@
             "@type": "ListItem",
             "position": 1,
             "name": "Home",
-            "item": "/onlineminitools-mirror"
+            "item": "/MegaTools"
         },
         {
             "@type": "ListItem",
             "position": 2,
             "name": "Utilities",
-            "item": "/onlineminitools-mirror/category/utilities"
+            "item": "/MegaTools/category/utilities"
         },
         {
             "@type": "ListItem",
             "position": 3,
             "name": "Container Loading Calculator",
-            "item": "/onlineminitools-mirror/container-loading-calculator"
+            "item": "/MegaTools/container-loading-calculator"
         }
     ]
 }
@@ -163,7 +163,7 @@
     <div class="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:justify-between sm:gap-3">
         <a href="/"
             class="order-1 flex flex-shrink-0 items-center gap-2 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
-        <img class="rounded-md h-7 w-7" src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
+        <img class="rounded-md h-7 w-7" src="/MegaTools/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
         <span class="hidden text-base font-extrabold tracking-tight font-heading text-slate-900 md:flex">
             Online<span class="text-primary-600">mini</span>Tools
         </span>
@@ -179,7 +179,7 @@
                 </svg>
             </button>
 
-            <a id="favoritesButton" title="your favorites" href="/onlineminitools-mirror/favorites"
+            <a id="favoritesButton" title="your favorites" href="/MegaTools/favorites"
                 class="group flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900">
                 <svg class="w-4 h-4 transition-all duration-300 group-hover:scale-110 group-hover:fill-rose-500 group-hover:stroke-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
                     xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -253,7 +253,7 @@
                                 d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
                                 clip-rule="evenodd"></path>
                         </svg>
-                        <a href="/onlineminitools-mirror/category/utilities"
+                        <a href="/MegaTools/category/utilities"
                             class="whitespace-nowrap font-medium text-gray-700 hover:text-gray-900">
                             Utilities
                         </a>
@@ -345,8 +345,8 @@
         </div>
     </div>
     <div class="px-6 pb-6 pt-4">
-        <form id="reportForm" method="POST" action="/onlineminitools-mirror/feedbacks"
-            data-csrf-endpoint="/onlineminitools-mirror/csrf-token">
+        <form id="reportForm" method="POST" action="/MegaTools/feedbacks"
+            data-csrf-endpoint="/MegaTools/csrf-token">
             <input type="hidden" name="tool_id" value="4286">
             <div class="hidden" aria-hidden="true">
                 <label for="reportWebsite">Website</label>
@@ -422,8 +422,8 @@
     <p>Select a standard container or enter custom internal dimensions. Enter package length, width, and height. The tool rotates the box through six orientations, counts units along length, width, and height, and multiplies for total packages per container.</p>
     <p>
         Related tools:
-        <a data-link_type="tool_link" href="/onlineminitools-mirror/cbm-shipping-calculator">CBM Shipping Calculator</a> and
-        <a data-link_type="tool_link" href="/onlineminitools-mirror/dimensional-weight-calculator">Dimensional Weight Calculator</a>.
+        <a data-link_type="tool_link" href="/MegaTools/cbm-shipping-calculator">CBM Shipping Calculator</a> and
+        <a data-link_type="tool_link" href="/MegaTools/dimensional-weight-calculator">Dimensional Weight Calculator</a>.
     </p>
 
     <section class="relative w-full">
@@ -502,104 +502,104 @@
     <div>
         <h3 class="font-heading text-sm font-semibold tracking-wider text-slate-500 uppercase">Related Tools</h3>
         <div class="flex flex-col gap-1.5 mt-3">
-                            <a href="/onlineminitools-mirror/toml-to-json-converter"
+                            <a href="/MegaTools/toml-to-json-converter"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/toml-to-json-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="TOML to JSON Converter icon" loading="lazy">
+                    <img src="/MegaTools/tools/toml-to-json-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="TOML to JSON Converter icon" loading="lazy">
                     <span class="truncate">TOML to JSON Converter</span>
                 </a>
-                            <a href="/onlineminitools-mirror/river-rock-calculator"
+                            <a href="/MegaTools/river-rock-calculator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/river-rock-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="River Rock Calculator icon" loading="lazy">
+                    <img src="/MegaTools/tools/river-rock-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="River Rock Calculator icon" loading="lazy">
                     <span class="truncate">River Rock Calculator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/sierpinski-arrowhead-curve-generator"
+                            <a href="/MegaTools/sierpinski-arrowhead-curve-generator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/sierpinski-arrowhead-curve-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Sierpinski Arrowhead Curve Generator icon" loading="lazy">
+                    <img src="/MegaTools/tools/sierpinski-arrowhead-curve-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Sierpinski Arrowhead Curve Generator icon" loading="lazy">
                     <span class="truncate">Sierpinski Arrowhead Curve Generator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/chocolate-fountain-calculator"
+                            <a href="/MegaTools/chocolate-fountain-calculator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/chocolate-fountain-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Chocolate Fountain Calculator icon" loading="lazy">
+                    <img src="/MegaTools/tools/chocolate-fountain-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Chocolate Fountain Calculator icon" loading="lazy">
                     <span class="truncate">Chocolate Fountain Calculator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/mp4-to-gif-converter"
+                            <a href="/MegaTools/mp4-to-gif-converter"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/mp4-to-gif-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="MP4 to GIF Converter icon" loading="lazy">
+                    <img src="/MegaTools/tools/mp4-to-gif-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="MP4 to GIF Converter icon" loading="lazy">
                     <span class="truncate">MP4 to GIF Converter</span>
                 </a>
-                            <a href="/onlineminitools-mirror/krutidev-to-unicode"
+                            <a href="/MegaTools/krutidev-to-unicode"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/krutidev-to-unicode/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Krutidev to Unicode icon" loading="lazy">
+                    <img src="/MegaTools/tools/krutidev-to-unicode/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Krutidev to Unicode icon" loading="lazy">
                     <span class="truncate">Krutidev to Unicode</span>
                 </a>
-                            <a href="/onlineminitools-mirror/cost-of-owning-a-dog"
+                            <a href="/MegaTools/cost-of-owning-a-dog"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/cost-of-owning-a-dog/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Cost of Owning a Dog icon" loading="lazy">
+                    <img src="/MegaTools/tools/cost-of-owning-a-dog/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Cost of Owning a Dog icon" loading="lazy">
                     <span class="truncate">Cost of Owning a Dog</span>
                 </a>
-                            <a href="/onlineminitools-mirror/pascal-triangle-generator"
+                            <a href="/MegaTools/pascal-triangle-generator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/pascal-triangle-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Pascal Triangle Generator icon" loading="lazy">
+                    <img src="/MegaTools/tools/pascal-triangle-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Pascal Triangle Generator icon" loading="lazy">
                     <span class="truncate">Pascal Triangle Generator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/square-miles-to-square-km-converter"
+                            <a href="/MegaTools/square-miles-to-square-km-converter"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/square-miles-to-square-km-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Square Miles to Square km Converter icon" loading="lazy">
+                    <img src="/MegaTools/tools/square-miles-to-square-km-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Square Miles to Square km Converter icon" loading="lazy">
                     <span class="truncate">Square Miles to Square km Converter</span>
                 </a>
-                            <a href="/onlineminitools-mirror/scorad-calculator"
+                            <a href="/MegaTools/scorad-calculator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/scorad-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="SCORAD Calculator icon" loading="lazy">
+                    <img src="/MegaTools/tools/scorad-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="SCORAD Calculator icon" loading="lazy">
                     <span class="truncate">SCORAD Calculator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/facebook-user-id-lookup"
+                            <a href="/MegaTools/facebook-user-id-lookup"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/facebook-user-id-lookup/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Facebook User ID Lookup icon" loading="lazy">
+                    <img src="/MegaTools/tools/facebook-user-id-lookup/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Facebook User ID Lookup icon" loading="lazy">
                     <span class="truncate">Facebook User ID Lookup</span>
                 </a>
-                            <a href="/onlineminitools-mirror/conductivity-to-resistivity-calculator"
+                            <a href="/MegaTools/conductivity-to-resistivity-calculator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/conductivity-to-resistivity-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Conductivity to Resistivity Calculator icon" loading="lazy">
+                    <img src="/MegaTools/tools/conductivity-to-resistivity-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Conductivity to Resistivity Calculator icon" loading="lazy">
                     <span class="truncate">Conductivity to Resistivity Calculator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/resistor-calculator"
+                            <a href="/MegaTools/resistor-calculator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/resistor-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Resistor Calculator icon" loading="lazy">
+                    <img src="/MegaTools/tools/resistor-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Resistor Calculator icon" loading="lazy">
                     <span class="truncate">Resistor Calculator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/pdf-size"
+                            <a href="/MegaTools/pdf-size"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/pdf-size/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Pdf Size icon" loading="lazy">
+                    <img src="/MegaTools/tools/pdf-size/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Pdf Size icon" loading="lazy">
                     <span class="truncate">Pdf Size</span>
                 </a>
-                            <a href="/onlineminitools-mirror/csv-dedupe"
+                            <a href="/MegaTools/csv-dedupe"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/csv-dedupe/logo.svg" class="w-6 h-6 flex-shrink-0" alt="CSV Dedupe icon" loading="lazy">
+                    <img src="/MegaTools/tools/csv-dedupe/logo.svg" class="w-6 h-6 flex-shrink-0" alt="CSV Dedupe icon" loading="lazy">
                     <span class="truncate">CSV Dedupe</span>
                 </a>
-                            <a href="/onlineminitools-mirror/kidney-stone-calculator"
+                            <a href="/MegaTools/kidney-stone-calculator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/kidney-stone-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Kidney STONE Calculator icon" loading="lazy">
+                    <img src="/MegaTools/tools/kidney-stone-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Kidney STONE Calculator icon" loading="lazy">
                     <span class="truncate">Kidney STONE Calculator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/radar-horizon-calculator"
+                            <a href="/MegaTools/radar-horizon-calculator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/radar-horizon-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Radar Horizon Calculator icon" loading="lazy">
+                    <img src="/MegaTools/tools/radar-horizon-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Radar Horizon Calculator icon" loading="lazy">
                     <span class="truncate">Radar Horizon Calculator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/foot-pounds-of-energy-calculator"
+                            <a href="/MegaTools/foot-pounds-of-energy-calculator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/foot-pounds-of-energy-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Foot Pounds Of Energy Calculator icon" loading="lazy">
+                    <img src="/MegaTools/tools/foot-pounds-of-energy-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Foot Pounds Of Energy Calculator icon" loading="lazy">
                     <span class="truncate">Foot Pounds Of Energy Calculator</span>
                 </a>
-                            <a href="/onlineminitools-mirror/find-season-by-date"
+                            <a href="/MegaTools/find-season-by-date"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/find-season-by-date/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Find Season by Date icon" loading="lazy">
+                    <img src="/MegaTools/tools/find-season-by-date/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Find Season by Date icon" loading="lazy">
                     <span class="truncate">Find Season by Date</span>
                 </a>
-                            <a href="/onlineminitools-mirror/lottery-odds-calculator"
+                            <a href="/MegaTools/lottery-odds-calculator"
                     class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
-                    <img src="/onlineminitools-mirror/tools/lottery-odds-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Lottery Odds Calculator icon" loading="lazy">
+                    <img src="/MegaTools/tools/lottery-odds-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Lottery Odds Calculator icon" loading="lazy">
                     <span class="truncate">Lottery Odds Calculator</span>
                 </a>
                     </div>
@@ -632,7 +632,7 @@
         <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-12">
             <div class="xl:col-span-4">
                 <a href="/" aria-label="Go home" title="OnlineMiniTools" class="inline-flex max-w-full items-center gap-2.5">
-                    <img src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
+                    <img src="/MegaTools/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
                     <span class="min-w-0 [overflow-wrap:anywhere] font-heading text-lg font-bold text-slate-900">
                         Online<span class="text-primary-600">mini</span>Tools
                     </span>
@@ -646,33 +646,33 @@
                 <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Top Categories</h3>
                 <ul class="mt-4 space-y-3">
                     <li>
-                        <a href="/onlineminitools-mirror/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        <a href="/MegaTools/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                             Developer Tools
                         </a>
                     </li>
                     <li>
-                        <a href="/onlineminitools-mirror/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        <a href="/MegaTools/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                             Math Calculators
                         </a>
                     </li>
                     <li>
-                        <a href="/onlineminitools-mirror/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        <a href="/MegaTools/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                             Finance Calculators
                         </a>
                     </li>
                     
                     <li>
-                        <a href="/onlineminitools-mirror/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        <a href="/MegaTools/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                             Encoding &amp; Encryption
                         </a>
                     </li>
                     <li>
-                        <a href="/onlineminitools-mirror/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        <a href="/MegaTools/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                             Unit Converters
                         </a>
                     </li>
                     <li>
-                        <a href="/onlineminitools-mirror/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                        <a href="/MegaTools/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
                             <span>View all categories</span>
                             <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -686,22 +686,22 @@
                 <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Explore</h3>
                 <ul class="mt-4 space-y-3">
                     <li>
-                        <a href="/onlineminitools-mirror/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        <a href="/MegaTools/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                             Blog
                         </a>
                     </li>
                     <li>
-                        <a href="/onlineminitools-mirror/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        <a href="/MegaTools/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                             Favorites
                         </a>
                     </li>
                     <li>
-                        <a href="/onlineminitools-mirror/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        <a href="/MegaTools/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                             Tool Requests
                         </a>
                     </li>
                     <li>
-                        <a href="/onlineminitools-mirror#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        <a href="/MegaTools#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                             Browser Extension
                         </a>
                     </li>
@@ -731,7 +731,7 @@
                     </svg>
                     <span class="min-w-0 break-all"><span class="__cf_email__" data-cfemail="a9c8cdc4c0c7e9c6c7c5c0c7ccc4c0c7c0ddc6c6c5da87cac6c4">[email&#160;protected]</span></span>
                 </a>
-                <a href="/onlineminitools-mirror/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                <a href="/MegaTools/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
                     <span>Use the contact form</span>
                     <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -743,7 +743,7 @@
         <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-6 text-sm lg:flex-row">
             <p class="text-slate-600">
                 &copy; 2026
-                <a href="/onlineminitools-mirror" class="font-medium text-primary-600 hover:text-primary-700">
+                <a href="/MegaTools" class="font-medium text-primary-600 hover:text-primary-700">
                     OnlineMiniTools
                 </a>. All rights reserved.
             </p>
@@ -756,22 +756,22 @@
 
             <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
                 <li>
-                    <a href="/onlineminitools-mirror/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                    <a href="/MegaTools/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                         About
                     </a>
                 </li>
                 <li>
-                    <a href="/onlineminitools-mirror/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                    <a href="/MegaTools/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                         Contact
                     </a>
                 </li>
                 <li>
-                    <a href="/onlineminitools-mirror/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                    <a href="/MegaTools/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                         Disclaimer
                     </a>
                 </li>
                 <li>
-                    <a href="/onlineminitools-mirror/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                    <a href="/MegaTools/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
                         Privacy Policy
                     </a>
                 </li>
@@ -803,7 +803,7 @@
             },
         };
     </script>
-    <link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/lazy-search-images-C1JnRZbe.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><script type="module" src="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" data-navigate-track="reload" data-cfasync="false"></script>        <link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/container-loading-calculator--o5vRCbm.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/rolldown-runtime-BCiCTKAo.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/jsx-runtime-B2ExMGYk.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ArrowPathIcon-CsrNgr2b.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Button-DIFakc1b.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/controlStyles-DdwWFlm2.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/dist-D_PCzUII.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/bundle-mjs-oQ4Y14yp.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Input-Dr9wXVXA.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/CheckIcon-C5kmvMH-.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/DocumentDuplicateIcon-ChDG1xjJ.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/EyeSlashIcon-DtnbDvhL.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/EyeIcon-DpPfDNNX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Label-3Q80F3IX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Select-XOYaq_7P.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Right-BAFGYpFE.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/RenderTool-CqGg35qI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/react-toastify.esm-DkPqw72L.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/useUrlSyncedState-DLqj5Qnw.js" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" data-navigate-track="reload" /><script type="module" src="/onlineminitools-mirror/build/assets/container-loading-calculator--o5vRCbm.js" data-navigate-track="reload" data-cfasync="false"></script>    <script>
+    <link rel="modulepreload" as="script" href="/MegaTools/build/assets/app-rgrTwHfI.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/lazy-search-images-C1JnRZbe.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/frontend-errors-Bc6CC2Eb.js" /><script type="module" src="/MegaTools/build/assets/app-rgrTwHfI.js" data-navigate-track="reload" data-cfasync="false"></script>        <link rel="preload" as="style" href="/MegaTools/build/assets/ReactToastify-QLmc7JW0.css" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/container-loading-calculator--o5vRCbm.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/rolldown-runtime-BCiCTKAo.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/jsx-runtime-B2ExMGYk.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/ArrowPathIcon-CsrNgr2b.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/Button-DIFakc1b.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/controlStyles-DdwWFlm2.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/dist-D_PCzUII.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/bundle-mjs-oQ4Y14yp.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/Input-Dr9wXVXA.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/CheckIcon-C5kmvMH-.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/DocumentDuplicateIcon-ChDG1xjJ.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/EyeSlashIcon-DtnbDvhL.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/EyeIcon-DpPfDNNX.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/Label-3Q80F3IX.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/Select-XOYaq_7P.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/Right-BAFGYpFE.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/RenderTool-CqGg35qI.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/frontend-errors-Bc6CC2Eb.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/react-toastify.esm-DkPqw72L.js" /><link rel="modulepreload" as="script" href="/MegaTools/build/assets/useUrlSyncedState-DLqj5Qnw.js" /><link rel="stylesheet" href="/MegaTools/build/assets/ReactToastify-QLmc7JW0.css" data-navigate-track="reload" /><script type="module" src="/MegaTools/build/assets/container-loading-calculator--o5vRCbm.js" data-navigate-track="reload" data-cfasync="false"></script>    <script>
         (function() {
             if (window.__adsenseScriptRequested) {
                 return;
@@ -847,7 +847,7 @@
             }
         })();
     </script>
-    <script src="/onlineminitools-mirror/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
+    <script src="/MegaTools/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
 </body>
 
 </html>
