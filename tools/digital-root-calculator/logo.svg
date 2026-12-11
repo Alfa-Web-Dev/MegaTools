@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="100%" height="100%">
+  <!-- Background Card -->
+  <rect x="4" y="4" width="40" height="40" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+  <!-- Top digit circles -->
+  <circle cx="12" cy="14" r="4" fill="#BBF7D0" stroke="#16A34A" stroke-width="1.5"/>
+  <circle cx="24" cy="14" r="4" fill="#BBF7D0" stroke="#16A34A" stroke-width="1.5"/>
+  <circle cx="36" cy="14" r="4" fill="#BBF7D0" stroke="#16A34A" stroke-width="1.5"/>
+  <!-- Plus signs between top circles -->
+  <line x1="17" y1="14" x2="19" y2="14" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="18" y1="13" x2="18" y2="15" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="29" y1="14" x2="31" y2="14" stroke="#16A34A" stroke-width="1.5"/>
+  <line x1="30" y1="13" x2="30" y2="15" stroke="#16A34A" stroke-width="1.5"/>
+  <!-- Converging flow arrows downwards -->
+  <path d="M 14 20 L 22 28 M 34 20 L 26 28 M 24 20 L 24 28" fill="none" stroke="#22C55E" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Center Main Digital Root Badge -->
+  <circle cx="24" cy="34" r="7" fill="#16A34A"/>
+  <!-- Glowing central dot / root symbol -->
+  <circle cx="24" cy="34" r="3" fill="#FFFFFF"/>
+</svg>

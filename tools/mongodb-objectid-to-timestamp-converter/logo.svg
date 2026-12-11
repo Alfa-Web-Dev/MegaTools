@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MongoDB ObjectId to Timestamp Converter logo">
+  <rect x="6" y="10" width="52" height="44" rx="8" fill="#047857"/>
+  <path d="M32 18c-6 8-6 16 0 28 6-12 6-20 0-28z" fill="#6ee7b7"/>
+  <circle cx="44" cy="44" r="14" fill="#f0fdf4" stroke="#065f46" stroke-width="2"/>
+  <path d="M44 36v8l5 3" stroke="#065f46" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M14 22h10v4H14z" fill="#a7f3d0"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#EEF2FF" />
+    <path d="M10 38V10" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M10 38H38" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Logarithmic curve -->
+    <path d="M13 36C18 30 24 20 38 14" stroke="#6366F1" stroke-width="3" stroke-linecap="round" />
+    <!-- Base 2 indicator node -->
+    <circle cx="26" cy="22" r="3.5" fill="#4338CA" />
+    <circle cx="38" cy="14" r="3.5" fill="#4338CA" />
+    <!-- Subscript 2 small badge -->
+    <rect x="28" y="28" width="12" height="12" rx="3" fill="#4F46E5" />
+    <path d="M31 32C31 31 32.5 30 34 30C35.5 30 36.5 31 36.5 32C36.5 33.5 35 34.5 32 36.5H37" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

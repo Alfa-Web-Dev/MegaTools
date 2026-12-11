@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- TypeScript "TS" letters -->
+    <rect x="12" y="14" width="40" height="36" rx="4" fill="#3178C6" stroke="#235A97" stroke-width="2"/>
+    
+    <!-- Letter "T" -->
+    <rect x="18" y="20" width="12" height="3" fill="#FFFFFF"/>
+    <rect x="22" y="20" width="4" height="16" fill="#FFFFFF"/>
+    
+    <!-- Letter "S" -->
+    <path d="M34 20 L42 20 L42 23 L37 23 L37 26 L42 26 L42 29 L34 29 L34 32 L42 32 L42 35 L34 35 Z" fill="#FFFFFF"/>
+</svg>

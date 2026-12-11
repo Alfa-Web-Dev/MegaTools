@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#eff6ff"/>
+  <ellipse cx="32" cy="36" rx="16" ry="18" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+  <ellipse cx="32" cy="36" rx="8" ry="10" fill="#93c5fd"/>
+  <path d="M20 20h24v6a16 18 0 0 1-24 0V20z" fill="#3b82f6" opacity="0.5"/>
+  <text x="32" y="40" text-anchor="middle" font-size="9" font-weight="bold" fill="#1d4ed8">mL</text>
+</svg>

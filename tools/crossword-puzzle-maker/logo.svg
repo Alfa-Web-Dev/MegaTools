@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="6" fill="#F9FAFB"/>
+  <rect x="2" y="2" width="60" height="60" rx="6" stroke="#D1D5DB" stroke-width="1"/>
+  
+  <!-- Grid lines -->
+  <line x1="14" y1="2" x2="14" y2="62" stroke="#9CA3AF" stroke-width="1"/>
+  <line x1="26" y1="2" x2="26" y2="62" stroke="#9CA3AF" stroke-width="1"/>
+  <line x1="38" y1="2" x2="38" y2="62" stroke="#9CA3AF" stroke-width="1"/>
+  <line x1="50" y1="2" x2="50" y2="62" stroke="#9CA3AF" stroke-width="1"/>
+  <line x1="2" y1="14" x2="62" y2="14" stroke="#9CA3AF" stroke-width="1"/>
+  <line x1="2" y1="26" x2="62" y2="26" stroke="#9CA3AF" stroke-width="1"/>
+  <line x1="2" y1="38" x2="62" y2="38" stroke="#9CA3AF" stroke-width="1"/>
+  <line x1="2" y1="50" x2="62" y2="50" stroke="#9CA3AF" stroke-width="1"/>
+  
+  <!-- Filled cells -->
+  <rect x="14" y="2" width="12" height="12" fill="#374151"/>
+  <rect x="26" y="2" width="12" height="12" fill="#374151"/>
+  <rect x="38" y="2" width="12" height="12" fill="#374151"/>
+  <rect x="26" y="14" width="12" height="12" fill="#374151"/>
+  <rect x="14" y="26" width="12" height="12" fill="#374151"/>
+  <rect x="38" y="26" width="12" height="12" fill="#374151"/>
+  <rect x="50" y="38" width="12" height="12" fill="#374151"/>
+  <rect x="2" y="50" width="12" height="12" fill="#374151"/>
+  <rect x="26" y="50" width="12" height="12" fill="#374151"/>
+  <rect x="50" y="50" width="12" height="12" fill="#374151"/>
+  
+  <!-- Open cells with numbers -->
+  <rect x="2" y="14" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="14" y="14" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="38" y="14" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="50" y="14" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="2" y="26" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="2" y="38" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="14" y="38" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="26" y="38" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="38" y="38" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="2" y="14" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="50" y="26" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="14" y="50" width="12" height="12" fill="#FFFFFF"/>
+  <rect x="38" y="50" width="12" height="12" fill="#FFFFFF"/>
+  
+  <!-- Number indicators in some cells -->
+  <text x="5" y="20" fill="#6B7280" font-size="5" font-weight="bold" font-family="sans-serif">1</text>
+  <text x="29" y="20" fill="#6B7280" font-size="5" font-weight="bold" font-family="sans-serif">4</text>
+  <text x="5" y="32" fill="#6B7280" font-size="5" font-weight="bold" font-family="sans-serif">2</text>
+  <text x="17" y="32" fill="#6B7280" font-size="5" font-weight="bold" font-family="sans-serif">5</text>
+  <text x="41" y="32" fill="#6B7280" font-size="5" font-weight="bold" font-family="sans-serif">7</text>
+  <text x="17" y="44" fill="#6B7280" font-size="5" font-weight="bold" font-family="sans-serif">3</text>
+  <text x="29" y="44" fill="#6B7280" font-size="5" font-weight="bold" font-family="sans-serif">6</text>
+  <text x="53" y="44" fill="#6B7280" font-size="5" font-weight="bold" font-family="sans-serif">8</text>
+  
+  <!-- Title -->
+  <rect x="18" y="64" width="28" height="2" fill="#4F46E5" opacity="0"/>
+</svg>

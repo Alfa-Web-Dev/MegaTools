@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#1e1b4b"/>
+  <rect x="14" y="10" width="36" height="44" rx="4" fill="#312e81" stroke="#6366f1" stroke-width="2"/>
+  <rect x="20" y="16" width="24" height="6" rx="1" fill="#4338ca"/>
+  <text x="32" y="21" text-anchor="middle" font-size="6" font-family="ui-sans-serif, system-ui" fill="#c7d2fe">FRI</text>
+  <circle cx="32" cy="36" r="12" fill="#4c1d95" stroke="#a78bfa" stroke-width="2"/>
+  <text x="32" y="41" text-anchor="middle" font-size="14" font-weight="700" font-family="ui-sans-serif, system-ui" fill="#fef3c7">13</text>
+</svg>

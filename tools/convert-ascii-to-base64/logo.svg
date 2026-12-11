@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background document -->
+    <rect x="8" y="4" width="48" height="56" rx="2" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" />
+    
+    <!-- ASCII text representation -->
+    <text x="16" y="20" font-family="monospace" font-size="8" fill="#374151">ASCII</text>
+    <text x="16" y="32" font-family="monospace" font-size="6" fill="#6b7280">Hello</text>
+    <text x="16" y="40" font-family="monospace" font-size="6" fill="#6b7280">World</text>
+    
+    <!-- Arrow indicating conversion -->
+    <path d="M32 24 L40 24 M38 22 L40 24 L38 26" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Base64 representation -->
+    <text x="16" y="52" font-family="monospace" font-size="6" fill="#10b981">SGVsbG8=</text>
+    <text x="16" y="58" font-family="monospace" font-size="6" fill="#10b981">V29ybGQ=</text>
+    
+    <!-- Base64 label -->
+    <text x="44" y="20" font-family="monospace" font-size="8" fill="#10b981">Base64</text>
+</svg>

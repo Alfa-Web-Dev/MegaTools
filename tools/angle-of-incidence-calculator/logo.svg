@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#2563EB"/>
+  <line x1="10" y1="44" x2="54" y2="44" stroke="white" stroke-width="2"/>
+  <line x1="32" y1="44" x2="32" y2="16" stroke="#93C5FD" stroke-width="2"/>
+  <line x1="32" y1="44" x2="48" y2="20" stroke="#FCA5A5" stroke-width="2.5"/>
+  <path d="M36 36 A10 10 0 0 0 40 28" stroke="white" stroke-width="1.5" fill="none"/>
+  <text x="42" y="34" fill="white" font-family="system-ui, sans-serif" font-size="7" font-weight="600">θ</text>
+</svg>

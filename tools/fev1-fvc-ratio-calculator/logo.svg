@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#eff6ff"/>
+  <path d="M18 40 C18 28 24 20 32 20 C40 20 46 28 46 40" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+  <path d="M22 40 C22 30 26 24 32 24 C38 24 42 30 42 40" fill="#dbeafe"/>
+  <path d="M14 40h36" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M14 40 L14 18 L46 40" fill="none" stroke="#3b82f6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="14" cy="18" r="2.5" fill="#2563eb"/>
+  <circle cx="46" cy="40" r="2.5" fill="#2563eb"/>
+  <text x="32" y="54" text-anchor="middle" font-size="6" font-family="system-ui,sans-serif" font-weight="700" fill="#1e40af">FEV1/FVC</text>
+</svg>

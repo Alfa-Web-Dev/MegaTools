@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Outer container / reservoir outline -->
+  <circle cx="50" cy="50" r="45" stroke="#E5E7EB" stroke-width="2"/>
+  
+  <!-- Reservoir ground lines at the bottom -->
+  <path d="M15 75 C30 70, 70 70, 85 75" stroke="#9CA3AF" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Oil Droplet -->
+  <path d="M50 20 C50 20 70 52 70 65 C70 76 61 82 50 82 C39 82 30 76 30 65 C30 52 50 20 50 20 Z" fill="#1F2937"/>
+  
+  <!-- Upward recovery arrow (green/teal) -->
+  <path d="M50 70 L50 35 M42 45 L50 35 L58 45" stroke="#10B981" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

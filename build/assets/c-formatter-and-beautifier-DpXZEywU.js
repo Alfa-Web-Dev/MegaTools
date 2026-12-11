@@ -1,0 +1,9 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./react-toastify.esm-DkPqw72L.js";import{t as i}from"./Textarea-D63d2z2u.js";import{t as a}from"./Button-DIFakc1b.js";import{t as o}from"./Input-Dr9wXVXA.js";import{n as s,r as c,t as l}from"./Right-BAFGYpFE.js";import{t as u}from"./RenderTool-CqGg35qI.js";import{t as d}from"./js-Wgffvl_b.js";var f=e(t(),1),p=e(d(),1),m=n();u(()=>{let[e,t]=(0,f.useState)(``),[n,u]=(0,f.useState)(``),[d,h]=(0,f.useState)(4),g=(0,f.useCallback)(()=>{if(!e.trim())u(``);else try{let t=(0,p.default)(e,{indent_size:d,indent_char:` `,preserve_newlines:!0,max_preserve_newlines:2,wrap_line_length:100,end_with_newline:!0,brace_style:`collapse`,keep_array_indentation:!1,space_before_conditional:!0,space_in_paren:!1,space_in_empty_paren:!1});u(t)}catch(e){console.error(`C formatting error:`,e),r.error(`Error formatting C code: `+e.message),u(``)}},[e,d]);return(0,f.useEffect)(()=>{let e=setTimeout(()=>{g()},400);return()=>clearTimeout(e)},[g]),(0,m.jsxs)(c,{children:[(0,m.jsxs)(s,{children:[(0,m.jsx)(i,{label:`C Code Input`,language:`c`,value:e,onChange:e=>t(e.target.value),placeholder:`Paste or type your C source code here...`,rows:18,showFileUploadButton:!0,showClearButton:!0,onClear:()=>{t(``),u(``)},sample:`#include <stdio.h>
+
+int main(){
+int a=5,b=10;
+if(a<b){
+printf("a is less than b\\n");
+}
+return 0;
+}`}),(0,m.jsxs)(`div`,{className:`mt-4 space-y-3`,children:[(0,m.jsx)(o,{label:`Indent Size: ${d} spaces`,type:`range`,min:`2`,max:`8`,value:d,onChange:e=>h(parseInt(e.target.value,10)),className:`w-full`}),(0,m.jsx)(a,{variant:`outline`,className:`w-full`,onClick:g,children:`Format C Code`})]})]}),(0,m.jsx)(l,{children:(0,m.jsx)(i,{label:`Formatted C Code`,language:`c`,value:n,readOnly:!0,rows:18,showCopyButton:!0,showDownloadButton:!0,downloadFileName:`formatted.c`,placeholder:`Formatted C code will appear here...`})})]})});

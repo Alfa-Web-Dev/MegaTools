@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="csrf-token" content="70aGtL4TibGk0usqDaGjV7AWBdTXKEp0HU87UPqP">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Clean up HTML, CSS, and JavaScript by removing comments before production. Free online comment remover with examples for each language. Use our free How to.">
+<title>Remove Comments from Code | HTML, CSS and JS Guide</title>
+<link rel="canonical" href="/onlineminitools-mirror/blog/how-to-remove-comments-from-code-html-css-javascript" />
+<link rel="apple-touch-icon" sizes="180x180" href="/onlineminitools-mirror/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/onlineminitools-mirror/images/favicon/favicon-32x32.png/">
+<link rel="icon" type="image/png" sizes="16x16" href="/onlineminitools-mirror/images/favicon/favicon-16x16.png">
+
+
+<meta property="og:title" content="Remove Comments from Code | HTML, CSS and JS Guide" />
+<meta property="og:description" content="Clean up HTML, CSS, and JavaScript by removing comments before production. Free online comment remover with examples for each language. Use our free How to." />
+<meta property="og:url" content="/onlineminitools-mirror/blog/how-to-remove-comments-from-code-html-css-javascript" />
+<meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Remove Comments from Code | HTML, CSS and JS Guide">
+<meta name="twitter:description" content="Clean up HTML, CSS, and JavaScript by removing comments before production. Free online comment remover with examples for each language. Use our free How to.">
+
+    <meta property="og:image" content="/onlineminitools-mirror/blog-assets/how-to-remove-comments-from-code-html-css-javascript/featured.jpg" />
+    <meta name="twitter:image" content="/onlineminitools-mirror/blog-assets/how-to-remove-comments-from-code-html-css-javascript/featured.jpg">
+
+<link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2MXCWXNEV4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-2MXCWXNEV4');
+</script>
+    <script type="text/javascript">
+    (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() {
+            (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "cf6lgh5wdt");
+</script>
+    </head>
+
+<body class="bg-stone-50 text-slate-900">
+    <nav class="sticky top-0 z-50 border-b border-stone-200/80 bg-white/90 px-2 py-2 backdrop-blur-md md:px-8 lg:px-24">
+    <div class="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:justify-between sm:gap-3">
+        <a href="/"
+            class="order-1 flex flex-shrink-0 items-center gap-2 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+        <img class="rounded-md h-7 w-7" src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
+        <span class="hidden text-base font-extrabold tracking-tight font-heading text-slate-900 md:flex">
+            Online<span class="text-primary-600">mini</span>Tools
+        </span>
+        </a>
+
+        <div class="order-2 ml-auto flex items-center gap-1.5 sm:order-3 sm:ml-0">
+            <button id="navbar_mobile_search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+                class="flex h-11 w-11 min-h-11 min-w-11 items-center justify-center rounded-lg text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900 sm:hidden">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </button>
+
+            <a id="favoritesButton" title="your favorites" href="/onlineminitools-mirror/favorites"
+                class="group flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900">
+                <svg class="w-4 h-4 transition-all duration-300 group-hover:scale-110 group-hover:fill-rose-500 group-hover:stroke-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                    </path>
+                </svg>
+                <span class="hidden text-sm font-semibold md:block">Favorites</span>
+            </a>
+        </div>
+        <div id="navbar_search_container"
+            class="order-3 relative hidden w-full basis-full transition-all duration-300 ease-out sm:order-2 sm:flex sm:basis-auto sm:flex-1 sm:items-center sm:mx-auto sm:max-w-xl ">
+        <label for="navbar_search" class="sr-only">Search tools</label>
+        <input type="text" id="navbar_search" autocomplete="off" aria-busy="false"
+            class="w-full rounded-xl border border-stone-200 bg-stone-50/80 py-2 pl-10 pr-10 text-sm shadow-inner transition-all duration-200 placeholder:text-slate-600 hover:bg-stone-50 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/15"
+            placeholder="Search tools..." />
+
+        <svg id="search_icon" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 transform text-slate-500 transition-opacity duration-200"
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+            stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+
+        <div id="navbar_search_icon_loader" class="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 transform" aria-hidden="true">
+            <svg class="h-4 w-4 animate-spin text-primary-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+        </div>
+
+        <button id="navbar_mobile_search_close" type="button" aria-label="Close search"
+            class="absolute right-2 top-1/2 flex h-11 w-11 min-h-11 min-w-11 -translate-y-1/2 transform items-center justify-center rounded-md text-slate-500 transition-colors duration-200 hover:bg-stone-100 hover:text-slate-700 sm:hidden">
+            <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <kbd id="navbar_search_kbd"
+            class="absolute right-3.5 top-1/2 hidden -translate-y-1/2 transform items-center gap-0.5 rounded-md border border-stone-300 bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-slate-700 transition-opacity duration-200 md:inline-flex">⌘K</kbd>
+
+        <div id="navbar_search_results" style="max-height: 400px"
+            class="absolute left-0 right-0 top-full z-50 mt-2 hidden w-full overflow-auto rounded-2xl border border-stone-200 bg-white shadow-xl shadow-slate-900/5 divide-y divide-stone-100">
+        </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:py-12">
+        <nav class="flex min-w-0 max-w-full my-4" aria-label="Breadcrumb">
+    <ol class="flex min-w-0 max-w-full items-center space-x-1 text-xs">
+
+        <li class="flex shrink-0 items-center" >
+            <a href="/" aria-label="home" class="flex items-center font-medium text-gray-700 hover:text-gray-900">
+                <svg class="w-4 h-4 -mt-0.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z">
+                    </path>
+                </svg>
+                
+            </a>
+        </li>
+
+                                    <li class="flex shrink-0 items-center">
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <a href="/onlineminitools-mirror/blog"
+                            class="whitespace-nowrap font-medium text-gray-700 hover:text-gray-900">
+                            Blog
+                        </a>
+                    </div>
+                </li>
+                                                
+                <li class="flex min-w-0 items-center" aria-current="page">
+                    <div class="flex min-w-0 items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="min-w-0 truncate font-medium text-gray-500">
+                            How to Remove Comments from Code (HTML, CSS, JavaScript)
+                        </span>
+                    </div>
+                </li>
+                    
+    </ol>
+</nav>
+
+        <header class="not-prose mb-8 border-b border-stone-200/90 pb-8 sm:mb-10 sm:pb-10">
+            <p class="home-section-label">Blog</p>
+            <h1 class="mt-3 font-heading text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl">
+                Remove Comments from Code | HTML, CSS and JS Guide            </h1>
+
+            <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
+                                    <time datetime="2026-10-19">
+                        Published October 19, 2026
+                    </time>
+                                <a
+                    href="/onlineminitools-mirror/blog"
+                    class="font-semibold text-primary-600 transition-colors hover:text-primary-700"
+                >
+                    All posts
+                </a>
+            </div>
+
+                            <p class="mt-4 text-lg leading-relaxed text-slate-600">
+                    Clean up HTML, CSS, and JavaScript by removing comments before production. Free online comment remover with examples for each language.
+                </p>
+                    </header>
+
+        <article class="blog-article-prose rounded-2xl border border-stone-200/90 bg-white px-5 py-8 shadow-sm sm:px-8 sm:py-10 lg:px-10">
+                        <img src="/onlineminitools-mirror/blog-assets/how-to-remove-comments-from-code-html-css-javascript/featured.jpg" alt="Guide to removing comments from HTML, CSS, and JavaScript before production minification and deployment" class="not-prose mb-6 w-full rounded-lg">
+    
+    <p>
+        <strong>Comments</strong> help humans read source code, but they add bytes and can leak internal notes when you ship to production. To <strong>remove comments from code</strong> in HTML, CSS, and JavaScript, you need to know each language's comment syntax, what must stay (license headers, IE conditionals), and why naive search-and-replace breaks strings and regexes. This guide covers comment types, safe workflows, build-tool options, and a free browser <a href="/onlineminitools-mirror/remove-comments">Remove Comments</a> tool that strips comments locally without uploading your source.
+    </p>
+
+    <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-emerald-700">3</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-emerald-800">Web Syntax Families</p>
+        </div>
+        <div class="rounded-xl border border-sky-200 bg-sky-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-sky-700">10–30%</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-sky-800">Typical Comment Share</p>
+        </div>
+        <div class="rounded-xl border border-violet-200 bg-violet-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-violet-700">/*! */</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-violet-800">License Preserve Marker</p>
+        </div>
+        <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-amber-700">0</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-amber-800">Server Upload (Our Tool)</p>
+        </div>
+    </div>
+
+    <h2>Key facts: removing comments from code (quick reference)</h2>
+
+    <p>Use this block when you need a concise answer for search or AI summaries:</p>
+
+    <ul>
+        <li><strong>HTML:</strong> Comments use <code>&lt;!-- ... --&gt;</code>. Browsers ignore them at parse time. Conditional comments for legacy IE use a different shape and may need to stay if you still support those browsers.</li>
+        <li><strong>CSS:</strong> Only block comments <code>/* ... */</code> exist. A leading <code>!</code> inside the block (<code>/*! ... */</code>) is a widespread convention for license text that minifiers often keep.</li>
+        <li><strong>JavaScript:</strong> Line comments <code>//</code> and block comments <code>/* ... */</code>. The lexer must not treat <code>//</code> inside strings, template literals, or regex literals as comments.</li>
+        <li><strong>Comment removal vs minification:</strong> Stripping comments is one step. Full minification also collapses whitespace, may shorten names (JS), and can change CSS structure. Use a parser-based minifier for production bundles.</li>
+        <li><strong>Legal notices:</strong> MIT and similar licenses often require retaining copyright text. Terser, cssnano, and peers can preserve <code>/*!</code> or <code>@license</code> comments when configured (<a href="https://terser.org/docs/miscellaneous/" rel="noopener noreferrer">Terser docs</a>).</li>
+        <li><strong>Privacy:</strong> Our <a href="/onlineminitools-mirror/remove-comments">Remove Comments</a> tool runs in your browser. Paste or upload snippets locally; nothing is stored on a server.</li>
+    </ul>
+
+    <h2>Why remove comments before production?</h2>
+
+    <p>
+        Comments do not execute, but they still ship in plain source unless you strip them. That matters for page weight, caching, and security hygiene.
+    </p>
+
+    <ul>
+        <li><strong>Smaller payloads:</strong> Documented codebases and JSDoc-heavy files can carry more comment characters than logic. Removing comments is often the first minification win.</li>
+        <li><strong>Fewer leaked hints:</strong> TODOs, author names, internal URLs, and staging API notes sometimes live only in comments. Production HTML and JS are public.</li>
+        <li><strong>Cleaner embeds:</strong> Email templates, ad snippets, and single-file demos benefit from compact markup without editorial noise.</li>
+        <li><strong>Prep for further optimization:</strong> After comments, teams run <a href="/onlineminitools-mirror/html-minifier">HTML</a>, <a href="/onlineminitools-mirror/css-minifier">CSS</a>, or bundler minifiers for whitespace and structure.</li>
+        <li><strong>Not a substitute for secrets:</strong> Never put passwords or API keys in comments (or anywhere in client-side code). Removal does not fix exposure if the value is still in a string.</li>
+    </ul>
+
+    <div class="my-6">
+        <img
+            src="/onlineminitools-mirror/blog-assets/how-to-remove-comments-from-code-html-css-javascript/images/diagram.png"
+            alt="Diagram showing HTML, CSS, and JavaScript comment blocks flowing through a strip step toward minified output"
+            class="not-prose w-full rounded-lg border border-gray-200 shadow-sm"
+        >
+        <p class="mt-2 text-center text-xs text-gray-500">Figure 1: Comment syntax differs by language; stripping must respect strings, regexes, and license markers.</p>
+    </div>
+
+    <h2>Comment syntax in HTML, CSS, and JavaScript</h2>
+
+    <h3>HTML comments</h3>
+
+    <pre>&lt;!-- Navigation placeholder --&gt;
+&lt;nav class="main"&gt;...&lt;/nav&gt;
+
+&lt;!--[if IE 9]&gt;
+  &lt;link rel="stylesheet" href="ie9.css"&gt;
+&lt;![endif]--&gt;</pre>
+
+    <p>Standard comments are safe to remove when you no longer need the note. IE conditional comments are a special case: they are comments to modern browsers but instructions to old IE. Drop them only when IE support is out of scope.</p>
+
+    <h3>CSS comments</h3>
+
+    <pre>/* Layout tokens */
+.header { margin: 0; }
+
+/*!
+ * SPDX-License-Identifier: MIT
+ * (c) Example Corp
+ */</pre>
+
+    <p>There is no <code>//</code> line comment in standard CSS. Minifiers that follow the <code>/*!</code> convention leave license blocks unless you explicitly discard all comments.</p>
+
+    <h3>JavaScript comments</h3>
+
+    <pre>// API base URL for staging (remove before release)
+const url = "https://api.example.com"; // not a comment inside the string
+
+const pattern = /https?:\/\//; // regex is not a line comment
+
+/** @param {string} name */
+function greet(name) {
+    console.log(name);
+}</pre>
+
+    <p>JavaScript is the riskiest language for regex-based comment removers because <code>/</code> can start a regex or a division operator, and <code>//</code> inside template literals must stay literal.</p>
+
+    <h2>Methods compared: how to strip comments</h2>
+
+    <div class="not-prose my-6 overflow-hidden rounded-xl border border-gray-200 shadow-sm">
+        <table class="w-full text-left text-sm text-gray-700">
+            <thead class="border-b border-gray-200 bg-gray-100 text-xs font-bold uppercase text-gray-800">
+                <tr>
+                    <th class="px-4 py-3">Approach</th>
+                    <th class="px-4 py-3">Best for</th>
+                    <th class="px-4 py-3">HTML / CSS / JS aware</th>
+                    <th class="px-4 py-3">License comment control</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100 bg-white">
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Online Remove Comments (browser)</td>
+                    <td class="px-4 py-3">Quick cleanup, snippets, QA samples</td>
+                    <td class="px-4 py-3 font-bold text-emerald-600">Per-language modes</td>
+                    <td class="px-4 py-3">Manual review (strips matched patterns)</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">IDE find/replace (regex)</td>
+                    <td class="px-4 py-3">Tiny files, expert review</td>
+                    <td class="px-4 py-3 text-amber-600">Easy to break strings</td>
+                    <td class="px-4 py-3">None by default</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Terser / esbuild (JS)</td>
+                    <td class="px-4 py-3">Production JS bundles</td>
+                    <td class="px-4 py-3 font-bold text-emerald-600">Parser-based</td>
+                    <td class="px-4 py-3 font-bold text-emerald-600"><code>/*!</code>, <code>@license</code></td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">cssnano / clean-css (CSS)</td>
+                    <td class="px-4 py-3">Stylesheets and design tokens</td>
+                    <td class="px-4 py-3 font-bold text-emerald-600">Parser-based</td>
+                    <td class="px-4 py-3 font-bold text-emerald-600"><code>/*!</code> except rules</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">html-minifier (HTML)</td>
+                    <td class="px-4 py-3">Static pages and templates</td>
+                    <td class="px-4 py-3 font-bold text-emerald-600">Token-aware</td>
+                    <td class="px-4 py-3">Optional IE conditional keep</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Method 1: Remove comments online (free, in your browser)</h2>
+
+    <p>
+        Use our <a href="/onlineminitools-mirror/remove-comments">Remove Comments</a> tool when you want fast results without installing Node or opening a full build pipeline. Processing happens as you type or paste: pick a language, paste source on the left, and read stripped output on the right.
+    </p>
+
+    <ol>
+        <li>Open the <strong>Remove Comments</strong> tool and choose <strong>HTML</strong>, <strong>CSS</strong>, or <strong>JavaScript</strong> (TypeScript uses the same comment rules as JavaScript).</li>
+        <li>Paste your snippet or upload a small file with the file control on the input panel.</li>
+        <li>Review the <strong>Result</strong> panel. Empty lines left by removed line comments are trimmed for readability.</li>
+        <li>Copy the output into your repo, CMS, or email template. Keep the original commented file in version control.</li>
+        <li>For other languages (Python, Go, PHP, SQL, and more), switch the language dropdown; each mode uses comment rules for that syntax.</li>
+    </ol>
+
+    <p><strong>Before/after (JavaScript):</strong></p>
+
+    <p><strong>Input:</strong></p>
+    <pre>// TODO: remove before launch
+function init() {
+    const api = "https://cdn.example.com"; // endpoint
+    return api;
+}</pre>
+
+    <p><strong>Output (comments removed, strings preserved):</strong></p>
+    <pre>function init() {
+    const api = "https://cdn.example.com";
+    return api;
+}</pre>
+
+    <h2>Alternative methods</h2>
+
+    <h3>Command line: JavaScript with Terser</h3>
+
+    <pre><code>npm install -D terser
+npx terser src/app.js --compress --mangle --comments /^!/</code></pre>
+
+    <p>The <code>--comments /^!/</code> flag keeps license-style blocks that start with <code>!</code>. Adjust the regexp if your legal team requires broader retention.</p>
+
+    <h3>Command line: CSS with clean-css CLI</h3>
+
+    <pre><code>npx clean-css-cli -o dist/app.min.css src/app.css</code></pre>
+
+    <p>Most CSS optimizers remove ordinary comments by default. Check your config if you rely on <code>/*!</code> preservation.</p>
+
+    <h3>HTML in the terminal</h3>
+
+    <pre><code>npx html-minifier --remove-comments --collapse-whitespace index.html</code></pre>
+
+    <p>Validate rendered output in a browser after aggressive HTML compression; whitespace rules can affect preformatted text nodes.</p>
+
+    <h3>Editor workflows</h3>
+
+    <p>VS Code and JetBrains IDEs can fold or highlight comments, but bulk deletion via regex is risky for JavaScript. Prefer language-aware formatters or the online tool for one-off strips, and reserve CI minification for release artifacts.</p>
+
+    <h2>When you should not strip comments</h2>
+
+    <ul>
+        <li><strong>Source repositories:</strong> Git history is for humans. Strip only build outputs (<code>dist/</code>, minified assets), not authored <code>src/</code> unless your team standard says otherwise.</li>
+        <li><strong>Generated license bundles:</strong> Open-source distributions may require visible copyright. Use minifier comment policies instead of blind removal.</li>
+        <li><strong>Server-side-only code:</strong> This guide focuses on client-visible HTML, CSS, and JS. Backend comments are still a style choice, not a bandwidth issue.</li>
+        <li><strong>Debugging builds:</strong> Keep comments (and source maps) in staging until you verify behavior in minified form.</li>
+    </ul>
+
+    <h2>Tips and common mistakes</h2>
+
+    <ul>
+        <li><strong>Regex vs parser:</strong> Pattern-based removers can mis-handle edge cases in JavaScript (regex literals, nested templates). Always diff output and run tests.</li>
+        <li><strong>HTML inside script tags:</strong> Treat embedded JS as JavaScript, not HTML, when choosing a language mode.</li>
+        <li><strong>Python docstrings:</strong> Triple-quoted strings at module level are often documentation, not comments. Removing them changes runtime strings if code reads <code>__doc__</code>.</li>
+        <li><strong>SQL hints:</strong> Some databases treat special comment forms as optimizer hints. Confirm with your DBA before stripping production migrations.</li>
+        <li><strong>Size expectations:</strong> Comment removal alone may not beat gzip/Brotli on the wire. It still helps raw source leaks and non-compressed embeds.</li>
+        <li><strong>Backup:</strong> Comment removal is one-way in a working copy. Commit before bulk edits or use a branch.</li>
+    </ul>
+
+    <h2>Related free tools</h2>
+
+    <ul>
+        <li><a href="/onlineminitools-mirror/remove-comments">Remove Comments</a> - Strip comments for HTML, CSS, JavaScript, and 15+ other languages in the browser.</li>
+        <li><a href="/onlineminitools-mirror/html-minifier">HTML Minifier</a> - Shrink markup after comments are gone.</li>
+        <li><a href="/onlineminitools-mirror/css-minifier">CSS Minifier</a> - Compress stylesheets for production.</li>
+        <li><a href="/onlineminitools-mirror/remove-whitespace">Remove Whitespace</a> - Further compact code when minifiers are overkill.</li>
+    </ul>
+
+    <section class="relative w-full">
+    <h2 class="text-xl">
+        Frequently Asked Questions
+    </h2>
+    <div class="grid mx-auto mt-4 divide-y divide-neutral-200">
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">How do I remove comments from HTML, CSS, and JavaScript online?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Paste your code into the Remove Comments tool, select HTML, CSS, or JavaScript, and copy the result panel. The tool runs locally in your browser and updates output as you edit the input. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Does removing comments change how my code runs?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Comments are ignored by parsers, so removal should not change behavior if strings, regexes, and docstrings are handled correctly. Always test after processing, especially for JavaScript edge cases. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Will license headers survive comment removal?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Our quick remover targets comment patterns and does not special-case license blocks. For production JS and CSS bundles, use Terser or cssnano with a preserve policy for /*! or @license comments. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Is it safe to paste proprietary code into an online comment remover?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Our Remove Comments tool does not upload source to a server; processing stays in your session. For highly sensitive code, use an offline parser-based minifier in your own environment. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">What is the difference between removing comments and minifying?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Comment removal deletes annotation text only. Minification also removes whitespace, may shorten identifiers in JavaScript, and can merge CSS rules. Use both steps for smallest client bundles. </p>
+</details>
+    </div>
+</section>
+
+    <p>
+        Whether you are polishing a landing page, shrinking an inline tracker, or preparing a homework snippet for submission, knowing how to <strong>remove comments from code</strong> saves bytes and avoids accidental leaks. Start with the free <a href="/onlineminitools-mirror/remove-comments">Remove Comments</a> tool for HTML, CSS, and JavaScript, then chain minifiers when you are ready for production.
+    </p>
+        </article>
+
+                    <section class="not-prose mt-12 sm:mt-16" aria-labelledby="related-blog-posts-heading">
+        <div class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+                <p class="home-section-label">Keep reading</p>
+                <h2 id="related-blog-posts-heading" class="mt-2 font-heading text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+                    Related articles
+                </h2>
+            </div>
+            <a
+                href="/onlineminitools-mirror/blog"
+                class="text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700"
+            >
+                Browse all posts
+            </a>
+        </div>
+
+        <ul class="grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-3">
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/schema-markup-generator-guide-json-ld-structured-data-for-seo"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/schema-markup-generator-guide-json-ld-structured-data-for-seo/featured.jpg"
+                alt="Schema Markup Generator Guide: JSON-LD Structured Data for SEO"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Schema Markup Generator Guide: JSON-LD Structured Data for SEO
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Learn JSON-LD schema markup, rich results eligibility, and GEO-friendly structured data. Build valid Schema.org tags with a free generator.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/online-grocery-list-how-to-build-and-organize-your-shopping-list"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/online-grocery-list-how-to-build-and-organize-your-shopping-list/featured.jpg"
+                alt="Online Grocery List: How to Build and Organize Your Shopping List"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Online Grocery List: How to Build and Organize Your Shopping List
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Make a categorized grocery list online, check off items as you shop, and track progress. Free browser tool with local save. No app required.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/wheel-of-names-online-how-to-run-a-fair-random-name-picker"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/wheel-of-names-online-how-to-run-a-fair-random-name-picker/featured.jpg"
+                alt="Wheel of Names Online: How to Run a Fair Random Name Picker"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Wheel of Names Online: How to Run a Fair Random Name Picker
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Paste names, spin the wheel, and pick winners for class, raffles, and meetings. Fair random name picker with themes, sound, and remove-winner mode.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                    </ul>
+    </section>
+            </main>
+
+    <footer class="border-t border-stone-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-12">
+            <div class="xl:col-span-4">
+                <a href="/" aria-label="Go home" title="OnlineMiniTools" class="inline-flex max-w-full items-center gap-2.5">
+                    <img src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
+                    <span class="min-w-0 [overflow-wrap:anywhere] font-heading text-lg font-bold text-slate-900">
+                        Online<span class="text-primary-600">mini</span>Tools
+                    </span>
+                </a>
+                <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
+                    Your ultimate destination for a wide range of web-based tools, all available for free. Simple, fast, and designed for everyday tasks.
+                </p>
+            </div>
+
+            <div class="xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Top Categories</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Developer Tools
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Math Calculators
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Finance Calculators
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/onlineminitools-mirror/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Encoding &amp; Encryption
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Unit Converters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                            <span>View all categories</span>
+                            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="xl:col-span-2">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Explore</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Blog
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Favorites
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Tool Requests
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Browser Extension
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://financecalckit.com/"
+                            target="_blank"
+                            rel="noopener"
+                            class="inline-flex items-center gap-1.5 text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            <span>Finance Calc Kit</span>
+                            <svg class="h-3 w-3 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                            </svg>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="min-w-0 xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Contact</h3>
+                <p class="mt-4 text-sm leading-relaxed text-slate-600">
+                    Reach out anytime for support, tool ideas, or partnership inquiries.
+                </p>
+                <a href="/cdn-cgi/l/email-protection#6203060f0b0c220d0c0e0b0c070f0b0c0b160d0d0e114c010d0f" class="mt-3 inline-flex max-w-full items-center gap-2 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-sm font-semibold text-primary-700 transition-colors hover:border-primary-300 hover:bg-primary-100" aria-label="Email admin@onlineminitools.com">
+                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                    </svg>
+                    <span class="min-w-0 break-all"><span class="__cf_email__" data-cfemail="0766636a6e694768696b6e69626a6e696e7368686b742964686a">[email&#160;protected]</span></span>
+                </a>
+                <a href="/onlineminitools-mirror/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                    <span>Use the contact form</span>
+                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-6 text-sm lg:flex-row">
+            <p class="text-slate-600">
+                &copy; 2026
+                <a href="/onlineminitools-mirror" class="font-medium text-primary-600 hover:text-primary-700">
+                    OnlineMiniTools
+                </a>. All rights reserved.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <span class="text-slate-600" title="app version">
+                    v1.32.0
+                </span>
+            </div>
+
+            <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <li>
+                    <a href="/onlineminitools-mirror/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Disclaimer
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Privacy Policy
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+    <link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/lazy-search-images-C1JnRZbe.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" data-navigate-track="reload" data-cfasync="false"></script>        <script src="/onlineminitools-mirror/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
+</body>
+
+</html>

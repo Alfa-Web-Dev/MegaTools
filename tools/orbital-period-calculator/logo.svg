@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background circle gradient -->
+  <defs>
+    <radialGradient id="bg-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="planet-grad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </radialGradient>
+  </defs>
+
+  <circle cx="50%" cy="50%" r="48%" fill="url(#bg-grad)" />
+
+  <!-- Orbital Ellipse -->
+  <ellipse cx="50" cy="50" rx="38" ry="24" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6,4" transform="rotate(-15, 50, 50)" />
+
+  <!-- Central Planet -->
+  <circle cx="50" cy="50" r="16" fill="url(#planet-grad)" stroke="#1d4ed8" stroke-width="1.5" />
+  
+  <!-- Planet Ring / Highlight -->
+  <path d="M36 46 C 40 43, 60 43, 64 46" fill="none" stroke="#93c5fd" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+
+  <!-- Satellite on orbit -->
+  <!-- Located at coordinates matching the ellipse path -->
+  <g transform="translate(74, 38)">
+    <!-- Satellite Body -->
+    <circle cx="0" cy="0" r="5" fill="#f59e0b" stroke="#d97706" stroke-width="1" />
+    <!-- Solar Panels -->
+    <rect x="-11" y="-2" width="6" height="4" rx="1" fill="#3b82f6" />
+    <rect x="5" y="-2" width="6" height="4" rx="1" fill="#3b82f6" />
+    <line x1="-5" y1="0" x2="5" y2="0" stroke="#f59e0b" stroke-width="1" />
+  </g>
+
+  <!-- Velocity Vector Arrow -->
+  <path d="M74 33 Q 76 20, 80 14" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" />
+  <polygon points="80,14 74,18 78,21" fill="#ef4444" />
+</svg>

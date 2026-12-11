@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#7C3AED"/>
+  <!-- Curved Utility Function Axis & Curve -->
+  <path d="M16 48H48M16 48V16" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Concave Utility Curve -->
+  <path d="M16 48Q28 24 48 20" stroke="#F59E0B" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <circle cx="36" cy="28" r="4" fill="#FFFFFF"/>
+</svg>

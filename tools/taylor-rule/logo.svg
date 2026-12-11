@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background balance scale or chart -->
+  <rect x="6" y="52" width="52" height="4" rx="2" fill="#E2E8F0"/>
+  <!-- Grid lines -->
+  <path d="M12 16 H52 M12 28 H52 M12 40 H52" stroke="#F1F5F9" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Scale Base -->
+  <path d="M28 52 L30 40 H34 L36 52 Z" fill="#64748B" stroke="#475569" stroke-width="1.5"/>
+  <!-- Scale Beam -->
+  <path d="M16 24 H48" stroke="#475569" stroke-width="2" stroke-linecap="round"/>
+  <!-- Scale Pivot -->
+  <circle cx="32" cy="24" r="3" fill="#334155" stroke="#1E293B" stroke-width="1"/>
+  <!-- Left Pan (Inflation) -->
+  <path d="M16 24 V38 M10 38 H22" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="16" cy="40" r="3" fill="#FCA5A5"/>
+  <!-- Right Pan (Output Gap) -->
+  <path d="M48 24 V34 M42 34 H54" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="45" y="36" width="6" height="6" rx="1" fill="#93C5FD"/>
+  <!-- Target Rate Arrow (Pointing to balance pivot) -->
+  <path d="M32 10 V18 M29 15 L32 18 L35 15" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

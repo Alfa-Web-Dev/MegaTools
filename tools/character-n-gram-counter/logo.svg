@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="12" width="48" height="40" rx="4" stroke="#2563EB" stroke-width="2" fill="#EFF6FF"/>
+  <text x="14" y="30" font-family="monospace" font-size="14" fill="#1D4ED8">ab</text>
+  <text x="30" y="30" font-family="monospace" font-size="14" fill="#1D4ED8">bc</text>
+  <text x="46" y="30" font-family="monospace" font-size="14" fill="#1D4ED8">cd</text>
+  <path d="M12 42h40" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 48h12M36 48h8" stroke="#60A5FA" stroke-width="2" stroke-linecap="round"/>
+</svg>

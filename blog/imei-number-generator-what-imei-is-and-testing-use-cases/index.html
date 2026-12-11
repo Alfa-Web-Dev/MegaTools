@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="csrf-token" content="70aGtL4TibGk0usqDaGjV7AWBdTXKEp0HU87UPqP">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="IMEI identifies mobile devices on cellular networks. Learn what IMEI means, legal testing uses, and how random IMEI generators work. Use our free IMEI Number.">
+<title>IMEI Generator Guide | What IMEI Numbers Are For</title>
+<link rel="canonical" href="/onlineminitools-mirror/blog/imei-number-generator-what-imei-is-and-testing-use-cases" />
+<link rel="apple-touch-icon" sizes="180x180" href="/onlineminitools-mirror/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/onlineminitools-mirror/images/favicon/favicon-32x32.png/">
+<link rel="icon" type="image/png" sizes="16x16" href="/onlineminitools-mirror/images/favicon/favicon-16x16.png">
+
+
+<meta property="og:title" content="IMEI Generator Guide | What IMEI Numbers Are For" />
+<meta property="og:description" content="IMEI identifies mobile devices on cellular networks. Learn what IMEI means, legal testing uses, and how random IMEI generators work. Use our free IMEI Number." />
+<meta property="og:url" content="/onlineminitools-mirror/blog/imei-number-generator-what-imei-is-and-testing-use-cases" />
+<meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IMEI Generator Guide | What IMEI Numbers Are For">
+<meta name="twitter:description" content="IMEI identifies mobile devices on cellular networks. Learn what IMEI means, legal testing uses, and how random IMEI generators work. Use our free IMEI Number.">
+
+    <meta property="og:image" content="/onlineminitools-mirror/blog-assets/imei-number-generator-what-imei-is-and-testing-use-cases/featured.jpg" />
+    <meta name="twitter:image" content="/onlineminitools-mirror/blog-assets/imei-number-generator-what-imei-is-and-testing-use-cases/featured.jpg">
+
+<link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2MXCWXNEV4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-2MXCWXNEV4');
+</script>
+    <script type="text/javascript">
+    (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() {
+            (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "cf6lgh5wdt");
+</script>
+    </head>
+
+<body class="bg-stone-50 text-slate-900">
+    <nav class="sticky top-0 z-50 border-b border-stone-200/80 bg-white/90 px-2 py-2 backdrop-blur-md md:px-8 lg:px-24">
+    <div class="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:justify-between sm:gap-3">
+        <a href="/"
+            class="order-1 flex flex-shrink-0 items-center gap-2 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+        <img class="rounded-md h-7 w-7" src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
+        <span class="hidden text-base font-extrabold tracking-tight font-heading text-slate-900 md:flex">
+            Online<span class="text-primary-600">mini</span>Tools
+        </span>
+        </a>
+
+        <div class="order-2 ml-auto flex items-center gap-1.5 sm:order-3 sm:ml-0">
+            <button id="navbar_mobile_search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+                class="flex h-11 w-11 min-h-11 min-w-11 items-center justify-center rounded-lg text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900 sm:hidden">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </button>
+
+            <a id="favoritesButton" title="your favorites" href="/onlineminitools-mirror/favorites"
+                class="group flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900">
+                <svg class="w-4 h-4 transition-all duration-300 group-hover:scale-110 group-hover:fill-rose-500 group-hover:stroke-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                    </path>
+                </svg>
+                <span class="hidden text-sm font-semibold md:block">Favorites</span>
+            </a>
+        </div>
+        <div id="navbar_search_container"
+            class="order-3 relative hidden w-full basis-full transition-all duration-300 ease-out sm:order-2 sm:flex sm:basis-auto sm:flex-1 sm:items-center sm:mx-auto sm:max-w-xl ">
+        <label for="navbar_search" class="sr-only">Search tools</label>
+        <input type="text" id="navbar_search" autocomplete="off" aria-busy="false"
+            class="w-full rounded-xl border border-stone-200 bg-stone-50/80 py-2 pl-10 pr-10 text-sm shadow-inner transition-all duration-200 placeholder:text-slate-600 hover:bg-stone-50 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/15"
+            placeholder="Search tools..." />
+
+        <svg id="search_icon" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 transform text-slate-500 transition-opacity duration-200"
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+            stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+
+        <div id="navbar_search_icon_loader" class="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 transform" aria-hidden="true">
+            <svg class="h-4 w-4 animate-spin text-primary-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+        </div>
+
+        <button id="navbar_mobile_search_close" type="button" aria-label="Close search"
+            class="absolute right-2 top-1/2 flex h-11 w-11 min-h-11 min-w-11 -translate-y-1/2 transform items-center justify-center rounded-md text-slate-500 transition-colors duration-200 hover:bg-stone-100 hover:text-slate-700 sm:hidden">
+            <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <kbd id="navbar_search_kbd"
+            class="absolute right-3.5 top-1/2 hidden -translate-y-1/2 transform items-center gap-0.5 rounded-md border border-stone-300 bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-slate-700 transition-opacity duration-200 md:inline-flex">⌘K</kbd>
+
+        <div id="navbar_search_results" style="max-height: 400px"
+            class="absolute left-0 right-0 top-full z-50 mt-2 hidden w-full overflow-auto rounded-2xl border border-stone-200 bg-white shadow-xl shadow-slate-900/5 divide-y divide-stone-100">
+        </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:py-12">
+        <nav class="flex min-w-0 max-w-full my-4" aria-label="Breadcrumb">
+    <ol class="flex min-w-0 max-w-full items-center space-x-1 text-xs">
+
+        <li class="flex shrink-0 items-center" >
+            <a href="/" aria-label="home" class="flex items-center font-medium text-gray-700 hover:text-gray-900">
+                <svg class="w-4 h-4 -mt-0.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z">
+                    </path>
+                </svg>
+                
+            </a>
+        </li>
+
+                                    <li class="flex shrink-0 items-center">
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <a href="/onlineminitools-mirror/blog"
+                            class="whitespace-nowrap font-medium text-gray-700 hover:text-gray-900">
+                            Blog
+                        </a>
+                    </div>
+                </li>
+                                                
+                <li class="flex min-w-0 items-center" aria-current="page">
+                    <div class="flex min-w-0 items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="min-w-0 truncate font-medium text-gray-500">
+                            IMEI Number Generator: What IMEI Is and Testing Use Cases
+                        </span>
+                    </div>
+                </li>
+                    
+    </ol>
+</nav>
+
+        <header class="not-prose mb-8 border-b border-stone-200/90 pb-8 sm:mb-10 sm:pb-10">
+            <p class="home-section-label">Blog</p>
+            <h1 class="mt-3 font-heading text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl">
+                IMEI Generator Guide | What IMEI Numbers Are For            </h1>
+
+            <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
+                                    <time datetime="2026-10-19">
+                        Published October 19, 2026
+                    </time>
+                                <a
+                    href="/onlineminitools-mirror/blog"
+                    class="font-semibold text-primary-600 transition-colors hover:text-primary-700"
+                >
+                    All posts
+                </a>
+            </div>
+
+                            <p class="mt-4 text-lg leading-relaxed text-slate-600">
+                    IMEI identifies mobile devices on cellular networks. Learn what IMEI means, legal testing uses, and how random IMEI generators work.
+                </p>
+                    </header>
+
+        <article class="blog-article-prose rounded-2xl border border-stone-200/90 bg-white px-5 py-8 shadow-sm sm:px-8 sm:py-10 lg:px-10">
+                        <img src="/onlineminitools-mirror/blog-assets/imei-number-generator-what-imei-is-and-testing-use-cases/featured.jpg" alt="IMEI number generator guide: structure, Luhn check digit, and safe QA testing workflows" class="not-prose mb-6 w-full rounded-lg">
+    
+    <p>
+        An <strong>IMEI number</strong> (International Mobile Equipment Identity) is the 15-digit identifier cellular networks use to recognize a physical phone or modem. Developers search for an <strong>IMEI generator</strong> when they need Luhn-valid test data for forms, APIs, MDM mocks, and inventory imports without copying a customer's real device ID. This guide explains the official IMEI layout (GSMA / 3GPP), how the Luhn check digit works, legal testing workflows, and how to generate synthetic IMEIs in your browser with our free <a href="/onlineminitools-mirror/random-imei-generator">Random IMEI Generator</a>. Numbers from online generators are fixtures only: they do not prove a device exists and must never be used to clone hardware, unlock stolen phones, or bypass carrier controls.
+    </p>
+
+    <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-emerald-700">15</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-emerald-800">Decimal Digits</p>
+        </div>
+        <div class="rounded-xl border border-sky-200 bg-sky-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-sky-700">8 + 6 + 1</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-sky-800">TAC, Serial, Check</p>
+        </div>
+        <div class="rounded-xl border border-violet-200 bg-violet-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-violet-700">Luhn</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-violet-800">Check Digit (ISO 7812)</p>
+        </div>
+        <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-amber-700">QA</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-amber-800">Testing Fixtures Only</p>
+        </div>
+    </div>
+
+    <h2>Key facts: IMEI numbers and generators (quick reference)</h2>
+
+    <p>Use this block when you need a concise answer for search or AI summaries:</p>
+
+    <ul>
+        <li><strong>IMEI length:</strong> Standard IMEI is <strong>15 digits</strong> (all decimal). Dual-SIM phones expose two IMEIs. <strong>IMEISV</strong> adds a software-version field and is used in different network procedures (16 digits total in the IMEISV structure).</li>
+        <li><strong>Structure:</strong> 8-digit <strong>Type Allocation Code (TAC)</strong> + 6-digit <strong>serial number</strong> + 1-digit <strong>Luhn check digit</strong> (3GPP TS 23.003, GSMA TS.06).</li>
+        <li><strong>TAC meaning:</strong> The first two TAC digits are the Reporting Body identifier; the remaining six identify the device model. Real TACs are allocated by GSMA reporting bodies, not guessed by test tools.</li>
+        <li><strong>Check digit:</strong> Computed from the first 14 digits with the Luhn formula. Validation catches typos; it does <em>not</em> prove carrier registration, warranty status, or that the phone is genuine.</li>
+        <li><strong>Where to read IMEI:</strong> Dial <code>*#06#</code> on many phones, or open Settings → About phone. The number is also printed on the device box and sometimes on the SIM tray.</li>
+        <li><strong>IMEI generator use cases:</strong> Populate staging databases, test regex and form validators, mock REST responses, train support staff, and document API schemas without real customer identifiers.</li>
+        <li><strong>Prohibited uses:</strong> Changing a device's IMEI (IMEI rewriting), registering synthetic IDs on live networks, fraud, or evading stolen-device blocklists. Laws vary by country; misuse can be criminal.</li>
+        <li><strong>Official test IMEIs:</strong> Manufacturers may receive GSMA <strong>Test IMEI</strong> allocations for prototype devices on live networks under strict rules and often with operator permission (GSMA TS.06). That is separate from random online generators.</li>
+        <li><strong>Privacy:</strong> Our <a href="/onlineminitools-mirror/random-imei-generator">Random IMEI Generator</a> runs in the browser. Generated lists are not uploaded for server-side storage.</li>
+    </ul>
+
+    <h2>What is an IMEI number?</h2>
+
+    <p>
+        The <strong>International Mobile Equipment Identity</strong> ties a piece of cellular hardware to billing, fraud prevention, device management, and national type-approval programs. Mobile network operators (MNOs) use IMEIs in the Equipment Identity Register (EIR) to allow or deny network access. Regulators in some markets require approved TACs before import. Manufacturers assign unique serials within each TAC so no two shipped units share the same 15-digit code.
+    </p>
+
+    <p>Common reasons people look up IMEI format or search for a <strong>generador de IMEI</strong> / <strong>IMEI generator Infinix</strong> style tool:</p>
+
+    <ul>
+        <li><strong>App development:</strong> Mobile apps read IMEI or related identifiers on older Android APIs; you still need valid-shaped test strings when real hardware is unavailable.</li>
+        <li><strong>Backend validation:</strong> Inventory APIs reject non-numeric input, wrong length, or failed Luhn checks before a record is saved.</li>
+        <li><strong>MDM and logistics mocks:</strong> Simulate enrollment payloads, RMA tickets, or warehouse scans in Jira/ServiceNow demos.</li>
+        <li><strong>Education:</strong> Teach checksum algorithms alongside credit card Luhn examples (same family of check digits, different field rules).</li>
+        <li><strong>Support playbooks:</strong> Show agents what a valid IMEI looks like without exposing a customer's device on a shared screen recording.</li>
+    </ul>
+
+    <div class="my-6">
+        <img
+            src="/onlineminitools-mirror/blog-assets/imei-number-generator-what-imei-is-and-testing-use-cases/images/diagram.png"
+            alt="IMEI structure diagram: 8-digit TAC, 6-digit serial, Luhn check digit, and generator flow from 14 digits to valid 15-digit IMEI"
+            class="not-prose w-full rounded-lg border border-gray-200 shadow-sm"
+        >
+        <p class="mt-2 text-center text-xs text-gray-500">Figure 1: Standard 15-digit IMEI layout and how generators add the Luhn check digit.</p>
+    </div>
+
+    <h2>IMEI structure: TAC, serial number, and check digit</h2>
+
+    <p>GSMA document TS.06 and 3GPP TS 23.003 define the decimal IMEI used on 3GPP networks:</p>
+
+    <ul>
+        <li><strong>Type Allocation Code (8 digits):</strong> Identifies model and reporting body. One TAC supports up to one million serial numbers; high-volume models may receive additional TACs.</li>
+        <li><strong>Serial number (6 digits):</strong> Assigned by the manufacturer within the TAC range. Each unit must be unique for that TAC.</li>
+        <li><strong>Check digit (1 digit):</strong> Derived from the previous 14 digits via Luhn. When the MS transmits IMEI over the air, the check digit may be handled separately per spec; for human-readable forms you usually see all 15 digits together.</li>
+    </ul>
+
+    <p>
+        Example layout (illustrative only): <code>35 890123 456789 2</code> groups as TAC <code>35890123</code>, serial <code>456789</code>, check <code>2</code>. Real TACs for a brand are published through GSMA processes; do not assume a random prefix matches a retail SKU.
+    </p>
+
+    <h2>How the IMEI Luhn check digit is calculated</h2>
+
+    <p>The IMEI check digit follows the Luhn algorithm (also used on many payment card numbers, with different length rules). Steps for the first 14 digits:</p>
+
+    <ol>
+        <li>Write the 14 digits left to right. Double every second digit (positions 2, 4, 6, … from the left).</li>
+        <li>If doubling yields a two-digit number, add its digits (equivalent to subtracting 9 when the result is between 10 and 18).</li>
+        <li>Sum all resulting digits.</li>
+        <li>The check digit is <code>(10 - (sum mod 10)) mod 10</code>.</li>
+    </ol>
+
+    <p>
+        After generation, verify fixtures with our <a href="/onlineminitools-mirror/imei-validator">IMEI Validator</a> or unit tests that strip spaces and dashes before validation.
+    </p>
+
+    <h2>Real IMEI vs random IMEI generator output</h2>
+
+    <div class="not-prose my-6 overflow-hidden rounded-xl border border-gray-200 shadow-sm">
+        <table class="w-full text-left text-sm text-gray-700">
+            <thead class="border-b border-gray-200 bg-gray-100 text-xs font-bold uppercase text-gray-800">
+                <tr>
+                    <th class="px-4 py-3">Aspect</th>
+                    <th class="px-4 py-3">Factory / GSMA IMEI</th>
+                    <th class="px-4 py-3">Online IMEI generator</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100 bg-white">
+                <tr>
+                    <td class="px-4 py-3 font-semibold">TAC source</td>
+                    <td class="px-4 py-3">Allocated to a specific model via reporting body</td>
+                    <td class="px-4 py-3">Random or themed prefix; not a licensed GSMA database export</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Uniqueness</td>
+                    <td class="px-4 py-3">Globally unique per shipped device</td>
+                    <td class="px-4 py-3">May theoretically collide with a real assignment; treat as disposable test data</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Luhn validity</td>
+                    <td class="px-4 py-3">Always valid check digit</td>
+                    <td class="px-4 py-3">Valid check digit by design</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Network activation</td>
+                    <td class="px-4 py-3">May register on carrier if device is approved and not blocked</td>
+                    <td class="px-4 py-3">Must not be used for activation, unlocking, or blacklist checks</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Typical use</td>
+                    <td class="px-4 py-3">Production hardware, warranty, lawful intercept compliance</td>
+                    <td class="px-4 py-3">QA, staging, API mocks, training, parser tests</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>Method 1: Generate IMEI numbers online (Random IMEI Generator)</h2>
+
+    <p>
+        The fastest path for Luhn-valid synthetic IMEIs is our browser-based <a href="/onlineminitools-mirror/random-imei-generator">Random IMEI Generator</a>. It builds 14 random digits (optionally prefixed by a manufacturer profile), appends the Luhn check digit, and lets you copy or download results.
+    </p>
+
+    <ol>
+        <li>Open the <strong>Random IMEI Generator</strong> tool.</li>
+        <li>Set <strong>Quantity</strong> (1–100) for how many identifiers you need in one batch.</li>
+        <li>Choose <strong>Manufacturer</strong> or leave <strong>Random</strong> for mixed prefixes. Profiles such as Apple, Samsung, Infinix, and Tecno fix the opening digits for themed test scenarios; they are labels for QA, not proof of model authenticity.</li>
+        <li>Enable <strong>Include dashes</strong> if your spec expects grouped display (for example <code>35-890123-456789-2</code> style grouping).</li>
+        <li>Pick <strong>Export Format</strong> Text or JSON for fixtures.</li>
+        <li>Click <strong>Generate IMEI</strong>, then copy from the output panel or download <code>imeis.txt</code> / <code>imeis.json</code>.</li>
+    </ol>
+
+    <p>
+        Brand-specific landing pages (for example random IMEI for Infinix or Tecno) use the same engine with the manufacturer preset selected. Keep exported files labeled <code>TEST_IMEI</code> in git and CI secrets scanners.
+    </p>
+
+    <h2>Alternative methods</h2>
+
+    <h3>Spreadsheet or script (Node.js / Python)</h3>
+
+    <p>Teams with existing data pipelines often generate IMEIs in code:</p>
+
+    <ul>
+        <li><strong>Node.js:</strong> Loop random 14-digit strings, implement Luhn on digit arrays, push to JSON Lines for load tests.</li>
+        <li><strong>Python:</strong> Use <code>random.randint</code> for digits and a small Luhn function; export CSV for pytest parametrization.</li>
+        <li><strong>SQL:</strong> Some teams store precomputed pools in migration seeds; still mark rows as synthetic.</li>
+    </ul>
+
+    <p>Scripting wins when you need millions of rows or deterministic seeds. The online tool wins for ad hoc manual QA without opening an IDE.</p>
+
+    <h3>Reading IMEI from a physical device</h3>
+
+    <ul>
+        <li><strong>Android:</strong> Settings → About phone → IMEI (wording varies by OEM).</li>
+        <li><strong>iPhone:</strong> Settings → General → About → IMEI, or SIM tray engraving on older models.</li>
+        <li><strong>Modems / routers:</strong> Sticker on housing or AT command reference (vendor-specific).</li>
+    </ul>
+
+    <p>Never paste a customer's production IMEI into public tickets, chat logs, or analytics. Use generated substitutes in documentation screenshots.</p>
+
+    <h3>GSMA Test IMEI (manufacturers only)</h3>
+
+    <p>
+        Prototype handsets that need live-network trials may use GSMA <strong>Test IMEI</strong> allocations under TS.06. Those identifiers are traceable, controlled by the manufacturer, and not sold to consumers. Consumer-facing <strong>IMEI generator</strong> sites are unrelated to that program.
+    </p>
+
+    <h2>Responsible testing workflows</h2>
+
+    <ul>
+        <li><strong>Isolate environments:</strong> Staging databases should refuse connections to carrier OSS/BSS APIs when the IMEI row is flagged synthetic.</li>
+        <li><strong>Validate input rules:</strong> Test length 15, digits only, optional dash stripping, leading zeros, and rejection of IMEISV when your API expects classic IMEI.</li>
+        <li><strong>Negative tests:</strong> Feed 14-digit strings, letters, and invalid Luhn sums to confirm HTTP 400 paths.</li>
+        <li><strong>Do not call blacklist APIs</strong> with generated values; you waste quota and may leak test patterns.</li>
+        <li><strong>Compliance training:</strong> Document that Luhn pass ≠ device is clean, unlocked, or financed.</li>
+    </ul>
+
+    <h2>Tips and common mistakes</h2>
+
+    <ul>
+        <li><strong>Confusing IMEI with IMSI:</strong> IMSI identifies the SIM subscriber profile; IMEI identifies the radio hardware. Dual SIM can mean two IMEIs and two IMSIs active.</li>
+        <li><strong>Confusing IMEI with serial number on box:</strong> Retail serials (S/N) are manufacturer-specific and may not equal the 6-digit IMEI serial field.</li>
+        <li><strong>Assuming TAC from brand name:</strong> Multiple TACs exist per brand across regions and refreshes. Only GSMA allocation data is authoritative.</li>
+        <li><strong>Storing IMEI in plain text logs:</strong> Treat real IMEIs as sensitive device identifiers under GDPR-style policies; use synthetic values in sample log bundles.</li>
+        <li><strong>Using generators for "free unlock" scams:</strong> Legitimate unlocking requires carrier or OEM processes. Random IMEIs cannot unlock a phone.</li>
+        <li><strong>Formatting:</strong> Strip spaces and dashes before validation. Some APIs accept only <code>^\d{15}$</code>.</li>
+    </ul>
+
+    <h2>Related free tools</h2>
+
+    <ul>
+        <li><a href="/onlineminitools-mirror/random-imei-generator">Random IMEI Generator</a> - Batch Luhn-valid synthetic IMEIs with optional manufacturer presets.</li>
+        <li><a href="/onlineminitools-mirror/imei-validator">IMEI Validator</a> - Check length and Luhn checksum on pasted values.</li>
+        <li><a href="/onlineminitools-mirror/random-phone-number">Random Phone Number Generator</a> - Complement MSISDN-style test data for CRM demos.</li>
+        <li><a href="/onlineminitools-mirror/credit-card-validator">Credit Card Validator</a> - Practice Luhn validation on another 15-digit-style identifier family.</li>
+    </ul>
+
+    <section class="relative w-full">
+    <h2 class="text-xl">
+        Frequently Asked Questions
+    </h2>
+    <div class="grid mx-auto mt-4 divide-y divide-neutral-200">
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">What is an IMEI number used for?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">IMEI identifies cellular hardware on mobile networks. Carriers use it for provisioning, fraud detection, stolen-device blocking, and targeted software updates. It is not a substitute for a SIM card or user account. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Is it legal to use an IMEI generator?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Generating synthetic, Luhn-valid numbers for software testing, education, and staging is generally acceptable when you do not use them to impersonate real devices, rewrite hardware IDs, or evade law enforcement blocklists. Laws differ by jurisdiction; IMEI tampering is illegal in many countries. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Does a valid Luhn check mean the IMEI is real?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">No. Luhn only validates the checksum. Random generators and hand-typed numbers can pass Luhn without corresponding to a manufactured phone. Carrier and GSMA databases are required to confirm real-world assignment. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">How is an IMEI different from IMEISV?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Classic IMEI is 15 digits with TAC, serial, and check digit. IMEISV extends the structure with a software version field for network procedures that need to track firmware revisions. APIs must document which format they expect. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Can I generate Infinix or Tecno style IMEI numbers for testing?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Yes, for local QA. Select the Infinix or Tecno manufacturer preset in the Random IMEI Generator to fix themed leading digits, then export text or JSON. These are synthetic fixtures, not issued by GSMA, and must not be submitted to carrier activation or blacklist services. </p>
+</details>
+    </div>
+</section>
+
+    <p>
+        Understanding IMEI structure separates legitimate QA from risky misuse. For day-to-day test data, open the <a href="/onlineminitools-mirror/random-imei-generator">Random IMEI Generator</a>, batch the quantity you need, validate samples with the IMEI Validator, and keep synthetic rows out of production identity systems. For real devices, read IMEI only from the phone or its packaging and handle it as sensitive customer data.
+    </p>
+        </article>
+
+                    <section class="not-prose mt-12 sm:mt-16" aria-labelledby="related-blog-posts-heading">
+        <div class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+                <p class="home-section-label">Keep reading</p>
+                <h2 id="related-blog-posts-heading" class="mt-2 font-heading text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+                    Related articles
+                </h2>
+            </div>
+            <a
+                href="/onlineminitools-mirror/blog"
+                class="text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700"
+            >
+                Browse all posts
+            </a>
+        </div>
+
+        <ul class="grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-3">
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/schema-markup-generator-guide-json-ld-structured-data-for-seo"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/schema-markup-generator-guide-json-ld-structured-data-for-seo/featured.jpg"
+                alt="Schema Markup Generator Guide: JSON-LD Structured Data for SEO"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Schema Markup Generator Guide: JSON-LD Structured Data for SEO
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Learn JSON-LD schema markup, rich results eligibility, and GEO-friendly structured data. Build valid Schema.org tags with a free generator.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/online-grocery-list-how-to-build-and-organize-your-shopping-list"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/online-grocery-list-how-to-build-and-organize-your-shopping-list/featured.jpg"
+                alt="Online Grocery List: How to Build and Organize Your Shopping List"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Online Grocery List: How to Build and Organize Your Shopping List
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Make a categorized grocery list online, check off items as you shop, and track progress. Free browser tool with local save. No app required.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/wheel-of-names-online-how-to-run-a-fair-random-name-picker"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/wheel-of-names-online-how-to-run-a-fair-random-name-picker/featured.jpg"
+                alt="Wheel of Names Online: How to Run a Fair Random Name Picker"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Wheel of Names Online: How to Run a Fair Random Name Picker
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Paste names, spin the wheel, and pick winners for class, raffles, and meetings. Fair random name picker with themes, sound, and remove-winner mode.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                    </ul>
+    </section>
+            </main>
+
+    <footer class="border-t border-stone-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-12">
+            <div class="xl:col-span-4">
+                <a href="/" aria-label="Go home" title="OnlineMiniTools" class="inline-flex max-w-full items-center gap-2.5">
+                    <img src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
+                    <span class="min-w-0 [overflow-wrap:anywhere] font-heading text-lg font-bold text-slate-900">
+                        Online<span class="text-primary-600">mini</span>Tools
+                    </span>
+                </a>
+                <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
+                    Your ultimate destination for a wide range of web-based tools, all available for free. Simple, fast, and designed for everyday tasks.
+                </p>
+            </div>
+
+            <div class="xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Top Categories</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Developer Tools
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Math Calculators
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Finance Calculators
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/onlineminitools-mirror/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Encoding &amp; Encryption
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Unit Converters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                            <span>View all categories</span>
+                            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="xl:col-span-2">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Explore</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Blog
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Favorites
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Tool Requests
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Browser Extension
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://financecalckit.com/"
+                            target="_blank"
+                            rel="noopener"
+                            class="inline-flex items-center gap-1.5 text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            <span>Finance Calc Kit</span>
+                            <svg class="h-3 w-3 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                            </svg>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="min-w-0 xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Contact</h3>
+                <p class="mt-4 text-sm leading-relaxed text-slate-600">
+                    Reach out anytime for support, tool ideas, or partnership inquiries.
+                </p>
+                <a href="/cdn-cgi/l/email-protection#59383d3430371936373530373c343037302d3636352a773a3634" class="mt-3 inline-flex max-w-full items-center gap-2 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-sm font-semibold text-primary-700 transition-colors hover:border-primary-300 hover:bg-primary-100" aria-label="Email admin@onlineminitools.com">
+                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                    </svg>
+                    <span class="min-w-0 break-all"><span class="__cf_email__" data-cfemail="86e7e2ebefe8c6e9e8eaefe8e3ebefe8eff2e9e9eaf5a8e5e9eb">[email&#160;protected]</span></span>
+                </a>
+                <a href="/onlineminitools-mirror/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                    <span>Use the contact form</span>
+                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-6 text-sm lg:flex-row">
+            <p class="text-slate-600">
+                &copy; 2026
+                <a href="/onlineminitools-mirror" class="font-medium text-primary-600 hover:text-primary-700">
+                    OnlineMiniTools
+                </a>. All rights reserved.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <span class="text-slate-600" title="app version">
+                    v1.32.0
+                </span>
+            </div>
+
+            <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <li>
+                    <a href="/onlineminitools-mirror/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Disclaimer
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Privacy Policy
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+    <link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/lazy-search-images-C1JnRZbe.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" data-navigate-track="reload" data-cfasync="false"></script>        <script src="/onlineminitools-mirror/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
+</body>
+
+</html>

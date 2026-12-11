@@ -1,0 +1,15 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Checkbox-DdoanHl1.js";import{t as a}from"./Select-XOYaq_7P.js";import{t as o}from"./RenderTool-CqGg35qI.js";import{t as s}from"./XMLParser-CAcsqrRq.js";var c=e(t(),1),l=n(),u=`<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+  <book category="fiction">
+    <title lang="en">The Great Gatsby</title>
+    <author>F. Scott Fitzgerald</author>
+    <year>1925</year>
+    <price>9.99</price>
+  </book>
+  <book category="non-fiction">
+    <title lang="en">Sapiens</title>
+    <author>Yuval Noah Harari</author>
+    <year>2011</year>
+    <price>14.99</price>
+  </book>
+</bookstore>`;function d(){let[e,t]=(0,c.useState)(u),[n,o]=(0,c.useState)(``),[d,f]=(0,c.useState)(``),[p,m]=(0,c.useState)(`2`),[h,g]=(0,c.useState)(!0),[_,v]=(0,c.useState)(!0),[y,b]=(0,c.useState)(!0),x=(0,c.useCallback)(()=>{if(f(``),!e.trim())o(``);else try{let t=new s({ignoreAttributes:!h,attributeNamePrefix:`@_`,parseAttributeValue:y,parseTagValue:y,trimValues:!0,cdataPropName:`__cdata`,commentPropName:`__comment`,textNodeName:`#text`}).parse(e);_&&delete t[`?xml`],o(JSON.stringify(t,null,parseInt(p,10)||2))}catch(e){console.error(e),f(e.message||`Error parsing XML`)}},[e,p,h,_,y]);return(0,c.useEffect)(()=>{x()},[x]),(0,l.jsx)(`div`,{className:`w-full`,children:(0,l.jsxs)(`div`,{className:`grid grid-cols-1 lg:grid-cols-2 gap-6`,children:[(0,l.jsxs)(`div`,{className:`bg-white p-6 rounded-xl border border-gray-100 shadow-sm flex flex-col gap-6`,children:[(0,l.jsx)(`div`,{children:(0,l.jsx)(r,{label:`XML Input`,value:e,onChange:e=>t(e.target.value),placeholder:`Paste XML here...`,language:`xml`,rows:18,sample:u,showFileUploadButton:!0,fileUploadAccepts:`.xml,.txt`})}),(0,l.jsxs)(`div`,{className:`border-t border-gray-100 pt-5 flex flex-col gap-4`,children:[(0,l.jsx)(`h3`,{className:`font-semibold text-gray-800 text-sm`,children:`Conversion Options`}),(0,l.jsx)(a,{label:`JSON Indentation`,name:`json-indentation`,value:p,onChange:e=>m(e.target.value),options:[{label:`2 Spaces`,value:`2`},{label:`4 Spaces`,value:`4`},{label:`Minified (No indent)`,value:`0`}]}),(0,l.jsxs)(`div`,{className:`flex flex-col gap-2`,children:[(0,l.jsx)(i,{label:`Parse XML attributes`,isChecked:h,onChange:()=>g(!h)}),(0,l.jsx)(i,{label:`Parse numbers (convert numeric strings to numbers)`,isChecked:y,onChange:()=>b(!y)}),(0,l.jsx)(i,{label:`Ignore XML declaration`,isChecked:_,onChange:()=>v(!_)})]})]})]}),(0,l.jsxs)(`div`,{className:`bg-white p-6 rounded-xl border border-gray-100 shadow-sm flex flex-col gap-4`,children:[d&&(0,l.jsxs)(`div`,{className:`bg-red-50 text-red-600 p-3 rounded-lg text-sm border border-red-100`,children:[(0,l.jsx)(`strong`,{children:`XML Parse Error:`}),` `,d]}),(0,l.jsx)(`div`,{className:`flex-1`,children:(0,l.jsx)(r,{label:`JSON Output`,value:n,readOnly:!0,language:`json`,name:`xml-to-json-output`,rows:24,downloadFileName:`converted.json`,showFileUploadButton:!1})})]})]})})}o(d);

@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- Image frame -->
+    <rect x="8" y="8" width="48" height="32" rx="4" fill="#ffffff" stroke="#E5E7EB" stroke-width="2" />
+    
+    <!-- Color squares representing extracted palette -->
+    <rect x="12" y="12" width="8" height="8" rx="1" fill="#3B82F6" />
+    <rect x="22" y="12" width="8" height="8" rx="1" fill="#10B981" />
+    <rect x="32" y="12" width="8" height="8" rx="1" fill="#F59E0B" />
+    <rect x="42" y="12" width="8" height="8" rx="1" fill="#EF4444" />
+    
+    <rect x="12" y="22" width="8" height="8" rx="1" fill="#8B5CF6" />
+    <rect x="22" y="22" width="8" height="8" rx="1" fill="#06B6D4" />
+    <rect x="32" y="22" width="8" height="8" rx="1" fill="#84CC16" />
+    <rect x="42" y="22" width="8" height="8" rx="1" fill="#F97316" />
+    
+    <!-- Palette extraction arrow -->
+    <path d="M20 44 L44 44" stroke="#6B7280" stroke-width="2" stroke-linecap="round" />
+    <path d="M40 40 L44 44 L40 48" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    
+    <!-- Color swatches below -->
+    <rect x="8" y="48" width="6" height="6" rx="1" fill="#3B82F6" />
+    <rect x="16" y="48" width="6" height="6" rx="1" fill="#10B981" />
+    <rect x="24" y="48" width="6" height="6" rx="1" fill="#F59E0B" />
+    <rect x="32" y="48" width="6" height="6" rx="1" fill="#EF4444" />
+    <rect x="40" y="48" width="6" height="6" rx="1" fill="#8B5CF6" />
+    <rect x="48" y="48" width="6" height="6" rx="1" fill="#06B6D4" />
+</svg>

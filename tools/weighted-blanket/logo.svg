@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="20" fill="#0EA5E9"/>
+  <!-- Folded/laid blanket with quilted pattern pockets -->
+  <rect x="22" y="22" width="56" height="56" rx="8" fill="white" stroke="white" stroke-width="2"/>
+  <!-- Quilted squares (grid lines inside blanket) -->
+  <line x1="40" y1="22" x2="40" y2="78" stroke="#0EA5E9" stroke-width="2"/>
+  <line x1="58" y1="22" x2="58" y2="78" stroke="#0EA5E9" stroke-width="2"/>
+  <line x1="22" y1="40" x2="78" y2="40" stroke="#0EA5E9" stroke-width="2"/>
+  <line x1="22" y1="58" x2="78" y2="58" stroke="#0EA5E9" stroke-width="2"/>
+  <!-- Beads or weights inside pockets -->
+  <circle cx="31" cy="31" r="3" fill="#0EA5E9" opacity="0.8"/>
+  <circle cx="49" cy="31" r="3" fill="#0EA5E9" opacity="0.8"/>
+  <circle cx="68" cy="31" r="3" fill="#0EA5E9" opacity="0.8"/>
+  <circle cx="31" cy="49" r="3" fill="#0EA5E9" opacity="0.8"/>
+  <circle cx="49" cy="49" r="3" fill="#0EA5E9" opacity="0.8"/>
+  <circle cx="68" cy="49" r="3" fill="#0EA5E9" opacity="0.8"/>
+  <circle cx="31" cy="67" r="3" fill="#0EA5E9" opacity="0.8"/>
+  <circle cx="49" cy="67" r="3" fill="#0EA5E9" opacity="0.8"/>
+  <circle cx="68" cy="67" r="3" fill="#0EA5E9" opacity="0.8"/>
+</svg>

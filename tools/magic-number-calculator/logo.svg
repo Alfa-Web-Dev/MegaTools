@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="30" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <circle cx="32" cy="32" r="14" fill="#FCA5A5" stroke="#B91C1C" stroke-width="1.5"/>
+  <path d="M32 18 L32 46 M18 32 L46 32" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="3" fill="#FFFFFF"/>
+  <text x="32" y="56" text-anchor="middle" font-size="9" font-weight="bold" fill="#991B1B">MLB</text>
+</svg>

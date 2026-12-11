@@ -1,0 +1,7 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{n as i,r as a,t as o}from"./Right-BAFGYpFE.js";import{t as s}from"./RenderTool-CqGg35qI.js";import{t as c}from"./module-1_9JeueX.js";import{t as l}from"./showdown-Cuy4i6T1.js";import{t as u}from"./purify.es-C5NGWN1d.js";var d=e(t(),1),f=e(l(),1),p=n(),m=`## Release notes
+
+- Ship **Pug** templates from Markdown drafts
+- Keep [documentation](https://example.com/docs) links intact
+- Use \`inline code\` where needed
+
+> Tip: review generated indentation before committing.`,h=new f.default.Converter({tables:!0,strikethrough:!0,tasklists:!0});function g(){let[e,t]=(0,d.useState)(m),n=(0,d.useMemo)(()=>{if(!e.trim())return``;try{let t=h.makeHtml(e),n=u.sanitize(t);return n.trim()?c(n,{bodyLess:!0,attrComma:!0,doubleQuotes:!1,symbol:`  `,parser:`html`}).trim():``}catch{return`Unable to convert this Markdown. Check syntax and try again.`}},[e]);return(0,p.jsxs)(a,{children:[(0,p.jsx)(i,{children:(0,p.jsx)(r,{label:`Markdown input`,value:e,onChange:e=>t(e.target.value),rows:18,language:`markdown`,sample:m,showFileUploadButton:!0,showFullscreenButton:!0,placeholder:`Paste Markdown content here...`,className:`w-full`})}),(0,p.jsx)(o,{children:(0,p.jsx)(r,{label:`Pug output`,value:n,readOnly:!0,rows:18,language:`pug`,showFullscreenButton:!0,showClearButton:!1,downloadFileName:`converted.pug`,placeholder:`Pug output will appear here...`,className:`w-full`})})]})}s(g);

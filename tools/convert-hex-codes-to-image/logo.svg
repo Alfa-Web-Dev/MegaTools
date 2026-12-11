@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#180828" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="neon-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+  <!-- Background Card -->
+  <rect width="512" height="512" rx="128" fill="url(#bg-gradient)" />
+
+  <!-- Code window frame containing hex values on left -->
+  <rect x="64" y="96" width="190" height="220" rx="16" fill="#1e293b" stroke="#334155" stroke-width="6" />
+  
+  <text x="88" y="146" font-family="monospace" font-size="22" font-weight="900" fill="#f43f5e">#F43F5E</text>
+  <text x="88" y="196" font-family="monospace" font-size="22" font-weight="900" fill="#06b6d4">#06B6D4</text>
+  <text x="88" y="246" font-family="monospace" font-size="22" font-weight="900" fill="#eab308">#EAB308</text>
+  <text x="88" y="296" font-family="monospace" font-size="22" font-weight="900" fill="#10b981">#10B981</text>
+
+  <!-- Glowing Arrow pointing right -->
+  <path d="M284 206 L324 206 L324 186 L364 226 L324 266 L324 246 L284 246 Z" fill="url(#neon-glow)" />
+
+  <!-- Rendered Canvas on right -->
+  <rect x="296" y="240" width="160" height="160" rx="24" fill="#ffffff" stroke="#a855f7" stroke-width="8" />
+
+  <!-- Pixelated shape within Canvas (e.g. Heart or smile) -->
+  <rect x="328" y="272" width="32" height="32" rx="4" fill="#f43f5e" />
+  <rect x="360" y="272" width="32" height="32" rx="4" fill="#06b6d4" />
+  <rect x="392" y="272" width="32" height="32" rx="4" fill="#f43f5e" />
+
+  <rect x="328" y="304" width="32" height="32" rx="4" fill="#06b6d4" />
+  <rect x="360" y="304" width="32" height="32" rx="4" fill="#eab308" />
+  <rect x="392" y="304" width="32" height="32" rx="4" fill="#06b6d4" />
+
+  <rect x="328" y="336" width="32" height="32" rx="4" fill="#10b981" />
+  <rect x="360" y="336" width="32" height="32" rx="4" fill="#10b981" />
+  <rect x="392" y="336" width="32" height="32" rx="4" fill="#10b981" />
+</svg>

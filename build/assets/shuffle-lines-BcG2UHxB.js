@@ -1,0 +1,15 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Checkbox-DdoanHl1.js";import{t as a}from"./Button-DIFakc1b.js";import{t as o}from"./Select-XOYaq_7P.js";import{n as s,r as c,t as l}from"./Right-BAFGYpFE.js";import{t as u}from"./RenderTool-CqGg35qI.js";import{n as d}from"./useUrlSyncedState-DLqj5Qnw.js";var f=e(t(),1),p=n(),m={preserveEmptyLines:{default:!0,type:`bool`},shuffleCount:{default:1,type:`int`,min:1,max:5}},h=[{value:1,label:`1x (Single shuffle)`},{value:2,label:`2x (Double shuffle)`},{value:3,label:`3x (Triple shuffle)`},{value:5,label:`5x (Heavy shuffle)`}],g=e=>{let t=[...e];for(let e=t.length-1;e>0;e--){let n=Math.floor(Math.random()*(e+1));[t[e],t[n]]=[t[n],t[e]]}return t};u(()=>{let{state:e,setField:t,reset:n}=d(m),{preserveEmptyLines:u,shuffleCount:_}=e,[v,y]=(0,f.useState)(``),[b,x]=(0,f.useState)(``),S=(0,f.useCallback)(()=>{if(!v.trim()){x(``);return}let e=v.split(`
+`),t=e;u||(t=e.filter(e=>e.trim()!==``));let n=t;for(let e=0;e<_;e++)n=g(n);if(u)x(n.join(`
+`));else{let t=[],r=0;for(let i of e)i.trim()===``?t.push(i):(t.push(n[r]),r++);x(t.join(`
+`))}},[v,u,_]);(0,f.useEffect)(()=>{S()},[S]);let C=()=>{y(``),x(``)},w=b?b.split(`
+`).length:0,T=b?b.split(`
+`).filter(e=>e.trim()!==``).length:0;return(0,p.jsxs)(c,{children:[(0,p.jsxs)(s,{children:[(0,p.jsx)(r,{label:`Input Text`,rows:12,value:v,onChange:e=>y(e.target.value),placeholder:`Enter your text here, one item per line...`,showFileUploadButton:!0,sample:`Apple
+Banana
+Cherry
+Date
+Elderberry
+Fig
+Grape
+Honeydew
+Kiwi
+Lemon`}),(0,p.jsxs)(`div`,{className:`space-y-4`,children:[(0,p.jsx)(`p`,{className:`font-heading text-base font-semibold text-gray-900`,children:`Options`}),(0,p.jsx)(i,{label:`Preserve empty lines`,isChecked:u,onChange:e=>t(`preserveEmptyLines`,e)}),(0,p.jsx)(o,{label:`Shuffle intensity`,value:_,onChange:e=>t(`shuffleCount`,parseInt(e.target.value)),options:h})]}),(0,p.jsxs)(`div`,{className:`flex gap-2`,children:[(0,p.jsx)(a,{onClick:S,variant:`primary`,fullWidth:!0,children:`Shuffle Again`}),(0,p.jsx)(a,{onClick:C,variant:`secondary`,fullWidth:!0,children:`Clear All`}),(0,p.jsx)(a,{onClick:n,variant:`outline`,children:`Reset`})]})]}),(0,p.jsxs)(l,{children:[(0,p.jsx)(r,{rows:12,value:b,readOnly:!0,label:`Shuffled Result`,placeholder:`Shuffled text will appear here...`,showClearButton:!1,downloadFileName:`shuffled-lines.txt`}),b&&(0,p.jsxs)(`div`,{className:`rounded-lg border border-blue-200 bg-blue-50 p-4`,children:[(0,p.jsx)(`p`,{className:`text-sm font-semibold text-blue-900`,children:`Statistics`}),(0,p.jsxs)(`div`,{className:`mt-2 grid grid-cols-2 gap-4 text-sm text-blue-800`,children:[(0,p.jsxs)(`p`,{children:[(0,p.jsx)(`span`,{className:`font-medium`,children:`Total lines:`}),` `,w]}),(0,p.jsxs)(`p`,{children:[(0,p.jsx)(`span`,{className:`font-medium`,children:`Non-empty lines:`}),` `,T]})]})]})]})]})});

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="8" width="52" height="48" rx="12" fill="url(#bg)"/>
+  <path d="M20 20h18l6 6v18H20z" fill="#fff" opacity=".95"/>
+  <path d="M38 20v6h6" fill="none" stroke="#fb923c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M24 30h16M24 36h12M24 42h16" stroke="#0f172a" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+  <text x="32" y="54" text-anchor="middle" font-size="10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#fff">XML → B64</text>
+</svg>

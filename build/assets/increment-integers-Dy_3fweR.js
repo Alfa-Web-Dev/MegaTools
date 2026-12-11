@@ -1,0 +1,10 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Checkbox-DdoanHl1.js";import{t as a}from"./Input-Dr9wXVXA.js";import{t as o}from"./Select-XOYaq_7P.js";import{n as s,r as c,t as l}from"./Right-BAFGYpFE.js";import{t as u}from"./RenderTool-CqGg35qI.js";var d=e(t(),1),f=n();u(()=>{let[e,t]=(0,d.useState)(`10
+20
+30
+-5
+100`),[n,u]=(0,d.useState)(`1`),[p,m]=(0,d.useState)(`
+`),[h,g]=(0,d.useState)(!0),[_,v]=(0,d.useState)(``),[y,b]=(0,d.useState)(``);return(0,d.useEffect)(()=>{try{if(b(``),!e.trim()){v(``);return}let t=n?BigInt(n):0n,r=e.split(/\r?\n/),i=[];for(let e of r)if(e=e.trim(),e)try{let n=BigInt(e)+t;i.push(n.toString())}catch{if(h)continue;i.push(`[Invalid: ${e}]`)}v(i.join(p))}catch(e){b(e.message),v(``)}},[e,n,p,h]),(0,f.jsxs)(c,{children:[(0,f.jsxs)(s,{children:[(0,f.jsx)(r,{name:`increment-input`,label:`Enter Integers (one per line)`,value:e,onChange:e=>t(e.target.value),placeholder:`e.g.
+10
+20
+-5`,rows:8}),(0,f.jsx)(a,{label:`Increment Value (Add/Subtract)`,type:`number`,value:n,onChange:e=>u(e.target.value),placeholder:`e.g. 1 or -5`}),(0,f.jsx)(o,{label:`Output Separator`,value:p,onChange:e=>m(e.target.value),options:[{value:`
+`,label:`Newline`},{value:` `,label:`Space`},{value:`, `,label:`Comma`},{value:`; `,label:`Semicolon`}]}),(0,f.jsx)(i,{label:`Ignore Non-Numeric Lines`,isChecked:h,onChange:()=>g(!h)}),y&&(0,f.jsx)(`div`,{className:`p-3 bg-red-50 border border-red-200 rounded-md`,children:(0,f.jsx)(`p`,{className:`text-sm text-red-600`,children:y})})]}),(0,f.jsx)(l,{children:(0,f.jsx)(r,{name:`increment-output`,label:`Incremented Integers`,value:_,readOnly:!0,rows:12,showCopyButton:!0,showDownloadButton:!0,downloadFileName:`incremented-integers.txt`,placeholder:`Incremented numbers will appear here...`})})]})});

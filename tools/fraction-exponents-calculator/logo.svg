@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="20" fill="#7C3AED"/>
+  <text x="60" y="45" font-family="serif" font-size="28" fill="white" text-anchor="middle" font-style="italic">x</text>
+  <text x="76" y="38" font-family="serif" font-size="16" fill="#FCD34D" text-anchor="middle">n/d</text>
+  <line x1="38" y1="68" x2="82" y2="68" stroke="white" stroke-width="2"/>
+  <text x="60" y="90" font-family="serif" font-size="22" fill="white" text-anchor="middle">=</text>
+  <text x="75" y="92" font-family="serif" font-size="22" fill="#A78BFA" text-anchor="middle">?</text>
+</svg>

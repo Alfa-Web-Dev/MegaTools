@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#FFFBEB"/>
+    <!-- Large base box 'b' -->
+    <rect x="8" y="18" width="18" height="22" rx="4" fill="#D97706"/>
+    <circle cx="17" cy="29" r="4" fill="#FEF3C7"/>
+    <!-- Superscript exponent box 'x' elevated top right -->
+    <rect x="28" y="8" width="12" height="14" rx="3" fill="#F59E0B"/>
+    <line x1="31" y1="12" x2="37" y2="18" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <line x1="37" y1="12" x2="31" y2="18" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <!-- Exponential growth curve arrow -->
+    <path d="M10 40 Q22 38, 38 24" stroke="#B45309" stroke-width="2" stroke-dasharray="2 2"/>
+</svg>

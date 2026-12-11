@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="weather-title">
+  <title id="weather-title">Sun, rain cloud, weather thermometer and wind</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <path d="M34 4V10M34 50V56M8 30H14M54 30H60M15 11L20 16M48 44L53 49M15 49L20 44M48 16L53 11" stroke="#F59E0B" stroke-width="3"/>
+  <circle cx="34" cy="30" r="18" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M23 24C25 19 30 16 35 17" stroke="#FFFBEB" stroke-width="2"/>
+  <path d="M23 58C9 58 8 39 22 36C24 19 48 18 54 33C67 29 76 39 73 50C84 52 80 64 70 64H23Z" fill="#BAE6FD" stroke="#075985" stroke-width="2"/>
+  <path d="M18 44C20 40 23 40 27 41C29 29 43 27 49 35" stroke="#F0FDFA" stroke-width="2.5"/>
+  <path d="M27 68L22 79M43 70L38 81M58 69L53 80" stroke="#0D9488" stroke-width="4"/>
+  <path d="M74 16C74 7 87 7 87 16V64C98 80 70 87 70 72C70 69 72 66 74 64Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M80.5 35V71" stroke="#F97066" stroke-width="4"/>
+  <circle cx="80.5" cy="72" r="6" fill="#F97066" stroke="#9A3412" stroke-width="1.5"/>
+  <path d="M83 23H87M83 32H87M83 41H87M83 50H87M83 59H87" stroke="#B78B4F" stroke-width="1.5"/>
+  <path d="M10 87H39C46 87 46 79 40 79M13 82H23" stroke="#94A3B8" stroke-width="2"/>
+</svg>

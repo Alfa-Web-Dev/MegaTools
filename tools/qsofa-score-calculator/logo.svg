@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+    <rect width="64" height="64" rx="14" fill="#FEF2F2"/>
+    <!-- Medical Warning Shield -->
+    <path d="M32 10l18 6v16c0 12-8 20-18 24-10-4-18-12-18-24V16l18-6z" fill="#FEE2E2" stroke="#DC2626" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Central Sepsis Lightning / Pulse ECG Symbol -->
+    <path d="M32 20v10l6-2-8 16v-10l-6 2 8-16z" fill="#DC2626"/>
+    <!-- 3 Bedside Assessment Indicator Dots (Mental status, Respiratory, SBP) -->
+    <circle cx="22" cy="46" r="2.5" fill="#B91C1C"/>
+    <circle cx="32" cy="46" r="2.5" fill="#B91C1C"/>
+    <circle cx="42" cy="46" r="2.5" fill="#B91C1C"/>
+</svg>

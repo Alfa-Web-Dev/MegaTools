@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" color="#06b6d4">
+  <!-- Outer regular hexagon -->
+  <polygon points="50,12 83,31 83,69 50,88 17,69 17,31" />
+  <!-- Nested inner child hexagons and division lines representing the hexaflake structural layout -->
+  <polygon points="50,34 64,42 64,58 50,66 36,58 36,42" stroke-width="4" />
+  <path d="M50 12v22M83 31L64 42M83 69L64 58M50 88V66M17 69L36 58M17 31L36 42" stroke-width="3" />
+</svg>

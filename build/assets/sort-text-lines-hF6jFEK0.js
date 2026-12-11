@@ -1,0 +1,9 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Checkbox-DdoanHl1.js";import{t as a}from"./Select-XOYaq_7P.js";import{n as o,r as s,t as c}from"./Right-BAFGYpFE.js";import{t as l}from"./RenderTool-CqGg35qI.js";var u=e(t(),1),d=n(),f=[{value:`alphabetical`,label:`Alphabetical (A-Z)`},{value:`reverse`,label:`Reverse Alphabetical (Z-A)`},{value:`random`,label:`Random Order`}];function p(){let[e,t]=(0,u.useState)(``),[n,l]=(0,u.useState)(`alphabetical`),[p,m]=(0,u.useState)(!0),[h,g]=(0,u.useState)(!0),_=(0,u.useMemo)(()=>{if(!e)return``;let t=e.split(/\r?\n/);if(h&&(t=t.filter(e=>e.trim()!==``)),!t.length)return``;if(n===`random`){let e=[...t];for(let t=e.length-1;t>0;--t){let n=Math.floor(Math.random()*(t+1));[e[t],e[n]]=[e[n],e[t]]}return e.join(`
+`)}let r=[...t].sort((e,t)=>{let n=p?e.toLowerCase():e,r=p?t.toLowerCase():t;return n.localeCompare(r,void 0,{numeric:!0,sensitivity:p?`base`:`variant`})});return n===`reverse`&&r.reverse(),r.join(`
+`)},[p,e,h,n]);return(0,d.jsxs)(s,{children:[(0,d.jsx)(o,{children:(0,d.jsxs)(`div`,{className:`grid gap-4`,children:[(0,d.jsx)(a,{label:`Sort Mode`,value:n,onChange:e=>l(e.target.value),options:f}),(0,d.jsx)(i,{label:`Ignore case while sorting`,isChecked:p,onChange:()=>m(e=>!e)}),(0,d.jsx)(i,{label:`Remove empty lines before sorting`,isChecked:h,onChange:()=>g(e=>!e)}),(0,d.jsx)(r,{label:`Input Lines`,value:e,onChange:e=>t(e.target.value),language:`text`,placeholder:`banana
+Apple
+cherry
+apple`,sample:`banana
+Apple
+cherry
+apple`,rows:14,showFileUploadButton:!0})]})}),(0,d.jsx)(c,{children:(0,d.jsx)(r,{label:`Sorted Output`,value:_,readOnly:!0,language:`text`,placeholder:`Sorted lines appear here...`,rows:14,showCopyButton:!0,showDownloadButton:!0,downloadFileName:`sorted-lines.txt`})})]})}l(p);

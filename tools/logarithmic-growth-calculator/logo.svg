@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Rounded container background -->
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="#f8fafc" stroke="#e2e8f0" stroke-width="12" />
+  
+  <!-- Axis Grid Lines -->
+  <line x1="112" y1="400" x2="400" y2="400" stroke="#94a3b8" stroke-width="16" stroke-linecap="round" />
+  <line x1="112" y1="112" x2="112" y2="400" stroke="#94a3b8" stroke-width="16" stroke-linecap="round" />
+  
+  <!-- Logarithmic Growth Curve (Starts steep, flattens out) -->
+  <path d="M 120 380 Q 150 180 390 170" fill="none" stroke="#2563eb" stroke-width="28" stroke-linecap="round" />
+  
+  <!-- Nodes on the curve showing steps of growth -->
+  <circle cx="132" cy="300" r="16" fill="#ef4444" />
+  <circle cx="210" cy="202" r="16" fill="#10b981" />
+  <circle cx="340" cy="174" r="16" fill="#f59e0b" />
+</svg>

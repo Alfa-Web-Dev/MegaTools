@@ -1,0 +1,37 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Light bulb icon -->
+    <g transform="translate(16, 12)">
+        <!-- Bulb body -->
+        <ellipse cx="16" cy="20" rx="8" ry="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5" />
+
+        <!-- Bulb base -->
+        <rect x="12" y="32" width="8" height="4" fill="#6B7280" rx="1" />
+
+        <!-- Filament -->
+        <path d="M12 16 Q16 20 20 16" stroke="#374151" stroke-width="1" fill="none" />
+        <path d="M12 18 Q16 22 20 18" stroke="#374151" stroke-width="1" fill="none" />
+
+        <!-- Light rays -->
+        <g stroke="#FEF3C7" stroke-width="2" opacity="0.8">
+            <line x1="8" y1="8" x2="12" y2="12" />
+            <line x1="24" y1="8" x2="20" y2="12" />
+            <line x1="8" y1="12" x2="10" y2="14" />
+            <line x1="24" y1="12" x2="22" y2="14" />
+            <line x1="16" y1="4" x2="16" y2="8" />
+        </g>
+    </g>
+
+    <!-- Conversion arrows -->
+    <g transform="translate(8, 48)">
+        <path d="M8 0 L12 4 L8 8" stroke="#FFFFFF" stroke-width="2" fill="none" />
+        <path d="M20 0 L16 4 L20 8" stroke="#FFFFFF" stroke-width="2" fill="none" />
+        <line x1="12" y1="4" x2="16" y2="4" stroke="#FFFFFF" stroke-width="2" />
+    </g>
+
+    <!-- Text labels -->
+    <text x="32" y="58" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">fc ↔ lx</text>
+</svg>

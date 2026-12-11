@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Calendar background -->
+  <rect x="10" y="18" width="80" height="68" rx="8" ry="8" fill="#e8f0fe" stroke="#4a90d9" stroke-width="3"/>
+  <!-- Calendar header -->
+  <rect x="10" y="18" width="80" height="22" rx="8" ry="8" fill="#4a90d9"/>
+  <rect x="10" y="30" width="80" height="10" fill="#4a90d9"/>
+  <!-- Calendar binding rings -->
+  <rect x="28" y="10" width="7" height="18" rx="3" fill="#2c5f9e"/>
+  <rect x="65" y="10" width="7" height="18" rx="3" fill="#2c5f9e"/>
+  <!-- Dollar sign circle -->
+  <circle cx="50" cy="65" r="18" fill="#4a90d9" opacity="0.15"/>
+  <!-- Dollar sign vertical line -->
+  <line x1="50" y1="50" x2="50" y2="80" stroke="#2c5f9e" stroke-width="3" stroke-linecap="round"/>
+  <!-- Dollar sign curves -->
+  <path d="M58 55 Q58 50 50 50 Q42 50 42 56 Q42 63 50 63 Q58 63 58 69 Q58 75 50 75 Q42 75 42 70" fill="none" stroke="#2c5f9e" stroke-width="3" stroke-linecap="round"/>
+  <!-- "x2" biweekly indicator dots -->
+  <circle cx="32" cy="35" r="3" fill="white"/>
+  <circle cx="50" cy="35" r="3" fill="white"/>
+  <circle cx="68" cy="35" r="3" fill="white"/>
+</svg>

@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Clock face -->
+    <circle cx="32" cy="32" r="20" fill="white" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Clock center dot -->
+    <circle cx="32" cy="32" r="2" fill="#1E40AF" />
+
+    <!-- Random hour hand -->
+    <line x1="32" y1="32" x2="32" y2="20" stroke="#EF4444" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Random minute hand -->
+    <line x1="32" y1="32" x2="40" y2="32" stroke="#EF4444" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Random dots representing timestamps -->
+    <circle cx="24" cy="16" r="1.5" fill="#10B981" />
+    <circle cx="40" cy="20" r="1.5" fill="#10B981" />
+    <circle cx="18" cy="28" r="1.5" fill="#10B981" />
+    <circle cx="44" cy="32" r="1.5" fill="#10B981" />
+    <circle cx="20" cy="40" r="1.5" fill="#10B981" />
+    <circle cx="38" cy="44" r="1.5" fill="#10B981" />
+
+    <!-- Random timestamp numbers -->
+    <text x="16" y="12" font-family="monospace" font-size="6" fill="#1E40AF" font-weight="bold">1704</text>
+    <text x="42" y="16" font-family="monospace" font-size="6" fill="#1E40AF" font-weight="bold">1735</text>
+    <text x="12" y="24" font-family="monospace" font-size="6" fill="#1E40AF" font-weight="bold">1689</text>
+    <text x="46" y="28" font-family="monospace" font-size="6" fill="#1E40AF" font-weight="bold">1756</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#FF6B35" stroke="#E55A2B" stroke-width="2" />
+    
+    <!-- XML brackets -->
+    <path d="M18 20 L14 20 L14 24 L18 24" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M18 28 L14 28 L14 32 L18 32" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M18 36 L14 36 L14 40 L18 40" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M18 44 L14 44 L14 48 L18 48" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    
+    <path d="M46 20 L50 20 L50 24 L46 24" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M46 28 L50 28 L50 32 L46 32" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M46 36 L50 36 L50 40 L46 40" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M46 44 L50 44 L50 48 L46 48" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+    
+    <!-- String quotes -->
+    <path d="M28 18 Q30 16 32 18" stroke="white" stroke-width="2" fill="none"/>
+    <path d="M28 46 Q30 48 32 46" stroke="white" stroke-width="2" fill="none"/>
+</svg>

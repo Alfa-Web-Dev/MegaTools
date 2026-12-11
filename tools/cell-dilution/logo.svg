@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="30" fill="#E3F2FD" stroke="#2196F3" stroke-width="2"/>
+  <!-- flask body -->
+  <path d="M26 44 L26 30 Q32 22 38 30 L38 44 Z" fill="#90CAF9" stroke="#1565C0" stroke-width="1.5"/>
+  <rect x="22" y="44" width="20" height="3" rx="1" fill="#64B5F6" stroke="#1565C0" stroke-width="1"/>
+  <!-- liquid in flask -->
+  <path d="M27 44 L27 36 Q32 32 37 36 L37 44 Z" fill="#42A5F5" opacity="0.6"/>
+  <!-- flask neck -->
+  <rect x="30" y="22" width="4" height="10" rx="1" fill="#90CAF9" stroke="#1565C0" stroke-width="1"/>
+  <!-- bubbles -->
+  <circle cx="30" cy="40" r="1.5" fill="#E3F2FD" opacity="0.8"/>
+  <circle cx="34" cy="38" r="1" fill="#E3F2FD" opacity="0.8"/>
+  <!-- pipette -->
+  <rect x="14" y="22" width="3" height="22" rx="1" fill="#BBDEFB" stroke="#1565C0" stroke-width="0.8"/>
+  <ellipse cx="15.5" cy="22" rx="3" ry="1.5" fill="#64B5F6" stroke="#1565C0" stroke-width="0.8"/>
+  <!-- drop -->
+  <circle cx="15.5" cy="20" r="1.5" fill="#42A5F5"/>
+  <!-- cells -->
+  <circle cx="28" cy="42" r="2" fill="#E8EAF6" stroke="#5C6BC0" stroke-width="0.5" opacity="0.7"/>
+  <circle cx="30" cy="35" r="1.8" fill="#E8EAF6" stroke="#5C6BC0" stroke-width="0.5" opacity="0.7"/>
+  <circle cx="34" cy="42" r="2.2" fill="#E8EAF6" stroke="#5C6BC0" stroke-width="0.5" opacity="0.7"/>
+  <!-- measurement marks -->
+  <line x1="27" y1="34" x2="29" y2="34" stroke="#1565C0" stroke-width="0.5"/>
+  <line x1="27" y1="38" x2="29" y2="38" stroke="#1565C0" stroke-width="0.5"/>
+  <line x1="27" y1="42" x2="29" y2="42" stroke="#1565C0" stroke-width="0.5"/>
+  <!-- dilution arrow -->
+  <path d="M44 28 L52 28" stroke="#1565C0" stroke-width="1.5"/>
+  <polygon points="52,28 48,25 48,31" fill="#1565C0"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#EEF2FF"/>
+  <!-- Scalene Triangle -->
+  <polygon points="12,50 52,50 38,14" stroke="#4F46E5" stroke-width="2.5" stroke-linejoin="round" fill="#E0E7FF" fill-opacity="0.5"/>
+  <!-- Angle Arc at vertex C (top, 38,14) or A (12,50) -->
+  <path d="M 22 50 A 10 10 0 0 0 18 43" stroke="#EF4444" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Vertices -->
+  <circle cx="12" cy="50" r="2.5" fill="#4F46E5"/>
+  <circle cx="52" cy="50" r="2.5" fill="#4F46E5"/>
+  <circle cx="38" cy="14" r="2.5" fill="#EF4444"/>
+  <!-- Cosine accent line on side c -->
+  <line x1="12" y1="50" x2="52" y2="50" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+</svg>

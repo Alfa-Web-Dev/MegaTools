@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="20" fill="#FEF2F2"/>
+  <path d="M30 85 L50 85 L50 35 C50 30 55 25 60 25 C65 25 70 30 70 35 L70 85 L90 85" stroke="#EF4444" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 90 L90 90" stroke="#FCA5A5" stroke-width="2" stroke-linecap="round"/>
+  <path d="M55 45 L65 45 M55 55 L65 55 M55 65 L65 65" stroke="#FCA5A5" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="60" cy="72" r="6" fill="#FBBF24" stroke="#F59E0B" stroke-width="1.5"/>
+  <path d="M60 66 L60 72 L65 75" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M20 35 Q30 25 40 35" stroke="#818CF8" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M80 35 Q90 25 100 35" stroke="#818CF8" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <text x="60" y="112" text-anchor="middle" font-size="9" fill="#DC2626" font-family="sans-serif" font-weight="600">COFFEE vs NAP</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="56" fill="#0F2A1F"/>
+  <text x="36" y="118" fill="#34D399" font-size="36" font-weight="700" font-family="monospace">JADE</text>
+  <path d="M120 130L156 130L138 158Z" fill="#FBBF24"/>
+  <text x="148" y="208" text-anchor="middle" fill="#FDE68A" font-size="36" font-weight="700" font-family="monospace">HTML</text>
+</svg>

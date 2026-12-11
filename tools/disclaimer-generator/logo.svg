@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 64 64" fill="none">
+  <rect x="10" y="10" width="44" height="44" rx="4" stroke="#F59E0B" stroke-width="3" fill="#FFF8E1"/>
+  <line x1="16" y1="18" x2="48" y2="18" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="16" y1="26" x2="48" y2="26" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="16" y1="34" x2="40" y2="34" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+  <line x1="16" y1="42" x2="36" y2="42" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="46" cy="40" r="6" stroke="#F59E0B" stroke-width="2" fill="#FFE082"/>
+  <text x="46" y="43" text-anchor="middle" dominant-baseline="middle" font-family="Arial" font-weight="bold" font-size="8" fill="#F59E0B">i</text>
+</svg>

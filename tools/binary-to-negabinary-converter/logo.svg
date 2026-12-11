@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="b2Grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="negGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#7c3aed" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="22" fill="#ffffff" stroke="#f1f5f9" stroke-width="3" filter="url(#shadow)" />
+  <!-- Base 2 block -->
+  <rect x="12" y="32" width="42" height="64" rx="8" fill="url(#b2Grad)" />
+  <text x="33" y="52" fill="#bfdbfe" font-family="sans-serif" font-size="8" text-anchor="middle">base</text>
+  <text x="33" y="68" fill="#ffffff" font-family="monospace" font-weight="bold" font-size="22" text-anchor="middle">2</text>
+  <text x="33" y="85" fill="#bfdbfe" font-family="monospace" font-size="9" text-anchor="middle">1010</text>
+  <!-- Arrow with conversion symbol -->
+  <path d="M 58 56 L 70 56 L 70 52 L 80 64 L 70 76 L 70 72 L 58 72 Z" fill="#64748b" />
+  <!-- Base -2 block -->
+  <rect x="82" y="32" width="42" height="64" rx="8" fill="url(#negGrad)" />
+  <text x="103" y="52" fill="#e9d5ff" font-family="sans-serif" font-size="8" text-anchor="middle">base</text>
+  <text x="103" y="68" fill="#ffffff" font-family="monospace" font-weight="bold" font-size="20" text-anchor="middle">−2</text>
+  <text x="103" y="85" fill="#e9d5ff" font-family="monospace" font-size="9" text-anchor="middle">1110</text>
+</svg>

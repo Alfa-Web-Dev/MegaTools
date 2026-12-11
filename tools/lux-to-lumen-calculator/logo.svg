@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Light bulb icon -->
+    <path
+        d="M32 12C28 12 24 16 24 20C24 22 25 24 26 26C26.5 27 27 28 27 29V32C27 33.1 27.9 34 29 34H35C36.1 34 37 33.1 37 32V29C37 28 37.5 27 38 26C39 24 40 22 40 20C40 16 36 12 32 12Z"
+        fill="#FEF3C7" stroke="#F59E0B" stroke-width="1" />
+
+    <!-- Light rays -->
+    <path d="M20 20L16 16M44 20L48 16M20 32L16 36M44 32L48 36M32 8L32 4M32 44L32 48"
+        stroke="#FEF3C7" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Bulb base -->
+    <rect x="28" y="34" width="8" height="4" fill="#6B7280" rx="1" />
+
+    <!-- Mathematical symbols -->
+    <text x="32" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#FEF3C7">lx→lm</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Percent to Point Converter logo">
+    <rect width="512" height="512" rx="64" fill="#ede9fe"/>
+    <text x="120" y="304" font-size="170" font-family="ui-monospace,monospace" font-weight="700" fill="#7c3aed" text-anchor="middle">%</text>
+    <path d="M232 200 L272 200 L272 184 L320 232 L272 280 L272 264 L232 264 Z" fill="#1e293b"/>
+    <text x="412" y="288" font-size="170" font-family="ui-monospace,monospace" font-weight="700" fill="#0f766e" text-anchor="middle">pt</text>
+</svg>

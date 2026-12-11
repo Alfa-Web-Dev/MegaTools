@@ -1,0 +1,1 @@
+var e=document.getElementById(`tool-root`);function t(){let t=null,n=e?.dataset?.props;if(n)try{t=JSON.parse(n)}catch(e){console.log(e)}return{props:t}}export{t};

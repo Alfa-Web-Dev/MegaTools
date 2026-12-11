@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <line x1="12" y1="52" x2="52" y2="52" stroke="#3B82F6" stroke-width="3" stroke-linecap="round"/>
+  <line x1="12" y1="52" x2="12" y2="16" stroke="#3B82F6" stroke-width="3" stroke-linecap="round"/>
+  <line x1="12" y1="52" x2="40" y2="20" stroke="#3B82F6" stroke-width="3" stroke-linecap="round"/>
+  <path d="M22 52 A 10 10 0 0 1 40 34" stroke="#2563EB" stroke-width="2" fill="none"/>
+  <circle cx="30" cy="24" r="5" fill="#2563EB"/>
+  <text x="6" y="36" fill="#6B7280" font-size="7" font-family="sans-serif">D</text>
+  <text x="28" y="58" fill="#6B7280" font-size="7" font-family="sans-serif">M</text>
+  <text x="38" y="18" fill="#6B7280" font-size="7" font-family="sans-serif">S</text>
+  <line x1="35" y1="24" x2="48" y2="12" stroke="#2563EB" stroke-width="1.5"/>
+  <polygon points="47,12 51,13 49,9" fill="#2563EB"/>
+  <text x="44" y="10" fill="#2563EB" font-size="8" font-weight="bold" font-family="sans-serif">DD</text>
+</svg>

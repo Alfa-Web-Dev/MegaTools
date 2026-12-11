@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0284C7"/>
+  <!-- Car Silhouette Geometric Outline -->
+  <path d="M14 36L20 24H44L50 36H52V42H48C48 44.5 45.8 46.5 43.3 46.5C40.8 46.5 38.6 44.5 38.6 42H25.4C25.4 44.5 23.2 46.5 20.7 46.5C18.2 46.5 16 44.5 16 42H12V36H14Z" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="20.7" cy="42" r="2.5" fill="#FFFFFF"/>
+  <circle cx="43.3" cy="42" r="2.5" fill="#FFFFFF"/>
+  <!-- Refinance Refresh / Sync Arrows -->
+  <path d="M44 14C47.5 17.5 47.5 22.5 44 26M20 26C16.5 22.5 16.5 17.5 20 14" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M44 26L44 20M44 26L38 26M20 14L20 20M20 14L26 14" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

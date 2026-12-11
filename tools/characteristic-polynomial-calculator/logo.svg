@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#6366F1" fill-opacity="0.1"/>
+    <!-- Left matrix bracket -->
+    <path d="M12 10H8v28h4" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Right matrix bracket -->
+    <path d="M36 10h4v28h-4" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lambda symbol / polynomial curve -->
+    <path d="M18 34l8-20" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M22 24l8 10" stroke="#6366F1" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Exponent dot / power indicator -->
+    <circle cx="33" cy="14" r="2.5" fill="#4F46E5"/>
+    <line x1="14" y1="36" x2="34" y2="36" stroke="#C7D2FE" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Light bulb icon -->
+    <path
+        d="M32 12C28.6863 12 26 14.6863 26 18C26 20.5 27.5 22.5 29.5 23.5V28H34.5V23.5C36.5 22.5 38 20.5 38 18C38 14.6863 35.3137 12 32 12Z"
+        fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5" />
+
+    <!-- Light rays -->
+    <path d="M20 20L16 16M44 20L48 16M20 44L16 48M44 44L48 48" stroke="#FEF3C7" stroke-width="2"
+        stroke-linecap="round" />
+
+    <!-- Area representation (square) -->
+    <rect x="24" y="36" width="16" height="16" fill="none" stroke="#FEF3C7" stroke-width="2"
+        stroke-dasharray="2,2" />
+
+    <!-- Mathematical symbols -->
+    <text x="32" y="52" text-anchor="middle" fill="#FEF3C7" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">÷</text>
+</svg>

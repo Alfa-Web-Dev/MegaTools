@@ -1,0 +1,11 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    <!-- JSON curly braces -->
+    <text x="14" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#3B82F6">{ }</text>
+    <!-- Arrow -->
+    <path d="M32 32 L40 32" stroke="#6B7280" stroke-width="2" stroke-linecap="round" />
+    <path d="M38 28 L40 32 L38 36" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <!-- String quotes -->
+    <text x="46" y="34" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#059669">" "</text>
+</svg>

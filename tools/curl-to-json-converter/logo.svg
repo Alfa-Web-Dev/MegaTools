@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="6" y="8" width="52" height="18" rx="4" fill="#3B82F6" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="10" y="20" font-family="monospace" font-size="7" fill="white" font-weight="bold">curl https://...</text>
+  <path d="M32 30 L42 38 L32 46" stroke="#F59E0B" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="24" y="38" width="34" height="18" rx="4" fill="#10B981" stroke="#059669" stroke-width="1.5"/>
+  <text x="28" y="50" font-family="monospace" font-size="6" fill="white" font-weight="bold">{ method: GET }</text>
+</svg>

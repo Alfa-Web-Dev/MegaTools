@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="26" fill="#2563eb" opacity="0.1"/>
+  <rect x="14" y="38" width="8" height="10" rx="1.5" fill="#2563eb" opacity="0.3"/>
+  <rect x="24" y="30" width="8" height="18" rx="1.5" fill="#2563eb" opacity="0.5"/>
+  <rect x="34" y="22" width="8" height="26" rx="1.5" fill="#2563eb" opacity="0.7"/>
+  <rect x="44" y="14" width="8" height="34" rx="1.5" fill="#2563eb" opacity="0.9"/>
+  <text x="32" y="8" text-anchor="middle" font-size="7" fill="#2563eb" font-weight="bold" font-family="sans-serif">FVIFA</text>
+  <path d="M14 50l4 2M24 50l4 2M34 50l4 2M44 50l4 2" stroke="#2563eb" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/dist-CHoYetMN.js","assets/rolldown-runtime-BCiCTKAo.js","assets/preload-helper-C9GL6vw5.js"])))=>i.map(i=>d[i]);
+import{n as e,t}from"./preload-helper-C9GL6vw5.js";e();var n=null;function r(){return n||(n=t(async()=>{let{createPdfToolkit:e}=await import(`./dist-CHoYetMN.js`);return{createPdfToolkit:e}},__vite__mapDeps([0,1,2])).then(({createPdfToolkit:e})=>e()),n.catch(()=>{n=null})),n}function i(e){return e.type===`application/pdf`||/\.pdf$/i.test(e.name)}export{i as n,r as t};

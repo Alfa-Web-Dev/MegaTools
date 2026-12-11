@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <!-- Filmstrip background representing Video -->
+  <rect x="15" y="20" width="45" height="60" rx="6" fill="url(#grad1)" />
+  <rect x="22" y="25" width="31" height="50" rx="3" fill="#FFFFFF" opacity="0.15" />
+  <!-- Film sprocket holes -->
+  <rect x="18" y="24" width="3" height="3" rx="0.5" fill="#FFFFFF" />
+  <rect x="18" y="32" width="3" height="3" rx="0.5" fill="#FFFFFF" />
+  <rect x="18" y="40" width="3" height="3" rx="0.5" fill="#FFFFFF" />
+  <rect x="18" y="48" width="3" height="3" rx="0.5" fill="#FFFFFF" />
+  <rect x="18" y="56" width="3" height="3" rx="0.5" fill="#FFFFFF" />
+  <rect x="18" y="64" width="3" height="3" rx="0.5" fill="#FFFFFF" />
+  <rect x="18" y="72" width="3" height="3" rx="0.5" fill="#FFFFFF" />
+
+  <!-- Extracted sound wave representing Audio -->
+  <rect x="52" y="30" width="33" height="40" rx="8" fill="url(#grad2)" />
+  <!-- Soundwave bars -->
+  <line x1="60" y1="50" x2="60" y2="50" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  <line x1="65" y1="42" x2="65" y2="58" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  <line x1="70" y1="36" x2="70" y2="64" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  <line x1="75" y1="45" x2="75" y2="55" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  <line x1="80" y1="48" x2="80" y2="52" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Extraction arrow -->
+  <path d="M48 44 L56 50 L48 56 Z" fill="#10B981" />
+</svg>

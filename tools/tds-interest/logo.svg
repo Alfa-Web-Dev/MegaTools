@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Calendar page backdrop -->
+  <rect x="10" y="12" width="44" height="42" rx="6" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <path d="M10 24 H54" stroke="#F1F5F9" stroke-width="2"/>
+  <rect x="10" y="12" width="44" height="12" rx="4" fill="#EF4444"/>
+  <!-- Calendar binder rings -->
+  <rect x="18" y="8" width="4" height="8" rx="2" fill="#94A3B8"/>
+  <rect x="42" y="8" width="4" height="8" rx="2" fill="#94A3B8"/>
+  <!-- Rupee symbol in orange/amber -->
+  <path d="M26 28 H38 M26 34 H36 M26 28 C34 28 34 40 26 40 H28 L36 48" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Clock overlay at bottom-right indicating time delay -->
+  <circle cx="48" cy="46" r="10" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2"/>
+  <path d="M48 41 V46 H52" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

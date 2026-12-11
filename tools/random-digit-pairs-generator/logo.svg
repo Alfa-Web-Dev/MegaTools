@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#7C3AED" />
+
+    <!-- Random digit pairs representation -->
+    <g transform="translate(8, 8)">
+        <!-- Main digit pairs -->
+        <text x="8" y="16" font-family="monospace" font-size="10" font-weight="bold" fill="white">12</text>
+        <text x="8" y="32" font-family="monospace" font-size="10" font-weight="bold" fill="white">34</text>
+        <text x="8" y="48" font-family="monospace" font-size="10" font-weight="bold" fill="white">56</text>
+
+        <!-- Individual digits scattered around -->
+        <text x="2" y="8" font-family="monospace" font-size="6" fill="white" opacity="0.7">7</text>
+        <text x="46" y="8" font-family="monospace" font-size="6" fill="white" opacity="0.7">8</text>
+        <text x="2" y="24" font-family="monospace" font-size="6" fill="white" opacity="0.7">9</text>
+        <text x="46" y="24" font-family="monospace" font-size="6" fill="white" opacity="0.7">0</text>
+        <text x="2" y="40" font-family="monospace" font-size="6" fill="white" opacity="0.7">1</text>
+        <text x="46" y="40" font-family="monospace" font-size="6" fill="white" opacity="0.7">2</text>
+        <text x="2" y="56" font-family="monospace" font-size="6" fill="white" opacity="0.7">3</text>
+        <text x="46" y="56" font-family="monospace" font-size="6" fill="white" opacity="0.7">4</text>
+
+        <!-- Pairing arrows -->
+        <path d="M20 12L24 16L20 20" stroke="white" stroke-width="1.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M20 28L24 32L20 36" stroke="white" stroke-width="1.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M20 44L24 48L20 52" stroke="white" stroke-width="1.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- Coordinate brackets -->
+        <text x="28" y="16" font-family="monospace" font-size="8" fill="white" opacity="0.8">(1,2)</text>
+        <text x="28" y="32" font-family="monospace" font-size="8" fill="white" opacity="0.8">(3,4)</text>
+    </g>
+</svg>

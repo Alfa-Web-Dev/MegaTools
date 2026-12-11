@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+    <rect width="64" height="64" rx="14" fill="#EFF6FF"/>
+    <!-- Directed Segment Line -->
+    <line x1="14" y1="46" x2="50" y2="18" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+    <!-- First Segment Section (m) -->
+    <line x1="14" y1="46" x2="28" y2="35" stroke="#3B82F6" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Second Segment Section (n) -->
+    <line x1="28" y1="35" x2="50" y2="18" stroke="#1D4ED8" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- Arrowhead at P2 -->
+    <path d="M42 16L51 17L49 26" stroke="#1D4ED8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Point P1 -->
+    <circle cx="14" cy="46" r="4.5" fill="#3B82F6" stroke="#EFF6FF" stroke-width="2"/>
+    <!-- Point P (Divider) -->
+    <circle cx="28" cy="35" r="4.5" fill="#F59E0B" stroke="#EFF6FF" stroke-width="2"/>
+    <!-- Point P2 -->
+    <circle cx="50" cy="18" r="4.5" fill="#1D4ED8" stroke="#EFF6FF" stroke-width="2"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100" height="100" fill="none">
+  <defs>
+    <linearGradient id="gradient-heloc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#312E81" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="24" height="24" rx="4" fill="#F3F4F6" />
+
+  <!-- House outline -->
+  <path d="M6 20 V12 L12 7 L18 12 V20 H13 V15 H11 V20 H6 Z" stroke="url(#gradient-heloc)" stroke-width="1.5" stroke-linejoin="round" />
+  
+  <!-- Line representing equity draw -->
+  <path d="M12 11 V3" stroke="#10B981" stroke-width="1.5" stroke-dasharray="2,2" />
+  
+  <!-- Arrow at the end of the line pointing up -->
+  <path d="M10 5 L12 3 L14 5" stroke="#10B981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Dynamic curve connecting the house to a chart -->
+  <circle cx="12" cy="11" r="1" fill="#10B981" />
+</svg>

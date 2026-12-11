@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none" color="#3B82F6">
+  <rect x="10" y="14" width="44" height="36" rx="6" stroke="currentColor" stroke-width="2"/>
+  <path d="M18 26h10M18 34h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34 28l6 4-6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30 32h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  <text x="32" y="52" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" font-weight="bold" fill="currentColor">URL %</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Circular background frame -->
+  <circle cx="50" cy="50" r="46" fill="#F0FDF4" stroke="#15803D" stroke-width="4"/>
+  
+  <!-- Stylized military shield -->
+  <path d="M 50 18 
+           C 65 18, 76 22, 76 22 
+           L 76 52 
+           C 76 68, 50 82, 50 82 
+           C 50 82, 24 68, 24 52 
+           L 24 22 
+           C 24 22, 35 18, 50 18 Z" 
+        fill="#166534" 
+        stroke="#15803D" 
+        stroke-width="2" 
+        stroke-linejoin="round"/>
+  
+  <!-- Stylized medical cross inside the shield -->
+  <path d="M 45 34 L 55 34 L 55 44 L 65 44 L 65 54 L 55 54 L 55 64 L 45 64 L 45 54 L 35 54 L 35 44 L 45 44 Z" fill="#F0FDF4"/>
+  
+  <!-- Decorative stars at the top -->
+  <path d="M 50 24 L 52 28 L 56 28 L 53 30 L 54 34 L 50 32 L 46 34 L 47 30 L 44 28 L 48 28 Z" fill="#EAB308"/>
+</svg>

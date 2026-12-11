@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="curveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EC4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#F8FAFC"/>
+  <rect x="6" y="6" width="116" height="116" rx="22" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+  
+  <!-- Right Triangle -->
+  <polygon points="28,96 100,96 100,28" fill="#EEF2FF" stroke="#4F46E5" stroke-width="4" stroke-linejoin="round"/>
+  
+  <!-- Right angle square marker -->
+  <polyline points="88,96 88,84 100,84" fill="none" stroke="#4F46E5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Angle arcs -->
+  <path d="M 44,96 A 16 16 0 0 0 40,84" fill="none" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 100,44 A 16 16 0 0 1 88,40" fill="none" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Trig sine/cosine wave overlays -->
+  <path d="M 20,64 Q 38,40 56,64 T 92,64 T 112,64" fill="none" stroke="#6366F1" stroke-width="3" stroke-linecap="round" opacity="0.6" stroke-dasharray="4,3"/>
+  <circle cx="28" cy="96" r="4" fill="#F59E0B"/>
+  <circle cx="100" cy="28" r="4" fill="#10B981"/>
+  <circle cx="100" cy="96" r="4" fill="#4F46E5"/>
+</svg>

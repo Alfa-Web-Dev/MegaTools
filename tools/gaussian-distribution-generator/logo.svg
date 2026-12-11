@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <rect width="80" height="80" rx="16" fill="#EEF2FF"/>
+  <path d="M10 65 C20 65, 25 20, 35 35 C45 50, 50 15, 60 30 C65 37, 70 35, 70 35" stroke="#4F46E5" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <line x1="35" y1="30" x2="35" y2="52" stroke="#DC2626" stroke-width="2" stroke-dasharray="3 3"/>
+  <line x1="25" y1="33" x2="25" y2="48" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <line x1="45" y1="33" x2="45" y2="48" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <rect x="15" y="50" width="4" height="10" rx="1" fill="#4F46E5" opacity="0.3"/>
+  <rect x="21" y="47" width="4" height="13" rx="1" fill="#4F46E5" opacity="0.35"/>
+  <rect x="27" y="43" width="4" height="17" rx="1" fill="#4F46E5" opacity="0.4"/>
+  <rect x="33" y="38" width="4" height="22" rx="1" fill="#4F46E5" opacity="0.45"/>
+  <rect x="39" y="36" width="4" height="24" rx="1" fill="#4F46E5" opacity="0.45"/>
+  <rect x="45" y="40" width="4" height="20" rx="1" fill="#4F46E5" opacity="0.4"/>
+  <rect x="51" y="45" width="4" height="15" rx="1" fill="#4F46E5" opacity="0.35"/>
+  <rect x="57" y="50" width="4" height="10" rx="1" fill="#4F46E5" opacity="0.3"/>
+</svg>

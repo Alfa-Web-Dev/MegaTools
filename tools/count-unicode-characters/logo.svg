@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#84CC16" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Text sample -->
+    <text x="12" y="20" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        fill="#84CC16">Hello 世界! 🌟</text>
+
+    <!-- Counter -->
+    <rect x="20" y="28" width="24" height="16" rx="2" fill="#84CC16" />
+    <text x="32" y="38" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="white" text-anchor="middle">8</text>
+
+    <!-- Base indicator -->
+    <text x="8" y="48" font-family="Arial, sans-serif" font-size="6" fill="#84CC16">Count Characters</text>
+</svg>

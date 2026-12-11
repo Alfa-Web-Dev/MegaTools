@@ -1,0 +1,26 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#06B6D4" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Unsorted characters -->
+    <text x="12" y="20" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#06B6D4">C</text>
+    <text x="20" y="20" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#06B6D4">A</text>
+    <text x="28" y="20" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#06B6D4">B</text>
+
+    <!-- Sort arrow -->
+    <path d="M32 24 L40 24 L40 20 L44 24 L40 28 L40 24 Z" fill="#06B6D4" />
+
+    <!-- Sorted characters -->
+    <text x="12" y="36" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#06B6D4">A</text>
+    <text x="20" y="36" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#06B6D4">B</text>
+    <text x="28" y="36" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#06B6D4">C</text>
+
+    <!-- Base indicator -->
+    <text x="12" y="48" font-family="Arial, sans-serif" font-size="6" fill="#06B6D4">Sort Graphemes</text>
+</svg>

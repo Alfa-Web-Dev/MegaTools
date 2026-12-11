@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="numerology-title">
+  <title id="numerology-title">Celestial numerology wheel, crescent moon and number tiles</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <circle cx="48" cy="39" r="33" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <circle cx="48" cy="39" r="27" fill="#334E68" stroke="#123C44" stroke-width="2"/>
+  <path d="M48 9V14M48 64V69M18 39H23M73 39H78M27 18L31 22M65 56L69 60M27 60L31 56M65 22L69 18" stroke="#B45309" stroke-width="2"/>
+  <path d="M48 18L53 32L68 32L56 41L61 56L48 47L35 56L40 41L28 32H43Z" stroke="#5EEAD4" stroke-width="1.5"/>
+  <circle cx="48" cy="39" r="7" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M15 9C7 19 11 31 23 34C5 37 -1 16 15 9Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M83 7L85 13L91 15L85 17L83 23L81 17L75 15L81 13Z" fill="#FCD34D" stroke="#B45309" stroke-width="1.5"/>
+  <g transform="rotate(-12 25 73)">
+    <rect x="10" y="58" width="28" height="29" rx="4" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+    <path d="M19 65C28 61 33 72 24 73C34 74 29 85 19 80" stroke="#F0FDFA" stroke-width="3"/>
+    <path d="M15 62H19" stroke="#5EEAD4" stroke-width="2"/>
+  </g>
+  <g transform="rotate(10 62 75)">
+    <rect x="47" y="60" width="29" height="29" rx="4" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+    <path d="M55 67H68L59 82M56 74H66" stroke="#123C44" stroke-width="3"/>
+  </g>
+  <path d="M84 52L86 58L92 60L86 62L84 68L82 62L76 60L82 58Z" fill="#C4B5FD" stroke="#6D28D9" stroke-width="1.5"/>
+</svg>

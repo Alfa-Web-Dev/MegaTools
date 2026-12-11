@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="pdf-title">
+  <title id="pdf-title">PDF document, paperclip and document magnifier</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <path d="M23 11H60L76 27V86H23Z" fill="#E9D4B0" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M17 7H54L70 23V82H17Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M54 7V23H70" fill="#FCD34D" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M25 56H57M25 64H49M25 72H42" stroke="#D6A450" stroke-width="2"/>
+  <rect x="8" y="29" width="54" height="22" rx="4" fill="#F97066" stroke="#9A3412" stroke-width="2"/>
+  <path d="M17 45V35H22C28 35 28 41 22 41H17M32 35V45H35C43 45 43 35 35 35ZM49 45V35H56M49 40H55" stroke="#FFFDF5" stroke-width="2.5"/>
+  <path d="M30 24V14C30 6 42 6 42 14V22C42 27 35 27 35 22V14" stroke="#075985" stroke-width="3"/>
+  <path d="M75 71L89 84C92 87 87 92 84 89L70 76Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <circle cx="66" cy="64" r="17" fill="#123C44" stroke="#0F766E" stroke-width="2"/>
+  <circle cx="66" cy="64" r="12" fill="#BAE6FD" stroke="#F0FDFA" stroke-width="1.5"/>
+  <path d="M60 65L64 69L72 60" stroke="#0F766E" stroke-width="3"/>
+  <path d="M58 59C59 56 62 54 65 54" stroke="#F0FDFA" stroke-width="2"/>
+</svg>

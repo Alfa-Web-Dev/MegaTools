@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128px" height="128px">
+  <!-- Sock Outline -->
+  <path d="M48 24 H76 V64 C76 72 80 80 88 84 L96 88 C104 92 104 104 92 104 H58 C46 104 38 94 44 84 L48 64 Z" fill="none" stroke="#2563eb" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+  
+  <!-- Knit Details / Strips on Cuff -->
+  <line x1="52" y1="36" x2="72" y2="36" stroke="#3b82f6" stroke-width="4" />
+  <line x1="52" y1="44" x2="72" y2="44" stroke="#3b82f6" stroke-width="4" />
+  
+  <!-- Highlighted Toe Area -->
+  <path d="M86 90 C88 96 94 100 96 104 H84 C80 100 80 94 82 90 Z" fill="#ef4444" />
+  
+  <!-- Highlighted Heel Area -->
+  <path d="M41 82 C43 78 48 78 50 82 L47 88 C45 92 41 90 41 86 Z" fill="#ef4444" />
+</svg>

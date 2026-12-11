@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <circle cx="50" cy="50" r="40" fill="#0284C7"/>
+  <circle cx="50" cy="50" r="32" fill="#0EA5E9"/>
+  <path d="M50 25 L50 45 L65 55" stroke="#F0F9FF" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="50" cy="50" r="8" fill="#BAE6FD"/>
+  <text x="50" y="53" text-anchor="middle" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#0369A1">O₂</text>
+  <path d="M30 75 Q40 82 50 78 Q60 74 70 80" stroke="#7DD3FC" stroke-width="2" fill="none"/>
+  <text x="28" y="15" font-family="Arial,sans-serif" font-size="7" fill="#BAE6FD">COD</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="32" cy="32" r="30" fill="#000080" stroke="#000050" stroke-width="2" />
+    <text x="32" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">Lua</text>
+    <path d="M16 18 L24 18" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <path d="M20 22 L28 22" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <path d="M36 18 L48 18" stroke="#4ADE80" stroke-width="2" stroke-linecap="round"/>
+    <path d="M40 22 L48 22" stroke="#4ADE80" stroke-width="2" stroke-linecap="round"/>
+    <path d="M44 26 L48 26" stroke="#4ADE80" stroke-width="2" stroke-linecap="round"/>
+    <path d="M28 18 L36 18" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 2"/>
+</svg>

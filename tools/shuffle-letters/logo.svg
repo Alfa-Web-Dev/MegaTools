@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="12" fill="#7C3AED" />
+
+    <!-- Shuffle symbol -->
+    <g transform="translate(32, 32)">
+        <!-- Main shuffle arrows -->
+        <path d="M-12 -8 L-4 -4 L4 -8" stroke="white" stroke-width="3" fill="none"
+            stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M-4 -4 L-4 4 L4 8" stroke="white" stroke-width="3" fill="none"
+            stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M4 8 L-4 4 L-12 8" stroke="white" stroke-width="3" fill="none"
+            stroke-linecap="round" stroke-linejoin="round" />
+
+        <!-- Center dot -->
+        <circle cx="0" cy="0" r="2" fill="white" />
+    </g>
+
+    <!-- Letter indicators -->
+    <circle cx="16" cy="16" r="4" fill="white" opacity="0.3" />
+    <circle cx="48" cy="16" r="4" fill="white" opacity="0.3" />
+    <circle cx="32" cy="48" r="4" fill="white" opacity="0.3" />
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="100" height="100" rx="14" ry="14" fill="url(#bg2)"/>
+
+  <!-- 2x4 grid of digit blocks: top row 2,0,2,2 / bottom row 0,2,0,2 -->
+  <!-- Block width 18, height 16, gap 3, starting x=8, y=28 -->
+
+  <!-- Row 1 -->
+  <!-- [2] orange block -->
+  <rect x="8" y="28" width="18" height="16" rx="4" fill="#f97316"/>
+  <text x="17" y="40" font-family="monospace" font-weight="bold" font-size="11" fill="#0f172a" text-anchor="middle">2</text>
+  <!-- [0] light block -->
+  <rect x="29" y="28" width="18" height="16" rx="4" fill="#cbd5e1"/>
+  <text x="38" y="40" font-family="monospace" font-weight="bold" font-size="11" fill="#1e293b" text-anchor="middle">0</text>
+  <!-- [2] orange block -->
+  <rect x="50" y="28" width="18" height="16" rx="4" fill="#f97316"/>
+  <text x="59" y="40" font-family="monospace" font-weight="bold" font-size="11" fill="#0f172a" text-anchor="middle">2</text>
+  <!-- [2] orange block -->
+  <rect x="71" y="28" width="18" height="16" rx="4" fill="#f97316"/>
+  <text x="80" y="40" font-family="monospace" font-weight="bold" font-size="11" fill="#0f172a" text-anchor="middle">2</text>
+
+  <!-- Row 2 -->
+  <!-- [0] light block -->
+  <rect x="8" y="47" width="18" height="16" rx="4" fill="#cbd5e1"/>
+  <text x="17" y="59" font-family="monospace" font-weight="bold" font-size="11" fill="#1e293b" text-anchor="middle">0</text>
+  <!-- [2] orange block -->
+  <rect x="29" y="47" width="18" height="16" rx="4" fill="#fb923c"/>
+  <text x="38" y="59" font-family="monospace" font-weight="bold" font-size="11" fill="#0f172a" text-anchor="middle">2</text>
+  <!-- [0] light block -->
+  <rect x="50" y="47" width="18" height="16" rx="4" fill="#cbd5e1"/>
+  <text x="59" y="59" font-family="monospace" font-weight="bold" font-size="11" fill="#1e293b" text-anchor="middle">0</text>
+  <!-- [2] orange block -->
+  <rect x="71" y="47" width="18" height="16" rx="4" fill="#f97316"/>
+  <text x="80" y="59" font-family="monospace" font-weight="bold" font-size="11" fill="#0f172a" text-anchor="middle">2</text>
+
+  <!-- Label "base 4" below grid -->
+  <text x="50" y="82" font-family="monospace" font-size="9" fill="#94a3b8" text-anchor="middle">base 4: digits {0, 2}</text>
+</svg>

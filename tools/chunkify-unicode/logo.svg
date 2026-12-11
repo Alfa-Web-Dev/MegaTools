@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#F59E0B" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Text block -->
+    <rect x="16" y="20" width="32" height="12" fill="#F59E0B" rx="2" />
+    <text x="32" y="29" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="white" text-anchor="middle">Text</text>
+
+    <!-- Chunk arrows -->
+    <path d="M20 36 L28 36 M24 32 L24 40" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" />
+    <path d="M36 36 L44 36 M40 32 L40 40" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Chunks -->
+    <rect x="16" y="44" width="12" height="8" fill="#F59E0B" rx="2" />
+    <rect x="32" y="44" width="12" height="8" fill="#F59E0B" rx="2" />
+    <rect x="48" y="44" width="8" height="8" fill="#F59E0B" rx="2" />
+</svg>

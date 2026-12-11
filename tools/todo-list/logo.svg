@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#ffffff" stroke="#3b82f6" stroke-width="2" />
+
+    <!-- Checklist lines -->
+    <line x1="20" y1="24" x2="44" y2="24" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" />
+    <line x1="20" y1="32" x2="44" y2="32" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" />
+    <line x1="20" y1="40" x2="44" y2="40" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Check marks -->
+    <path d="M16 24 L19 27 L24 22" stroke="#10b981" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" fill="none" />
+    <path d="M16 32 L19 35 L24 30" stroke="#10b981" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" fill="none" />
+
+    <!-- Pencil icon for editing -->
+    <path d="M40 16 L48 8 L50 10 L42 18 L40 16 Z" fill="#f59e0b" />
+    <line x1="40" y1="16" x2="42" y2="18" stroke="#d97706" stroke-width="1" />
+</svg>

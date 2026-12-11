@@ -1,0 +1,37 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Select-XOYaq_7P.js";import{n as a,r as o,t as s}from"./Right-BAFGYpFE.js";import{t as c}from"./RenderTool-CqGg35qI.js";var l=e(t(),1),u=n(),d=`function fibonacci(n) {
+  if (n <= 1) return n;
+  let a = 0, b = 1;
+  for (let i = 2; i <= n; i++) {
+    const temp = a + b;
+    a = b;
+    b = temp;
+  }
+  return b;
+}
+
+// Calculate first 20 fibonacci numbers
+for (let i = 0; i < 20; i++) {
+  console.log(fibonacci(i));
+}`,f=`The woods are lovely, dark and deep,
+But I have promises to keep,
+And miles to go before I sleep,
+And miles to go before I sleep.
+
+Two roads diverged in a yellow wood,
+And sorry I could not travel both
+And be one traveler, long I stood
+And looked down one as far as I could`,p=`Name,Email,Department,Salary,Start Date,Location,Employee ID
+John Smith,john.smith@company.com,Engineering,85000,2021-03-15,New York,EMP001
+Sarah Johnson,sarah.j@company.com,Marketing,72000,2020-07-22,Chicago,EMP002
+Michael Brown,m.brown@company.com,Finance,95000,2019-11-01,San Francisco,EMP003
+Emily Davis,emily.davis@company.com,Engineering,88000,2022-01-10,Austin,EMP004`,m=`2025-06-27 08:15:23 [INFO] Application started successfully on port 3000
+2025-06-27 08:15:24 [DEBUG] Initializing database connection pool with max 10 connections
+2025-06-27 08:15:25 [INFO] Connected to PostgreSQL database at db-primary:5432
+2025-06-27 08:15:25 [WARN] Redis cache cluster connection degraded, falling back to local cache
+2025-06-27 08:15:26 [ERROR] Failed to load configuration file /etc/app/config.prod.yaml: file not found
+2025-06-27 08:15:26 [INFO] Loading default configuration values instead
+2025-06-27 08:15:27 [INFO] Application ready. Listening on 0.0.0.0:3000
+2025-06-27 08:16:01 [INFO] GET /api/users 200 45ms
+2025-06-27 08:16:02 [INFO] GET /api/products?category=electronics&page=1&limit=20&sort=price_desc 200 120ms
+2025-06-27 08:16:03 [ERROR] POST /api/checkout 500 - Uncaught TypeError: Cannot read properties of undefined (reading 'price')`,h=[{value:`chars`,label:`Characters (including spaces)`},{value:`chars-ns`,label:`Characters (excluding spaces)`},{value:`words`,label:`Words`},{value:`bytes`,label:`Bytes (UTF-8)`}],g=[{value:`1`,label:`Only the longest`},{value:`3`,label:`Top 3 longest`},{value:`5`,label:`Top 5 longest`},{value:`10`,label:`Top 10 longest`},{value:`all`,label:`All lines ranked`}];function _(e,t){switch(t){case`chars`:return e.length;case`chars-ns`:return e.replace(/\s/g,``).length;case`words`:return e.trim()?e.trim().split(/\s+/).length:0;case`bytes`:return new TextEncoder().encode(e).length;default:return e.length}}function v(){let[e,t]=l.useState(d),[n,c]=l.useState(`chars`),[v,y]=l.useState(`5`),{lines:b,stats:x}=(0,l.useMemo)(()=>{if(!e.trim())return{lines:[],stats:{totalLines:0,totalChars:0,totalWords:0,totalBytes:0,maxLength:0}};let t=e.split(`
+`),r=[...t.map((e,t)=>({index:t+1,content:e,length:_(e,n)}))].sort((e,t)=>t.length-e.length),i=r.length>0?r[0].length:0,a=t.reduce((e,t)=>e+t.length,0),o=t.reduce((e,t)=>e+(t.trim()?t.trim().split(/\s+/).length:0),0),s=t.reduce((e,t)=>e+new TextEncoder().encode(t).length,0),c=v===`all`?r.length:parseInt(v,10);return{lines:r.slice(0,c),stats:{totalLines:t.length,totalChars:a,totalWords:o,totalBytes:s,maxLength:i}}},[e,n,v]),S=e=>{t(e)};return(0,u.jsxs)(o,{children:[(0,u.jsx)(a,{children:(0,u.jsxs)(`div`,{className:`space-y-4`,children:[(0,u.jsxs)(`div`,{className:`flex flex-wrap gap-2`,children:[(0,u.jsx)(`button`,{onClick:()=>S(d),className:`px-3 py-1.5 text-xs font-medium rounded bg-gray-100 text-gray-700 hover:bg-gray-200`,children:`Code`}),(0,u.jsx)(`button`,{onClick:()=>S(f),className:`px-3 py-1.5 text-xs font-medium rounded bg-gray-100 text-gray-700 hover:bg-gray-200`,children:`Poetry`}),(0,u.jsx)(`button`,{onClick:()=>S(p),className:`px-3 py-1.5 text-xs font-medium rounded bg-gray-100 text-gray-700 hover:bg-gray-200`,children:`CSV Data`}),(0,u.jsx)(`button`,{onClick:()=>S(m),className:`px-3 py-1.5 text-xs font-medium rounded bg-gray-100 text-gray-700 hover:bg-gray-200`,children:`Log File`})]}),(0,u.jsx)(r,{language:`text`,label:`Paste Your Text`,value:e,onChange:e=>t(e.target.value),placeholder:`Type or paste your text here to find the longest line...`,rows:12,showClearButton:!0}),(0,u.jsxs)(`div`,{className:`grid grid-cols-2 gap-4`,children:[(0,u.jsx)(i,{label:`Count Mode`,options:h,value:n,onChange:e=>c(e.target.value)}),(0,u.jsx)(i,{label:`Show Results`,options:g,value:v,onChange:e=>y(e.target.value)})]})]})}),(0,u.jsx)(s,{children:(0,u.jsx)(`div`,{className:`space-y-4`,children:e.trim()?(0,u.jsxs)(u.Fragment,{children:[(0,u.jsxs)(`div`,{className:`grid grid-cols-2 md:grid-cols-4 gap-3`,children:[(0,u.jsxs)(`div`,{className:`p-3 rounded-lg bg-blue-50 border border-blue-200 text-center`,children:[(0,u.jsx)(`p`,{className:`text-2xl font-bold text-blue-700`,children:x.totalLines}),(0,u.jsx)(`p`,{className:`text-xs text-blue-600 font-medium`,children:`Lines`})]}),(0,u.jsxs)(`div`,{className:`p-3 rounded-lg bg-green-50 border border-green-200 text-center`,children:[(0,u.jsx)(`p`,{className:`text-2xl font-bold text-green-700`,children:x.totalChars.toLocaleString()}),(0,u.jsx)(`p`,{className:`text-xs text-green-600 font-medium`,children:`Characters`})]}),(0,u.jsxs)(`div`,{className:`p-3 rounded-lg bg-purple-50 border border-purple-200 text-center`,children:[(0,u.jsx)(`p`,{className:`text-2xl font-bold text-purple-700`,children:x.totalWords.toLocaleString()}),(0,u.jsx)(`p`,{className:`text-xs text-purple-600 font-medium`,children:`Words`})]}),(0,u.jsxs)(`div`,{className:`p-3 rounded-lg bg-orange-50 border border-orange-200 text-center`,children:[(0,u.jsx)(`p`,{className:`text-2xl font-bold text-orange-700`,children:x.totalBytes.toLocaleString()}),(0,u.jsx)(`p`,{className:`text-xs text-orange-600 font-medium`,children:`Bytes`})]})]}),b.length>0&&(0,u.jsx)(`div`,{className:`overflow-x-auto`,children:(0,u.jsxs)(`table`,{className:`w-full text-sm border-collapse`,children:[(0,u.jsx)(`thead`,{children:(0,u.jsxs)(`tr`,{className:`bg-gray-100`,children:[(0,u.jsx)(`th`,{className:`p-2 border text-left w-12`,children:`#`}),(0,u.jsx)(`th`,{className:`p-2 border text-left w-20`,children:`Length`}),(0,u.jsx)(`th`,{className:`p-2 border text-left`,children:`Bar`}),(0,u.jsx)(`th`,{className:`p-2 border text-left`,children:`Content`})]})}),(0,u.jsx)(`tbody`,{children:b.map((e,t)=>{let n=e.length===x.maxLength&&e.length>0,r=x.maxLength>0?e.length/x.maxLength*100:0;return(0,u.jsxs)(`tr`,{className:`border-b ${n?`bg-yellow-50`:``}`,children:[(0,u.jsx)(`td`,{className:`p-2 border text-gray-500 text-xs`,children:e.index}),(0,u.jsx)(`td`,{className:`p-2 border font-semibold text-center`,children:e.length}),(0,u.jsx)(`td`,{className:`p-2 border`,children:(0,u.jsx)(`div`,{className:`h-5 rounded bg-primary-200`,style:{width:`${Math.max(r,2)}%`}})}),(0,u.jsx)(`td`,{className:`p-2 border text-xs text-gray-600 max-w-xs truncate`,children:e.content||`(empty line)`})]},e.index)})})]})})]}):(0,u.jsxs)(`div`,{className:`p-8 text-center text-gray-500 border-2 border-gray-300 border-dashed rounded-lg`,children:[(0,u.jsx)(`p`,{children:`Paste text on the left to see line analysis`}),(0,u.jsx)(`p`,{className:`mt-1 text-sm`,children:`Results update in real-time`})]})})})]})}c(v);

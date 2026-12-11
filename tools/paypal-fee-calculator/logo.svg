@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="32" cy="32" r="30" fill="#003087" stroke="#001F5B" stroke-width="2" />
+    <text x="32" y="26" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">Pay</text>
+    <text x="32" y="40" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#009CDE" text-anchor="middle">Pal</text>
+    <rect x="18" y="44" width="28" height="8" rx="4" fill="#009CDE" opacity="0.3"/>
+    <text x="32" y="51" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="white" text-anchor="middle">Fees</text>
+</svg>

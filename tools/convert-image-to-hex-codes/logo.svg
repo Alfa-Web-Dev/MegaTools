@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gradient-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="tag-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <!-- Background Card -->
+  <rect width="512" height="512" rx="128" fill="url(#gradient-bg)" />
+
+  <!-- Modern Paint Palette Outline / Grid -->
+  <rect x="96" y="96" width="320" height="320" rx="48" fill="none" stroke="#e2e8f0" stroke-width="16" />
+
+  <!-- Paint Drops / Pixels with Hex Labels -->
+  <!-- Drop 1: Red -->
+  <circle cx="176" cy="176" r="40" fill="#ef4444" />
+  <rect x="116" y="232" width="120" height="32" rx="8" fill="url(#tag-grad)" />
+  <text x="176" y="254" font-family="monospace" font-size="16" font-weight="900" fill="#ffffff" text-anchor="middle">#EF4444</text>
+
+  <!-- Drop 2: Green -->
+  <circle cx="336" cy="176" r="40" fill="#10b981" />
+  <rect x="276" y="232" width="120" height="32" rx="8" fill="url(#tag-grad)" />
+  <text x="336" y="254" font-family="monospace" font-size="16" font-weight="900" fill="#ffffff" text-anchor="middle">#10B981</text>
+
+  <!-- Drop 3: Blue -->
+  <circle cx="256" cy="320" r="40" fill="#3b82f6" />
+  <rect x="196" y="376" width="120" height="32" rx="8" fill="url(#tag-grad)" />
+  <text x="256" y="398" font-family="monospace" font-size="16" font-weight="900" fill="#ffffff" text-anchor="middle">#3B82F6</text>
+
+  <!-- Small connectors or sparkles -->
+  <circle cx="256" cy="130" r="8" fill="#ffffff" opacity="0.6" />
+  <circle cx="130" cy="320" r="8" fill="#ffffff" opacity="0.6" />
+  <circle cx="380" cy="320" r="8" fill="#ffffff" opacity="0.6" />
+</svg>

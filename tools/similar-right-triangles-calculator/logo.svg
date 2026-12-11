@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#10B981" fill-opacity="0.1"/>
+    <!-- Large Triangle -->
+    <path d="M8 38L8 10L36 38Z" stroke="#059669" stroke-width="2.5" stroke-linejoin="round" fill="#D1FAE5" fill-opacity="0.4"/>
+    <!-- Right angle square large -->
+    <path d="M8 32H14V38" stroke="#059669" stroke-width="1.5"/>
+    <!-- Small Similar Triangle -->
+    <path d="M22 38L22 24L36 38Z" stroke="#10B981" stroke-width="2" stroke-linejoin="round" fill="#A7F3D0"/>
+    <!-- Right angle square small -->
+    <path d="M22 34H26V38" stroke="#10B981" stroke-width="1.5"/>
+    <!-- Similarity symbol / tilde -->
+    <path d="M30 14c2-2 4-2 6 0s4 2 6 0" stroke="#059669" stroke-width="2" stroke-linecap="round"/>
+</svg>

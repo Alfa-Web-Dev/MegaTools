@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="8" y="10" width="48" height="30" rx="3" fill="#2563EB" />
+  <rect x="8" y="10" width="8" height="30" rx="3" fill="#1D4ED8" />
+  <text x="32" y="24" text-anchor="middle" fill="#EFF6FF" font-size="10" font-weight="bold" font-family="sans-serif">%</text>
+  <text x="32" y="34" text-anchor="middle" fill="#93C5FD" font-size="7" font-family="sans-serif">YIELD</text>
+  <path d="M16 44 L32 36 L48 44" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" fill="none" />
+  <circle cx="32" cy="50" r="5" fill="#F59E0B" />
+  <path d="M28 48 L30 50 L36 44" stroke="#FEF3C7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="48" cy="52" r="3" fill="#F59E0B" />
+  <circle cx="44" cy="56" r="2.5" fill="#F59E0B" />
+  <circle cx="52" cy="56" r="2.5" fill="#F59E0B" />
+</svg>

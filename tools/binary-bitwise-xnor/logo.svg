@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#0f172a"/>
+  <!-- Circular logic gates / bit nodes -->
+  <circle cx="20" cy="22" r="8" fill="#10b981" opacity="0.85"/>
+  <circle cx="44" cy="22" r="8" fill="#3b82f6" opacity="0.85"/>
+  <path d="M 28 22 L 36 22" stroke="#ffffff" stroke-width="2" stroke-dasharray="2 2"/>
+  <!-- Result block -->
+  <rect x="12" y="38" width="40" height="16" rx="6" fill="#10b981"/>
+  <text x="16" y="50" fill="#064e3b" font-size="8" font-family="system-ui, sans-serif" font-weight="800" letter-spacing="0.5">B-XNOR</text>
+</svg>

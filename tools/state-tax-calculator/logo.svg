@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Map pin body -->
+  <path d="M100 175 C75 140 55 115 55 85 C55 60 75 40 100 40 C125 40 145 60 145 85 C145 115 125 140 100 175 Z" fill="#EFF6FF" stroke="#3B82F6" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Map pin inner circle -->
+  <circle cx="100" cy="80" r="28" fill="#3B82F6"/>
+  <!-- Dollar sign in pin -->
+  <text x="100" y="91" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#FFFFFF">$</text>
+  <!-- Percentage badge overlay -->
+  <circle cx="130" cy="140" r="22" fill="#F59E0B" stroke="#D97706" stroke-width="3"/>
+  <text x="130" y="147" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="extrabold" fill="#FFFFFF">%</text>
+  <!-- Tax form lines -->
+  <line x1="38" y1="128" x2="68" y2="128" stroke="#93C5FD" stroke-width="4" stroke-linecap="round"/>
+  <line x1="38" y1="140" x2="58" y2="140" stroke="#93C5FD" stroke-width="4" stroke-linecap="round"/>
+</svg>

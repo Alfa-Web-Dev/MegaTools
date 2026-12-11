@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <polygon points="50,5 77.5,22.5 77.5,57.5 50,75 22.5,57.5 22.5,22.5" stroke="#4F46E5" stroke-width="4" fill="#EEF2FF"/>
+  <line x1="50" y1="40" x2="50" y2="75" stroke="#4F46E5" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="50" y1="40" x2="77.5" y2="57.5" stroke="#4F46E5" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="50" y1="40" x2="22.5" y2="57.5" stroke="#4F46E5" stroke-width="2" stroke-dasharray="4,3"/>
+  <circle cx="50" cy="40" r="2.5" fill="#4F46E5"/>
+  <text x="50" y="95" text-anchor="middle" font-size="10" fill="#6B7280">a</text>
+</svg>

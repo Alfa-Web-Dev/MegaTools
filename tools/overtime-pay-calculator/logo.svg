@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background circle gradient -->
+  <defs>
+    <radialGradient id="bg-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#16a34a" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#16a34a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <circle cx="50%" cy="50%" r="48%" fill="url(#bg-grad)" />
+
+  <!-- Clock Outline -->
+  <circle cx="46" cy="46" r="32" fill="none" stroke="#475569" stroke-width="4.5" />
+  
+  <!-- Clock ticks -->
+  <line x1="46" y1="18" x2="46" y2="22" stroke="#475569" stroke-width="3" stroke-linecap="round" />
+  <line x1="46" y1="70" x2="46" y2="74" stroke="#475569" stroke-width="3" stroke-linecap="round" />
+  <line x1="18" y1="46" x2="22" y2="46" stroke="#475569" stroke-width="3" stroke-linecap="round" />
+  <line x1="70" y1="46" x2="74" y2="46" stroke="#475569" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Clock Hands indicating overtime (e.g. past 5 o'clock/evening) -->
+  <line x1="46" y1="46" x2="46" y2="28" stroke="#475569" stroke-width="4.5" stroke-linecap="round" />
+  <line x1="46" y1="46" x2="62" y2="46" stroke="#16a34a" stroke-width="4.5" stroke-linecap="round" />
+  <circle cx="46" cy="46" r="4" fill="#334155" />
+
+  <!-- Dollar sign ($) representing premium pay / earnings -->
+  <g transform="translate(62, 54)">
+    <!-- Circular gold badge for the dollar sign -->
+    <circle cx="12" cy="12" r="16" fill="#16a34a" stroke="#ffffff" stroke-width="2.5" />
+    <!-- Dollar sign shape paths instead of text -->
+    <path d="M12 5 L12 19 M9 8 C9 8, 15 6, 15 10 C15 14, 9 12, 9 15 C9 19, 15 18, 15 18" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

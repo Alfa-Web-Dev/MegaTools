@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Octal representation (8) -->
+    <text x="20" y="25" font-family="monospace" font-size="12" font-weight="bold" fill="white">8</text>
+
+    <!-- Arrow pointing right -->
+    <path d="M25 32 L35 32 M30 28 L35 32 L30 36" stroke="white" stroke-width="2" fill="none"
+        stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- ASCII representation (A) -->
+    <text x="42" y="25" font-family="monospace" font-size="12" font-weight="bold" fill="white">A</text>
+
+    <!-- Numbers below showing conversion -->
+    <text x="18" y="45" font-family="monospace" font-size="8" fill="white">110</text>
+    <text x="28" y="45" font-family="monospace" font-size="8" fill="white">→</text>
+    <text x="38" y="45" font-family="monospace" font-size="8" fill="white">H</text>
+</svg>

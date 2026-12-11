@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-flask-liquid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="grad-badge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+
+  <!-- Liquid inside the flask (78% Actual Yield level) -->
+  <path d="M 43,72 L 85,72 L 98,96 A 6 6 0 0 1 93,104 L 35,104 A 6 6 0 0 1 30,96 Z" fill="url(#grad-flask-liquid)" opacity="0.85" />
+  
+  <!-- Bubbles floating up -->
+  <circle cx="56" cy="62" r="3" fill="#ffffff" opacity="0.6" />
+  <circle cx="70" cy="54" r="2" fill="#ffffff" opacity="0.5" />
+  <circle cx="62" cy="46" r="1.5" fill="#ffffff" opacity="0.4" />
+
+  <!-- Flask Outline -->
+  <path d="M 52,20 L 76,20 M 54,20 L 54,44 L 24,96 A 8 8 0 0 0 31,108 L 97,108 A 8 8 0 0 0 104,96 L 74,44 L 74,20" fill="none" stroke="#475569" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Dotted 100% Target Line (Theoretical Yield limit) -->
+  <line x1="49" y1="60" x2="79" y2="60" stroke="#f43f5e" stroke-width="2.5" stroke-dasharray="4 3" stroke-linecap="round" />
+  <text x="64" y="56" fill="#f43f5e" font-family="sans-serif" font-size="7" font-weight="bold" text-anchor="middle" letter-spacing="0.5">THEORETICAL</text>
+
+  <!-- Actual Yield Label -->
+  <text x="64" y="86" fill="#ffffff" font-family="sans-serif" font-size="8" font-weight="extrabold" text-anchor="middle" opacity="0.9">ACTUAL</text>
+
+  <!-- Percentage Badge in bottom right corner -->
+  <circle cx="96" cy="92" r="18" fill="url(#grad-badge)" stroke="#ffffff" stroke-width="2.5" filter="drop-shadow(0px 2px 4px rgba(0,0,0,0.15))" />
+  <text x="96" y="97" fill="#ffffff" font-family="sans-serif" font-size="15" font-weight="black" text-anchor="middle">%</text>
+</svg>

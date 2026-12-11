@@ -1,0 +1,12 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Input-Dr9wXVXA.js";import{n as a,r as o,t as s}from"./Right-BAFGYpFE.js";import{t as c}from"./RenderTool-CqGg35qI.js";import{t as l}from"./umd-Bj9PVd0h.js";var u=e(t(),1),d=e(l(),1),f=n(),p=`{
+  "product_id": "prd_2048",
+  "title": "Wireless Keyboard",
+  "in_stock": true,
+  "price": 89.99,
+  "tags": ["peripherals", "wireless"],
+  "specs": {
+    "layout": "US",
+    "battery_hours": 120
+  }
+}`;function m(e){let t=e.trim().replace(/[^a-zA-Z0-9_]/g,``);return t?/^[A-Za-z_]/.test(t)?t:`Type${t}`:`Root`}function h(e){return e.split(`
+`).filter(e=>e.trim().startsWith(`case class `)).length}function g(){let[e,t]=(0,u.useState)(p),[n,c]=(0,u.useState)(`Product`),[l,g]=(0,u.useState)(``),[_,v]=(0,u.useState)(0),[y,b]=(0,u.useState)(``);return(0,u.useEffect)(()=>{let t=setTimeout(()=>{if(!e.trim())g(``),v(0),b(``);else try{JSON.parse(e);let t=(0,d.default)(e,{lang:`scala`}).replace(/\bRootInterface\b/g,m(n));g(t.trim()),v(h(t)),b(``)}catch(e){g(``),v(0),b(e instanceof Error?e.message:`Failed to convert JSON to Scala case classes.`)}},300);return()=>{clearTimeout(t)}},[e,n]),(0,f.jsxs)(o,{children:[(0,f.jsxs)(a,{children:[(0,f.jsx)(`div`,{className:`mb-4`,children:(0,f.jsx)(i,{id:`scala-class-name`,label:`Root Case Class Name`,value:n,onChange:e=>c(e.target.value),placeholder:`Product`})}),(0,f.jsx)(r,{label:`JSON Input`,value:e,onChange:e=>t(e.target.value),language:`json`,rows:22,sample:p,showFileUploadButton:!0,fileUploadAccepts:`.json,.txt`,downloadFileName:`sample.json`,placeholder:`Paste JSON to generate Scala case classes...`})]}),(0,f.jsxs)(s,{children:[(0,f.jsxs)(`div`,{className:`mb-4 rounded-lg bg-blue-50 p-4 text-center`,children:[(0,f.jsx)(`p`,{className:`mb-1 text-sm text-gray-600`,children:`Generated Case Classes`}),(0,f.jsx)(`p`,{className:`text-3xl font-bold text-primary-600`,children:y?`---`:_}),(0,f.jsx)(`p`,{className:`mt-1 text-xs text-gray-500`,children:`Scala case classes inferred from your JSON structure`})]}),(0,f.jsx)(r,{name:`json-to-scala-case-class-output`,label:`Scala Output`,value:y?`Error: ${y}`:l,language:`scala`,readOnly:!0,rows:24,showClearButton:!1,showCopyButton:!y,showDownloadButton:!y,downloadFileName:`models.scala`,placeholder:`Generated Scala case classes will appear here...`})]})]})}c(g);

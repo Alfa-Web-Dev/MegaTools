@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <path d="M20,35 C20,25 30,25 30,35 C30,45 40,45 40,35 C40,25 50,25 50,35 C50,45 60,45 60,35 C60,25 70,25 70,35 C70,45 80,45 80,35" stroke="#4F46E5" stroke-width="3" fill="none"/>
+  <line x1="20" y1="35" x2="20" y2="65" stroke="#4F46E5" stroke-width="3"/>
+  <line x1="80" y1="35" x2="80" y2="65" stroke="#4F46E5" stroke-width="3"/>
+  <line x1="20" y1="65" x2="80" y2="65" stroke="#4F46E5" stroke-width="3"/>
+  <text x="50" y="52" text-anchor="middle" font-size="7" fill="#6B7280">L</text>
+  <text x="85" y="50" font-size="6" fill="#4F46E5">N</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#f3f4f6" stroke="#e5e7eb" stroke-width="2" />
+
+    <!-- HSI representation with intensity gradient -->
+    <circle cx="32" cy="32" r="20" fill="url(#hsiGradient)" opacity="0.8" />
+
+    <!-- Center circle for intensity -->
+    <circle cx="32" cy="32" r="8" fill="#ffffff" stroke="#6b7280" stroke-width="1" />
+
+    <!-- Saturation indicator -->
+    <circle cx="32" cy="12" r="3" fill="#8b5cf6" opacity="0.9" />
+
+    <!-- Intensity indicator -->
+    <circle cx="32" cy="52" r="3" fill="#6b7280" opacity="0.9" />
+
+    <!-- Hue indicator -->
+    <circle cx="52" cy="32" r="3" fill="#f59e0b" opacity="0.9" />
+
+    <!-- Gradient definition for HSI -->
+    <defs>
+        <radialGradient id="hsiGradient" cx="50%" cy="50%" r="50%">
+            <stop offset="0%" stop-color="#ffffff" />
+            <stop offset="25%" stop-color="#ff0000" />
+            <stop offset="50%" stop-color="#ffff00" />
+            <stop offset="75%" stop-color="#00ff00" />
+            <stop offset="100%" stop-color="#0000ff" />
+        </radialGradient>
+    </defs>
+</svg>

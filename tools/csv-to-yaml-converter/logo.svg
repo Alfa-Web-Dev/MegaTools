@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Rich Premium Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="fileGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5F6D" />
+      <stop offset="100%" stop-color="#FFC371" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#064E3B" flood-opacity="0.3" />
+    </filter>
+  </defs>
+
+  <!-- Premium green background base -->
+  <rect width="450" height="450" x="31" y="31" rx="90" fill="url(#bgGrad)" filter="url(#glow)" />
+
+  <!-- Background decorative connections -->
+  <path d="M 120,256 C 200,160 300,352 392,256" fill="none" stroke="#FFFFFF" stroke-width="6" opacity="0.15" stroke-dasharray="12 12" />
+
+  <!-- CSV File Icon (Left) -->
+  <g transform="translate(70, 110)" filter="url(#glow)">
+    <!-- Main page -->
+    <rect width="140" height="190" rx="16" fill="#FFFFFF" />
+    <!-- Grid representing CSV table cells -->
+    <rect x="20" y="30" width="30" height="15" rx="3" fill="#E2E8F0" />
+    <rect x="60" y="30" width="60" height="15" rx="3" fill="#CBD5E1" />
+    
+    <rect x="20" y="55" width="40" height="15" rx="3" fill="#E2E8F0" />
+    <rect x="70" y="55" width="50" height="15" rx="3" fill="#10B981" opacity="0.7" />
+    
+    <rect x="20" y="80" width="50" height="15" rx="3" fill="#E2E8F0" />
+    <rect x="80" y="80" width="40" height="15" rx="3" fill="#CBD5E1" />
+
+    <rect x="20" y="105" width="30" height="15" rx="3" fill="#E2E8F0" />
+    <rect x="60" y="105" width="60" height="15" rx="3" fill="#CBD5E1" />
+    
+    <!-- Red CSV Label -->
+    <rect x="25" y="140" width="90" height="30" rx="8" fill="#EF4444" />
+    <text x="70" y="161" font-family="sans-serif" font-weight="bold" font-size="16" fill="#FFFFFF" text-anchor="middle">CSV</text>
+  </g>
+
+  <!-- Transition Arrow -->
+  <g stroke="url(#fileGrad)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" filter="url(#glow)">
+    <path d="M 235,256 L 275,256" />
+    <path d="M 265,244 L 277,256 L 265,268" />
+  </g>
+
+  <!-- YAML File Icon (Right) -->
+  <g transform="translate(300, 210)" filter="url(#glow)">
+    <!-- Main page -->
+    <rect width="140" height="190" rx="16" fill="#FFFFFF" />
+    <!-- Indented lines representing YAML blocks -->
+    <!-- Level 1 -->
+    <rect x="20" y="30" width="60" height="12" rx="3" fill="#FF5F6D" />
+    <!-- Level 2 (Indented) -->
+    <rect x="40" y="50" width="20" height="12" rx="3" fill="#CBD5E1" />
+    <rect x="65" y="50" width="55" height="12" rx="3" fill="#FFC371" />
+    <!-- Level 2 (Indented) -->
+    <rect x="40" y="70" width="20" height="12" rx="3" fill="#CBD5E1" />
+    <rect x="65" y="70" width="40" height="12" rx="3" fill="#E2E8F0" />
+
+    <!-- Level 1 -->
+    <rect x="20" y="95" width="50" height="12" rx="3" fill="#FF5F6D" />
+    <!-- Level 2 (Indented) -->
+    <rect x="40" y="115" width="25" height="12" rx="3" fill="#CBD5E1" />
+    <rect x="70" y="115" width="50" height="12" rx="3" fill="#FFC371" />
+
+    <!-- Orange/Red YAML Label -->
+    <rect x="25" y="140" width="90" height="30" rx="8" fill="#F59E0B" />
+    <text x="70" y="161" font-family="sans-serif" font-weight="bold" font-size="16" fill="#FFFFFF" text-anchor="middle">YAML</text>
+  </g>
+</svg>

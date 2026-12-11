@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="unit-title">
+  <title id="unit-title">Balance scales, measuring ruler and thermometer</title>
+  <ellipse cx="48" cy="88" rx="41" ry="4" fill="#123C44" opacity=".12"/>
+  <path d="M42 18V70M29 71H55" stroke="#B78B4F" stroke-width="6"/>
+  <path d="M13 26L66 18" stroke="#B45309" stroke-width="4"/>
+  <circle cx="42" cy="22" r="5" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M17 27L7 49M17 27L28 49M62 20L51 43M62 20L73 43" stroke="#123C44" stroke-width="2"/>
+  <path d="M5 49H30C28 65 8 65 5 49Z" fill="#5EEAD4" stroke="#115E59" stroke-width="2"/>
+  <path d="M49 43H75C72 59 52 59 49 43Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M11 53H23M55 47H68" stroke="#A7F3D0" stroke-width="2"/>
+  <path d="M77 15C77 6 89 6 89 15V55C100 69 74 77 74 62C74 59 75 57 77 55Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M83 23V61" stroke="#F97066" stroke-width="4"/>
+  <circle cx="83" cy="62" r="6" fill="#F97066" stroke="#9A3412" stroke-width="1.5"/>
+  <path d="M87 22H90M87 31H90M87 40H90" stroke="#B78B4F" stroke-width="1.5"/>
+  <g transform="rotate(-8 44 80)">
+    <rect x="6" y="73" width="76" height="15" rx="2" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+    <path d="M15 74V82M24 74V78M33 74V82M42 74V78M51 74V82M60 74V78M69 74V82" stroke="#B45309" stroke-width="2"/>
+  </g>
+  <path d="M26 8H60M55 3L60 8L55 13M58 66H24M29 61L24 66L29 71" stroke="#0D9488" stroke-width="2.5"/>
+</svg>

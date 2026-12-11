@@ -1,0 +1,39 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circles for visual balance -->
+    <circle cx="20" cy="20" r="6" fill="#10B981" />
+    <circle cx="44" cy="44" r="6" fill="#F59E0B" />
+
+    <!-- JSON string representation (left side) -->
+    <g transform="translate(12, 16)">
+        <!-- String box -->
+        <rect x="0" y="0" width="20" height="32" rx="3" fill="#10B981" />
+        <rect x="2" y="2" width="16" height="28" rx="2" fill="white" />
+        <!-- String text -->
+        <text x="10" y="8" font-family="Arial, sans-serif" font-size="6" font-weight="bold"
+            text-anchor="middle" fill="#10B981">STRING</text>
+        <!-- JSON string representation -->
+        <text x="3" y="14" font-family="monospace" font-size="2.5" fill="#10B981">"{...}"</text>
+        <text x="3" y="18" font-family="monospace" font-size="2.5" fill="#10B981">JSON</text>
+        <text x="3" y="22" font-family="monospace" font-size="2.5" fill="#10B981">String</text>
+    </g>
+
+    <!-- Arrow indicating decoding (reversed) -->
+    <g transform="translate(32, 32)">
+        <path d="M8 0 L-8 0 M-4 -4 L-8 0 L-4 4" stroke="#6B7280" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Decoded JSON representation (right side) -->
+    <g transform="translate(40, 16)">
+        <!-- JSON bracket -->
+        <rect x="0" y="0" width="20" height="32" rx="3" fill="#F59E0B" />
+        <rect x="2" y="2" width="16" height="28" rx="2" fill="white" />
+        <!-- JSON text -->
+        <text x="10" y="8" font-family="Arial, sans-serif" font-size="6" font-weight="bold"
+            text-anchor="middle" fill="#F59E0B">JSON</text>
+        <!-- Key-value representation -->
+        <text x="4" y="14" font-family="monospace" font-size="3" fill="#F59E0B">"key":</text>
+        <text x="4" y="18" font-family="monospace" font-size="3" fill="#F59E0B">"value"</text>
+        <text x="4" y="22" font-family="monospace" font-size="3" fill="#F59E0B">"num": 123</text>
+    </g>
+</svg>

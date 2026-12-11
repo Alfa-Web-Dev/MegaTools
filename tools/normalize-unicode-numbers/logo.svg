@@ -1,0 +1,29 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#EF4444" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Input numbers -->
+    <text x="20" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">①</text>
+    <text x="28" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">②</text>
+    <text x="36" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">③</text>
+    <text x="44" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">④</text>
+
+    <!-- Normalize arrow -->
+    <path d="M32 32 L32 40" stroke="#EF4444" stroke-width="2" stroke-linecap="round" />
+    <path d="M28 36 L32 40 L36 36" stroke="#EF4444" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" />
+
+    <!-- Normalized numbers -->
+    <text x="20" y="48" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">1</text>
+    <text x="28" y="48" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">2</text>
+    <text x="36" y="48" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">3</text>
+    <text x="44" y="48" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">4</text>
+</svg>

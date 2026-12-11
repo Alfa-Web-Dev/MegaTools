@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Image frame -->
+    <rect x="8" y="8" width="48" height="36" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" />
+
+    <!-- Color wheel representing hue -->
+    <circle cx="32" cy="26" r="12" fill="url(#hueGradient)" stroke="#374151" stroke-width="1.5" />
+
+    <!-- Hue adjustment arrow -->
+    <path d="M20 26 L28 22 L28 30 Z" fill="#3b82f6" />
+    <path d="M44 26 L36 22 L36 30 Z" fill="#ef4444" />
+
+    <!-- Center dot -->
+    <circle cx="32" cy="26" r="2" fill="#374151" />
+
+    <!-- Gradient definition for hue wheel -->
+    <defs>
+        <linearGradient id="hueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#ff0000;stop-opacity:1" />
+            <stop offset="16.67%" style="stop-color:#ffff00;stop-opacity:1" />
+            <stop offset="33.33%" style="stop-color:#00ff00;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#00ffff;stop-opacity:1" />
+            <stop offset="66.67%" style="stop-color:#0000ff;stop-opacity:1" />
+            <stop offset="83.33%" style="stop-color:#ff00ff;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#ff0000;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+</svg>

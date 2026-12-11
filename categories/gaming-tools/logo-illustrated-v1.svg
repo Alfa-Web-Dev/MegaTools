@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="gaming-title">
+  <title id="gaming-title">Game controller, playing card and dice</title>
+  <ellipse cx="48" cy="88" rx="41" ry="4" fill="#123C44" opacity=".12"/>
+  <g transform="rotate(-13 26 32)">
+    <rect x="11" y="8" width="29" height="43" rx="4" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+    <path d="M25 19C17 10 11 24 25 32C39 24 33 10 25 19Z" fill="#F97066" stroke="#9A3412" stroke-width="1.5"/>
+    <path d="M17 38H26M17 43H22" stroke="#D6A450" stroke-width="2"/>
+  </g>
+  <path d="M49 28C42 26 36 28 32 35L19 62C12 78 23 87 32 76L42 66H63L73 76C84 87 94 78 87 62L76 35C73 28 66 26 59 28Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M47 23C40 21 34 23 30 30L17 57C10 73 21 82 30 71L40 61H61L71 71C82 82 92 73 85 57L74 30C71 23 64 21 57 23Z" fill="#334E68" stroke="#123C44" stroke-width="2"/>
+  <path d="M31 32H39V40H47V48H39V56H31V48H23V40H31Z" fill="#FFF2D9" stroke="#123C44" stroke-width="2"/>
+  <circle cx="67" cy="35" r="4" fill="#F97066" stroke="#9A3412" stroke-width="1.5"/>
+  <circle cx="77" cy="45" r="4" fill="#FCD34D" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="57" cy="45" r="4" fill="#38BDF8" stroke="#075985" stroke-width="1.5"/>
+  <circle cx="67" cy="55" r="4" fill="#4ADE80" stroke="#0F766E" stroke-width="1.5"/>
+  <path d="M49 49H53M50 30H55" stroke="#94A3B8" stroke-width="2"/>
+  <g transform="rotate(12 22 73)">
+    <rect x="7" y="58" width="29" height="29" rx="5" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+    <path d="M12 62H27" stroke="#FFFBEB" stroke-width="2"/>
+    <g fill="#123C44"><circle cx="15" cy="66" r="2.5"/><circle cx="28" cy="66" r="2.5"/><circle cx="21.5" cy="72.5" r="2.5"/><circle cx="15" cy="79" r="2.5"/><circle cx="28" cy="79" r="2.5"/></g>
+  </g>
+</svg>

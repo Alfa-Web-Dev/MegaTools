@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="utilities-title">
+  <title id="utilities-title">Everyday camera, stopwatch and sticky checklist</title>
+  <ellipse cx="48" cy="88" rx="41" ry="4" fill="#123C44" opacity=".12"/>
+  <path d="M66 8H77V15H66ZM84 21L89 16" fill="#FCD34D" stroke="#B45309" stroke-width="3"/>
+  <circle cx="72" cy="35" r="22" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <circle cx="72" cy="35" r="16" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M72 22V26M72 44V48M59 35H63M81 35H85M72 35L80 28" stroke="#123C44" stroke-width="2"/>
+  <circle cx="72" cy="35" r="2.5" fill="#F97066"/>
+  <path d="M9 34H19L24 25H43L48 34H57C61 34 63 36 63 40V66C63 70 61 72 57 72H9C5 72 3 70 3 66V40C3 36 5 34 9 34Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M4 43H62V63H4Z" fill="#0D9488"/>
+  <rect x="9" y="36" width="10" height="5" rx="1" fill="#FCD34D" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="34" cy="53" r="16" fill="#334E68" stroke="#123C44" stroke-width="2"/>
+  <circle cx="34" cy="53" r="10" fill="#38BDF8" stroke="#BAE6FD" stroke-width="2"/>
+  <path d="M29 48C31 45 35 45 38 47" stroke="#E0F2FE" stroke-width="2"/>
+  <circle cx="54" cy="39" r="2" fill="#F97066"/>
+  <g transform="rotate(8 65 73)">
+    <path d="M44 55H86V79L76 89H44Z" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+    <path d="M76 89V79H86" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+    <path d="M51 64L54 67L59 61M51 76L54 79L59 73" stroke="#0F766E" stroke-width="2"/>
+    <path d="M64 65H79M64 77H72" stroke="#B45309" stroke-width="2"/>
+  </g>
+</svg>

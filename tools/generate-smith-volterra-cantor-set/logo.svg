@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="100%" stop-color="#e11d48" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="100" height="100" rx="20" fill="#0f172a" />
+  
+  <!-- Smith-Volterra-Cantor Levels (Fat Cantor Set - Gaps Shrink Rapidly) -->
+  <!-- Level 0 -->
+  <rect x="10" y="20" width="80" height="6" rx="3" fill="url(#roseGrad)" />
+  
+  <!-- Level 1 (Removed middle 1/4 -> gap = 20px, left & right = 30px each) -->
+  <rect x="10" y="36" width="30" height="6" rx="3" fill="url(#roseGrad)" />
+  <rect x="60" y="36" width="30" height="6" rx="3" fill="url(#roseGrad)" />
+  
+  <!-- Level 2 (Removed 1/16 of each segment's parent length = 5px gap from each. Midpoints of [10,40] and [60,90] are 25 and 75. Gaps are 5px wide -> [22.5, 27.5] and [72.5, 77.5] are removed. Left & right remaining are 12.5px each.) -->
+  <rect x="10" y="52" width="12.5" height="6" rx="2" fill="url(#roseGrad)" />
+  <rect x="27.5" y="52" width="12.5" height="6" rx="2" fill="url(#roseGrad)" />
+  
+  <rect x="60" y="52" width="12.5" height="6" rx="2" fill="url(#roseGrad)" />
+  <rect x="77.5" y="52" width="12.5" height="6" rx="2" fill="url(#roseGrad)" />
+  
+  <!-- Level 3 (Gaps are even thinner: 1.25px each. Midpoints of [10, 22.5], [27.5, 40], etc. Remaining intervals are thick, showing the "fatness" of this Cantor set!) -->
+  <rect x="10" y="68" width="5.625" height="6" rx="1.5" fill="url(#roseGrad)" />
+  <rect x="16.875" y="68" width="5.625" height="6" rx="1.5" fill="url(#roseGrad)" />
+  
+  <rect x="27.5" y="68" width="5.625" height="6" rx="1.5" fill="url(#roseGrad)" />
+  <rect x="34.375" y="68" width="5.625" height="6" rx="1.5" fill="url(#roseGrad)" />
+  
+  <rect x="60" y="68" width="5.625" height="6" rx="1.5" fill="url(#roseGrad)" />
+  <rect x="66.875" y="68" width="5.625" height="6" rx="1.5" fill="url(#roseGrad)" />
+  
+  <rect x="77.5" y="68" width="5.625" height="6" rx="1.5" fill="url(#roseGrad)" />
+  <rect x="84.375" y="68" width="5.625" height="6" rx="1.5" fill="url(#roseGrad)" />
+</svg>

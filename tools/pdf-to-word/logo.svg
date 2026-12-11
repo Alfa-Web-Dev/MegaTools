@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="6" width="30" height="40" rx="3" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <path d="M8 16h30" stroke="#DC2626" stroke-width="2"/>
+  <text x="14" y="34" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#DC2626">PDF</text>
+  <rect x="26" y="18" width="30" height="40" rx="3" fill="#DBEAFE" stroke="#2563EB" stroke-width="2"/>
+  <path d="M30 26h22M30 34h18M30 42h14" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+  <path d="M48 18v8h8" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="list-title">
+  <title id="list-title">Organized checklist, sorting arrows and filter funnel</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <rect x="24" y="9" width="53" height="66" rx="5" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <rect x="17" y="16" width="53" height="66" rx="5" fill="#E9D4B0" stroke="#B78B4F" stroke-width="2"/>
+  <rect x="10" y="23" width="53" height="66" rx="5" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M18 31H45" stroke="#B78B4F" stroke-width="2"/>
+  <rect x="18" y="40" width="9" height="9" rx="2" fill="#D1FAE5" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="18" y="56" width="9" height="9" rx="2" fill="#D1FAE5" stroke="#0F766E" stroke-width="1.5"/>
+  <rect x="18" y="72" width="9" height="9" rx="2" fill="#FFF2D9" stroke="#B78B4F" stroke-width="1.5"/>
+  <path d="M20 44L23 47L28 41M20 60L23 63L28 57" stroke="#0F766E" stroke-width="2"/>
+  <path d="M34 43H54M34 48H47M34 59H54M34 64H50M34 75H47M34 80H42" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M81 13V42M75 19L81 13L87 19M91 49L85 55L79 49M85 55V26" stroke="#075985" stroke-width="3"/>
+  <path d="M56 57H91L78 72V84L68 89V72Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <ellipse cx="73.5" cy="57" rx="17.5" ry="5" fill="#5EEAD4" stroke="#115E59" stroke-width="2"/>
+  <path d="M65 58H82" stroke="#F0FDFA" stroke-width="2"/>
+  <circle cx="67" cy="13" r="2" fill="#FCD34D"/>
+</svg>

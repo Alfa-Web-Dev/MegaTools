@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Battlefield Green Background -->
+  <rect width="100" height="100" rx="20" fill="url(#bg-gradient)" />
+  
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F766E" />
+      <stop offset="50%" stop-color="#0D9488" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    
+    <!-- Highlight cell gradient -->
+    <linearGradient id="glow-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- 5x5 Matrix Layout (A, D, F, G, X) -->
+  <!-- Outer grid frame -->
+  <rect x="22" y="22" width="56" height="56" rx="6" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2" />
+  
+  <!-- Grid Lines -->
+  <!-- Horizontal -->
+  <line x1="22" y1="33.2" x2="78" y2="33.2" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="22" y1="44.4" x2="78" y2="44.4" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="22" y1="55.6" x2="78" y2="55.6" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="22" y1="66.8" x2="78" y2="66.8" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  
+  <!-- Vertical -->
+  <line x1="33.2" y1="22" x2="33.2" y2="78" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="44.4" y1="22" x2="44.4" y2="78" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="55.6" y1="22" x2="55.6" y2="78" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="66.8" y1="22" x2="66.8" y2="78" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+
+  <!-- Headers: A D F G X on the outer border -->
+  <!-- Top Headers -->
+  <text x="27.6" y="16" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">A</text>
+  <text x="38.8" y="16" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">D</text>
+  <text x="50" y="16" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">F</text>
+  <text x="61.2" y="16" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">G</text>
+  <text x="72.4" y="16" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">X</text>
+
+  <!-- Left Headers -->
+  <text x="14" y="30.6" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">A</text>
+  <text x="14" y="41.8" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">D</text>
+  <text x="14" y="53" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">F</text>
+  <text x="14" y="64.2" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">G</text>
+  <text x="14" y="75.4" font-family="sans-serif" font-size="8" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">X</text>
+
+  <!-- Fractionating Highlights (Mapping a specific letter) -->
+  <!-- Target Cell highlight at row G (64.2), col A (27.6) -->
+  <rect x="23.5" y="57" width="8.5" height="8.5" rx="1.5" fill="url(#glow-gradient)" />
+  <text x="27.7" y="63" font-family="monospace" font-size="6.5" font-weight="bold" fill="#1E293B">H</text>
+
+  <!-- Highlight coordinates lines showing mapping -->
+  <!-- Horizontal map line -->
+  <line x1="22" y1="61.2" x2="27.6" y2="61.2" stroke="#FBBF24" stroke-width="1.5" />
+  <!-- Vertical map line -->
+  <line x1="27.6" y1="22" x2="27.6" y2="57" stroke="#FBBF24" stroke-width="1.5" stroke-dasharray="2 1" />
+
+  <!-- Other sample letters in grid for organic look -->
+  <text x="38.8" y="29.2" font-family="monospace" font-size="6.5" fill="#F8FAFC" fill-opacity="0.6" text-anchor="middle">A</text>
+  <text x="50" y="40.4" font-family="monospace" font-size="6.5" fill="#F8FAFC" fill-opacity="0.6" text-anchor="middle">D</text>
+  <text x="61.2" y="51.6" font-family="monospace" font-size="6.5" fill="#F8FAFC" fill-opacity="0.6" text-anchor="middle">F</text>
+  <text x="72.4" y="74" font-family="monospace" font-size="6.5" fill="#F8FAFC" fill-opacity="0.6" text-anchor="middle">X</text>
+
+  <!-- Alphabetical Column Transposition representation at the bottom -->
+  <g transform="translate(0, 8)">
+    <rect x="25" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.2" />
+    <rect x="36" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.4" />
+    <rect x="47" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.2" />
+    <rect x="58" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.2" />
+    <rect x="69" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.3" />
+    
+    <!-- Arrows showing sorting swap -->
+    <path d="M 31 81 Q 40 85, 47 81" fill="none" stroke="#F59E0B" stroke-width="1" marker-end="url(#arrow)" />
+  </g>
+</svg>

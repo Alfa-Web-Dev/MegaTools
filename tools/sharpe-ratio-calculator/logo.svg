@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Risk-free rate baseline -->
+  <line x1="6" y1="44" x2="58" y2="44" stroke="#D1D5DB" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 3"/>
+  <!-- Portfolio return line (upward slope = positive Sharpe) -->
+  <path d="M8 48l14-12 14-6 14-2 6 2" stroke="#10B981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Volatility/Risk bars (deviation from line) -->
+  <line x1="18" y1="24" x2="18" y2="36" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="28" y1="20" x2="28" y2="36" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="38" y1="18" x2="38" y2="36" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="48" y1="20" x2="48" y2="36" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Ratio formula badge: R / sigma -->
+  <circle cx="50" cy="11" r="8" fill="#10B981"/>
+  <text x="46" y="15" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#fff">R/&#963;</text>
+</svg>

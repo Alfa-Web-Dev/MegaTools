@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+
+    <!-- Original colorful rectangle (slightly transparent) -->
+    <rect x="8" y="16" width="20" height="20" rx="2" fill="#E5E7EB" opacity="0.6" />
+
+    <!-- Two-color result rectangle -->
+    <rect x="36" y="16" width="20" height="20" rx="2" fill="#000000" />
+
+    <!-- Two-color pattern inside -->
+    <rect x="36" y="16" width="10" height="10" fill="#ffffff" />
+    <rect x="46" y="26" width="10" height="10" fill="#ffffff" />
+
+    <!-- Conversion arrow -->
+    <path d="M30 26 L34 26 M32 24 L34 26 M32 28 L34 26" stroke="#6B7280" stroke-width="2"
+        stroke-linecap="round" />
+
+    <!-- Color indicators -->
+    <circle cx="12" cy="44" r="4" fill="#3B82F6" />
+    <circle cx="28" cy="44" r="4" fill="#EF4444" />
+    <circle cx="44" cy="44" r="4" fill="#000000" />
+    <circle cx="60" cy="44" r="4" fill="#ffffff" stroke="#6B7280" stroke-width="1" />
+
+    <!-- Arrow between color indicators -->
+    <path d="M16 44 L24 44 M20 42 L24 44 M20 46 L24 44" stroke="#6B7280" stroke-width="1.5"
+        stroke-linecap="round" />
+    <path d="M32 44 L40 44 M36 42 L40 44 M36 46 L40 44" stroke="#6B7280" stroke-width="1.5"
+        stroke-linecap="round" />
+</svg>

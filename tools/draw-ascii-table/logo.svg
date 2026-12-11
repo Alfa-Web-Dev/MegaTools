@@ -1,0 +1,47 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+
+    <!-- Table structure -->
+    <rect x="8" y="12" width="48" height="40" rx="2" fill="white" stroke="#D1D5DB" stroke-width="1" />
+
+    <!-- Table rows -->
+    <line x1="8" y1="20" x2="56" y2="20" stroke="#E5E7EB" stroke-width="1" />
+    <line x1="8" y1="28" x2="56" y2="28" stroke="#E5E7EB" stroke-width="1" />
+    <line x1="8" y1="36" x2="56" y2="36" stroke="#E5E7EB" stroke-width="1" />
+    <line x1="8" y1="44" x2="56" y2="44" stroke="#E5E7EB" stroke-width="1" />
+
+    <!-- Table columns -->
+    <line x1="20" y1="12" x2="20" y2="52" stroke="#E5E7EB" stroke-width="1" />
+    <line x1="32" y1="12" x2="32" y2="52" stroke="#E5E7EB" stroke-width="1" />
+    <line x1="44" y1="12" x2="44" y2="52" stroke="#E5E7EB" stroke-width="1" />
+
+    <!-- ASCII characters -->
+    <text x="14" y="18" font-family="monospace" font-size="6" fill="#374151" text-anchor="middle">65</text>
+    <text x="26" y="18" font-family="monospace" font-size="6" fill="#3B82F6" text-anchor="middle">41</text>
+    <text x="38" y="18" font-family="monospace" font-size="6" fill="#10B981" text-anchor="middle">A</text>
+
+    <text x="14" y="26" font-family="monospace" font-size="6" fill="#374151" text-anchor="middle">66</text>
+    <text x="26" y="26" font-family="monospace" font-size="6" fill="#3B82F6" text-anchor="middle">42</text>
+    <text x="38" y="26" font-family="monospace" font-size="6" fill="#10B981" text-anchor="middle">B</text>
+
+    <text x="14" y="34" font-family="monospace" font-size="6" fill="#374151" text-anchor="middle">67</text>
+    <text x="26" y="34" font-family="monospace" font-size="6" fill="#3B82F6" text-anchor="middle">43</text>
+    <text x="38" y="34" font-family="monospace" font-size="6" fill="#10B981" text-anchor="middle">C</text>
+
+    <text x="14" y="42" font-family="monospace" font-size="6" fill="#374151" text-anchor="middle">68</text>
+    <text x="26" y="42" font-family="monospace" font-size="6" fill="#3B82F6" text-anchor="middle">44</text>
+    <text x="38" y="42" font-family="monospace" font-size="6" fill="#10B981" text-anchor="middle">D</text>
+
+    <!-- Header labels -->
+    <text x="14" y="16" font-family="monospace" font-size="4" fill="#6B7280" text-anchor="middle">
+        Dec</text>
+    <text x="26" y="16" font-family="monospace" font-size="4" fill="#6B7280" text-anchor="middle">
+        Hex</text>
+    <text x="38" y="16" font-family="monospace" font-size="4" fill="#6B7280" text-anchor="middle">
+        Char</text>
+
+    <!-- ASCII symbol -->
+    <text x="32" y="8" font-family="monospace" font-size="8" fill="#1F2937" text-anchor="middle"
+        font-weight="bold">ASCII</text>
+</svg>

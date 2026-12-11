@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" color="#10b981">
+  <!-- Pythagoras Tree recursive square trunk and branches -->
+  <!-- Base Trunk Square -->
+  <polygon points="40,75 60,75 60,95 40,95" fill="rgba(16, 185, 129, 0.1)" />
+  <!-- Left branch square -->
+  <polygon points="25,50 45,35 60,55 40,70" fill="rgba(16, 185, 129, 0.2)" />
+  <!-- Right branch square -->
+  <polygon points="60,55 75,35 90,50 75,70" fill="rgba(16, 185, 129, 0.2)" />
+  <!-- Splitting Triangle -->
+  <polygon points="40,70 60,70 50,55" fill="none" />
+</svg>

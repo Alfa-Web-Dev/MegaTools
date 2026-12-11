@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#10B981" />
+
+    <!-- Text lines -->
+    <rect x="12" y="16" width="40" height="3" rx="1.5" fill="white" />
+    <rect x="12" y="22" width="40" height="3" rx="1.5" fill="white" />
+    <rect x="12" y="28" width="40" height="3" rx="1.5" fill="white" />
+    <rect x="12" y="34" width="40" height="3" rx="1.5" fill="white" />
+    <rect x="12" y="40" width="40" height="3" rx="1.5" fill="white" />
+    <rect x="12" y="46" width="40" height="3" rx="1.5" fill="white" />
+
+    <!-- Remove icon -->
+    <circle cx="48" cy="24" r="8" fill="white" />
+    <path d="M44 24L52 24" stroke="#10B981" stroke-width="2" stroke-linecap="round" />
+</svg>

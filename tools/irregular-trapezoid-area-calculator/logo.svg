@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <!-- Background circle/base -->
+  <circle cx="32" cy="32" r="30" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  
+  <!-- Irregular Trapezoid shape -->
+  <polygon points="10,48 54,48 42,20 18,20" fill="#93C5FD" fill-opacity="0.5" stroke="#1D4ED8" stroke-width="2.5" stroke-linejoin="round"/>
+  
+  <!-- Height altitude line -->
+  <line x1="22" y1="20" x2="22" y2="48" stroke="#DC2626" stroke-width="2" stroke-dasharray="2.5 2"/>
+  <rect x="22" y="42" width="6" height="6" fill="none" stroke="#DC2626" stroke-width="1"/>
+  
+  <!-- Diagonal line -->
+  <line x1="10" y1="48" x2="42" y2="20" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="2 2"/>
+  
+  <!-- Midsegment / median -->
+  <line x1="14" y1="34" x2="48" y2="34" stroke="#10B981" stroke-width="1.5" stroke-dasharray="3 2"/>
+</svg>

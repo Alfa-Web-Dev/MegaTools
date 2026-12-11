@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="12" width="48" height="40" rx="4" stroke="#3B82F6" stroke-width="2" fill="none"/>
+  <text x="32" y="32" text-anchor="middle" font-family="monospace" font-size="7" fill="#3B82F6">-webkit-</text>
+  <text x="32" y="42" text-anchor="middle" font-family="monospace" font-size="7" fill="#3B82F6">-moz-</text>
+  <text x="32" y="22" text-anchor="middle" font-family="monospace" font-size="7" fill="#3B82F6">-ms-</text>
+  <line x1="16" y1="12" x2="16" y2="52" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.3"/>
+  <line x1="48" y1="12" x2="48" y2="52" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="3 2" opacity="0.3"/>
+</svg>

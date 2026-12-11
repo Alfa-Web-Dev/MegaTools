@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <!-- Grid representation -->
+  <path d="M10 50h44M14 10v40" stroke="#e2e8f0" stroke-width="2" stroke-linecap="round" />
+  
+  <!-- Exponential growth curve -->
+  <path d="M14 46c10 0 16-2 22-8s8-18 18-24" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" />
+  
+  <!-- Growth Arrowhead -->
+  <path d="M46 14h8v8" stroke="#3b82f6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Accent growth dots -->
+  <circle cx="54" cy="14" r="4" fill="#10b981" />
+  <circle cx="36" cy="38" r="3" fill="#10b981" />
+  <circle cx="24" cy="44" r="2" fill="#10b981" />
+</svg>

@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="#F0F9FF" />
+    <rect x="8" y="8" width="48" height="48" rx="8" stroke="#0EA5E9" stroke-width="2" />
+    <circle cx="24" cy="24" r="12" fill="#FFFFFF" />
+    <circle cx="24" cy="24" r="12" stroke="#BAE6FD" stroke-width="1" />
+    <path d="M24 16V24H30" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" />
+    <circle cx="24" cy="24" r="2" fill="#0EA5E9" />
+    <circle cx="40" cy="40" r="12" fill="#FFFFFF" />
+    <circle cx="40" cy="40" r="12" stroke="#BAE6FD" stroke-width="1" />
+    <path d="M40 32V40H46" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" />
+    <circle cx="40" cy="40" r="2" fill="#0EA5E9" />
+    <path d="M36 28L28 36" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" />
+    <path d="M32 24L24 32" stroke="#0EA5E9" stroke-width="1" stroke-linecap="round" opacity="0.6" />
+    <path d="M40 32L32 40" stroke="#0EA5E9" stroke-width="1" stroke-linecap="round" opacity="0.6" />
+    <text x="32" y="56" font-family="Arial" font-size="8" fill="#0EA5E9" text-anchor="middle">
+        Duration</text>
+    <path d="M20 20L22 22" stroke="#0EA5E9" stroke-width="1" stroke-linecap="round" />
+    <path d="M42 42L44 44" stroke="#0EA5E9" stroke-width="1" stroke-linecap="round" />
+    <path d="M20 44L22 42" stroke="#0EA5E9" stroke-width="1" stroke-linecap="round" />
+    <path d="M42 20L44 22" stroke="#0EA5E9" stroke-width="1" stroke-linecap="round" />
+</svg>

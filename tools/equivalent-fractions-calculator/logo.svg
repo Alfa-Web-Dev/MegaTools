@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="24" fill="#F0FDF4"/>
+  <g transform="translate(15,20)">
+    <text x="15" y="16" font-family="serif" font-size="20" font-weight="bold" fill="#15803D" text-anchor="middle">1</text>
+    <line x1="0" y1="22" x2="30" y2="22" stroke="#15803D" stroke-width="1.5"/>
+    <text x="15" y="40" font-family="serif" font-size="20" font-weight="bold" fill="#15803D" text-anchor="middle">5</text>
+  </g>
+  <text x="52" y="50" font-family="serif" font-size="24" font-weight="bold" fill="#22C55E" text-anchor="middle">=</text>
+  <g transform="translate(65,20)">
+    <text x="15" y="16" font-family="serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">2</text>
+    <line x1="0" y1="22" x2="30" y2="22" stroke="#16A34A" stroke-width="1.5"/>
+    <text x="15" y="40" font-family="serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">10</text>
+  </g>
+  <g transform="translate(15,65)">
+    <text x="15" y="16" font-family="serif" font-size="20" font-weight="bold" fill="#22C55E" text-anchor="middle">3</text>
+    <line x1="0" y1="22" x2="30" y2="22" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="15" y="40" font-family="serif" font-size="20" font-weight="bold" fill="#22C55E" text-anchor="middle">15</text>
+  </g>
+  <text x="52" y="95" font-family="serif" font-size="24" font-weight="bold" fill="#22C55E" text-anchor="middle">=</text>
+  <g transform="translate(65,65)">
+    <text x="15" y="16" font-family="serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">4</text>
+    <line x1="0" y1="22" x2="30" y2="22" stroke="#16A34A" stroke-width="1.5"/>
+    <text x="15" y="40" font-family="serif" font-size="20" font-weight="bold" fill="#16A34A" text-anchor="middle">20</text>
+  </g>
+</svg>

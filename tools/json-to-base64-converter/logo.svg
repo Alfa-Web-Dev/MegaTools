@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#1e3a5f"/>
+  <path fill="#fbbf24" d="M18 20h10v6H18V20zm0 10h10v6H18v-6zm14-10h14v6H32v-6zm0 10h14v6H32v-6z"/>
+  <text x="32" y="52" text-anchor="middle" fill="#93c5fd" font-family="system-ui,sans-serif" font-size="11" font-weight="700">B64</text>
+</svg>

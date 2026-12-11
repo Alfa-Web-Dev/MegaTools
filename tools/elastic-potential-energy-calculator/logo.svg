@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#4F46E5"/>
+  <path d="M16 44 Q24 20 32 44 Q40 20 48 44" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M28 16 L36 16" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M28 48 L36 48" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="32" y="38" text-anchor="middle" fill="white" font-size="9" font-weight="bold" font-family="sans-serif">U=½kx²</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#7C3AED"/>
+    <circle cx="20" cy="32" r="6" fill="white"/>
+    <circle cx="32" cy="28" r="4" fill="#DDD6FE"/>
+    <circle cx="44" cy="24" r="3" fill="#C4B5FD"/>
+    <circle cx="52" cy="20" r="2" fill="#A78BFA"/>
+    <path d="M26 32h30" stroke="#DDD6FE" stroke-width="2" marker-end="url(#arrow)"/>
+    <defs>
+        <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+            <path d="M0,0 L6,3 L0,6 Z" fill="#DDD6FE"/>
+        </marker>
+    </defs>
+    <circle cx="32" cy="32" r="22" stroke="#DDD6FE" stroke-width="1" fill="none" opacity="0.5"/>
+</svg>

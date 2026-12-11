@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="8" fill="#EFF6FF"/>
+    <!-- Test Tube / Blood Tube -->
+    <path d="M18 10h12M20 10v18a4 4 0 0 0 8 0V10" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Liquid fill -->
+    <path d="M20 20h8v8a4 4 0 0 1-8 0v-8z" fill="#EF4444" fill-opacity="0.3"/>
+    <path d="M20 24h8v4a4 4 0 0 1-8 0v-4z" fill="#DC2626"/>
+    <!-- Blood Drop indicator with pH wave -->
+    <circle cx="34" cy="18" r="7" fill="#2563EB"/>
+    <path d="M30 18h8M34 14v8" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Scale marks on tube -->
+    <line x1="26" y1="14" x2="28" y2="14" stroke="#93C5FD" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="25" y1="18" x2="28" y2="18" stroke="#93C5FD" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

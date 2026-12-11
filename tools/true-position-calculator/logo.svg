@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="60" cy="60" r="52" fill="none" stroke="#2563eb" stroke-width="4"/>
+  <circle cx="60" cy="60" r="38" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="60" cy="60" r="24" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="60" cy="60" r="7" fill="#2563eb"/>
+  <line x1="60" y1="2" x2="60" y2="118" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.5"/>
+  <line x1="2" y1="60" x2="118" y2="60" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="5,4" opacity="0.5"/>
+  <text x="60" y="114" text-anchor="middle" fill="#2563eb" font-size="7.5" font-family="sans-serif" font-weight="bold" letter-spacing="1">TRUE POSITION</text>
+</svg>

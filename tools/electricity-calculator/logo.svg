@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" />
+
+    <!-- Simple lightning bolt -->
+    <path d="M28 18 L22 32 L30 32 L26 46 L40 32 L32 32 L36 18 Z" fill="white" />
+</svg>

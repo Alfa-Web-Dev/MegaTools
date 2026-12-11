@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="image-title">
+  <title id="image-title">Landscape image, crop frame and paintbrush</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <g transform="translate(4 0) rotate(-8 39 41)">
+    <rect x="9" y="11" width="62" height="59" rx="4" fill="#E9D4B0" stroke="#B78B4F" stroke-width="2"/>
+    <rect x="5" y="7" width="62" height="59" rx="4" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+    <rect x="11" y="14" width="50" height="41" rx="2" fill="#BAE6FD" stroke="#075985" stroke-width="1.5"/>
+    <circle cx="48" cy="25" r="6" fill="#FCD34D" stroke="#B45309" stroke-width="1.5"/>
+    <path d="M12 54L28 30L45 54Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+    <path d="M30 54L46 37L60 54Z" fill="#4ADE80" stroke="#0F766E" stroke-width="2"/>
+    <path d="M22 39L28 30L34 39L29 37L26 41Z" fill="#F0FDFA"/>
+    <path d="M15 60H31" stroke="#D6A450" stroke-width="2"/>
+  </g>
+  <path d="M19 46V79H62M11 55H52V87" stroke="#123C44" stroke-width="6"/>
+  <path d="M19 46V79H62M11 55H52V87" stroke="#5EEAD4" stroke-width="3"/>
+  <path d="M89 10C92 12 92 15 89 20L66 57L57 51L82 14C85 10 87 9 89 10Z" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M57 51L66 57L60 67L50 60Z" fill="#94A3B8" stroke="#123C44" stroke-width="2"/>
+  <path d="M50 60C42 60 45 73 35 76C46 82 62 76 60 67Z" fill="#E879F9" stroke="#A21CAF" stroke-width="2"/>
+  <path d="M52 66C51 70 47 73 43 73" stroke="#FAE8FF" stroke-width="2"/>
+  <path d="M76 72L79 77L85 78L80 82V88L75 85L70 88L71 82L67 78L73 77Z" fill="#38BDF8" stroke="#075985" stroke-width="1.5"/>
+</svg>

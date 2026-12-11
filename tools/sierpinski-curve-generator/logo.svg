@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="12" fill="#0f172a" />
+  <!-- Symmetric recursive closed Sierpinski curve pattern simplified for logo representation -->
+  <path d="M 32 10 L 22 20 L 10 20 L 10 32 L 20 42 L 20 54 L 32 44 L 44 54 L 44 42 L 54 32 L 54 20 L 42 20 Z" stroke="#6366f1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 22 20 L 32 30 L 42 20" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 20 42 L 32 30 L 44 42" stroke="#ec4899" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

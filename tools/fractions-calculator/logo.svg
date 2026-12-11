@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Main fraction display -->
+    <g transform="translate(16, 16)">
+        <!-- First fraction -->
+        <g>
+            <!-- Numerator -->
+            <circle cx="8" cy="6" r="3" fill="#3B82F6" />
+            <!-- Fraction bar -->
+            <rect x="2" y="12" width="12" height="2" fill="#3B82F6" rx="1" />
+            <!-- Denominator -->
+            <circle cx="8" cy="20" r="3" fill="#3B82F6" />
+        </g>
+
+        <!-- Operation symbol -->
+        <g transform="translate(20, 10)">
+            <rect x="3" y="7" width="6" height="2" fill="#6B7280" rx="1" />
+            <rect x="5" y="5" width="2" height="6" fill="#6B7280" rx="1" />
+        </g>
+
+        <!-- Second fraction -->
+        <g transform="translate(24, 0)">
+            <!-- Numerator -->
+            <circle cx="8" cy="6" r="3" fill="#10B981" />
+            <!-- Fraction bar -->
+            <rect x="2" y="12" width="12" height="2" fill="#10B981" rx="1" />
+            <!-- Denominator -->
+            <circle cx="8" cy="20" r="3" fill="#10B981" />
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+    <path d="M8 40 C16 24, 24 48, 32 32 C40 16, 48 40, 56 24" stroke="#7C3AED" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="48" cy="36" rx="5" ry="4" fill="#8B5CF6"/>
+    <line x1="48" y1="32" x2="48" y2="14" stroke="#8B5CF6" stroke-width="2"/>
+    <text x="10" y="58" font-size="8" fill="#6D28D9" font-family="sans-serif">Hz</text>
+</svg>

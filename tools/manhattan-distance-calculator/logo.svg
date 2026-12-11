@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#F0F9FF" />
+    <!-- City grid lines -->
+    <path d="M12 10V38M20 10V38M28 10V38M36 10V38" stroke="#E0F2FE" stroke-width="1.5" />
+    <path d="M10 12H38M10 20H38M10 28H38M10 36H38" stroke="#E0F2FE" stroke-width="1.5" />
+    <!-- Euclidean dashed diagonal line -->
+    <line x1="12" y1="36" x2="36" y2="12" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="2 2" />
+    <!-- Manhattan / Taxicab path (horizontal then vertical) -->
+    <path d="M12 36H36V12" stroke="#0284C7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Point A -->
+    <circle cx="12" cy="36" r="4" fill="#0369A1" stroke="#FFFFFF" stroke-width="1.5" />
+    <!-- Point B -->
+    <circle cx="36" cy="12" r="4" fill="#0284C7" stroke="#FFFFFF" stroke-width="1.5" />
+</svg>

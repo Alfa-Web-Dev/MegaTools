@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#8B5CF6" />
+    <text x="32" y="25" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="16" font-weight="bold">a</text>
+    <text x="32" y="40" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="12">mod</text>
+    <text x="32" y="55" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="16" font-weight="bold">b</text>
+    <circle cx="12" cy="32" r="2" fill="white" />
+    <circle cx="52" cy="32" r="2" fill="white" />
+    <line x1="20" y1="32" x2="44" y2="32" stroke="white" stroke-width="2" />
+</svg>

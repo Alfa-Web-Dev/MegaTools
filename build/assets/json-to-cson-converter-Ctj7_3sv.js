@@ -1,0 +1,12 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{n as i,r as a,t as o}from"./Right-BAFGYpFE.js";import{t as s}from"./RenderTool-CqGg35qI.js";var c=e(t(),1),l=/^[A-Za-z_][A-Za-z0-9_]*$/,u=e=>typeof e==`object`&&!!e&&!Array.isArray(e),d=e=>e.replace(/\\/g,`\\\\`).replace(/'/g,`\\'`).replace(/\r/g,`\\r`).replace(/\n/g,`\\n`).replace(/\t/g,`\\t`),f=e=>l.test(e)?e:`'${d(e)}'`,p=e=>`'${d(e)}'`,m=(e,t)=>{if(e===null)return`null`;if(typeof e==`boolean`||typeof e==`number`)return String(e);if(typeof e==`string`)return p(e);if(Array.isArray(e))return h(e,t);if(u(e))return g(e,t);throw Error(`Unsupported JSON value for CSON output.`)},h=(e,t)=>{if(e.length===0)return`[]`;let n=`	`.repeat(t),r=`	`.repeat(t+1);return`[\n${e.map(e=>`${r}${m(e,t+1)}`).join(`
+`)}\n${n}]`},g=(e,t)=>{if(Object.entries(e).length===0)return`{}`;let n=`	`.repeat(t);return`{\n${_(e,t+1)}\n${n}}`},_=(e,t)=>{let n=`	`.repeat(t);return Object.entries(e).map(([e,r])=>u(r)?Object.keys(r).length===0?`${n}${f(e)}: {}`:`${n}${f(e)}:\n${_(r,t+1)}`:`${n}${f(e)}: ${m(r,t)}`).join(`
+`)},v=e=>{if(Array.isArray(e))return h(e,0);if(!u(e))throw Error(`JSON root must be an object or array.`);return Object.keys(e).length===0?`{}`:`${_(e,0)}\n`},y=e=>{let t=String(e??``).trim();return t?v(JSON.parse(t)):``},b=n(),x=`{
+  "title": "Workspace",
+  "version": 2,
+  "enabled": true,
+  "tags": ["editor", "preview"],
+  "theme": {
+    "mode": "light",
+    "accent": "#2563eb"
+  }
+}`;function S(){let[e,t]=(0,c.useState)(x),[n,s]=(0,c.useState)(``),[l,u]=(0,c.useState)(``);return(0,c.useEffect)(()=>{if(!e.trim())s(``),u(``);else try{s(y(e)),u(``)}catch(e){s(``),u(e instanceof Error?e.message:`CSON conversion failed.`)}},[e]),(0,b.jsxs)(a,{children:[(0,b.jsx)(i,{children:(0,b.jsx)(r,{name:`json-to-cson-input`,label:`JSON input`,language:`json`,value:e,onChange:e=>t(e.target.value),sample:x,rows:18})}),(0,b.jsxs)(o,{children:[l&&(0,b.jsx)(`p`,{className:`mb-3 text-sm text-red-600`,children:l}),(0,b.jsx)(r,{name:`json-to-cson-output`,label:`CSON output`,language:`text`,value:n,readOnly:!0,rows:18,showCopyButton:!0,downloadFileName:`config.cson`})]})]})}s(S);

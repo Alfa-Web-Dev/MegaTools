@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="8" fill="#E8F5E9"/>
+  <rect x="10" y="10" width="44" height="44" rx="4" fill="none" stroke="#2E7D32" stroke-width="2"/>
+  <line x1="32" y1="10" x2="32" y2="54" stroke="#2E7D32" stroke-width="2"/>
+  <line x1="10" y1="32" x2="54" y2="32" stroke="#2E7D32" stroke-width="2"/>
+  <text x="32" y="25" text-anchor="middle" font-size="10" font-weight="bold" fill="#1B5E20" font-family="monospace">AA</text>
+  <text x="32" y="49" text-anchor="middle" font-size="10" font-weight="bold" fill="#1B5E20" font-family="monospace">aa</text>
+  <text x="23" y="39" text-anchor="middle" font-size="8" fill="#4CAF50" font-family="monospace">Aa</text>
+  <text x="41" y="39" text-anchor="middle" font-size="8" fill="#4CAF50" font-family="monospace">Aa</text>
+  <text x="21" y="22" text-anchor="middle" font-size="7" fill="#81C784" font-family="monospace">A</text>
+  <text x="43" y="22" text-anchor="middle" font-size="7" fill="#81C784" font-family="monospace">a</text>
+  <text x="10" y="17" text-anchor="start" font-size="6" fill="#81C784" font-family="monospace">A</text>
+  <text x="10" y="38" text-anchor="start" font-size="6" fill="#81C784" font-family="monospace">a</text>
+</svg>

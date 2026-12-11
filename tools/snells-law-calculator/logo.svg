@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <!-- Outer circle border -->
+  <circle cx="60" cy="60" r="50" stroke="#0891B2" stroke-width="3" fill="#ECFEFF"/>
+  
+  <!-- Interface boundary line -->
+  <line x1="10" y1="60" x2="110" y2="60" stroke="#0891B2" stroke-width="2"/>
+  
+  <!-- Normal line (dashed) -->
+  <line x1="60" y1="15" x2="60" y2="105" stroke="#0891B2" stroke-width="1.5" stroke-dasharray="4 4"/>
+  
+  <!-- Incident light ray -->
+  <path d="M25 25 L60 60" stroke="#EA580C" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Arrowhead for incident ray -->
+  <path d="M40 40 L45 45 M40 40 L42 35" stroke="#EA580C" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Refracted light ray -->
+  <path d="M60 60 L80 100" stroke="#2563EB" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Arrowhead for refracted ray -->
+  <path d="M70 80 L73 86 M70 80 L67 82" stroke="#2563EB" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

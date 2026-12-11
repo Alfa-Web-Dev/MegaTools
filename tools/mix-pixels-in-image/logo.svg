@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="mixGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="50%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#f43f5e" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="100" height="100" rx="15" fill="#030712" />
+  <!-- Dispersed / Shuffled grid particles -->
+  <g fill="url(#mixGrad)">
+    <!-- Solid base blocks -->
+    <rect x="20" y="20" width="20" height="20" rx="3" />
+    <rect x="44" y="20" width="16" height="16" rx="2" />
+    <rect x="20" y="44" width="12" height="12" rx="2" />
+    
+    <!-- Shuffled / scattering square pixels dispersing outward -->
+    <rect x="68" y="20" width="8" height="8" rx="1" />
+    <rect x="80" y="24" width="6" height="6" rx="1" />
+    <rect x="44" y="48" width="10" height="10" rx="2" />
+    <rect x="60" y="40" width="8" height="8" rx="1" />
+    <rect x="74" y="48" width="8" height="8" rx="1" />
+    
+    <!-- Fine dispersing sand-noise pixels -->
+    <rect x="20" y="68" width="8" height="8" rx="1" />
+    <rect x="36" y="64" width="6" height="6" rx="1" />
+    <rect x="52" y="68" width="8" height="8" rx="1" />
+    <rect x="68" y="68" width="6" height="6" rx="1" />
+    <rect x="80" y="60" width="6" height="6" rx="1" />
+    
+    <!-- Scattered dust -->
+    <rect x="30" y="80" width="4" height="4" rx="1" opacity="0.9" />
+    <rect x="48" y="84" width="5" height="5" rx="1" opacity="0.9" />
+    <rect x="64" y="80" width="4" height="4" rx="1" opacity="0.9" />
+    <rect x="76" y="78" width="5" height="5" rx="1" opacity="0.9" />
+  </g>
+</svg>

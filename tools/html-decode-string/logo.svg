@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="grad-html" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#ec4899" />
+            <stop offset="100%" stop-color="#f97316" />
+        </linearGradient>
+    </defs>
+    <rect width="120" height="120" rx="18" fill="#1e1b4b" />
+    <rect x="18" y="22" width="84" height="34" rx="10" fill="url(#grad-html)" opacity="0.9" />
+    <text x="26" y="44" fill="#fff7ed" font-family="monospace" font-size="16" font-weight="600">&amp;lt;h1&amp;gt;</text>
+    <rect x="18" y="62" width="84" height="36" rx="12" fill="#0f172a" />
+    <path d="M32 80 L44 72" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+    <path d="M32 88 L44 96" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+    <path d="M88 72 L76 80" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+    <path d="M88 96 L76 88" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+    <rect x="50" y="74" width="20" height="20" rx="6" fill="#fcd34d" />
+    <path d="M60 70 L60 56" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" />
+    <path d="M56 58 L60 52 L64 58" fill="none" stroke="#38bdf8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="36" y="92" fill="#e2e8f0" font-family="monospace" font-size="12">&lt;h1&gt;Hello&lt;/h1&gt;</text>
+</svg>

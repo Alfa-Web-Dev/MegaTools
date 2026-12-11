@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="80" fill="#6366F1"/>
+  <text x="256" y="180" font-family="system-ui, sans-serif" font-size="120" font-weight="800" fill="white" text-anchor="middle">123</text>
+  <path d="M140 280 L372 280" stroke="rgba(255,255,255,0.6)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M372 280 L340 250" stroke="rgba(255,255,255,0.6)" stroke-width="6" stroke-linecap="round"/>
+  <path d="M372 280 L340 310" stroke="rgba(255,255,255,0.6)" stroke-width="6" stroke-linecap="round"/>
+  <text x="256" y="390" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="white" text-anchor="middle">one hundred</text>
+  <text x="256" y="450" font-family="system-ui, sans-serif" font-size="52" font-weight="700" fill="white" text-anchor="middle">twenty-three</text>
+</svg>

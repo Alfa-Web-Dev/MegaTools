@@ -1,0 +1,28 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#10B981" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Range indicator -->
+    <text x="12" y="20" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        fill="#10B981">U+0000</text>
+    <text x="12" y="28" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        fill="#10B981">U+FFFF</text>
+
+    <!-- Arrow -->
+    <path d="M32 24 L40 24 L40 20 L44 24 L40 28 L40 24 Z" fill="#10B981" />
+
+    <!-- Generated characters -->
+    <text x="12" y="40" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#10B981">A</text>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#10B981">B</text>
+    <text x="28" y="40" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#10B981">C</text>
+    <text x="36" y="40" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#10B981">D</text>
+    <text x="44" y="40" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#10B981">E</text>
+
+    <!-- Base indicator -->
+    <text x="8" y="52" font-family="Arial, sans-serif" font-size="6" fill="#10B981">Unicode Range</text>
+</svg>

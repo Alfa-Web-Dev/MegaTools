@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="20" fill="#F3E5F5"/>
+  <path d="M30 78 L30 50 Q30 35 45 35 L60 35 L65 22 L70 35 L85 35 Q100 35 100 50 L100 78 L85 78 L85 65 Q85 55 75 55 L55 55 Q45 55 45 65 L45 78 Z" fill="#9C27B0"/>
+  <path d="M35 78 L35 86 L45 86 L45 78" fill="#7B1FA2"/>
+  <path d="M90 78 L90 86 L80 86 L80 78" fill="#7B1FA2"/>
+  <rect x="28" y="78" width="69" height="6" rx="3" fill="#CE93D8"/>
+  <circle cx="64" cy="42" r="4" fill="#4A148C"/>
+  <path d="M72 38 Q78 34 82 38" stroke="#4A148C" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <rect x="48" y="62" width="12" height="18" rx="2" fill="#E1BEE7"/>
+  <rect x="68" y="62" width="12" height="18" rx="2" fill="#E1BEE7"/>
+  <text x="50" y="88" font-size="8" fill="#7B1FA2" font-weight="bold">A</text>
+  <text x="44" y="50" font-size="8" fill="#7B1FA2" font-weight="bold">B</text>
+  <text x="80" y="50" font-size="8" fill="#7B1FA2" font-weight="bold">C</text>
+  <text x="54" y="100" font-size="8" fill="#7B1FA2" font-weight="bold">D</text>
+</svg>

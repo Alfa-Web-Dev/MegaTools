@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#0284C7" fill-opacity="0.1"/>
+    <!-- Queue line (waiting items) -->
+    <circle cx="10" cy="24" r="3.5" fill="#0284C7" fill-opacity="0.4"/>
+    <circle cx="18" cy="24" r="3.5" fill="#0284C7" fill-opacity="0.7"/>
+    <circle cx="26" cy="24" r="3.5" fill="#0284C7"/>
+    <!-- Flow arrow -->
+    <path d="M29 24H33" stroke="#0284C7" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M31 22L33 24L31 26" stroke="#0284C7" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Server stations (c servers) -->
+    <rect x="35" y="12" width="7" height="10" rx="2" fill="#0284C7"/>
+    <rect x="35" y="26" width="7" height="10" rx="2" fill="#0284C7"/>
+    <!-- Clock / service rate indicator -->
+    <circle cx="16" cy="12" r="5" stroke="#F59E0B" stroke-width="1.5" fill="none"/>
+    <path d="M16 9.5V12L17.5 13.5" stroke="#F59E0B" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

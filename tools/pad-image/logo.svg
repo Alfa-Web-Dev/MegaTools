@@ -1,0 +1,22 @@
+<svg width="64px" height="64px" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none"
+    stroke="#000000">
+    <!-- Main image rectangle -->
+    <rect x="20" y="20" width="24" height="24" rx="2" ry="2" stroke-width="2" fill="#3b82f6" />
+
+    <!-- Inner content (simplified image) -->
+    <circle cx="32" cy="28" r="4" fill="#ffffff" />
+    <path d="M28 32 L32 28 L36 32" stroke="#ffffff" stroke-width="1.5" fill="none" />
+
+    <!-- Padding area (larger rectangle) -->
+    <rect x="12" y="12" width="40" height="40" rx="4" ry="4" stroke="#6b7280" stroke-width="1"
+        fill="#f3f4f6" stroke-dasharray="2 2" />
+
+    <!-- Padding indicators -->
+    <path d="M12 20 L20 20" stroke="#6b7280" stroke-width="1" stroke-dasharray="1 1" />
+    <path d="M44 20 L52 20" stroke="#6b7280" stroke-width="1" stroke-dasharray="1 1" />
+    <path d="M12 44 L20 44" stroke="#6b7280" stroke-width="1" stroke-dasharray="1 1" />
+    <path d="M44 44 L52 44" stroke="#6b7280" stroke-width="1" stroke-dasharray="1 1" />
+
+    <!-- Corner accent -->
+    <circle cx="52" cy="12" r="2" fill="#10b981" />
+</svg>

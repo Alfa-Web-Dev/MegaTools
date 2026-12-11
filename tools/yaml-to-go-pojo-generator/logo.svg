@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#ECFDF5"/>
+  <rect x="10" y="18" width="16" height="28" rx="2" fill="#059669"/>
+  <rect x="14" y="24" width="8" height="2.5" fill="#D1FAE5"/>
+  <rect x="14" y="30" width="8" height="2.5" fill="#D1FAE5"/>
+  <rect x="14" y="36" width="5" height="2.5" fill="#D1FAE5"/>
+  <rect x="30" y="14" width="24" height="36" rx="3" fill="#00ADD8"/>
+  <text x="42" y="38" text-anchor="middle" font-size="11" font-family="ui-monospace, monospace" fill="#FFFFFF">Go</text>
+  <path d="M26 32h4" stroke="#047857" stroke-width="2" stroke-linecap="round"/>
+  <path d="M30 30l2 2-2 2" stroke="#047857" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

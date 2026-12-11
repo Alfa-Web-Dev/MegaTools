@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="20" fill="#F3F4F6"/>
+  <rect x="20" y="50" width="80" height="45" rx="4" fill="#D1D5DB"/>
+  <rect x="25" y="55" width="70" height="35" rx="2" fill="#9CA3AF"/>
+  <path d="M28 60h14v8H28zM42 60h14v8H42zM56 60h14v8H56zM70 60h22v8H70z" fill="#6B7280"/>
+  <path d="M35 72h50v12H35z" fill="#4B5563"/>
+  <text x="60" y="82" text-anchor="middle" font-size="10" font-weight="bold" fill="#F3F4F6" font-family="sans-serif">TONS</text>
+  <circle cx="60" cy="25" r="16" fill="#3B82F6"/>
+  <text x="60" y="30" text-anchor="middle" font-size="18" font-weight="bold" fill="white" font-family="sans-serif">T</text>
+  <path d="M40 95h40l-8 12H48z" fill="#6B7280"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <rect width="80" height="80" rx="16" fill="#EFF6FF"/>
+  <polygon points="40,14 66,40 40,66 14,40" stroke="#3B82F6" stroke-width="3" fill="none" stroke-linejoin="round"/>
+  <line x1="40" y1="14" x2="40" y2="66" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <line x1="14" y1="40" x2="66" y2="40" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="40" y="78" text-anchor="middle" font-size="6" fill="#3B82F6" font-weight="bold" font-family="sans-serif">rhombus</text>
+</svg>

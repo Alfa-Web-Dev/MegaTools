@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- House background / Roof -->
+  <path d="M32 8 L8 28 H18 V52 H46 V28 H56 Z" fill="#eff6ff" stroke="#3b82f6" stroke-width="3" stroke-linejoin="round" />
+  
+  <!-- Dollar symbol in center -->
+  <path d="M32 20 V40 M28 24 H35 A3 3 0 0 0 35 18 H32 A3 3 0 0 0 32 30 H36 A3 3 0 0 1 36 36 H32 A3 3 0 0 1 28 30" stroke="#10b981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+  
+  <!-- Little sparkles for silver lining -->
+  <path d="M52 14 L54 18 L58 19 L54 20 L52 24 L50 20 L46 19 L50 18 Z" fill="#fbbf24" />
+</svg>

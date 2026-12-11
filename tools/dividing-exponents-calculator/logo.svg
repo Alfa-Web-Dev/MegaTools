@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <rect width="48" height="48" rx="10" fill="#3B82F6" fill-opacity="0.1"/>
+  <!-- Numerator base & power -->
+  <rect x="10" y="10" width="10" height="12" rx="2" fill="#2563EB"/>
+  <rect x="22" y="8" width="6" height="7" rx="1.5" fill="#EF4444"/>
+  <!-- Division Fraction Bar -->
+  <line x1="8" y1="24" x2="30" y2="24" stroke="#1E293B" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Denominator base & power -->
+  <rect x="10" y="27" width="10" height="12" rx="2" fill="#2563EB"/>
+  <rect x="22" y="27" width="6" height="7" rx="1.5" fill="#F59E0B"/>
+  <!-- Equals & Result Arrow -->
+  <path d="M34 24 L42 24" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="42,24 38,21 38,27" fill="#10B981"/>
+</svg>

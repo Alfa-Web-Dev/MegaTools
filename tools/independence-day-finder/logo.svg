@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#eff6ff"/>
+  <rect x="8" y="22" width="48" height="24" rx="2" fill="#b91c1c"/>
+  <rect x="8" y="30" width="48" height="8" fill="#ffffff"/>
+  <rect x="8" y="38" width="48" height="8" fill="#b91c1c"/>
+  <rect x="8" y="14" width="22" height="20" rx="2" fill="#1e3a8a"/>
+  <polygon points="14,22 19,26 14,30" fill="#ffffff"/>
+  <polygon points="20,18 20,34 26,26" fill="#ffffff"/>
+  <text x="40" y="28" font-size="9" font-weight="700" font-family="ui-sans-serif, system-ui" fill="#1e3a8a">Jul</text>
+  <text x="40" y="40" font-size="14" font-weight="800" font-family="ui-sans-serif, system-ui" fill="#1e40af">4</text>
+</svg>

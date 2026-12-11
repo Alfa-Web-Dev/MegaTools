@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Clock face -->
+  <circle cx="32" cy="32" r="28" fill="#ffffff" stroke="#e5e7eb" stroke-width="4"/>
+  
+  <!-- Clock center -->
+  <circle cx="32" cy="32" r="3" fill="#3b82f6"/>
+  
+  <!-- Hour marks -->
+  <line x1="32" y1="8" x2="32" y2="12" stroke="#6b7280" stroke-width="2"/>
+  <line x1="32" y1="52" x2="32" y2="56" stroke="#6b7280" stroke-width="2"/>
+  <line x1="8" y1="32" x2="12" y2="32" stroke="#6b7280" stroke-width="2"/>
+  <line x1="52" y1="32" x2="56" y2="32" stroke="#6b7280" stroke-width="2"/>
+  
+  <!-- Diagonal marks -->
+  <line x1="20.5" y1="20.5" x2="23.5" y2="23.5" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="40.5" y1="20.5" x2="43.5" y2="23.5" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="20.5" y1="43.5" x2="23.5" y2="40.5" stroke="#6b7280" stroke-width="1.5"/>
+  <line x1="40.5" y1="43.5" x2="43.5" y2="40.5" stroke="#6b7280" stroke-width="1.5"/>
+  
+  <!-- Second hand (stopwatch style) -->
+  <line x1="32" y1="32" x2="32" y2="12" stroke="#ef4444" stroke-width="2"/>
+  
+  <!-- Minute hand -->
+  <line x1="32" y1="32" x2="32" y2="20" stroke="#374151" stroke-width="3"/>
+  
+  <!-- Stopwatch button -->
+  <circle cx="32" cy="48" r="4" fill="#10b981"/>
+  <rect x="30" y="46" width="4" height="4" fill="#ffffff" rx="1"/>
+  
+  <!-- Digital display -->
+  <rect x="16" y="58" width="32" height="4" fill="#f3f4f6" rx="1"/>
+  <text x="32" y="61" text-anchor="middle" font-family="monospace" font-size="2" fill="#374151">00:00.00</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#8B5CF6" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Random characters -->
+    <text x="12" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#8B5CF6">A</text>
+    <text x="20" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#8B5CF6">中</text>
+    <text x="28" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#8B5CF6">🌟</text>
+    <text x="36" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#8B5CF6">α</text>
+    <text x="44" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#8B5CF6">€</text>
+
+    <!-- Dice icon -->
+    <rect x="24" y="32" width="16" height="16" rx="2" fill="#8B5CF6" />
+    <circle cx="28" cy="36" r="1.5" fill="white" />
+    <circle cx="36" cy="44" r="1.5" fill="white" />
+
+    <!-- Base indicator -->
+    <text x="12" y="52" font-family="Arial, sans-serif" font-size="6" fill="#8B5CF6">Random Unicode</text>
+</svg>

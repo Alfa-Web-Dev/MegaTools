@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Main trunk -->
+    <line x1="32" y1="56" x2="32" y2="40" stroke="#3B82F6" stroke-width="3" stroke-linecap="round" />
+
+    <!-- First level branches -->
+    <line x1="32" y1="40" x2="20" y2="28" stroke="#10B981" stroke-width="2" stroke-linecap="round" />
+    <line x1="32" y1="40" x2="44" y2="28" stroke="#10B981" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Second level branches -->
+    <line x1="20" y1="28" x2="12" y2="20" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="20" y1="28" x2="28" y2="20" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="44" y1="28" x2="36" y2="20" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="44" y1="28" x2="52" y2="20" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Third level branches -->
+    <line x1="12" y1="20" x2="8" y2="16" stroke="#EF4444" stroke-width="1" stroke-linecap="round" />
+    <line x1="12" y1="20" x2="16" y2="16" stroke="#EF4444" stroke-width="1" stroke-linecap="round" />
+    <line x1="28" y1="20" x2="24" y2="16" stroke="#EF4444" stroke-width="1" stroke-linecap="round" />
+    <line x1="28" y1="20" x2="32" y2="16" stroke="#EF4444" stroke-width="1" stroke-linecap="round" />
+    <line x1="36" y1="20" x2="32" y2="16" stroke="#EF4444" stroke-width="1" stroke-linecap="round" />
+    <line x1="36" y1="20" x2="40" y2="16" stroke="#EF4444" stroke-width="1" stroke-linecap="round" />
+    <line x1="52" y1="20" x2="48" y2="16" stroke="#EF4444" stroke-width="1" stroke-linecap="round" />
+    <line x1="52" y1="20" x2="56" y2="16" stroke="#EF4444" stroke-width="1" stroke-linecap="round" />
+
+    <!-- Base circle -->
+    <circle cx="32" cy="56" r="3" fill="#3B82F6" />
+</svg>

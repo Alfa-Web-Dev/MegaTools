@@ -1,0 +1,16 @@
+<svg
+    width="150"
+    height="150"
+    viewBox="0 0 150 150"
+    xmlns="http://www.w3.org/2000/svg"
+>
+    <g transform="translate(75,75)">
+        <!-- 6 Equal Sections -->
+        <path d="M0,0 L0,-75 A75,75 0 0,1 64.95,-37.5 Z" fill="#FF5733" />  <!-- Red-Orange -->
+        <path d="M0,0 L64.95,-37.5 A75,75 0 0,1 64.95,37.5 Z" fill="#FFD700" />  <!-- Gold -->
+        <path d="M0,0 L64.95,37.5 A75,75 0 0,1 0,75 Z" fill="#32CD32" />  <!-- Lime Green -->
+        <path d="M0,0 L0,75 A75,75 0 0,1 -64.95,37.5 Z" fill="#1E90FF" />  <!-- Dodger Blue -->
+        <path d="M0,0 L-64.95,37.5 A75,75 0 0,1 -64.95,-37.5 Z" fill="#8A2BE2" />  <!-- Blue Violet -->
+        <path d="M0,0 L-64.95,-37.5 A75,75 0 0,1 0,-75 Z" fill="#FF69B4" />  <!-- Hot Pink -->
+    </g>
+</svg>

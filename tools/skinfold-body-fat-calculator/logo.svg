@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <rect width="48" height="48" rx="10" fill="#f0fdfa" />
+  <!-- Caliper device shape -->
+  <path d="M12 12 C12 10 14 8 17 8 L24 8 C25 8 26 9 26 10 L26 18 C26 19 25 20 24 20 L20 20 L20 36 C20 38 18 40 16 40 C14 40 12 38 12 36 Z" fill="#0d9488" />
+  <path d="M36 12 C36 10 34 8 31 8 L24 8 C23 8 22 9 22 10 L22 18 C22 19 23 20 24 20 L28 20 L28 36 C28 38 30 40 32 40 C34 40 36 38 36 36 Z" fill="#14b8a6" />
+  <!-- Caliper gauge / measurement ticks -->
+  <rect x="18" y="24" width="12" height="8" rx="2" fill="#ccfbf1" stroke="#0f766e" stroke-width="1" />
+  <line x1="21" y1="26" x2="21" y2="30" stroke="#0f766e" stroke-width="1.5" stroke-linecap="round" />
+  <line x1="24" y1="26" x2="24" y2="29" stroke="#0f766e" stroke-width="1.5" stroke-linecap="round" />
+  <line x1="27" y1="26" x2="27" y2="30" stroke="#0f766e" stroke-width="1.5" stroke-linecap="round" />
+</svg>

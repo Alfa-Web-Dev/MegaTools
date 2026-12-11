@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Document background -->
+  <rect x="8" y="4" width="48" height="56" rx="2" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+  
+  <!-- Document lines -->
+  <line x1="16" y1="16" x2="48" y2="16" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="16" y1="20" x2="44" y2="20" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="16" y1="24" x2="46" y2="24" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="16" y1="28" x2="42" y2="28" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="16" y1="32" x2="45" y2="32" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="16" y1="36" x2="43" y2="36" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="16" y1="40" x2="47" y2="40" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="16" y1="44" x2="41" y2="44" stroke="#d1d5db" stroke-width="1.5"/>
+  <line x1="16" y1="48" x2="44" y2="48" stroke="#d1d5db" stroke-width="1.5"/>
+  
+  <!-- Cursor -->
+  <line x1="28" y1="12" x2="28" y2="20" stroke="#3b82f6" stroke-width="2"/>
+  <rect x="27" y1="12" width="2" height="8" fill="#3b82f6" opacity="0.3"/>
+  
+  <!-- Code brackets -->
+  <path d="M12 20 L16 24 L12 28" stroke="#6b7280" stroke-width="2" fill="none"/>
+  <path d="M52 20 L48 24 L52 28" stroke="#6b7280" stroke-width="2" fill="none"/>
+  
+  <!-- Edit icon -->
+  <circle cx="44" cy="52" r="6" fill="#10b981"/>
+  <path d="M41 52 L43 54 L47 50" stroke="#ffffff" stroke-width="2" fill="none"/>
+  
+  <!-- Text highlight -->
+  <rect x="18" y1="22" width="20" height="4" fill="#fef3c7" opacity="0.6"/>
+</svg>

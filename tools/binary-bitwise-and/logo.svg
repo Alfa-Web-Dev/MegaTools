@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="andGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="resultGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <rect x="8" y="8" width="112" height="112" rx="22" fill="#ffffff" stroke="#f1f5f9" stroke-width="3" filter="url(#shadow)" />
+  <!-- Input 1 -->
+  <rect x="14" y="22" width="42" height="22" rx="6" fill="url(#andGrad)" />
+  <text x="35" y="37" fill="#ffffff" font-family="monospace" font-weight="bold" font-size="11" text-anchor="middle">1100 1100</text>
+  <!-- Input 2 -->
+  <rect x="14" y="50" width="42" height="22" rx="6" fill="url(#andGrad)" />
+  <text x="35" y="65" fill="#ffffff" font-family="monospace" font-weight="bold" font-size="11" text-anchor="middle">1010 1010</text>
+  <!-- AND Gate shape -->
+  <path d="M 64 28 L 80 28 Q 96 28 96 50 Q 96 72 80 72 L 64 72 Z" fill="url(#andGrad)" />
+  <text x="80" y="54" fill="#ffffff" font-family="sans-serif" font-weight="bold" font-size="14" text-anchor="middle">&amp;</text>
+  <!-- Lines connecting inputs to gate -->
+  <line x1="56" y1="33" x2="64" y2="40" stroke="#94a3b8" stroke-width="2"/>
+  <line x1="56" y1="61" x2="64" y2="60" stroke="#94a3b8" stroke-width="2"/>
+  <!-- Result output -->
+  <rect x="14" y="86" width="100" height="26" rx="8" fill="url(#resultGrad)" />
+  <text x="64" y="104" fill="#ffffff" font-family="monospace" font-weight="bold" font-size="12" text-anchor="middle">1000 1000</text>
+  <!-- AND label -->
+  <rect x="100" y="24" width="20" height="16" rx="4" fill="#f0f9ff" stroke="#0ea5e9" stroke-width="1.5"/>
+  <text x="110" y="35" fill="#0284c7" font-family="sans-serif" font-weight="bold" font-size="9" text-anchor="middle">AND</text>
+</svg>

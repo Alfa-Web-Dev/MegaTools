@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="8" stroke="#2563eb" stroke-width="3" fill="#eff6ff"/>
+  <line x1="8" y1="32" x2="56" y2="32" stroke="#2563eb" stroke-width="2" opacity="0.3"/>
+  <line x1="32" y1="8" x2="32" y2="56" stroke="#2563eb" stroke-width="2" opacity="0.3"/>
+  <rect x="14" y="18" width="16" height="28" rx="2" fill="#3b82f6" opacity="0.7"/>
+  <rect x="34" y="24" width="16" height="22" rx="2" fill="#93c5fd" opacity="0.7"/>
+  <text x="22" y="60" font-size="7" fill="#2563eb" text-anchor="middle" font-weight="bold">$/sq in</text>
+</svg>

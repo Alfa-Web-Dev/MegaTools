@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#10B981" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Arrow indicating reversal -->
+    <path d="M20 24 L44 24 M44 24 L40 20 M44 24 L40 28" stroke="#10B981" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Text ABC -->
+    <text x="20" y="36" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#10B981">ABC</text>
+
+    <!-- Arrow -->
+    <path d="M32 32 L32 40" stroke="#10B981" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Reversed text CBA -->
+    <text x="44" y="36" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#10B981">CBA</text>
+</svg>

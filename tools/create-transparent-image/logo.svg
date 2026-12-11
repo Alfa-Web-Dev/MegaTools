@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#F3F4F6" />
+    <rect x="8" y="8" width="48" height="48" rx="4" fill="#E5E7EB" />
+
+    <!-- Transparent image representation -->
+    <rect x="12" y="12" width="40" height="40" rx="2" fill="#FFFFFF" stroke="#D1D5DB"
+        stroke-width="1" />
+
+    <!-- Checkerboard pattern to show transparency -->
+    <rect x="12" y="12" width="20" height="20" fill="#F3F4F6" />
+    <rect x="32" y="12" width="20" height="20" fill="#E5E7EB" />
+    <rect x="12" y="32" width="20" height="20" fill="#E5E7EB" />
+    <rect x="32" y="32" width="20" height="20" fill="#F3F4F6" />
+
+    <!-- Transparency indicator -->
+    <circle cx="50" cy="14" r="3" fill="#3B82F6" opacity="0.8" />
+    <path d="M48.5 12.5L51.5 15.5M51.5 12.5L48.5 15.5" stroke="white" stroke-width="1"
+        stroke-linecap="round" />
+
+    <!-- Plus icon for creation -->
+    <circle cx="14" cy="50" r="4" fill="#10B981" />
+    <path d="M12 50H16M14 48V52" stroke="white" stroke-width="1.5" stroke-linecap="round" />
+</svg>

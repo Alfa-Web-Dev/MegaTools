@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#059669"/>
+  <rect x="16" y="14" width="8" height="36" rx="2" fill="#34D399"/>
+  <rect x="34" y="14" width="8" height="36" rx="2" fill="#6EE7B7"/>
+  <rect x="28" y="10" width="20" height="22" rx="3" fill="#A7F3D0"/>
+  <text x="38" y="30" text-anchor="middle" font-size="10" font-weight="bold" fill="#065F46">cm</text>
+  <line x1="26" y1="46" x2="48" y2="46" stroke="#34D399" stroke-width="2" stroke-dasharray="3 2"/>
+  <text x="30" y="58" text-anchor="middle" font-size="7" fill="#6EE7B7">ft in</text>
+  <text x="46" y="58" text-anchor="middle" font-size="7" fill="#A7F3D0">cm</text>
+</svg>

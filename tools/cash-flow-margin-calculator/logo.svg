@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <rect width="512" height="512" rx="128" fill="#064e3b"/>
+  <!-- Gauge Arc (Muted Background) -->
+  <path d="M120 320 A 150 150 0 0 1 392 320" fill="none" stroke="#047857" stroke-width="32" stroke-linecap="round"/>
+  <!-- Gauge Arc (Active Progress - e.g. 70%) -->
+  <path d="M120 320 A 150 150 0 0 1 340 210" fill="none" stroke="#10b981" stroke-width="32" stroke-linecap="round"/>
+  <!-- Center Coin stack / Cash note icon -->
+  <!-- Note -->
+  <rect x="180" y="270" width="152" height="90" rx="12" fill="#022c22" stroke="#34d399" stroke-width="6"/>
+  <circle cx="256" cy="315" r="24" fill="#34d399"/>
+  <!-- Dollar Symbol as vector path inside note -->
+  <path d="M256 303 v24 M250 308 c0-5 12-5 12 0 c0 7-12 5-12 12 c0 5 12 5 12 0" fill="none" stroke="#022c22" stroke-width="4" stroke-linecap="round"/>
+  <!-- Gauge Needle pointing to the right (positive cash flow margin) -->
+  <line x1="256" y1="315" x2="330" y2="220" stroke="#fbbf24" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="256" cy="315" r="16" fill="#fbbf24"/>
+</svg>

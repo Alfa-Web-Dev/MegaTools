@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- Shield/Checkmark representing checksum verification -->
+    <path d="M32 12 L20 18 L20 32 C20 40 26 46 32 52 C38 46 44 40 44 32 L44 18 Z" fill="#3B82F6" stroke="#2563EB" stroke-width="2"/>
+    
+    <!-- Checkmark inside shield -->
+    <path d="M28 32 L32 36 L40 26" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+    <!-- Hash symbol representing checksum -->
+    <rect x="18" y="8" width="28" height="4" rx="1" fill="#10B981"/>
+    <rect x="18" y="52" width="28" height="4" rx="1" fill="#10B981"/>
+</svg>

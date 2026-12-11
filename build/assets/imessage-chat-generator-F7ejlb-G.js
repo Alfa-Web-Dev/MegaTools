@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-B2ExMGYk.js";import{t}from"./ChatMockupGenerator-DddyEM0B.js";import{t as n}from"./RenderTool-CqGg35qI.js";var r=e();function i(){return(0,r.jsx)(t,{})}n(i);

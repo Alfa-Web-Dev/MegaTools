@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Arrow pointing down-left (loss direction) -->
+  <path d="M46 18L22 46" stroke="#DC2626" stroke-width="3" stroke-linecap="round"/>
+  <!-- Upward arrow (price increase direction) -->
+  <path d="M36 12L46 18L40 24" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Downward arrow end -->
+  <path d="M16 46L22 46L22 40" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Liquidity pool symbol (two overlapping circles) -->
+  <circle cx="32" cy="32" r="10" stroke="#F59E0B" stroke-width="2.5" fill="none"/>
+  <circle cx="36" cy="28" r="6" stroke="#10B981" stroke-width="2" fill="none" stroke-dasharray="2 1"/>
+  <!-- Dollar signs in circles -->
+  <text x="28" y="30" text-anchor="middle" font-size="8" font-weight="bold" fill="#2563EB">$</text>
+  <text x="28" y="36" text-anchor="middle" font-size="8" font-weight="bold" fill="#2563EB">$</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#E8F4F8" stroke="#1E88E5" stroke-width="2"/>
+  
+  <!-- LESS arrow pointing left -->
+  <path d="M 18 32 L 24 26 L 24 30 L 28 30 L 28 34 L 24 34 L 24 38 Z" fill="#1E88E5"/>
+  <text x="20" y="36" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#1E88E5">L</text>
+  
+  <!-- Stylus arrow pointing right -->
+  <path d="M 46 32 L 40 26 L 40 30 L 36 30 L 36 34 L 40 34 L 40 38 Z" fill="#FF6B35"/>
+  <text x="42" y="36" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#FF6B35">S</text>
+  
+  <!-- Conversion arrow in the middle -->
+  <path d="M 28 32 L 36 32" stroke="#4CAF50" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 34 28 L 36 32 L 34 36" fill="#4CAF50"/>
+</svg>

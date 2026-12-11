@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090514" />
+      <stop offset="100%" stop-color="#1e1135" />
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff007f" />
+      <stop offset="100%" stop-color="#7928ca" />
+    </linearGradient>
+  </defs>
+  <!-- Background Card -->
+  <rect width="512" height="512" rx="128" fill="url(#grad-bg)" />
+
+  <!-- Huge Retro Pixelated letter 'A' or 'PX' -->
+  <g fill="url(#glow)" opacity="0.95" transform="translate(128, 96)">
+    <!-- Column 1 (Left leg) -->
+    <rect x="0" y="96" width="48" height="192" rx="4" />
+    <rect x="48" y="96" width="48" height="48" rx="4" />
+
+    <!-- Crossbar -->
+    <rect x="48" y="192" width="160" height="48" rx="4" />
+
+    <!-- Column 2 (Right leg) -->
+    <rect x="208" y="96" width="48" height="192" rx="4" />
+    <rect x="160" y="96" width="48" height="48" rx="4" />
+
+    <!-- Top Cap -->
+    <rect x="96" y="0" width="64" height="96" rx="4" />
+  </g>
+
+  <!-- Pixel Overlay Sparks -->
+  <rect x="96" y="160" width="24" height="24" fill="#00f2fe" rx="4" />
+  <rect x="392" y="240" width="32" height="32" fill="#00f2fe" rx="4" />
+  <rect x="360" y="128" width="16" height="16" fill="#4facfe" rx="4" />
+  <rect x="160" y="384" width="24" height="24" fill="#4facfe" rx="4" />
+</svg>

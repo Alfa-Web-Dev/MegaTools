@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="csrf-token" content="70aGtL4TibGk0usqDaGjV7AWBdTXKEp0HU87UPqP">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Generate and visualize Pascal triangle with customizable rows, highlighting patterns, and mathematical properties. Perfect for combinatorics and mathematical.">
+<title>Pascal Triangle Generator - Draw Pascal Triangle Online</title>
+<link rel="canonical" href="/onlineminitools-mirror/pascal-triangle-generator" />
+<link rel="apple-touch-icon" sizes="180x180" href="/onlineminitools-mirror/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/onlineminitools-mirror/images/favicon/favicon-32x32.png/">
+<link rel="icon" type="image/png" sizes="16x16" href="/onlineminitools-mirror/images/favicon/favicon-16x16.png">
+
+
+
+<style type="text/css">@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}</style>
+
+
+<meta property="og:title" content="Pascal Triangle Generator - Draw Pascal Triangle Online" />
+<meta property="og:description" content="Generate and visualize Pascal triangle with customizable rows, highlighting patterns, and mathematical properties. Perfect for combinatorics and mathematical." />
+<meta property="og:url" content="/onlineminitools-mirror/pascal-triangle-generator" />
+<meta property="og:type" content="website">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pascal Triangle Generator - Draw Pascal Triangle Online">
+<meta name="twitter:description" content="Generate and visualize Pascal triangle with customizable rows, highlighting patterns, and mathematical properties. Perfect for combinatorics and mathematical.">
+
+    <meta property="og:image:type" content="image/svg+xml">
+    <meta property="og:image" content="/onlineminitools-mirror/tools/pascal-triangle-generator/logo.svg" />
+    <meta name="twitter:image" content="/onlineminitools-mirror/tools/pascal-triangle-generator/logo.svg">
+
+<link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
+            <script async src="https://www.googletagmanager.com/gtag/js?id=G-2MXCWXNEV4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-2MXCWXNEV4');
+</script>
+                <script type="text/javascript">
+    (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() {
+            (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "cf6lgh5wdt");
+</script>
+    
+
+<script type="text/javascript">
+    var toolData = {"name":"Pascal Triangle Generator","slug":"pascal-triangle-generator","logo":"logo.svg","description":"Generate and visualize Pascal triangle with customizable rows, highlighting patterns, and mathematical properties. Perfect for combinatorics and mathematical education."};
+</script>
+
+    
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Pascal Triangle Generator",
+    "operatingSystem": "All",
+    "applicationCategory": "DeveloperApplication",
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    }
+}
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What is the relationship between Pascal triangle and binomial coefficients?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Each number in Pascal's triangle represents a binomial coefficient C(n, k) = n! / (k! × (n-k)!). The number at position (n, k) in the triangle is exactly the coefficient of x^k in the expansion of (1 + x)^n. This makes Pascal's triangle a visual representation of the binomial theorem."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why is there a limit on the number of rows I can generate?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "We limit the number of rows to 20 to prevent performance issues and extremely large numbers. Pascal's triangle grows exponentially - by row 20, some numbers are already in the millions, and by row 30, they reach astronomical values that are difficult to display and work with in a web browser."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How do I find Fibonacci numbers in Pascal triangle?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Fibonacci numbers appear as sums of diagonals in Pascal's triangle. To find the nth Fibonacci number, sum the numbers along the nth diagonal (counting from 0). For example, the 5th Fibonacci number is found by summing the 5th diagonal: 1 + 4 + 3 = 8."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What is the Sierpinski triangle and how does it relate to Pascal triangle?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The Sierpinski triangle is a fractal pattern that appears when you color odd numbers black and even numbers white in Pascal's triangle. This creates a self-similar triangular pattern that repeats at different scales, demonstrating the connection between number theory and fractal geometry."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What are some real-world applications of Pascal triangle?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Pascal's triangle has applications in computer science (algorithms and data structures), statistics (binomial distributions), engineering (signal processing), cryptography (error correction codes), and even in art and design (fractal patterns and geometric constructions)."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How does Pascal triangle relate to powers of 11?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "In the first few rows, the numbers represent powers of 11 when read as a single number. Row 0: 1 = 11⁰, Row 1: 1 1 = 11¹, Row 2: 1 2 1 = 11², Row 3: 1 3 3 1 = 11³. This pattern breaks down when numbers exceed single digits, but it's a fascinating early observation."
+            }
+        }
+    ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "/onlineminitools-mirror"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Math Calculators",
+            "item": "/onlineminitools-mirror/category/math-calculators"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Pascal Triangle Generator",
+            "item": "/onlineminitools-mirror/pascal-triangle-generator"
+        }
+    ]
+}
+</script>
+
+    </head>
+
+<body>
+    <nav class="sticky top-0 z-50 border-b border-stone-200/80 bg-white/90 px-2 py-2 backdrop-blur-md md:px-8 lg:px-24">
+    <div class="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:justify-between sm:gap-3">
+        <a href="/"
+            class="order-1 flex flex-shrink-0 items-center gap-2 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+        <img class="rounded-md h-7 w-7" src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
+        <span class="hidden text-base font-extrabold tracking-tight font-heading text-slate-900 md:flex">
+            Online<span class="text-primary-600">mini</span>Tools
+        </span>
+        </a>
+
+        <div class="order-2 ml-auto flex items-center gap-1.5 sm:order-3 sm:ml-0">
+            <button id="navbar_mobile_search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+                class="flex h-11 w-11 min-h-11 min-w-11 items-center justify-center rounded-lg text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900 sm:hidden">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </button>
+
+            <a id="favoritesButton" title="your favorites" href="/onlineminitools-mirror/favorites"
+                class="group flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900">
+                <svg class="w-4 h-4 transition-all duration-300 group-hover:scale-110 group-hover:fill-rose-500 group-hover:stroke-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                    </path>
+                </svg>
+                <span class="hidden text-sm font-semibold md:block">Favorites</span>
+            </a>
+        </div>
+        <div id="navbar_search_container"
+            class="order-3 relative hidden w-full basis-full transition-all duration-300 ease-out sm:order-2 sm:flex sm:basis-auto sm:flex-1 sm:items-center sm:mx-auto sm:max-w-xl ">
+        <label for="navbar_search" class="sr-only">Search tools</label>
+        <input type="text" id="navbar_search" autocomplete="off" aria-busy="false"
+            class="w-full rounded-xl border border-stone-200 bg-stone-50/80 py-2 pl-10 pr-10 text-sm shadow-inner transition-all duration-200 placeholder:text-slate-600 hover:bg-stone-50 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/15"
+            placeholder="Search tools..." />
+
+        <svg id="search_icon" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 transform text-slate-500 transition-opacity duration-200"
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+            stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+
+        <div id="navbar_search_icon_loader" class="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 transform" aria-hidden="true">
+            <svg class="h-4 w-4 animate-spin text-primary-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+        </div>
+
+        <button id="navbar_mobile_search_close" type="button" aria-label="Close search"
+            class="absolute right-2 top-1/2 flex h-11 w-11 min-h-11 min-w-11 -translate-y-1/2 transform items-center justify-center rounded-md text-slate-500 transition-colors duration-200 hover:bg-stone-100 hover:text-slate-700 sm:hidden">
+            <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <kbd id="navbar_search_kbd"
+            class="absolute right-3.5 top-1/2 hidden -translate-y-1/2 transform items-center gap-0.5 rounded-md border border-stone-300 bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-slate-700 transition-opacity duration-200 md:inline-flex">⌘K</kbd>
+
+        <div id="navbar_search_results" style="max-height: 400px"
+            class="absolute left-0 right-0 top-full z-50 mt-2 hidden w-full overflow-auto rounded-2xl border border-stone-200 bg-white shadow-xl shadow-slate-900/5 divide-y divide-stone-100">
+        </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="px-2 mx-auto md:px-8 lg:px-24">
+
+        <nav class="flex min-w-0 max-w-full my-4" aria-label="Breadcrumb">
+    <ol class="flex min-w-0 max-w-full items-center space-x-1 text-xs">
+
+        <li class="flex shrink-0 items-center" >
+            <a href="/" aria-label="home" class="flex items-center font-medium text-gray-700 hover:text-gray-900">
+                <svg class="w-4 h-4 -mt-0.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z">
+                    </path>
+                </svg>
+                
+            </a>
+        </li>
+
+                                    <li class="flex shrink-0 items-center">
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <a href="/onlineminitools-mirror/category/math-calculators"
+                            class="whitespace-nowrap font-medium text-gray-700 hover:text-gray-900">
+                            Math Calculators
+                        </a>
+                    </div>
+                </li>
+                                                
+                <li class="flex min-w-0 items-center" aria-current="page">
+                    <div class="flex min-w-0 items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="min-w-0 truncate font-medium text-gray-500">
+                            Pascal Triangle Generator
+                        </span>
+                    </div>
+                </li>
+                    
+    </ol>
+</nav>
+
+        
+        <div
+            class="relative p-1 border-dotted rounded border-purple-900/40 md:shadow-lg md:border md:p-4 tool border-spacing-2" id="tool-container">
+                        <div class="absolute top-0 right-0 flex justify-end text-sm">
+
+    
+    
+    <button id="openReportDialog" aria-label="Report"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
+        </svg>
+        <span class="hidden md:block">Report</span>
+    </button>
+
+    <button id="share-button" aria-label="Share"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="w-4 h-4">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M7.217 10.907a2.25 2.25 0 1 0 0 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186 9.566-5.314m-9.566 7.5 9.566 5.314m0 0a2.25 2.25 0 1 0 3.935 2.186 2.25 2.25 0 0 0-3.935-2.186Zm0-12.814a2.25 2.25 0 1 0 3.933-2.185 2.25 2.25 0 0 0-3.933 2.185Z" />
+        </svg>
+        <span class="hidden md:block">Share</span>
+    </button>
+
+    <button id="favoriteToolToggle" title="Add to favorites" aria-label="Favorite"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+        </svg>
+        <span class="hidden md:block">Favorite</span>
+    </button>
+</div>
+
+
+<dialog id="reportDialog"
+    class="w-full max-w-lg rounded-xl border border-slate-200 bg-white shadow-2xl open:block open:p-0">
+    <div class="px-6 pt-6 pb-2">
+        <div class="flex items-start justify-between">
+            <div class="flex items-center gap-3">
+                <span
+                    class="flex h-10 w-10 items-center justify-center rounded-full bg-primary-50 text-primary-600">
+                    <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
+                    </svg>
+                </span>
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-900">Report</h3>
+                    <p class="text-sm text-slate-500">Help us improve this tool</p>
+                </div>
+            </div>
+            <button type="button" id="closeReportDialog"
+                class="-mr-1.5 -mt-1.5 flex h-8 w-8 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-600">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </div>
+    <div class="px-6 pb-6 pt-4">
+        <form id="reportForm" method="POST" action="/onlineminitools-mirror/feedbacks"
+            data-csrf-endpoint="/onlineminitools-mirror/csrf-token">
+            <input type="hidden" name="tool_id" value="251">
+            <div class="hidden" aria-hidden="true">
+                <label for="reportWebsite">Website</label>
+                <input type="text" id="reportWebsite" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="space-y-1.5">
+                <label for="reportMessage" class="text-sm font-medium text-slate-700">
+                    Message
+                </label>
+                <textarea id="reportMessage" required rows="5" name="message"
+                    placeholder="Describe the issue or share your suggestion..."
+                    class="w-full resize-none rounded-lg border border-slate-300 px-3.5 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/20"></textarea>
+            </div>
+            <p id="reportStatus" role="status" aria-live="polite" class="mt-3 hidden text-sm"></p>
+            <div class="mt-6 flex items-center justify-end gap-3">
+                <button type="button" id="closeReportDialogBtn"
+                    class="rounded-lg px-4 py-2.5 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100">
+                    Cancel
+                </button>
+                <button type="submit" id="reportSubmit"
+                    class="rounded-lg bg-primary-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500/40 active:bg-primary-800 disabled:cursor-not-allowed disabled:opacity-60">
+                    Send Feedback
+                </button>
+            </div>
+        </form>
+    </div>
+</dialog>
+
+            <div class="max-w-3xl pt-6 pb-2 mx-auto text-center">
+    <h1
+        class="pb-1 pt-2 text-2xl font-bold leading-tight md:text-3xl lg:text-4xl 1">
+                    Pascal Triangle Generator
+            </h1>
+    <p class="pb-4 text-gray-600">
+                    Generate and visualize Pascal triangle with customizable rows, highlighting patterns, and mathematical properties. Perfect for combinatorics and mathematical education.
+            </p>
+</div>
+            
+                <div id="tool-root" class="w-full pb-4 notranslate" translate="no" style="min-height: 400px;" data-props='{"name":"Pascal Triangle Generator","slug":"pascal-triangle-generator","seo_title":"Pascal Triangle Generator - Draw Pascal Triangle Online","short_description":"Generate and visualize Pascal triangle with customizable rows, highlighting patterns, and mathematical properties. Perfect for combinatorics and mathematical education.","permalink":"https:\/\/onlineminitools.com\/pascal-triangle-generator","logo_url":"https:\/\/onlineminitools.com\/tools\/pascal-triangle-generator\/logo.svg"}'>
+    
+    <div class="flex items-center justify-center w-full" style="height: 360px;">
+    <div class="flex items-center justify-center w-20 h-20 rounded-2xl bg-slate-900 shadow-lg md:w-24 md:h-24" role="status" aria-label="Loading tool">
+        <div class="flex gap-0.5 font-heading text-2xl font-extrabold tracking-tight text-white md:text-3xl">
+            <span class="omt-loading-letter">O</span>
+            <span class="omt-loading-letter">M</span>
+            <span class="omt-loading-letter">T</span>
+        </div>
+    </div>
+</div>
+</div>
+        </div>
+
+
+        
+        <div class="grid grid-cols-4 gap-4 my-4 md:my-8">
+
+            <div class="w-full col-span-4 md:col-span-3">
+                <div style="min-height: 320px; width:100%; display:block;" class="w-full my-4 d-block">
+                    <ins style="display:inline-block; min-width:100%; max-width:970px; height:320px"
+                class="w-full h-full adsbygoogle" data-ad-client="ca-pub-1912506339651213" data-ad-slot="6523182990"
+                data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            </div>
+                                <div class="w-full px-2 my-6 prose md:prose-md lg:prose-lg max-w-prose md:my-10">
+                    
+    <h2>What is Pascal Triangle?</h2>
+
+    <p><strong>Pascal's triangle</strong> is a triangular array of numbers where each number is the sum of the two numbers directly above it. It is named after the French mathematician Blaise Pascal, although it was known to mathematicians in India, Persia, and China centuries before Pascal's work.</p>
+
+    <p>The triangle starts with a single 1 at the top, and each subsequent row is constructed by adding the two numbers above each position. The edges of the triangle are always 1, while the interior numbers are the sum of the two numbers directly above them.</p>
+
+    <h2>Construction of Pascal Triangle</h2>
+
+    <p>Pascal's triangle is built using the following rules:</p>
+
+    <ol>
+        <li><strong>First row:</strong> Contains only the number 1</li>
+        <li><strong>Subsequent rows:</strong> Each number is the sum of the two numbers directly above it</li>
+        <li><strong>Edges:</strong> The first and last numbers in each row are always 1</li>
+    </ol>
+
+    <div class="math-formula">
+        <p><strong>C(n, k) = C(n-1, k-1) + C(n-1, k)</strong></p>
+    </div>
+
+    <p>Where C(n, k) represents the binomial coefficient "n choose k".</p>
+
+    <h2>Mathematical Properties</h2>
+
+    <h3>Binomial Coefficients</h3>
+    <p>Each number in Pascal's triangle represents a binomial coefficient. The number at position (n, k) in the triangle is equal to C(n, k) = n! / (k! × (n-k)!).</p>
+
+    <h3>Symmetry</h3>
+    <p>Pascal's triangle is symmetric about its vertical axis. This means C(n, k) = C(n, n-k).</p>
+
+    <h3>Row Sums</h3>
+    <p>The sum of all numbers in the nth row equals 2^n. For example, row 3 has numbers 1, 3, 3, 1, and their sum is 1 + 3 + 3 + 1 = 8 = 2³.</p>
+
+    <h3>Fibonacci Numbers</h3>
+    <p>Fibonacci numbers appear as sums of diagonals in Pascal's triangle. The nth Fibonacci number can be found by summing the numbers along the nth diagonal.</p>
+
+    <h2>Patterns and Relationships</h2>
+
+    <h3>Powers of 11</h3>
+    <p>In the first few rows, the numbers represent powers of 11:</p>
+    <ul>
+        <li>Row 0: 1 = 11⁰</li>
+        <li>Row 1: 1 1 = 11¹</li>
+        <li>Row 2: 1 2 1 = 11²</li>
+        <li>Row 3: 1 3 3 1 = 11³</li>
+    </ul>
+
+    <h3>Triangular Numbers</h3>
+    <p>The second diagonal contains triangular numbers: 1, 3, 6, 10, 15, ...</p>
+
+    <h3>Square Numbers</h3>
+    <p>The sum of any two consecutive triangular numbers gives a square number.</p>
+
+    <h3>Hockey Stick Pattern</h3>
+    <p>If you start at any 1 on the edge and follow a diagonal path, the sum of the numbers equals the number at the end of the path.</p>
+
+    <h2>Applications of Pascal Triangle</h2>
+
+    <h3>Combinatorics</h3>
+    <ul>
+        <li><strong>Counting combinations:</strong> C(n, k) gives the number of ways to choose k items from n items</li>
+        <li><strong>Probability:</strong> Used in binomial probability distributions</li>
+        <li><strong>Permutations:</strong> Related to counting arrangements and selections</li>
+    </ul>
+
+    <h3>Algebra</h3>
+    <ul>
+        <li><strong>Binomial expansion:</strong> (a + b)ⁿ coefficients come from the nth row</li>
+        <li><strong>Polynomial coefficients:</strong> Used in expanding powers of binomials</li>
+        <li><strong>Algebraic identities:</strong> Helps prove various mathematical relationships</li>
+    </ul>
+
+    <h3>Number Theory</h3>
+    <ul>
+        <li><strong>Prime numbers:</strong> Patterns in Pascal's triangle relate to prime numbers</li>
+        <li><strong>Divisibility:</strong> Certain patterns emerge for different number bases</li>
+        <li><strong>Modular arithmetic:</strong> Interesting patterns when viewed modulo different numbers</li>
+    </ul>
+
+    <h3>Geometry</h3>
+    <ul>
+        <li><strong>Fractals:</strong> Sierpinski triangle can be constructed using Pascal's triangle</li>
+        <li><strong>Polygon properties:</strong> Related to various geometric constructions</li>
+        <li><strong>Symmetry studies:</strong> Demonstrates mathematical symmetry principles</li>
+    </ul>
+
+    <h2>How to Use the Pascal Triangle Generator</h2>
+
+    <p>Our tool makes it easy to generate and explore Pascal's triangle:</p>
+
+    <ol>
+        <li><strong>Set Number of Rows:</strong> Choose how many rows to generate (1-20)</li>
+        <li><strong>Display Options:</strong> Toggle formula display, patterns, and binomial coefficients</li>
+        <li><strong>Highlighting:</strong> Highlight even numbers, odd numbers, or prime numbers</li>
+        <li><strong>Generate:</strong> Click generate to create your triangle</li>
+        <li><strong>Export:</strong> Copy to clipboard or download as text file</li>
+    </ol>
+
+    <h2>Interesting Facts About Pascal Triangle</h2>
+
+    <h3>Historical Significance</h3>
+    <ul>
+        <li>Known to Indian mathematicians as early as the 2nd century BC</li>
+        <li>Appears in Chinese mathematics around 1300 AD</li>
+        <li>Pascal's work in 1654 popularized it in Europe</li>
+        <li>Used by Newton in developing calculus</li>
+    </ul>
+
+    <h3>Mathematical Curiosities</h3>
+    <ul>
+        <li>Every row contains only odd numbers if and only if the row number is a power of 2 minus 1</li>
+        <li>The sum of the squares of the numbers in the nth row equals the middle number of the 2nth row</li>
+        <li>If you color odd numbers black and even numbers white, you get the Sierpinski triangle</li>
+        <li>The triangle appears in probability theory, particularly in coin flipping problems</li>
+    </ul>
+
+    <h3>Modern Applications</h3>
+    <ul>
+        <li><strong>Computer Science:</strong> Used in algorithms and data structures</li>
+        <li><strong>Statistics:</strong> Binomial distributions and probability calculations</li>
+        <li><strong>Engineering:</strong> Signal processing and error correction codes</li>
+        <li><strong>Cryptography:</strong> Some encryption algorithms use Pascal triangle properties</li>
+    </ul>
+
+    <h2>Educational Value</h2>
+
+    <p>Pascal's triangle is an excellent tool for teaching mathematics because it:</p>
+
+    <ul>
+        <li><strong>Connects different areas:</strong> Links algebra, combinatorics, and number theory</li>
+        <li><strong>Visual learning:</strong> Provides a visual representation of abstract concepts</li>
+        <li><strong>Pattern recognition:</strong> Helps students develop pattern recognition skills</li>
+        <li><strong>Mathematical thinking:</strong> Encourages logical reasoning and problem-solving</li>
+        <li><strong>Historical context:</strong> Shows the development of mathematical ideas over time</li>
+    </ul>
+
+    <h2>Common Patterns to Look For</h2>
+
+    <h3>Even and Odd Numbers</h3>
+    <p>When you highlight even and odd numbers, you'll see fascinating patterns that relate to binary representations and fractals.</p>
+
+    <h3>Prime Numbers</h3>
+    <p>Highlighting prime numbers reveals interesting patterns, especially in relation to row numbers and their factors.</p>
+
+    <h3>Triangular Numbers</h3>
+    <p>The second diagonal contains triangular numbers, which have many interesting properties in geometry and number theory.</p>
+
+    <h3>Powers of 2</h3>
+    <p>Row sums are powers of 2, which connects to binary counting and computer science applications.</p>
+
+    <p>Discover more number patterns with the <a data-link_type="tool_link" href="/onlineminitools-mirror/arithmetic-sequence-generator">Arithmetic Sequence Generator</a>, <a data-link_type="tool_link" href="/onlineminitools-mirror/geometric-sequence-generator">Geometric Sequence Generator</a>, and <a data-link_type="tool_link" href="/onlineminitools-mirror/generate-fibonacci-numbers">Fibonacci Numbers Calculator</a>.</p>
+
+    <section class="relative w-full">
+    <h2 class="text-xl">
+        Frequently Asked Questions
+    </h2>
+    <div class="grid mx-auto mt-4 divide-y divide-neutral-200">
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                What is the relationship between Pascal triangle and binomial coefficients?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                Each number in Pascal's triangle represents a binomial coefficient C(n, k) = n! / (k! × (n-k)!). The number at position (n, k) in the triangle is exactly the coefficient of x^k in the expansion of (1 + x)^n. This makes Pascal's triangle a visual representation of the binomial theorem.
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                Why is there a limit on the number of rows I can generate?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                We limit the number of rows to 20 to prevent performance issues and extremely large numbers. Pascal's triangle grows exponentially - by row 20, some numbers are already in the millions, and by row 30, they reach astronomical values that are difficult to display and work with in a web browser.
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                How do I find Fibonacci numbers in Pascal triangle?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                Fibonacci numbers appear as sums of diagonals in Pascal's triangle. To find the nth Fibonacci number, sum the numbers along the nth diagonal (counting from 0). For example, the 5th Fibonacci number is found by summing the 5th diagonal: 1 + 4 + 3 = 8.
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                What is the Sierpinski triangle and how does it relate to Pascal triangle?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                The Sierpinski triangle is a fractal pattern that appears when you color odd numbers black and even numbers white in Pascal's triangle. This creates a self-similar triangular pattern that repeats at different scales, demonstrating the connection between number theory and fractal geometry.
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Question not found</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                Yes! Pascal's triangle is fundamental to binomial probability distributions. If you flip a coin n times, the probability of getting exactly k heads is given by C(n, k) / 2^n, where C(n, k) is the number from Pascal's triangle at position (n, k).
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                What are some real-world applications of Pascal triangle?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                Pascal's triangle has applications in computer science (algorithms and data structures), statistics (binomial distributions), engineering (signal processing), cryptography (error correction codes), and even in art and design (fractal patterns and geometric constructions).
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                How does Pascal triangle relate to powers of 11?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                In the first few rows, the numbers represent powers of 11 when read as a single number. Row 0: 1 = 11⁰, Row 1: 1 1 = 11¹, Row 2: 1 2 1 = 11², Row 3: 1 3 3 1 = 11³. This pattern breaks down when numbers exceed single digits, but it's a fascinating early observation.
+             </p>
+</details>
+    </div>
+</section>
+    
+                </div>
+            </div>
+
+
+            <div class="col-span-4 md:col-span-1">
+                <div class="sticky top-20 space-y-6">
+    <div>
+        <h3 class="font-heading text-sm font-semibold tracking-wider text-slate-500 uppercase">Related Tools</h3>
+        <div class="flex flex-col gap-1.5 mt-3">
+                            <a href="/onlineminitools-mirror/random-number-matrix"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-number-matrix/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random Number Matrix icon" loading="lazy">
+                    <span class="truncate">Random Number Matrix</span>
+                </a>
+                            <a href="/onlineminitools-mirror/lucas-numbers-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/lucas-numbers-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Lucas Numbers Calculator icon" loading="lazy">
+                    <span class="truncate">Lucas Numbers Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/geometric-sequence-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/geometric-sequence-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Geometric Sequence Generator icon" loading="lazy">
+                    <span class="truncate">Geometric Sequence Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/random-fractions-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-fractions-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random Fractions Generator icon" loading="lazy">
+                    <span class="truncate">Random Fractions Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/random-vector-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-vector-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random Vector Generator icon" loading="lazy">
+                    <span class="truncate">Random Vector Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/convert-numbers-to-image"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/convert-numbers-to-image/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Convert Numbers To Image icon" loading="lazy">
+                    <span class="truncate">Convert Numbers To Image</span>
+                </a>
+                            <a href="/onlineminitools-mirror/fibonacci-like-series-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/fibonacci-like-series-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Fibonacci-like Series Generator icon" loading="lazy">
+                    <span class="truncate">Fibonacci-like Series Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/look-and-say-numbers-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/look-and-say-numbers-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Look and Say Numbers Generator icon" loading="lazy">
+                    <span class="truncate">Look and Say Numbers Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/random-prime-numbers-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-prime-numbers-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random Prime Numbers Generator icon" loading="lazy">
+                    <span class="truncate">Random Prime Numbers Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/random-number-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-number-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random Number Generator icon" loading="lazy">
+                    <span class="truncate">Random Number Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/identity-matrix-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/identity-matrix-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Identity Matrix Generator icon" loading="lazy">
+                    <span class="truncate">Identity Matrix Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/random-binary-numbers-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-binary-numbers-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random Binary Numbers Generator icon" loading="lazy">
+                    <span class="truncate">Random Binary Numbers Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/random-hexadecimal-numbers-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-hexadecimal-numbers-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random Hexadecimal Numbers Generator icon" loading="lazy">
+                    <span class="truncate">Random Hexadecimal Numbers Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/number-divisors-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/number-divisors-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Number Divisors Calculator icon" loading="lazy">
+                    <span class="truncate">Number Divisors Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/lens-and-mirror-equation-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/lens-and-mirror-equation-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Lens and Mirror Equation Calculator icon" loading="lazy">
+                    <span class="truncate">Lens and Mirror Equation Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/base64-encode-jpg"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/base64-encode-jpg/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Base64 Encode JPG icon" loading="lazy">
+                    <span class="truncate">Base64 Encode JPG</span>
+                </a>
+                            <a href="/onlineminitools-mirror/decimal-to-time-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/decimal-to-time-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Decimal to Time Converter icon" loading="lazy">
+                    <span class="truncate">Decimal to Time Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/jsonl-validator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/jsonl-validator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="JSONL Validator icon" loading="lazy">
+                    <span class="truncate">JSONL Validator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/lumpsum-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/lumpsum-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Lumpsum Calculator icon" loading="lazy">
+                    <span class="truncate">Lumpsum Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/thin-film-optics-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/thin-film-optics-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Thin Film Optics Calculator icon" loading="lazy">
+                    <span class="truncate">Thin Film Optics Calculator</span>
+                </a>
+                    </div>
+    </div>
+
+    <div>
+        <h3 class="font-heading text-sm font-semibold tracking-wider text-slate-500 uppercase">Recent Visits</h3>
+        <div class="flex flex-col gap-1.5 mt-3 recentlyVisitedToolsContainer"></div>
+    </div>
+
+    
+    </div>
+            </div>
+        </div>
+
+        <div style="min-height: 400px; width:100%; display:block;" class="w-full my-4 d-block">
+                    <ins style="display:inline-block; min-width:100%; max-width:970px; height:400px"
+                class="w-full h-full adsbygoogle" data-ad-client="ca-pub-1912506339651213" data-ad-slot="8971880539"
+                data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            </div>
+
+    </main>
+
+
+    <footer class="border-t border-stone-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-12">
+            <div class="xl:col-span-4">
+                <a href="/" aria-label="Go home" title="OnlineMiniTools" class="inline-flex max-w-full items-center gap-2.5">
+                    <img src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
+                    <span class="min-w-0 [overflow-wrap:anywhere] font-heading text-lg font-bold text-slate-900">
+                        Online<span class="text-primary-600">mini</span>Tools
+                    </span>
+                </a>
+                <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
+                    Your ultimate destination for a wide range of web-based tools, all available for free. Simple, fast, and designed for everyday tasks.
+                </p>
+            </div>
+
+            <div class="xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Top Categories</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Developer Tools
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Math Calculators
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Finance Calculators
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/onlineminitools-mirror/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Encoding &amp; Encryption
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Unit Converters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                            <span>View all categories</span>
+                            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="xl:col-span-2">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Explore</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Blog
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Favorites
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Tool Requests
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Browser Extension
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://financecalckit.com/"
+                            target="_blank"
+                            rel="noopener"
+                            class="inline-flex items-center gap-1.5 text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            <span>Finance Calc Kit</span>
+                            <svg class="h-3 w-3 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                            </svg>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="min-w-0 xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Contact</h3>
+                <p class="mt-4 text-sm leading-relaxed text-slate-600">
+                    Reach out anytime for support, tool ideas, or partnership inquiries.
+                </p>
+                <a href="/cdn-cgi/l/email-protection#fc9d98919592bc93929095929991959295889393908fd29f9391" class="mt-3 inline-flex max-w-full items-center gap-2 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-sm font-semibold text-primary-700 transition-colors hover:border-primary-300 hover:bg-primary-100" aria-label="Email admin@onlineminitools.com">
+                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                    </svg>
+                    <span class="min-w-0 break-all"><span class="__cf_email__" data-cfemail="4726232a2e290728292b2e29222a2e292e3328282b346924282a">[email&#160;protected]</span></span>
+                </a>
+                <a href="/onlineminitools-mirror/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                    <span>Use the contact form</span>
+                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-6 text-sm lg:flex-row">
+            <p class="text-slate-600">
+                &copy; 2026
+                <a href="/onlineminitools-mirror" class="font-medium text-primary-600 hover:text-primary-700">
+                    OnlineMiniTools
+                </a>. All rights reserved.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <span class="text-slate-600" title="app version">
+                    v1.32.0
+                </span>
+            </div>
+
+            <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <li>
+                    <a href="/onlineminitools-mirror/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Disclaimer
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Privacy Policy
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        globalThis.process = globalThis.process || {
+            env: { NODE_ENV: 'production' },
+            cwd: () => '/',
+            browser: true,
+            version: '',
+            versions: {},
+            hrtime: (time) => {
+                const now = performance.now() / 1000;
+
+                if (!time) {
+                    const seconds = Math.floor(now);
+                    const nanoseconds = Math.floor((now - seconds) * 1e9);
+                    return [seconds, nanoseconds];
+                }
+
+                const elapsed = now - (time[0] + time[1] / 1e9);
+                const seconds = Math.floor(elapsed);
+                const nanoseconds = Math.floor((elapsed - seconds) * 1e9);
+
+                return [seconds, nanoseconds];
+            },
+        };
+    </script>
+    <link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/lazy-search-images-C1JnRZbe.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><script type="module" src="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" data-navigate-track="reload" data-cfasync="false"></script>        <link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/pascal-triangle-generator-gvlgJ5Bn.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/rolldown-runtime-BCiCTKAo.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/jsx-runtime-B2ExMGYk.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ArrowPathIcon-CsrNgr2b.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Checkbox-DdoanHl1.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/controlStyles-DdwWFlm2.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Button-DIFakc1b.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/dist-D_PCzUII.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/bundle-mjs-oQ4Y14yp.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Input-Dr9wXVXA.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/CheckIcon-C5kmvMH-.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/DocumentDuplicateIcon-ChDG1xjJ.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/EyeSlashIcon-DtnbDvhL.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/EyeIcon-DpPfDNNX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Label-3Q80F3IX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Right-BAFGYpFE.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/RenderTool-CqGg35qI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/react-toastify.esm-DkPqw72L.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/useUrlSyncedState-DLqj5Qnw.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/StepByStepBreakdown-sQQZTcX8.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ChevronDownIcon-itU21YLq.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ChevronUpIcon-Cl3QYQgX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ClipboardIcon-COUwMtYC.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/SparklesIcon-CW-NcpvZ.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/katex-DdbckZYA.js" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" data-navigate-track="reload" /><script type="module" src="/onlineminitools-mirror/build/assets/pascal-triangle-generator-gvlgJ5Bn.js" data-navigate-track="reload" data-cfasync="false"></script>    <script>
+        (function() {
+            if (window.__adsenseScriptRequested) {
+                return;
+            }
+
+            var scriptUrl =
+                'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1912506339651213';
+
+            function loadAdSense() {
+                if (window.__adsenseScriptRequested) {
+                    return;
+                }
+
+                window.__adsenseScriptRequested = true;
+
+                var script = document.createElement('script');
+                script.src = scriptUrl;
+                script.async = true;
+                script.crossOrigin = 'anonymous';
+                script.setAttribute('data-overlays', 'bottom');
+                document.head.appendChild(script);
+            }
+
+            ['scroll', 'touchstart', 'keydown', 'mousemove'].forEach(function(eventName) {
+                window.addEventListener(eventName, loadAdSense, {
+                    passive: true,
+                    once: true
+                });
+            });
+
+            if ('requestIdleCallback' in window) {
+                requestIdleCallback(loadAdSense, {
+                    timeout: 4000
+                });
+            } else {
+                window.addEventListener('load', function() {
+                    setTimeout(loadAdSense, 3000);
+                }, {
+                    once: true
+                });
+            }
+        })();
+    </script>
+    <script src="/onlineminitools-mirror/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- SHA512-256 representation (hash symbol) -->
+    <rect x="12" y="16" width="40" height="32" rx="4" fill="#3B82F6" stroke="#1E40AF" stroke-width="2"/>
+    <text x="32" y="36" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SHA</text>
+    <text x="32" y="48" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#FFFFFF" text-anchor="middle">512-256</text>
+    
+    <!-- Hash lines -->
+    <path d="M8 28L12 28" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <path d="M52 28L56 28" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <path d="M8 36L12 36" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <path d="M52 36L56 36" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+</svg>

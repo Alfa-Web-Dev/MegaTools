@@ -1,0 +1,1 @@
+import"./rolldown-runtime-BCiCTKAo.js";import{a as e,t}from"./jsx-runtime-B2ExMGYk.js";e();var n=t();function r({children:e,className:t=``,...r}){return(0,n.jsx)(`div`,{className:`flex w-full flex-col items-center justify-center gap-4 py-1 md:w-auto md:min-w-20 md:max-w-40 md:self-center md:py-0 ${t}`,...r,children:e})}export{r as t};

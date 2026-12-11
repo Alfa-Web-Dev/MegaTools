@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#DC2626"/>
+  <line x1="14" y1="50" x2="50" y2="50" stroke="#FECACA" stroke-width="2"/>
+  <line x1="14" y1="50" x2="14" y2="14" stroke="#FECACA" stroke-width="2"/>
+  <line x1="14" y1="50" x2="44" y2="20" stroke="#FFFFFF" stroke-width="3"/>
+  <polygon points="44,20 50,16 46,26" fill="#FFFFFF"/>
+  <line x1="14" y1="50" x2="44" y2="20" stroke="#FCA5A5" stroke-width="2" stroke-dasharray="4 3"/>
+  <circle cx="14" cy="50" r="2.5" fill="#FFFFFF"/>
+  <circle cx="44" cy="20" r="3" fill="#FCA5A5"/>
+</svg>

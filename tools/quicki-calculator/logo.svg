@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+    <rect width="64" height="64" rx="14" fill="#F0FDF4"/>
+    <!-- Insulin / Glucose Hexagon Cell -->
+    <polygon points="32,12 48,21 48,39 32,48 16,39 16,21" fill="#DCFCE7" stroke="#16A34A" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Keyhole / receptor inside hexagon -->
+    <circle cx="32" cy="26" r="4.5" fill="#16A34A"/>
+    <path d="M30 28h4l2 9h-8z" fill="#16A34A"/>
+    <!-- Small blood drop badge -->
+    <path d="M46 38c0 4-3.5 7-7 7s-7-3-7-7c0-3 7-10 7-10s7 7 7 10z" fill="#EF4444" stroke="#DC2626" stroke-width="1.5"/>
+    <circle cx="41" cy="38" r="1.5" fill="#FFFFFF"/>
+</svg>

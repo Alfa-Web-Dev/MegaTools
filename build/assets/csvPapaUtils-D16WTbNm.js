@@ -1,0 +1,5 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{t}from"./papaparse.min-RM5yaZAn.js";var n=e(t(),1);function r(e,t={}){let{delimiter:r=``,header:i=!0}=t;if(!e.trim())return{rows:[],fields:[],delimiter:`,`,error:``};let a=n.default.parse(e,{delimiter:r||``,delimitersToGuess:[`,`,`	`,`;`,`|`],skipEmptyLines:`greedy`});if(a.errors.length>0)return{rows:[],fields:[],delimiter:a.meta.delimiter||`,`,error:a.errors[0].message};let o=a.data.filter(e=>Array.isArray(e));if(o.length===0)return{rows:[],fields:[],delimiter:a.meta.delimiter||`,`,error:``};let s=a.meta.delimiter||`,`;if(!i){let e=o.reduce((e,t)=>Math.max(e,t.length),0);return{rows:o,fields:Array.from({length:e},(e,t)=>`col_${t+1}`),delimiter:s,error:``}}let[c,...l]=o;return{rows:l,fields:c.map((e,t)=>String(e??``).trim()||`column_${t+1}`),delimiter:s,error:``}}function i(e,t,r=`,`){if(t.length===0)return``;let i=t,a=e.map(e=>t.map((t,n)=>String(e[n]??``)));return n.default.unparse([i,...a],{delimiter:r})}var a=`sku,units,price,region
+A-100,12,9.50,West
+A-100,8,9.50,East
+B-220,5,24.00,West
+C-310,20,4.25,North`;export{r as n,i as r,a as t};

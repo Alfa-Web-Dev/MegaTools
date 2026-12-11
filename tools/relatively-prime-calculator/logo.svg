@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#F0FDF4"/>
+  <!-- Left circle representing number A -->
+  <circle cx="25" cy="32" r="17" fill="#3B82F6" fill-opacity="0.18" stroke="#2563EB" stroke-width="2"/>
+  <!-- Right circle representing number B -->
+  <circle cx="39" cy="32" r="17" fill="#10B981" fill-opacity="0.18" stroke="#059669" stroke-width="2"/>
+  <!-- Intersection highlighted showing GCD = 1 -->
+  <!-- Central badge for '1' -->
+  <circle cx="32" cy="32" r="7" fill="#047857"/>
+  <!-- Number 1 glyph built from polygon paths -->
+  <path d="M 30 30 L 32 28 L 32 36 M 29.5 36 L 34.5 36" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Small decorative factor nodes in left circle -->
+  <circle cx="19" cy="27" r="2.5" fill="#2563EB"/>
+  <circle cx="17" cy="37" r="2" fill="#2563EB"/>
+  <!-- Small decorative factor nodes in right circle -->
+  <circle cx="45" cy="27" r="2.5" fill="#059669"/>
+  <circle cx="47" cy="37" r="2" fill="#059669"/>
+</svg>

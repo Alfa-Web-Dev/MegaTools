@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- XML brackets -->
+    <text x="16" y="24" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FF6B6B">&lt;</text>
+    <text x="48" y="24" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#FF6B6B">&gt;</text>
+    
+    <!-- XML tag -->
+    <text x="32" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#4A90E2" text-anchor="middle">XML</text>
+    
+    <!-- Sort arrows -->
+    <path d="M20 36 L28 36 M24 32 L20 36 L24 40" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M36 36 L44 36 M40 40 L44 36 L40 32" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+    <!-- Sorted elements representation -->
+    <rect x="12" y="48" width="8" height="8" rx="1" fill="#4A90E2" opacity="0.3"/>
+    <rect x="22" y="48" width="8" height="8" rx="1" fill="#4A90E2" opacity="0.5"/>
+    <rect x="32" y="48" width="8" height="8" rx="1" fill="#4A90E2" opacity="0.7"/>
+    <rect x="42" y="48" width="8" height="8" rx="1" fill="#4A90E2" opacity="0.9"/>
+</svg>

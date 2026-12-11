@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <rect width="128" height="128" rx="28" fill="#EFF6FF"/>
+  <!-- Outer circle dotted line for reference -->
+  <circle cx="64" cy="64" r="44" fill="none" stroke="#93C5FD" stroke-width="2" stroke-dasharray="4,4"/>
+  
+  <!-- Crescent shape path -->
+  <!-- Outer arc from (64, 20) around to (64, 108), inner arc back to (64, 20) -->
+  <path d="M 64 20 A 44 44 0 0 0 64 108 A 38 38 0 0 1 64 20 Z" fill="#2563EB" opacity="0.9"/>
+  
+  <!-- Outer Arc Highlight -->
+  <path d="M 64 20 A 44 44 0 0 0 64 108" fill="none" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Inner Arc Highlight -->
+  <path d="M 64 108 A 38 38 0 0 1 64 20" fill="none" stroke="#60A5FA" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Center points / radii indicators -->
+  <circle cx="64" cy="64" r="3.5" fill="#1E40AF"/>
+  <circle cx="84" cy="64" r="3.5" fill="#3B82F6"/>
+  
+  <!-- Radius vector -->
+  <line x1="64" y1="64" x2="28" y2="40" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

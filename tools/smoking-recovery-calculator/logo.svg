@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <circle cx="24" cy="24" r="22" fill="#ECFDF5" stroke="#10B981" stroke-width="2" />
+  
+  <!-- Heart health base -->
+  <path d="M24 36s-10-6.5-10-13c0-4 3-7 7-7 2.5 0 3 1.5 3 1.5s.5-1.5 3-1.5c4 0 7 3 7 7 0 6.5-10 13-10 13z" fill="#FEE2E2" stroke="#EF4444" stroke-width="1.5" stroke-linejoin="round" />
+  
+  <!-- Crossed broken cigarette / healing badge -->
+  <rect x="18" y="22" width="12" height="3" rx="1" fill="#FFFFFF" stroke="#6B7280" stroke-width="1" transform="rotate(-30 24 23.5)" />
+  <rect x="18" y="22" width="4" height="3" rx="1" fill="#F59E0B" stroke="#D97706" stroke-width="0.5" transform="rotate(-30 24 23.5)" />
+  
+  <!-- Healing pulse line -->
+  <path d="M19 25l2-3 2 6 2-4 2 2" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

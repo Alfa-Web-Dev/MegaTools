@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="ageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+  </defs>
+  <rect width="100" height="100" rx="20" fill="url(#ageGrad)" />
+  <circle cx="50" cy="50" r="34" fill="#ffffff" opacity="0.15" />
+  <g fill="#ffffff">
+    <circle cx="50" cy="35" r="10" opacity="0.9" />
+    <path d="M32,68 C32,58 40,52 50,52 C60,52 68,58 68,68 Z" opacity="0.8" />
+    <path d="M36,56 C36,50 42,46 50,46 C58,46 64,50 64,56 L56,64 L44,64 Z" opacity="0.5" />
+  </g>
+  <text x="50" y="87" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="10" fill="#ffffff" text-anchor="middle">AGE</text>
+  <text x="50" y="96" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="7" fill="#ffffff" text-anchor="middle" opacity="0.85">ALGEBRA</text>
+</svg>

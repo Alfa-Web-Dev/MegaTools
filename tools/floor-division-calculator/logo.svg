@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="fdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background rounded card -->
+  <rect x="4" y="4" width="112" height="112" rx="20" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="2"/>
+
+  <!-- Left Floor Bracket ⌊ -->
+  <path d="M 28 28 L 28 92 L 44 92" fill="none" stroke="#1D4ED8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Right Floor Bracket ⌋ -->
+  <path d="M 92 28 L 92 92 L 76 92" fill="none" stroke="#1D4ED8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Double Slash // in Center -->
+  <line x1="50" y1="80" x2="62" y2="40" stroke="#3B82F6" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="62" y1="80" x2="74" y2="40" stroke="#3B82F6" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Small Division Dots on top & bottom -->
+  <circle cx="60" cy="28" r="3.5" fill="#60A5FA"/>
+  <circle cx="60" cy="92" r="3.5" fill="#60A5FA"/>
+</svg>

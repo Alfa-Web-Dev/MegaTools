@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="16" fill="#fef3c7"/>
+  <!-- Line segment -->
+  <line x1="15" y1="60" x2="105" y2="60" stroke="#475569" stroke-width="5" stroke-linecap="round"/>
+  <!-- Longer segment (a) highlighted -->
+  <line x1="15" y1="60" x2="72" y2="60" stroke="#d97706" stroke-width="7" stroke-linecap="round"/>
+  <!-- Division point marker -->
+  <circle cx="72" cy="60" r="4" fill="#92400e"/>
+  <!-- Labels -->
+  <text x="43" y="50" text-anchor="middle" fill="#d97706" font-size="14" font-weight="bold" font-family="serif">a</text>
+  <text x="88" y="50" text-anchor="middle" fill="#64748b" font-size="14" font-weight="bold" font-family="serif">b</text>
+  <!-- phi symbol -->
+  <text x="60" y="90" text-anchor="middle" fill="#92400e" font-size="18" font-weight="bold" font-family="serif">φ</text>
+  <!-- Decorative dots -->
+  <circle cx="33" cy="60" r="2" fill="#d97706" opacity="0.4"/>
+  <circle cx="52" cy="60" r="2" fill="#d97706" opacity="0.6"/>
+  <circle cx="80" cy="60" r="2" fill="#64748b" opacity="0.4"/>
+  <circle cx="96" cy="60" r="2" fill="#64748b" opacity="0.6"/>
+</svg>

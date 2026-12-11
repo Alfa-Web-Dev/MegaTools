@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="data-conversion-title">
+  <title id="data-conversion-title">Spreadsheet and structured data with conversion arrows</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <path d="M13 11H40L53 24V66H13Z" fill="#E9D4B0" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M8 7H35L48 20V62H8Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M35 7V20H48" fill="#FCD34D" stroke="#B78B4F" stroke-width="2"/>
+  <rect x="15" y="27" width="26" height="27" rx="2" fill="#D1FAE5" stroke="#0F766E" stroke-width="2"/>
+  <path d="M16 35H40M16 44H40M24 28V53M33 28V53" stroke="#0D9488" stroke-width="2"/>
+  <path d="M15 17H26" stroke="#B78B4F" stroke-width="3"/>
+  <rect x="48" y="32" width="40" height="51" rx="5" fill="#0F766E" stroke="#123C44" stroke-width="2"/>
+  <rect x="43" y="27" width="40" height="51" rx="5" fill="#123C44" stroke="#0D9488" stroke-width="2"/>
+  <path d="M50 35H62" stroke="#5EEAD4" stroke-width="2"/>
+  <path d="M55 43C51 43 52 48 52 50L49 53L52 56C52 58 51 63 55 63M71 43C75 43 74 48 74 50L77 53L74 56C74 58 75 63 71 63" stroke="#F0FDFA" stroke-width="2.5"/>
+  <path d="M60 47H65M60 53H68M60 59H65M50 70H68" stroke="#2DD4BF" stroke-width="2"/>
+  <path d="M51 12H72V7L84 17L72 27V22H55" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M42 72H22V66L10 77L22 87V82H39" fill="#38BDF8" stroke="#075985" stroke-width="2"/>
+</svg>

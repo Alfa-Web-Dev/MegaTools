@@ -1,0 +1,64 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#F59E0B" />
+
+    <!-- Alphabet letters with random arrangement -->
+    <g transform="translate(8, 8)">
+        <!-- Letter A -->
+        <text x="4" y="12" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">A</text>
+
+        <!-- Letter B -->
+        <text x="20" y="20" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">B</text>
+
+        <!-- Letter C -->
+        <text x="36" y="8" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">C</text>
+
+        <!-- Letter D -->
+        <text x="12" y="32" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">D</text>
+
+        <!-- Letter E -->
+        <text x="28" y="36" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">E</text>
+
+        <!-- Letter F -->
+        <text x="44" y="24" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">F</text>
+
+        <!-- Letter G -->
+        <text x="8" y="44" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">G</text>
+
+        <!-- Letter H -->
+        <text x="24" y="48" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">H</text>
+
+        <!-- Letter I -->
+        <text x="40" y="40" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">I</text>
+
+        <!-- Letter J -->
+        <text x="16" y="16" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">J</text>
+
+        <!-- Letter K -->
+        <text x="32" y="4" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">K</text>
+
+        <!-- Letter L -->
+        <text x="48" y="12" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+            fill="white">L</text>
+
+        <!-- Random dots representing more letters -->
+        <circle cx="6" cy="6" r="1" fill="white" opacity="0.7" />
+        <circle cx="42" cy="6" r="1" fill="white" opacity="0.7" />
+        <circle cx="6" cy="42" r="1" fill="white" opacity="0.7" />
+        <circle cx="42" cy="42" r="1" fill="white" opacity="0.7" />
+        <circle cx="24" cy="6" r="1" fill="white" opacity="0.7" />
+        <circle cx="6" cy="24" r="1" fill="white" opacity="0.7" />
+        <circle cx="42" cy="24" r="1" fill="white" opacity="0.7" />
+        <circle cx="24" cy="42" r="1" fill="white" opacity="0.7" />
+    </g>
+</svg>

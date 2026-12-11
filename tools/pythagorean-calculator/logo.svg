@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Right triangle -->
+    <path d="M12 12 L52 12 L12 52 Z" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Right angle indicator -->
+    <path d="M12 12 L16 12 L16 16 L12 16 Z" fill="#1E40AF" />
+
+    <!-- Side labels -->
+    <text x="32" y="8" text-anchor="middle" font-family="Arial, sans-serif" font-size="10"
+        font-weight="bold" fill="#1E40AF">a</text>
+    <text x="6" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="10"
+        font-weight="bold" fill="#1E40AF">b</text>
+    <text x="32" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="10"
+        font-weight="bold" fill="#1E40AF">c</text>
+
+    <!-- Pythagorean theorem symbol -->
+    <text x="32" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#6B7280">a² + b² = c²</text>
+</svg>

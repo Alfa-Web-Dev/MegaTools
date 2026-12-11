@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Card Base -->
+  <rect x="15" y="25" width="70" height="46" rx="6" fill="#0f766e" />
+  
+  <!-- Credit Card Chip -->
+  <rect x="25" y="37" width="12" height="10" rx="1.5" fill="#e2e8f0" />
+  
+  <!-- Dollar Sign on the card -->
+  <path d="M72 38 C69.5 38 68 39.5 68 41.5 C68 44 72 45 72 47.5 C72 49.5 70.5 51 68 51" stroke="#facc15" stroke-width="2" stroke-linecap="round" fill="none" />
+  <path d="M70 35 V54" stroke="#facc15" stroke-width="2" stroke-linecap="round" fill="none" />
+  
+  <!-- Card Stripes/Details -->
+  <rect x="25" y="55" width="25" height="4" rx="1" fill="#115e59" />
+
+  <!-- Calendar/Schedule Grid overlay representing payment plan -->
+  <g transform="translate(45, 65)">
+    <!-- Calendar box -->
+    <rect x="0" y="0" width="36" height="24" rx="3" fill="#e2e8f0" stroke="#0f766e" stroke-width="2" />
+    <!-- Calendar binder loops -->
+    <rect x="6" y="-4" width="4" height="6" rx="1" fill="#0f766e" />
+    <rect x="26" y="-4" width="4" height="6" rx="1" fill="#0f766e" />
+    <!-- Grid points -->
+    <circle cx="8" cy="8" r="1.5" fill="#0f766e" />
+    <circle cx="18" cy="8" r="1.5" fill="#0f766e" />
+    <circle cx="28" cy="8" r="1.5" fill="#0f766e" />
+    <circle cx="8" cy="16" r="1.5" fill="#0f766e" />
+    <circle cx="18" cy="16" r="1.5" fill="#10b981" />
+    <circle cx="28" cy="16" r="1.5" fill="#0f766e" />
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <rect width="48" height="48" rx="10" fill="#fef2f2" />
+  <!-- Heart symbol -->
+  <path d="M24 38 C14 30 8 23 8 16 C8 11.5 11.5 8 16 8 C19.5 8 22.5 10 24 12.5 C25.5 10 28.5 8 32 8 C36.5 8 40 11.5 40 16 C40 23 34 30 24 38 Z" fill="#ef4444" />
+  <!-- Lightning pulse / ECG shock wave -->
+  <path d="M12 21 L20 21 L23 13 L27 27 L30 19 L32 23 L36 23" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <!-- Pressure gauge meter icon in corner -->
+  <circle cx="36" cy="36" r="8" fill="#991b1b" stroke="#ffffff" stroke-width="1.5" />
+  <path d="M36 36 L39 33" stroke="#fca5a5" stroke-width="1.5" stroke-linecap="round" />
+</svg>

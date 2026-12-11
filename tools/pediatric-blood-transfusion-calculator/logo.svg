@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+    <rect width="48" height="48" rx="10" fill="#FEF2F2"/>
+    <!-- IV Blood Bag -->
+    <rect x="14" y="10" width="20" height="26" rx="4" fill="#DC2626"/>
+    <rect x="17" y="6" width="14" height="4" rx="2" fill="#991B1B"/>
+    <!-- Bag hanger hole -->
+    <circle cx="24" cy="8" r="1.5" fill="#FFFFFF"/>
+    <!-- Measurement lines on blood bag -->
+    <line x1="18" y1="16" x2="22" y2="16" stroke="#FEE2E2" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="18" y1="21" x2="24" y2="21" stroke="#FEE2E2" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="18" y1="26" x2="22" y2="26" stroke="#FEE2E2" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Tubing with drip chamber -->
+    <rect x="22.5" y="36" width="3" height="5" rx="1" fill="#EF4444"/>
+    <path d="M24 41 C24 44 32 42 32 46" stroke="#EF4444" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <!-- Red blood drop -->
+    <path d="M24 13 C24 13 27 17 27 19 C27 20.7 25.7 22 24 22 C22.3 22 21 20.7 21 19 C21 17 24 13 24 13 Z" fill="#FFFFFF"/>
+</svg>

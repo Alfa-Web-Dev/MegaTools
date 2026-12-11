@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Image frame -->
+    <rect x="8" y="8" width="48" height="48" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" />
+    
+    <!-- Low contrast image (faded) -->
+    <rect x="12" y="12" width="40" height="40" rx="2" fill="#f3f4f6" />
+    <circle cx="24" cy="24" r="4" fill="#d1d5db" />
+    <circle cx="40" cy="24" r="4" fill="#d1d5db" />
+    <rect x="28" y="32" width="8" height="2" rx="1" fill="#d1d5db" />
+    
+    <!-- High contrast overlay (darker) -->
+    <rect x="12" y="12" width="40" height="40" rx="2" fill="#000000" opacity="0.3" />
+    <circle cx="24" cy="24" r="4" fill="#000000" opacity="0.4" />
+    <circle cx="40" cy="24" r="4" fill="#000000" opacity="0.4" />
+    <rect x="28" y="32" width="8" height="2" rx="1" fill="#000000" opacity="0.4" />
+    
+    <!-- Contrast adjustment slider -->
+    <rect x="16" y="56" width="32" height="4" rx="2" fill="#e5e7eb" />
+    <rect x="16" y="56" width="16" height="4" rx="2" fill="#3b82f6" />
+    <circle cx="32" cy="58" r="3" fill="#ffffff" stroke="#3b82f6" stroke-width="2" />
+</svg>

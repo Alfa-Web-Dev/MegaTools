@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background Grout -->
+  <rect width="100" height="100" rx="15" fill="#0f172a" />
+  <!-- Hexagon mosaic tessellation structure with multiple colorful fills -->
+  <g stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Row 1 -->
+    <polygon points="50,12 63,20 63,35 50,43 37,35 37,20" fill="#38bdf8" />
+    <!-- Row 2 (offset) -->
+    <polygon points="28,31 41,39 41,54 28,62 15,54 15,39" fill="#06b6d4" />
+    <polygon points="72,31 85,39 85,54 72,62 59,54 59,39" fill="#a855f7" />
+    <!-- Row 3 -->
+    <polygon points="50,50 63,58 63,73 50,81 37,73 37,58" fill="#ec4899" />
+    <!-- Additional connecting fills to complete design -->
+    <polygon points="28,69 41,77 41,92 28,100 15,92 15,77" fill="#6366f1" />
+    <polygon points="72,69 85,77 85,92 72,100 59,92 59,77" fill="#db2777" />
+  </g>
+</svg>

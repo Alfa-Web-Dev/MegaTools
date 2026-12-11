@@ -1,0 +1,13 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Input-Dr9wXVXA.js";import{t as a}from"./RenderTool-CqGg35qI.js";var o=e(t(),1),s=n(),c=`{
+  "id": 42,
+  "name": "Ada Lovelace",
+  "is_active": true,
+  "skills": ["math", "programming"],
+  "address": {
+    "city": "London",
+    "zip_code": "NW1"
+  }
+}`;function l(e){return e.replace(/[^a-zA-Z0-9]+/g,` `).trim().split(/\s+/).filter(Boolean).map(e=>e.charAt(0).toUpperCase()+e.slice(1).toLowerCase()).join(``)}function u(e){let t=e.replace(/([a-z0-9])([A-Z])/g,`$1_$2`).replace(/[^a-zA-Z0-9]+/g,`_`).replace(/^_+|_+$/g,``).toLowerCase();return t?/^[0-9]/.test(t)?`field_${t}`:t:`field_name`}function d(e){return e.endsWith(`ies`)?`${e.slice(0,-3)}y`:e.endsWith(`s`)&&!e.endsWith(`ss`)?e.slice(0,-1):e}function f(e){return e==null?`Any`:typeof e==`boolean`?`bool`:typeof e==`number`?Number.isInteger(e)?`int`:`float`:typeof e==`string`?`str`:`Any`}function p(e,t){let n=new Map,r=[];function i(e){n.has(e)||(n.set(e,[]),r.push(e))}function a(e,t,n){if(Array.isArray(e)){if(e.length===0)return`list[Any]`;let r=e.find(e=>e!=null);return r===void 0?`list[Any]`:`list[${a(r,d(t),n)}]`}if(e&&typeof e==`object`){let r=l(`${n}_${t}`)||`NestedObject`;return o(r,e),r}return f(e)}function o(e,t){i(e);let r=n.get(e);Object.entries(t).forEach(([t,n])=>{let i=u(t),o=a(n,t,e);r.push({originalName:t,pythonName:i,type:o})})}return o(t,Array.isArray(e)?{items:e}:e),`from dataclasses import dataclass\nfrom typing import Any\n\n${r.reverse().map(e=>{let t=n.get(e);return`@dataclass\nclass ${e}:\n${t.length===0?`    pass`:t.map(e=>`    ${e.pythonName}: ${e.type}`).join(`
+`)}`}).join(`
+
+`)}`}function m(){let[e,t]=(0,o.useState)(``),[n,a]=(0,o.useState)(`RootModel`),u=(0,o.useMemo)(()=>{if(!e.trim())return``;try{return p(JSON.parse(e),l(n)||`RootModel`)}catch(e){return`# Invalid JSON: ${e.message}`}},[n,e]);return(0,s.jsxs)(`div`,{className:`mx-auto max-w-6xl space-y-6`,children:[(0,s.jsx)(i,{id:`root-class-name`,type:`text`,label:`Root Class Name`,value:n,onChange:e=>a(e.target.value)}),(0,s.jsxs)(`div`,{className:`grid grid-cols-1 gap-6 lg:grid-cols-2`,children:[(0,s.jsx)(r,{label:`JSON Input`,rows:18,language:`json`,value:e,onChange:e=>t(e.target.value),sample:c,showFileUploadButton:!0,fileUploadAccepts:`.json,application/json`,placeholder:`Paste JSON here...`}),(0,s.jsx)(r,{label:`Python Output`,rows:18,language:`python`,value:u,readOnly:!0,showFileUploadButton:!1,downloadFileName:`models.py`,placeholder:`Generated Python classes will appear here...`})]})]})}a(m);

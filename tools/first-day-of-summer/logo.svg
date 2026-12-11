@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect x="0" y="0" width="800" height="800" rx="60" ry="60" fill="#FF9800"/>
+  <circle cx="400" cy="220" r="130" fill="#FFF176"/>
+  <g opacity="0.15">
+    <circle cx="400" cy="220" r="160" fill="#FFF176"/>
+  </g>
+  <path d="M400 80 L430 160 L520 160 L450 220 L480 300 L400 250 L320 300 L350 220 L280 160 L370 160Z" fill="#FFB300"/>
+  <path d="M200 500 Q250 400 400 350 Q550 400 600 500" stroke="#E65100" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M120 580 Q200 450 400 400 Q600 450 680 580" stroke="#EF6C00" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cx="250" cy="420" r="8" fill="#FFCC80"/>
+  <circle cx="550" cy="420" r="8" fill="#FFCC80"/>
+  <circle cx="300" cy="380" r="6" fill="#FFCC80"/>
+  <circle cx="500" cy="380" r="6" fill="#FFCC80"/>
+  <line x1="120" y1="600" x2="120" y2="680" stroke="#E65100" stroke-width="6" stroke-linecap="round"/>
+  <line x1="680" y1="600" x2="680" y2="680" stroke="#E65100" stroke-width="6" stroke-linecap="round"/>
+  <line x1="400" y1="600" x2="400" y2="680" stroke="#E65100" stroke-width="6" stroke-linecap="round"/>
+</svg>

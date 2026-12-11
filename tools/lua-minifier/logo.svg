@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#000080" stroke="#000050" stroke-width="2" />
+    
+    <!-- Lua text -->
+    <text x="32" y="40" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="white" text-anchor="middle">Lua</text>
+    
+    <!-- Minification arrows (compression symbol) -->
+    <path d="M18 20 L24 20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <path d="M18 24 L22 24" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <path d="M18 28 L20 28" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    
+    <path d="M46 20 L40 20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <path d="M46 24 L42 24" stroke="white" stroke-width="2" stroke-linecap="round"/>
+    <path d="M46 28 L44 28" stroke="white" stroke-width="2" stroke-linecap="round"/>
+</svg>

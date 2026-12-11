@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="32" cy="32" r="30" fill="#e0f2fe" stroke="#0284c7" stroke-width="4"/>
+  <path d="M32 12 v20 a8 8 0 0 1 -8 8" fill="none" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
+  <text x="32" y="58" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#0284c7" text-anchor="middle">DTI</text>
+</svg>

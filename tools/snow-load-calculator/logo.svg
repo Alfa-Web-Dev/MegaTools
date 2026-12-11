@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <polygon points="32,6 56,52 8,52" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <path d="M16 46 Q32 36 48 46" stroke="#4F46E5" stroke-width="1.5" fill="none"/>
+  <path d="M20 40 Q32 32 44 40" stroke="#4F46E5" stroke-width="1" fill="none"/>
+  <circle cx="28" cy="20" r="4" fill="white" stroke="#60A5FA" stroke-width="1"/>
+  <circle cx="36" cy="26" r="3" fill="white" stroke="#60A5FA" stroke-width="1"/>
+  <circle cx="24" cy="30" r="2.5" fill="white" stroke="#60A5FA" stroke-width="1"/>
+  <circle cx="40" cy="34" r="2" fill="white" stroke="#60A5FA" stroke-width="1"/>
+  <text x="32" y="56" text-anchor="middle" font-size="7" fill="#4F46E5" font-family="sans-serif" font-weight="bold">SNOW</text>
+</svg>

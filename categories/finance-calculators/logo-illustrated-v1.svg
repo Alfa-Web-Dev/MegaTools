@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="finance-title">
+  <title id="finance-title">Financial calculator, investment chart and gold coins</title>
+  <ellipse cx="48" cy="88" rx="41" ry="4" fill="#123C44" opacity=".12"/>
+  <rect x="36" y="8" width="51" height="61" rx="4" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M44 18H63M44 24H55M46 57H79M46 32V57" stroke="#D6A450" stroke-width="2"/>
+  <path d="M50 51L60 42L67 45L79 31M72 31H79V38" stroke="#0D9488" stroke-width="3"/>
+  <path d="M52 55V50M62 55V46M72 55V41" stroke="#A7F3D0" stroke-width="4"/>
+  <rect x="11" y="28" width="39" height="58" rx="6" fill="#115E59" stroke="#123C44" stroke-width="2"/>
+  <rect x="7" y="24" width="39" height="58" rx="6" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <rect x="13" y="31" width="27" height="15" rx="2" fill="#D1FAE5" stroke="#123C44" stroke-width="2"/>
+  <path d="M18 36H22V41H18ZM27 36H31V41H27ZM36 41H36.1" stroke="#0F766E" stroke-width="2"/>
+  <g fill="#FFF2D9">
+    <rect x="13" y="52" width="6" height="6" rx="1"/><rect x="23" y="52" width="6" height="6" rx="1"/><rect x="33" y="52" width="6" height="6" rx="1"/>
+    <rect x="13" y="62" width="6" height="6" rx="1"/><rect x="23" y="62" width="6" height="6" rx="1"/>
+    <rect x="13" y="72" width="16" height="5" rx="1"/>
+  </g>
+  <rect x="33" y="62" width="6" height="15" rx="1" fill="#FCD34D"/>
+  <path d="M50 72H72V82C72 89 50 89 50 82Z" fill="#F59E0B" stroke="#B45309" stroke-width="2"/>
+  <ellipse cx="61" cy="72" rx="11" ry="4" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M51 78C56 81 65 81 71 78M51 83C56 86 65 86 71 83" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="78" cy="72" r="13" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <circle cx="78" cy="72" r="9" stroke="#F59E0B" stroke-width="2"/>
+  <path d="M82 67H76C72 67 73 72 77 72H79C83 72 83 77 79 77H74M78 64V80" stroke="#92400E" stroke-width="2"/>
+</svg>

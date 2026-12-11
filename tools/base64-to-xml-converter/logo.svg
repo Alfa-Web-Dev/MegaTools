@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- Base64 representation (simplified) -->
+    <rect x="8" y="20" width="20" height="24" rx="2" fill="#3B82F6" stroke="#2563EB" stroke-width="2"/>
+    <text x="18" y="38" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#FFFFFF">B64</text>
+    
+    <!-- Arrow -->
+    <path d="M32 28L40 32L32 36L32 28Z" fill="#10B981"/>
+    <path d="M28 32L40 32" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- XML representation -->
+    <rect x="44" y="20" width="20" height="24" rx="2" fill="#4A90E2" stroke="#2563EB" stroke-width="2"/>
+    <path d="M48 24H56M48 28H56M48 32H56M48 36H56M48 40H56" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

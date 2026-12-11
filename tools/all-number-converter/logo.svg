@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+    
+    <!-- Central conversion hub -->
+    <circle cx="32" cy="32" r="12" fill="white" />
+    
+    <!-- Number base representations arranged in a circle -->
+    <!-- Binary (Base 2) - Top -->
+    <circle cx="32" cy="12" r="8" fill="#10B981" stroke="white" stroke-width="2" />
+    <text x="32" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white">2</text>
+    
+    <!-- Decimal (Base 10) - Right -->
+    <circle cx="52" cy="32" r="8" fill="#F59E0B" stroke="white" stroke-width="2" />
+    <text x="52" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white">10</text>
+    
+    <!-- Octal (Base 8) - Bottom -->
+    <circle cx="32" cy="52" r="8" fill="#EF4444" stroke="white" stroke-width="2" />
+    <text x="32" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white">8</text>
+    
+    <!-- Hexadecimal (Base 16) - Left -->
+    <circle cx="12" cy="32" r="8" fill="#8B5CF6" stroke="white" stroke-width="2" />
+    <text x="12" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="white">16</text>
+    
+    <!-- Connection lines from center to each base -->
+    <line x1="32" y1="20" x2="32" y2="24" stroke="white" stroke-width="2" stroke-linecap="round" />
+    <line x1="44" y1="32" x2="48" y2="32" stroke="white" stroke-width="2" stroke-linecap="round" />
+    <line x1="32" y1="40" x2="32" y2="44" stroke="white" stroke-width="2" stroke-linecap="round" />
+    <line x1="20" y1="32" x2="16" y2="32" stroke="white" stroke-width="2" stroke-linecap="round" />
+    
+    <!-- Central conversion symbol -->
+    <text x="32" y="37" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#3B82F6">⇄</text>
+</svg>

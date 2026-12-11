@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="100%" height="100%">
+  <rect width="48" height="48" rx="10" fill="#f5f3ff" />
+  <!-- Three incoming log branches -->
+  <rect x="6" y="8" width="14" height="7" rx="3.5" fill="#c4b5fd" />
+  <rect x="6" y="20.5" width="14" height="7" rx="3.5" fill="#a78bfa" />
+  <rect x="6" y="33" width="14" height="7" rx="3.5" fill="#c4b5fd" />
+  <!-- Converging paths -->
+  <path d="M20 11.5 C26 11.5 26 24 30 24" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" />
+  <line x1="20" y1="24" x2="30" y2="24" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" />
+  <path d="M20 36.5 C26 36.5 26 24 30 24" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" />
+  <!-- Combined single result block -->
+  <rect x="30" y="16" width="12" height="16" rx="4" fill="#7c3aed" />
+  <!-- Inner log indicator mark -->
+  <circle cx="36" cy="24" r="3" fill="#ffffff" />
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 100 100">
+    <rect x="10" y="15" width="80" height="70" fill="none" stroke="#3b82f6" stroke-width="2" rx="2"/>
+    <line x1="10" y1="30" x2="90" y2="30" stroke="#3b82f6" stroke-width="1.5"/>
+    <line x1="10" y1="50" x2="90" y2="50" stroke="#3b82f6" stroke-width="1.5"/>
+    <line x1="10" y1="70" x2="90" y2="70" stroke="#3b82f6" stroke-width="1.5"/>
+    <line x1="35" y1="15" x2="35" y2="85" stroke="#3b82f6" stroke-width="1.5"/>
+    <line x1="60" y1="15" x2="60" y2="85" stroke="#3b82f6" stroke-width="1.5"/>
+    <rect x="10" y="15" width="80" height="15" fill="#3b82f6" opacity="0.2"/>
+    <text x="50" y="5" font-family="Arial, sans-serif" font-size="8" fill="#1e40af" text-anchor="middle" font-weight="bold">CSV/TSV</text>
+    <path d="M 20 5 L 25 10 L 20 15 M 25 10 L 80 10" stroke="#3b82f6" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)"/>
+    <text x="50" y="95" font-family="Arial, sans-serif" font-size="8" fill="#1e40af" text-anchor="middle" font-weight="bold">HTML</text>
+    <defs>
+        <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+            <polygon points="0 0, 10 3, 0 6" fill="#3b82f6"/>
+        </marker>
+    </defs>
+</svg>

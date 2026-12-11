@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <rect width="128" height="128" rx="28" fill="#F5F3FF"/>
+  <!-- Matrix Left Bracket -->
+  <path d="M 28 32 L 20 32 L 20 96 L 28 96" fill="none" stroke="#7C3AED" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Matrix Right Bracket -->
+  <path d="M 76 32 L 84 32 L 84 96 L 76 96" fill="none" stroke="#7C3AED" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Matrix Elements (2x2 grid) -->
+  <circle cx="38" cy="48" r="7" fill="#6366F1"/>
+  <circle cx="66" cy="48" r="7" fill="#A855F7"/>
+  <circle cx="38" cy="80" r="7" fill="#EC4899"/>
+  <circle cx="66" cy="80" r="7" fill="#3B82F6"/>
+  
+  <!-- Equal Sign -->
+  <line x1="92" y1="58" x2="108" y2="58" stroke="#6B7280" stroke-width="3" stroke-linecap="round"/>
+  <line x1="92" y1="70" x2="108" y2="70" stroke="#6B7280" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Determinant cross lines -->
+  <line x1="38" y1="48" x2="66" y2="80" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="2,2"/>
+  <line x1="66" y1="48" x2="38" y2="80" stroke="#EC4899" stroke-width="2" stroke-dasharray="2,2"/>
+</svg>

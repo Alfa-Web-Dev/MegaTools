@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="goldCoin" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+    <linearGradient id="handGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Large Dollar Coin (Personal funding) -->
+  <circle cx="256" cy="180" r="80" fill="url(#goldCoin)" />
+  <text x="256" y="210" font-family="system-ui, sans-serif" font-size="90" font-weight="bold" fill="#ffffff" text-anchor="middle">$</text>
+  
+  <!-- Supporting/Receiving Hand -->
+  <path d="M 120 400 
+           C 160 380, 200 380, 240 400 
+           L 380 400 
+           C 410 380, 420 340, 390 310
+           L 300 270 
+           C 280 260, 260 270, 250 280
+           L 200 310
+           C 180 320, 150 320, 130 310
+           L 100 290 Z" fill="url(#handGrad)" />
+           
+  <!-- Small Coin Drops -->
+  <circle cx="150" cy="160" r="20" fill="#f59e0b" opacity="0.6" />
+  <circle cx="362" cy="180" r="25" fill="#f59e0b" opacity="0.8" />
+</svg>

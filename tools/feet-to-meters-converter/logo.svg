@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#2563EB"/>
+  <rect x="14" y="38" width="36" height="6" rx="2" fill="#60A5FA"/>
+  <rect x="14" y="26" width="28" height="6" rx="2" fill="#93C5FD"/>
+  <rect x="14" y="14" width="20" height="6" rx="2" fill="#BFDBFE"/>
+  <text x="32" y="55" text-anchor="middle" font-size="7" fill="#93C5FD">ft → m</text>
+  <line x1="14" y1="44" x2="50" y2="44" stroke="#3B82F6" stroke-width="1.5"/>
+  <line x1="14" y1="32" x2="42" y2="32" stroke="#3B82F6" stroke-width="1.5"/>
+  <line x1="14" y1="20" x2="34" y2="20" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="50" y="22" text-anchor="end" font-size="7" fill="#BFDBFE">ft</text>
+  <text x="42" y="34" text-anchor="end" font-size="7" fill="#93C5FD">ft</text>
+  <text x="38" y="46" text-anchor="end" font-size="7" fill="#60A5FA">ft</text>
+</svg>

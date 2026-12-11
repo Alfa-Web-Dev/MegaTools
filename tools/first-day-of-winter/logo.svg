@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect x="0" y="0" width="800" height="800" rx="60" ry="60" fill="#2196F3"/>
+  <circle cx="400" cy="240" r="90" fill="#BBDEFB"/>
+  <path d="M400 180 A70 70 0 1 1 329 300" stroke="#90CAF9" stroke-width="4" fill="none"/>
+  <path d="M400 180 L400 120 M400 300 L400 360 M280 240 L220 240 M520 240 L580 240" stroke="#E3F2FD" stroke-width="4" stroke-linecap="round"/>
+  <path d="M310 210 L270 170 M490 210 L530 170 M310 270 L270 310 M490 270 L530 310" stroke="#BBDEFB" stroke-width="3" stroke-linecap="round"/>
+  <path d="M200 480 Q300 380 400 400 Q500 380 600 480" stroke="#B3E5FC" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M160 560 Q280 440 400 460 Q520 440 640 560" stroke="#B3E5FC" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="220" cy="460" r="6" fill="#E1F5FE"/>
+  <circle cx="580" cy="460" r="6" fill="#E1F5FE"/>
+  <line x1="400" y1="500" x2="400" y2="660" stroke="#E3F2FD" stroke-width="6" stroke-linecap="round"/>
+  <path d="M400 600 L370 630 M400 600 L430 630" stroke="#E3F2FD" stroke-width="4" stroke-linecap="round"/>
+</svg>

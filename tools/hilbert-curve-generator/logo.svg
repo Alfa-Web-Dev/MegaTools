@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hilbert-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="100" height="100" rx="20" fill="#0f172a" />
+  
+  <!-- Continuous Hilbert Curve Path -->
+  <path d="M 12.5,12.5 L 37.5,12.5 L 37.5,37.5 L 12.5,37.5 L 12.5,62.5 L 12.5,87.5 L 37.5,87.5 L 37.5,62.5 L 62.5,62.5 L 62.5,87.5 L 87.5,87.5 L 87.5,62.5 L 87.5,37.5 L 62.5,37.5 L 62.5,12.5 L 87.5,12.5" 
+        fill="none" 
+        stroke="url(#hilbert-grad)" 
+        stroke-width="6" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+</svg>

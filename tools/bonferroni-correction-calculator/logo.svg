@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#3B82F6" />
+  <!-- Divide line for alpha adjustment (alpha / n) -->
+  <circle cx="32" cy="18" r="4" fill="#FFFFFF" />
+  <rect x="16" y="30" width="32" height="4" rx="2" fill="#FFFFFF" />
+  <circle cx="32" cy="46" r="4" fill="#FFFFFF" />
+  <!-- Small filter check mark -->
+  <path d="M44 42 L48 46 L54 38" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

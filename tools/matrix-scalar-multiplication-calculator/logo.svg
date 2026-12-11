@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+    <rect width="48" height="48" rx="10" fill="#EEF2FF"/>
+    <path d="M12 12 H8 V36 H12" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <path d="M36 12 H40 V36 H40" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <!-- Scalar k symbol / dot -->
+    <circle cx="16" cy="24" r="3" fill="#6366F1"/>
+    <circle cx="24" cy="18" r="3" fill="#4F46E5"/>
+    <circle cx="32" cy="18" r="3" fill="#4F46E5"/>
+    <circle cx="24" cy="30" r="3" fill="#4F46E5"/>
+    <circle cx="32" cy="30" r="3" fill="#4F46E5"/>
+    <!-- Multiplication cross/dot -->
+    <path d="M19 21 L21 23 M21 21 L19 23" stroke="#818CF8" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

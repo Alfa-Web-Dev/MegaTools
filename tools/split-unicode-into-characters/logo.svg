@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#3B82F6" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Text ABC -->
+    <text x="32" y="28" font-family="Arial, sans-serif" font-size="14" font-weight="bold"
+        fill="#3B82F6" text-anchor="middle">ABC</text>
+
+    <!-- Split arrows -->
+    <path d="M20 36 L28 36 M24 32 L24 40" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" />
+    <path d="M36 36 L44 36 M40 32 L40 40" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Individual characters -->
+    <text x="20" y="50" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#3B82F6" text-anchor="middle">A</text>
+    <text x="32" y="50" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#3B82F6" text-anchor="middle">B</text>
+    <text x="44" y="50" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#3B82F6" text-anchor="middle">C</text>
+</svg>

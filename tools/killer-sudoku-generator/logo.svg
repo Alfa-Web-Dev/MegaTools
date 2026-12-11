@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGradient)" />
+  
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#312e81" />
+    </linearGradient>
+    <linearGradient id="gridGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#4f46e5" />
+    </linearGradient>
+    <linearGradient id="cageGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Grid container -->
+  <g transform="translate(64, 64)">
+    <!-- Base Grid Background -->
+    <rect width="384" height="384" rx="24" fill="#ffffff" opacity="0.05" />
+    
+    <!-- Grid Lines (Sudoku subgrid style) -->
+    <!-- Major borders -->
+    <rect width="384" height="384" rx="24" fill="none" stroke="#4f46e5" stroke-width="8" />
+    
+    <!-- Horizontal lines -->
+    <line x1="0" y1="128" x2="384" y2="128" stroke="#4338ca" stroke-width="4" />
+    <line x1="0" y1="256" x2="384" y2="256" stroke="#4338ca" stroke-width="4" />
+    
+    <!-- Vertical lines -->
+    <line x1="128" y1="0" x2="128" y2="384" stroke="#4338ca" stroke-width="4" />
+    <line x1="256" y1="0" x2="256" y2="384" stroke="#4338ca" stroke-width="4" />
+
+    <!-- Dotted Cage (Killer Sudoku feature) -->
+    <!-- A cage covering top-left and top-middle cell -->
+    <rect x="16" y="16" width="224" height="96" rx="16" fill="none" stroke="url(#cageGradient)" stroke-width="6" stroke-dasharray="10,8" />
+    
+    <!-- Cage sum circle placeholder -->
+    <circle cx="40" cy="40" r="16" fill="#f59e0b" />
+    <path d="M35 40 L38 37 L38 43 M41 37 L45 37 L41 41 L45 41" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.9" />
+
+    <!-- Another cage covering bottom-right cells -->
+    <rect x="144" y="272" width="224" height="96" rx="16" fill="none" stroke="#38bdf8" stroke-width="5" stroke-dasharray="8,6" />
+    <circle cx="168" cy="296" r="14" fill="#38bdf8" />
+  </g>
+</svg>

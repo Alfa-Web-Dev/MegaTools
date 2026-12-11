@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <path d="M32 12C32 12 18 24 18 36C18 43.7 24.3 50 32 50C39.7 50 46 43.7 46 36C46 24 32 12 32 12Z" stroke="#E11D48" stroke-width="2.5" fill="url(#heartGrad)"/>
+  <defs>
+    <linearGradient id="heartGrad" x1="18" y1="31" x2="46" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FECDD3"/>
+      <stop offset="1" stop-color="#FDA4AF"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="35" r="12" stroke="#F43F5E" stroke-width="1.5" fill="none" stroke-dasharray="3 2" opacity="0.5"/>
+</svg>

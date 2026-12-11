@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#3B82F6" fill-opacity="0.1"/>
+    <!-- Base box 1 -->
+    <rect x="8" y="10" width="14" height="12" rx="3" stroke="#2563EB" stroke-width="2.5" fill="#DBEAFE"/>
+    <path d="M12 16h6" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+    <!-- Small base subscript box -->
+    <rect x="18" y="18" width="6" height="6" rx="1.5" fill="#3B82F6"/>
+    <!-- Arrow indicating change -->
+    <path d="M26 16h6m0 0l-3-3m3 3l-3 3" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Fraction bar -->
+    <line x1="10" y1="34" x2="38" y2="34" stroke="#1D4ED8" stroke-width="3" stroke-linecap="round"/>
+    <!-- Numerator block -->
+    <rect x="16" y="26" width="16" height="5" rx="1.5" fill="#3B82F6"/>
+    <!-- Denominator block -->
+    <rect x="16" y="37" width="16" height="5" rx="1.5" fill="#93C5FD"/>
+</svg>

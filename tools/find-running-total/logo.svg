@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+
+  <!-- Main Card -->
+  <g filter="url(#dropShadow)">
+    <rect x="80" y="80" width="352" height="352" rx="48" fill="#FFFFFF" />
+  </g>
+
+  <!-- Sigma symbol representation of sum and running bars -->
+  <!-- Stacking blocks representing cumulative sum -->
+  <rect x="120" y="320" width="60" height="40" rx="8" fill="#D1FAE5" />
+  <rect x="200" y="260" width="60" height="100" rx="8" fill="#6EE7B7" />
+  <rect x="280" y="180" width="60" height="180" rx="8" fill="#10B981" />
+  <rect x="360" y="120" width="60" height="240" rx="8" fill="#047857" />
+
+  <!-- Sigma / Cumulative Sum Symbol in Top Left -->
+  <path d="M 130 130 L 190 130 L 150 160 L 190 190 L 130 190" stroke="#047857" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <text x="205" y="175" font-family="'Inter', sans-serif" font-weight="900" font-size="45" fill="#047857">+</text>
+</svg>

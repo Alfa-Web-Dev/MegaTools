@@ -1,0 +1,41 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Mathematical sequence representation -->
+    <!-- First term -->
+    <circle cx="16" cy="20" r="4" fill="white" />
+    <text x="16" y="24" text-anchor="middle" fill="#1E40AF" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">a₀</text>
+
+    <!-- Second term -->
+    <circle cx="32" cy="20" r="4" fill="white" />
+    <text x="32" y="24" text-anchor="middle" fill="#1E40AF" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">a₁</text>
+
+    <!-- Third term -->
+    <circle cx="48" cy="20" r="4" fill="white" />
+    <text x="48" y="24" text-anchor="middle" fill="#1E40AF" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">a₂</text>
+
+    <!-- Arrow showing progression -->
+    <path d="M20 20 L28 20" stroke="white" stroke-width="2" marker-end="url(#arrowhead)" />
+    <path d="M36 20 L44 20" stroke="white" stroke-width="2" marker-end="url(#arrowhead)" />
+
+    <!-- Recurrence formula representation -->
+    <text x="32" y="45" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="10" font-weight="bold">aₙ = c₁aₙ₋₁ + c₂aₙ₋₂</text>
+
+    <!-- Plus signs -->
+    <text x="24" y="50" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="8">+</text>
+    <text x="40" y="50" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="8">+</text>
+
+    <!-- Arrow marker definition -->
+    <defs>
+        <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="white" />
+        </marker>
+    </defs>
+</svg>

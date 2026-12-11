@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect width="100" height="100" rx="20" fill="#f8fafc"/>
+  
+  <!-- 2x2 Area Box Model Grid -->
+  <!-- Top Left (Tens x Tens) -->
+  <rect x="16" y="16" width="38" height="38" rx="6" fill="#3b82f6"/>
+  <!-- Top Right (Tens x Ones) -->
+  <rect x="58" y="16" width="26" height="38" rx="6" fill="#60a5fa"/>
+  <!-- Bottom Left (Ones x Tens) -->
+  <rect x="16" y="58" width="38" height="26" rx="6" fill="#93c5fd"/>
+  <!-- Bottom Right (Ones x Ones) -->
+  <rect x="58" y="58" width="26" height="26" rx="6" fill="#f59e0b"/>
+  
+  <!-- Multiplication Dot / Cross Accent -->
+  <circle cx="56" cy="56" r="3.5" fill="#ffffff"/>
+</svg>

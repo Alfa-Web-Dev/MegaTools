@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Magnifying glass -->
+    <circle cx="24" cy="24" r="12" fill="none" stroke="white" stroke-width="3" />
+    <line x1="32" y1="32" x2="44" y2="44" stroke="white" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Warning triangle for spoofed text -->
+    <path d="M32 12 L44 20 L32 28 L20 20 Z" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5" />
+    <text x="32" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#92400E">!</text>
+
+    <!-- Unicode characters -->
+    <text x="20" y="48" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="white">a</text>
+    <text x="28" y="48" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#FEF3C7">а</text>
+    <text x="36" y="48" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="white">1</text>
+    <text x="44" y="48" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#FEF3C7">１</text>
+</svg>

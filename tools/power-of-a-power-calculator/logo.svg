@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="800" height="800">
+  <rect x="4" y="4" width="40" height="40" rx="10" fill="#fdf4ff" stroke="#c026d3" stroke-width="2"/>
+  <!-- Left parenthesis -->
+  <path d="M12 14C9.5 20 9.5 28 12 34" fill="none" stroke="#86198f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Base variable x -->
+  <path d="M16 22L24 32M24 22L16 32" stroke="#86198f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Inner exponent m -->
+  <circle cx="27" cy="18" r="3.5" fill="#d946ef"/>
+  <!-- Right parenthesis -->
+  <path d="M32 14C34.5 20 34.5 28 32 34" fill="none" stroke="#86198f" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Outer exponent n badge -->
+  <circle cx="38" cy="14" r="4.5" fill="#a21caf"/>
+  <path d="M36 16V12L39 16V12" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

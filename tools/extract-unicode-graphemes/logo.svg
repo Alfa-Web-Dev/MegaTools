@@ -1,0 +1,25 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#EF4444" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Complex grapheme -->
+    <text x="20" y="24" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+        fill="#EF4444">é</text>
+
+    <!-- Arrow -->
+    <path d="M32 28 L40 28 L40 24 L44 28 L40 32 L40 28 Z" fill="#EF4444" />
+
+    <!-- Extracted graphemes -->
+    <text x="12" y="40" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#EF4444">e</text>
+    <text x="20" y="40" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#EF4444">́</text>
+    <text x="28" y="40" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#EF4444">🌟</text>
+    <text x="36" y="40" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#EF4444">中</text>
+
+    <!-- Base indicator -->
+    <text x="8" y="52" font-family="Arial, sans-serif" font-size="6" fill="#EF4444">Extract
+        Graphemes</text>
+</svg>

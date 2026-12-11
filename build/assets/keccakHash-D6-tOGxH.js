@@ -1,0 +1,1 @@
+import{t as e}from"./sha3-DZi6ywm8.js";var t=e(),n={keccak224:t.keccak224,keccak256:t.keccak256,keccak384:t.keccak384,keccak512:t.keccak512};function r(e,t,r=`lower`){let i=n[e];if(!i)throw Error(`Unsupported Keccak algorithm: ${e}`);let a=i(t);return r===`upper`?a.toUpperCase():a.toLowerCase()}export{r as t};

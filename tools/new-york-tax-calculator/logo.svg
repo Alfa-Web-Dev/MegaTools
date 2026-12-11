@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="80" fill="#7c3aed"/>
+  <rect x="100" y="100" width="312" height="52" rx="10" fill="#8b5cf6"/>
+  <text x="256" y="134" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="bold" fill="white">NEW YORK TAX</text>
+  <rect x="100" y="170" width="200" height="80" rx="10" fill="white"/>
+  <text x="200" y="206" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" fill="#64748b">Gross Income</text>
+  <text x="200" y="236" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#7c3aed">$75,000</text>
+  <line x1="308" y1="210" x2="348" y2="210" stroke="#a78bfa" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="364,210 352,203 352,217" fill="#a78bfa"/>
+  <rect x="100" y="270" width="312" height="60" rx="10" fill="white"/>
+  <rect x="120" y="282" width="80" height="36" rx="6" fill="#fecaca"/>
+  <text x="160" y="305" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Federal</text>
+  <rect x="210" y="282" width="80" height="36" rx="6" fill="#fecaca"/>
+  <text x="250" y="305" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#dc2626">State</text>
+  <rect x="300" y="282" width="92" height="36" rx="6" fill="#fecaca"/>
+  <text x="346" y="305" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="bold" fill="#dc2626">Local</text>
+  <rect x="100" y="355" width="312" height="52" rx="10" fill="#a78bfa"/>
+  <text x="160" y="388" font-family="Arial,sans-serif" font-size="16" fill="white">Take-Home:</text>
+  <text x="340" y="388" text-anchor="end" font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="white">$52K</text>
+</svg>

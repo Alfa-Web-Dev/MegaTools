@@ -1,0 +1,58 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+
+    <!-- Main image frame -->
+    <rect x="8" y="8" width="48" height="36" rx="4" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="2" />
+
+    <!-- LAB color representation -->
+    <!-- Lightness (L) - grayscale gradient -->
+    <defs>
+        <linearGradient id="lightnessGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#808080;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <!-- A channel - green to red -->
+    <defs>
+        <linearGradient id="aGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" style="stop-color:#00FF00;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#808080;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#FF0000;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <!-- B channel - blue to yellow -->
+    <defs>
+        <linearGradient id="bGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style="stop-color:#0000FF;stop-opacity:1" />
+            <stop offset="50%" style="stop-color:#808080;stop-opacity:1" />
+            <stop offset="100%" style="stop-color:#FFFF00;stop-opacity:1" />
+        </linearGradient>
+    </defs>
+
+    <!-- LAB visualization -->
+    <rect x="12" y="12" width="40" height="12" rx="2" fill="url(#lightnessGradient)" />
+    <rect x="12" y="26" width="40" height="12" rx="2" fill="url(#aGradient)" />
+    <rect x="12" y="40" width="40" height="12" rx="2" fill="url(#bGradient)" />
+
+    <!-- LAB labels -->
+    <text x="32" y="22" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">L</text>
+    <text x="32" y="36" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">A</text>
+    <text x="32" y="50" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">B</text>
+
+    <!-- Color analysis indicators -->
+    <circle cx="6" cy="18" r="2" fill="#6B7280" />
+    <circle cx="6" cy="32" r="2" fill="#6B7280" />
+    <circle cx="6" cy="46" r="2" fill="#6B7280" />
+
+    <!-- Analysis lines -->
+    <line x1="4" y1="18" x2="8" y2="18" stroke="#6B7280" stroke-width="1" />
+    <line x1="4" y1="32" x2="8" y2="32" stroke="#6B7280" stroke-width="1" />
+    <line x1="4" y1="46" x2="8" y2="46" stroke="#6B7280" stroke-width="1" />
+</svg>

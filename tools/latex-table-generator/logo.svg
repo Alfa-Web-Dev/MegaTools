@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Table background -->
+    <rect x="10" y="14" width="44" height="36" rx="2" fill="#ffffff" stroke="#3b82f6" stroke-width="2" />
+
+    <!-- Grid lines -->
+    <line x1="23" y1="14" x2="23" y2="50" stroke="#3b82f6" stroke-width="1.5" />
+    <line x1="36" y1="14" x2="36" y2="50" stroke="#3b82f6" stroke-width="1.5" />
+    <line x1="10" y1="26" x2="54" y2="26" stroke="#3b82f6" stroke-width="1.5" />
+    <line x1="10" y1="38" x2="54" y2="38" stroke="#3b82f6" stroke-width="1.5" />
+
+    <!-- Header row with LaTeX symbol -->
+    <rect x="10" y="14" width="44" height="12" fill="#3b82f6" opacity="0.2" />
+    <text x="16" y="23" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#3b82f6">A</text>
+    <text x="29" y="23" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#3b82f6">B</text>
+    <text x="42" y="23" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#3b82f6">C</text>
+
+    <!-- Data cells with LaTeX-style content -->
+    <text x="16" y="33" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">x₁</text>
+    <text x="29" y="33" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">y₁</text>
+    <text x="42" y="33" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">z₁</text>
+    <text x="16" y="45" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">x₂</text>
+    <text x="29" y="45" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">y₂</text>
+    <text x="42" y="45" font-family="Arial, sans-serif" font-size="7" fill="#6b7280">z₂</text>
+
+    <!-- LaTeX braces decoration -->
+    <path d="M 4 20 Q 4 14 8 14" stroke="#3b82f6" stroke-width="1.5" fill="none" />
+    <path d="M 4 44 Q 4 50 8 50" stroke="#3b82f6" stroke-width="1.5" fill="none" />
+    <path d="M 60 20 Q 60 14 56 14" stroke="#3b82f6" stroke-width="1.5" fill="none" />
+    <path d="M 60 44 Q 60 50 56 50" stroke="#3b82f6" stroke-width="1.5" fill="none" />
+</svg>

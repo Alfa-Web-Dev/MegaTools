@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#10b981" stroke="#059669" stroke-width="2" />
+
+    <!-- RGB letters on left -->
+    <text x="18" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">RGB</text>
+    
+    <!-- Arrow pointing right -->
+    <path d="M30 30 L38 32 L30 34 Z" fill="white" />
+    <rect x="30" y="31" width="8" height="2" fill="white" />
+
+    <!-- Hex indicator on right -->
+    <text x="44" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="white">HEX</text>
+</svg>

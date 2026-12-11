@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect width="100%" height="100%" rx="20" fill="#0a0712"/>
+  <!-- Stylized Vicsek Cross squares -->
+  <rect x="40" y="40" width="20" height="20" rx="4" fill="#a855f7" opacity="0.9"/>
+  <rect x="40" y="15" width="20" height="20" rx="4" fill="#ec4899" opacity="0.8"/>
+  <rect x="40" y="65" width="20" height="20" rx="4" fill="#ec4899" opacity="0.8"/>
+  <rect x="15" y="40" width="20" height="20" rx="4" fill="#ec4899" opacity="0.8"/>
+  <rect x="65" y="40" width="20" height="20" rx="4" fill="#ec4899" opacity="0.8"/>
+  <!-- Glowing borders -->
+  <rect x="40" y="40" width="20" height="20" rx="4" fill="none" stroke="#e9d5ff" stroke-width="2"/>
+  <rect x="40" y="15" width="20" height="20" rx="4" fill="none" stroke="#fbcfe8" stroke-width="1.5"/>
+  <rect x="40" y="65" width="20" height="20" rx="4" fill="none" stroke="#fbcfe8" stroke-width="1.5"/>
+  <rect x="15" y="40" width="20" height="20" rx="4" fill="none" stroke="#fbcfe8" stroke-width="1.5"/>
+  <rect x="65" y="40" width="20" height="20" rx="4" fill="none" stroke="#fbcfe8" stroke-width="1.5"/>
+</svg>

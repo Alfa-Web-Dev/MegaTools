@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#EF4444" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Text representation -->
+    <text x="16" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444">ABC</text>
+
+    <!-- Arrow -->
+    <path d="M32 30 L40 30 L40 26 L44 30 L40 34 L40 30 Z" fill="#EF4444" />
+
+    <!-- Image representation -->
+    <rect x="12" y="36" width="40" height="20" rx="2" fill="#F3F4F6" stroke="#EF4444"
+        stroke-width="1" />
+    <rect x="14" y="38" width="4" height="4" fill="#EF4444" />
+    <rect x="20" y="38" width="4" height="4" fill="#EF4444" />
+    <rect x="26" y="38" width="4" height="4" fill="#EF4444" />
+    <rect x="32" y="38" width="4" height="4" fill="#EF4444" />
+    <rect x="38" y="38" width="4" height="4" fill="#EF4444" />
+    <rect x="44" y="38" width="4" height="4" fill="#EF4444" />
+
+    <!-- Base indicator -->
+    <text x="12" y="52" font-family="Arial, sans-serif" font-size="6" fill="#EF4444">Unicode → Image</text>
+</svg>

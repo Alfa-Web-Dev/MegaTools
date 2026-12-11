@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+    <rect width="128" height="128" rx="28" fill="#8B5CF6"/>
+    <!-- Coordinate grid lines -->
+    <line x1="64" y1="20" x2="64" y2="108" stroke="#DDD6FE" stroke-width="2" stroke-dasharray="3,3" opacity="0.6"/>
+    <line x1="20" y1="64" x2="108" y2="64" stroke="#DDD6FE" stroke-width="2" stroke-dasharray="3,3" opacity="0.6"/>
+    <!-- Complex plane unit circle -->
+    <circle cx="64" cy="64" r="36" fill="none" stroke="#C4B5FD" stroke-width="3"/>
+    <!-- 4 Cardinal Points on circle representing 1, i, -1, -i -->
+    <circle cx="100" cy="64" r="5" fill="#FFFFFF"/>
+    <circle cx="64" cy="28" r="7" fill="#FBBF24"/>
+    <circle cx="28" cy="64" r="5" fill="#EF4444"/>
+    <circle cx="64" cy="100" r="5" fill="#3B82F6"/>
+    <!-- Center Origin -->
+    <circle cx="64" cy="64" r="4" fill="#FFFFFF"/>
+    <!-- Vector arrow pointing up to i -->
+    <line x1="64" y1="64" x2="64" y2="35" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="64,28 59,38 69,38" fill="#FBBF24"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="32" cy="32" r="32" fill="#f3f4f6" />
+    <defs>
+        <linearGradient id="glogo" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#8b5cf6" />
+            <stop offset="50%" stop-color="#3b82f6" />
+            <stop offset="100%" stop-color="#06b6d4" />
+        </linearGradient>
+    </defs>
+    <rect x="10" y="10" width="44" height="44" rx="6" fill="url(#glogo)" />
+    <text x="32" y="38" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="white" text-anchor="middle">GRADIENT</text>
+</svg>

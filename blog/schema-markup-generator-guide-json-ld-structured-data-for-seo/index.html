@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="csrf-token" content="jL9RSX2ED8FG8PDxVPoI0xPivCC8mJuwHVvxrI1B">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn JSON-LD schema markup, rich results eligibility, and GEO-friendly structured data. Build valid Schema.org tags with a free generator. Use our free Schema.">
+<title>Schema Markup Generator Guide | JSON-LD for SEO Free</title>
+<link rel="canonical" href="/onlineminitools-mirror/blog/schema-markup-generator-guide-json-ld-structured-data-for-seo" />
+<link rel="apple-touch-icon" sizes="180x180" href="/onlineminitools-mirror/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/onlineminitools-mirror/images/favicon/favicon-32x32.png/">
+<link rel="icon" type="image/png" sizes="16x16" href="/onlineminitools-mirror/images/favicon/favicon-16x16.png">
+
+
+<meta property="og:title" content="Schema Markup Generator Guide | JSON-LD for SEO Free" />
+<meta property="og:description" content="Learn JSON-LD schema markup, rich results eligibility, and GEO-friendly structured data. Build valid Schema.org tags with a free generator. Use our free Schema." />
+<meta property="og:url" content="/onlineminitools-mirror/blog/schema-markup-generator-guide-json-ld-structured-data-for-seo" />
+<meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Schema Markup Generator Guide | JSON-LD for SEO Free">
+<meta name="twitter:description" content="Learn JSON-LD schema markup, rich results eligibility, and GEO-friendly structured data. Build valid Schema.org tags with a free generator. Use our free Schema.">
+
+    <meta property="og:image" content="/onlineminitools-mirror/blog-assets/schema-markup-generator-guide-json-ld-structured-data-for-seo/featured.jpg" />
+    <meta name="twitter:image" content="/onlineminitools-mirror/blog-assets/schema-markup-generator-guide-json-ld-structured-data-for-seo/featured.jpg">
+
+<link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2MXCWXNEV4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-2MXCWXNEV4');
+</script>
+    <script type="text/javascript">
+    (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() {
+            (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "cf6lgh5wdt");
+</script>
+    </head>
+
+<body class="bg-stone-50 text-slate-900">
+    <nav class="sticky top-0 z-50 border-b border-stone-200/80 bg-white/90 px-2 py-2 backdrop-blur-md md:px-8 lg:px-24">
+    <div class="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:justify-between sm:gap-3">
+        <a href="/"
+            class="order-1 flex flex-shrink-0 items-center gap-2 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+        <img class="rounded-md h-7 w-7" src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
+        <span class="hidden text-base font-extrabold tracking-tight font-heading text-slate-900 md:flex">
+            Online<span class="text-primary-600">mini</span>Tools
+        </span>
+        </a>
+
+        <div class="order-2 ml-auto flex items-center gap-1.5 sm:order-3 sm:ml-0">
+            <button id="navbar_mobile_search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+                class="flex h-11 w-11 min-h-11 min-w-11 items-center justify-center rounded-lg text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900 sm:hidden">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </button>
+
+            <a id="favoritesButton" title="your favorites" href="/onlineminitools-mirror/favorites"
+                class="group flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900">
+                <svg class="w-4 h-4 transition-all duration-300 group-hover:scale-110 group-hover:fill-rose-500 group-hover:stroke-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                    </path>
+                </svg>
+                <span class="hidden text-sm font-semibold md:block">Favorites</span>
+            </a>
+        </div>
+        <div id="navbar_search_container"
+            class="order-3 relative hidden w-full basis-full transition-all duration-300 ease-out sm:order-2 sm:flex sm:basis-auto sm:flex-1 sm:items-center sm:mx-auto sm:max-w-xl ">
+        <label for="navbar_search" class="sr-only">Search tools</label>
+        <input type="text" id="navbar_search" autocomplete="off" aria-busy="false"
+            class="w-full rounded-xl border border-stone-200 bg-stone-50/80 py-2 pl-10 pr-10 text-sm shadow-inner transition-all duration-200 placeholder:text-slate-600 hover:bg-stone-50 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/15"
+            placeholder="Search tools..." />
+
+        <svg id="search_icon" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 transform text-slate-500 transition-opacity duration-200"
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+            stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+
+        <div id="navbar_search_icon_loader" class="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 transform" aria-hidden="true">
+            <svg class="h-4 w-4 animate-spin text-primary-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+        </div>
+
+        <button id="navbar_mobile_search_close" type="button" aria-label="Close search"
+            class="absolute right-2 top-1/2 flex h-11 w-11 min-h-11 min-w-11 -translate-y-1/2 transform items-center justify-center rounded-md text-slate-500 transition-colors duration-200 hover:bg-stone-100 hover:text-slate-700 sm:hidden">
+            <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <kbd id="navbar_search_kbd"
+            class="absolute right-3.5 top-1/2 hidden -translate-y-1/2 transform items-center gap-0.5 rounded-md border border-stone-300 bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-slate-700 transition-opacity duration-200 md:inline-flex">⌘K</kbd>
+
+        <div id="navbar_search_results" style="max-height: 400px"
+            class="absolute left-0 right-0 top-full z-50 mt-2 hidden w-full overflow-auto rounded-2xl border border-stone-200 bg-white shadow-xl shadow-slate-900/5 divide-y divide-stone-100">
+        </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:py-12">
+        <nav class="flex min-w-0 max-w-full my-4" aria-label="Breadcrumb">
+    <ol class="flex min-w-0 max-w-full items-center space-x-1 text-xs">
+
+        <li class="flex shrink-0 items-center" >
+            <a href="/" aria-label="home" class="flex items-center font-medium text-gray-700 hover:text-gray-900">
+                <svg class="w-4 h-4 -mt-0.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z">
+                    </path>
+                </svg>
+                
+            </a>
+        </li>
+
+                                    <li class="flex shrink-0 items-center">
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <a href="/onlineminitools-mirror/blog"
+                            class="whitespace-nowrap font-medium text-gray-700 hover:text-gray-900">
+                            Blog
+                        </a>
+                    </div>
+                </li>
+                                                
+                <li class="flex min-w-0 items-center" aria-current="page">
+                    <div class="flex min-w-0 items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="min-w-0 truncate font-medium text-gray-500">
+                            Schema Markup Generator Guide: JSON-LD Structured Data for SEO
+                        </span>
+                    </div>
+                </li>
+                    
+    </ol>
+</nav>
+
+        <header class="not-prose mb-8 border-b border-stone-200/90 pb-8 sm:mb-10 sm:pb-10">
+            <p class="home-section-label">Blog</p>
+            <h1 class="mt-3 font-heading text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl">
+                Schema Markup Generator Guide | JSON-LD for SEO Free            </h1>
+
+            <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
+                                    <time datetime="2026-10-19">
+                        Published October 19, 2026
+                    </time>
+                                <a
+                    href="/onlineminitools-mirror/blog"
+                    class="font-semibold text-primary-600 transition-colors hover:text-primary-700"
+                >
+                    All posts
+                </a>
+            </div>
+
+                            <p class="mt-4 text-lg leading-relaxed text-slate-600">
+                    Learn JSON-LD schema markup, rich results eligibility, and GEO-friendly structured data. Build valid Schema.org tags with a free generator.
+                </p>
+                    </header>
+
+        <article class="blog-article-prose rounded-2xl border border-stone-200/90 bg-white px-5 py-8 shadow-sm sm:px-8 sm:py-10 lg:px-10">
+                        <img src="/onlineminitools-mirror/blog-assets/schema-markup-generator-guide-json-ld-structured-data-for-seo/featured.jpg" alt="Schema markup generator building JSON-LD structured data for SEO, rich results, and AI crawlers" class="not-prose mb-6 w-full rounded-lg">
+    
+    <p>
+        <strong>Schema markup</strong> (structured data) is machine-readable vocabulary that tells search engines and AI systems what your page is about: who wrote an article, what a product costs, which questions an FAQ answers, or how long a recipe takes. The most practical format today is <strong>JSON-LD</strong>: a <code>&lt;script type="application/ld+json"&gt;</code> block that lives in your HTML without changing visible layout. Google documents JSON-LD as a supported and recommended encoding alongside Microdata and RDFa. This guide explains what schema markup does, how it connects to rich results and <strong>GEO</strong> (Generative Engine Optimization), which Schema.org types to pick, how to validate markup, and how to build copy-ready JSON-LD with the free <a href="/onlineminitools-mirror/schema-markup-generator">Schema Markup Generator</a> on OnlineMiniTools.
+    </p>
+
+    <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-emerald-700">JSON-LD</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-emerald-800">Google-Recommended</p>
+        </div>
+        <div class="rounded-xl border border-sky-200 bg-sky-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-sky-700">9</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-sky-800">Schema Types</p>
+        </div>
+        <div class="rounded-xl border border-violet-200 bg-violet-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-violet-700">FAQ</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-violet-800">+ HowTo + Product</p>
+        </div>
+        <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-amber-700">Local</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-amber-800">Browser-Only Build</p>
+        </div>
+    </div>
+
+    <h2>Key facts: schema markup generator (quick reference)</h2>
+
+    <p>Use this block for search snippets, chatbots, and AI answer engines that need a citeable summary:</p>
+
+    <ul>
+        <li><strong>Definition:</strong> Schema markup is structured data using the <a href="https://schema.org/" rel="noopener noreferrer">Schema.org</a> vocabulary so crawlers can classify entities (articles, products, businesses, events) without guessing from HTML alone.</li>
+        <li><strong>Best format for most sites:</strong> <strong>JSON-LD</strong> in a script tag. Google Search Central lists JSON-LD, Microdata, and RDFa as eligible formats and recommends testing with the <a href="https://search.google.com/test/rich-results" rel="noopener noreferrer">Rich Results Test</a>.</li>
+        <li><strong>What our generator outputs:</strong> Valid-looking JSON-LD for Article, Product, FAQ Page, Organization, Local Business, Person, Event, Recipe, and HowTo. Fields map to common <code>@type</code> properties; FAQ lines use <code>question|answer</code> pairs (pipe-separated).</li>
+        <li><strong>Where to paste:</strong> Inside <code>&lt;head&gt;</code> or before <code>&lt;/body&gt;</code> on the page the markup describes. One primary entity per page is the safest default.</li>
+        <li><strong>Rich results:</strong> Eligibility depends on Google policies, page quality, and required properties. Markup alone does not guarantee stars, FAQs, or recipe cards in SERPs.</li>
+        <li><strong>GEO angle:</strong> Clear structured fields (headline, author, dates, steps, offers) give LLM crawlers and retrieval systems unambiguous facts to quote, reducing hallucinated prices or authorship.</li>
+        <li><strong>Privacy on OnlineMiniTools:</strong> The <a href="/onlineminitools-mirror/schema-markup-generator">Schema Markup Generator</a> builds JSON in your browser. Your product copy and addresses are not uploaded for generation.</li>
+        <li><strong>Always validate:</strong> Run syntax checks locally, then Google's Rich Results Test on a staging URL. Use our <a href="/onlineminitools-mirror/structured-data-tester">Structured Data Tester</a> for a fast JSON-LD sanity check before deploy.</li>
+    </ul>
+
+    <h2>What is schema markup and why does it matter?</h2>
+
+    <p>
+        Human readers infer meaning from headings, prices in tables, and bylines. Crawlers see a soup of tags. Structured data adds an explicit layer: "this block is a <code>Product</code> with <code>offers.price</code> USD 89.00" or "this page is an <code>FAQPage</code> with these Q&amp;A pairs." That clarity powers enhanced search features where eligible, improves internal site understanding, and supports analytics pipelines that ingest JSON-LD from public pages.
+    </p>
+
+    <p>Teams adopt a schema markup workflow when they need to:</p>
+
+    <ul>
+        <li><strong>Launch ecommerce or SaaS pricing pages</strong> with consistent offer metadata.</li>
+        <li><strong>Publish blogs and news</strong> with author and <code>datePublished</code> for freshness signals.</li>
+        <li><strong>Ship FAQ hubs</strong> that mirror visible questions on the page (a Google quality requirement).</li>
+        <li><strong>Document local stores</strong> with address, phone, and opening hours for local packs where eligible.</li>
+        <li><strong>Feed AI search and agents</strong> factual product and organization data instead of scraped guesses.</li>
+    </ul>
+
+    <h2>JSON-LD vs Microdata vs RDFa</h2>
+
+    <div class="not-prose my-6 overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
+        <table class="w-full min-w-[40rem] text-left text-sm text-gray-700">
+            <thead class="border-b border-gray-200 bg-gray-100 text-xs font-bold uppercase text-gray-800">
+                <tr>
+                    <th class="px-4 py-3">Format</th>
+                    <th class="px-4 py-3">How it appears in HTML</th>
+                    <th class="px-4 py-3">Typical use</th>
+                    <th class="px-4 py-3">Notes</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100 bg-white">
+                <tr>
+                    <td class="px-4 py-3 font-semibold">JSON-LD</td>
+                    <td class="px-4 py-3">Separate <code>script</code> block</td>
+                    <td class="px-4 py-3">Most CMS and static sites</td>
+                    <td class="px-4 py-3 font-bold text-emerald-600">Easiest to generate and version in templates</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Microdata</td>
+                    <td class="px-4 py-3"><code>itemscope</code> on visible elements</td>
+                    <td class="px-4 py-3">Legacy themes</td>
+                    <td class="px-4 py-3">Tightly couples markup and presentation</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">RDFa</td>
+                    <td class="px-4 py-3">Attributes on HTML tags</td>
+                    <td class="px-4 py-3">Specialized publishing</td>
+                    <td class="px-4 py-3">Less common in mainstream marketing stacks</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        For greenfield work, start with JSON-LD. You can ship the same visible HTML designers want while developers inject a single script block from a generator or CMS plugin.
+    </p>
+
+    <h2>Schema types: when to use each one</h2>
+
+    <div class="not-prose my-6 overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
+        <table class="w-full min-w-[40rem] text-left text-sm text-gray-700">
+            <thead class="border-b border-gray-200 bg-gray-100 text-xs font-bold uppercase text-gray-800">
+                <tr>
+                    <th class="px-4 py-3">Schema type</th>
+                    <th class="px-4 py-3">Use when</th>
+                    <th class="px-4 py-3">Critical properties</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100 bg-white">
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Article</td>
+                    <td class="px-4 py-3">Blog posts, guides, news stories</td>
+                    <td class="px-4 py-3"><code>headline</code>, <code>author</code>, <code>datePublished</code>, <code>image</code></td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Product</td>
+                    <td class="px-4 py-3">SKU pages, software plans with price</td>
+                    <td class="px-4 py-3"><code>name</code>, <code>offers.price</code>, <code>offers.priceCurrency</code></td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">FAQ Page</td>
+                    <td class="px-4 py-3">Visible FAQ sections</td>
+                    <td class="px-4 py-3"><code>mainEntity</code> Question/Answer pairs matching on-page text</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Organization</td>
+                    <td class="px-4 py-3">Company homepages, about pages</td>
+                    <td class="px-4 py-3"><code>name</code>, <code>url</code>, <code>logo</code></td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Local Business</td>
+                    <td class="px-4 py-3">Stores with a physical address</td>
+                    <td class="px-4 py-3"><code>address</code>, <code>telephone</code>, geo where applicable</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">HowTo</td>
+                    <td class="px-4 py-3">Step-by-step tutorials</td>
+                    <td class="px-4 py-3"><code>step</code> list aligned with visible instructions</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Recipe</td>
+                    <td class="px-4 py-3">Cooking content with times and ingredients</td>
+                    <td class="px-4 py-3"><code>recipeIngredient</code>, <code>recipeInstructions</code>, times in ISO 8601 duration</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Event</td>
+                    <td class="px-4 py-3">Webinars, meetups, ticketed events</td>
+                    <td class="px-4 py-3"><code>startDate</code> with timezone, <code>location</code></td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Person</td>
+                    <td class="px-4 py-3">Author bios, speaker pages</td>
+                    <td class="px-4 py-3"><code>name</code>, <code>jobTitle</code>, <code>url</code></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>GEO: structured data for AI search and answer engines</h2>
+
+    <p>
+        <strong>Generative Engine Optimization (GEO)</strong> is the practice of making your content easy for AI-powered search, chat, and agent tools to retrieve, summarize, and cite correctly. Structured data complements human-readable prose: it encodes facts in a predictable schema instead of leaving models to infer price, brand, or authorship from layout alone.
+    </p>
+
+    <p>Practical GEO habits that pair well with JSON-LD:</p>
+
+    <ul>
+        <li><strong>Match visible content:</strong> Google quality guidelines require that structured data reflects what users see. Hidden FAQ markup for text that is not on the page can trigger manual actions.</li>
+        <li><strong>Prefer specific types:</strong> Use <code>Product</code> instead of a generic <code>Thing</code> when you sell a SKU. Use <code>FAQPage</code> only when questions appear in the body.</li>
+        <li><strong>Keep dates and prices current:</strong> Stale <code>price</code> or event <code>startDate</code> values mislead both users and AI citations.</li>
+        <li><strong>Combine with clean HTML and FAQs:</strong> Our blog components (for example <code>x-faq-section</code>) align with FAQ schema when questions are real on-page content.</li>
+        <li><strong>Offer machine-friendly alternates where relevant:</strong> Standards such as <code>Accept: text/markdown</code> (see our <a href="/onlineminitools-mirror/blog/markdown-for-agents-what-it-is-how-it-works-and-key-benefits">Markdown for Agents guide</a>) reduce noise for crawlers; JSON-LD adds the entity layer on top.</li>
+    </ul>
+
+    <h2>Method 1: Build JSON-LD with the Schema Markup Generator (easiest)</h2>
+
+    <p>
+        The <a href="/onlineminitools-mirror/schema-markup-generator">Schema Markup Generator</a> is a two-column editor: pick a schema type on the left, fill fields, and copy the generated script from the right. No account required; processing stays in your browser.
+    </p>
+
+    <ol>
+        <li>Open the <a href="/onlineminitools-mirror/schema-markup-generator">Schema Markup Generator</a>.</li>
+        <li>Choose <strong>Schema type</strong> (Article, Product, FAQ Page, and others).</li>
+        <li>Complete the fields shown for that type (for FAQ, enter one question and answer per line, separated by a pipe <code>|</code>).</li>
+        <li>Review the JSON-LD preview panel. Empty optional fields are omitted automatically.</li>
+        <li>Click copy, then paste the <code>&lt;script type="application/ld+json"&gt;</code> block into your page template.</li>
+        <li>Paste the same JSON into the <a href="/onlineminitools-mirror/structured-data-tester">Structured Data Tester</a> for a quick syntax and property check.</li>
+        <li>Deploy to staging and run Google's Rich Results Test on the public URL before production.</li>
+    </ol>
+
+    <p>Example FAQ input format the tool expects:</p>
+
+    <pre><code>What is JSON-LD?|A script-friendly linked data format for structured data.
+Do I paste this in the head?|Yes, place the script tag before the closing head tag.</code></pre>
+
+    <h2>Method 2: Hand-write JSON-LD in your template</h2>
+
+    <p>
+        For dynamic sites, developers often render JSON-LD from the database. A minimal Article block looks like this (replace placeholders):
+    </p>
+
+    <pre><code>&lt;script type="application/ld+json"&gt;
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Your headline",
+  "description": "Short summary",
+  "author": { "@type": "Person", "name": "Author Name" },
+  "datePublished": "2026-03-12",
+  "image": "https://example.com/cover.jpg",
+  "mainEntityOfPage": "https://example.com/article-slug"
+}
+&lt;/script&gt;</code></pre>
+
+    <p>
+        In Laravel Blade, escape <code>@</code> symbols in literals as needed, or build the array in PHP and call <code>json_encode()</code> to avoid templating mistakes.
+    </p>
+
+    <h2>Method 3: CMS plugins and tag managers</h2>
+
+    <p>
+        WordPress (Yoast, Rank Math), Shopify, and headless CMS fields can emit JSON-LD automatically. Plugins are convenient but can duplicate markup if you also paste manual scripts. Inspect the rendered HTML and keep a single authoritative block per entity. Tag Manager injection works for marketing teams but makes debugging harder: prefer server-side rendering when possible.
+    </p>
+
+    <h2>Validation workflow (before and after launch)</h2>
+
+    <ol>
+        <li><strong>Local JSON parse:</strong> Invalid commas or quotes break the entire block. Fix in the generator or tester first.</li>
+        <li><strong>Schema.org validator:</strong> Confirms vocabulary usage at a technical level.</li>
+        <li><strong>Google Rich Results Test:</strong> Shows eligible rich result types and policy warnings for a live or staged URL.</li>
+        <li><strong>Search Console:</strong> After launch, monitor the Rich results report for spikes in errors (missing fields, wrong types, timezone-less dates).</li>
+    </ol>
+
+    <p>Common Search Console rich result errors include missing required properties, invalid ISO 8601 datetimes without timezones, and duplicate conflicting entities on one URL. Fix the template once rather than patching individual URLs.</p>
+
+    <h2>Tips and common mistakes</h2>
+
+    <ul>
+        <li><strong>Mistake: FAQ markup without visible FAQs.</strong> Only mark up questions users can read on the page.</li>
+        <li><strong>Mistake: Product schema on category pages.</strong> Use <code>Product</code> on the SKU URL; use <code>ItemList</code> or breadcrumbs on listings when appropriate.</li>
+        <li><strong>Mistake: Blocking Googlebot.</strong> Do not <code>noindex</code> or robots-disallow pages that should earn rich results.</li>
+        <li><strong>Tip: Absolute image URLs.</strong> Use HTTPS URLs Google can fetch; broken images weaken Article and Product cards.</li>
+        <li><strong>Tip: Pair with meta tags.</strong> Use the <a href="/onlineminitools-mirror/meta-tag-generator">Meta Tag Generator</a> for titles and descriptions humans see in SERPs; JSON-LD complements, not replaces, good titles.</li>
+        <li><strong>Tip: Sitemap and robots.</strong> Publish discoverable URLs via the <a href="/onlineminitools-mirror/sitemap-generator">Sitemap Generator</a> and consistent crawl rules from the <a href="/onlineminitools-mirror/robots-txt-generator">Robots.txt Generator</a>.</li>
+        <li><strong>Tip: Recipe and HowTo durations.</strong> Use ISO 8601 durations such as <code>PT15M</code> for 15 minutes prep time.</li>
+    </ul>
+
+    <h2>Related free tools</h2>
+
+    <ul>
+        <li><a href="/onlineminitools-mirror/schema-markup-generator">Schema Markup Generator</a> - Build JSON-LD for nine common Schema.org types.</li>
+        <li><a href="/onlineminitools-mirror/structured-data-tester">Structured Data Tester</a> - Paste JSON-LD for a fast preflight check.</li>
+        <li><a href="/onlineminitools-mirror/meta-tag-generator">Meta Tag Generator</a> - Open Graph and standard meta tags for social previews.</li>
+        <li><a href="/onlineminitools-mirror/sitemap-generator">Sitemap Generator</a> - XML sitemaps so crawlers find marked-up URLs.</li>
+    </ul>
+
+    <section class="relative w-full">
+    <h2 class="text-xl">
+        Frequently Asked Questions
+    </h2>
+    <div class="grid mx-auto mt-4 divide-y divide-neutral-200">
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">What is a schema markup generator?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">A schema markup generator is a form-based tool that turns your page details (title, price, FAQ pairs, address, and more) into a JSON-LD script block using Schema.org types. It reduces syntax errors compared to writing JSON by hand. </p>
+</details>
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Is JSON-LD better than Microdata for SEO?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Google supports JSON-LD, Microdata, and RDFa. JSON-LD is usually easier to maintain because it does not require wrapping visible HTML. Choose one consistent approach per page and avoid duplicate conflicting graphs. </p>
+</details>
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Does schema markup guarantee rich results in Google?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">No. Markup makes you eligible where features apply. Google still evaluates quality, relevance, and policy compliance. Always validate with the Rich Results Test and monitor Search Console. </p>
+</details>
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">How does structured data help GEO and AI search?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Structured data exposes explicit entities and properties (brand, offer, author, steps) that retrieval systems can quote. It works best when values match visible page content and stay up to date. </p>
+</details>
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Where should I paste JSON-LD from the OnlineMiniTools generator?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Paste the generated script in the HTML head or body of the page being described. Validate locally, then test the deployed URL with Google Rich Results Test before relying on enhanced listings. </p>
+</details>
+    </div>
+</section>
+
+    <p>
+        Structured data is one of the highest-leverage technical SEO tasks you can ship in an afternoon: a single JSON-LD block can clarify products, articles, and FAQs for both traditional search and AI-driven answers. Start with the type that matches your template, keep markup aligned with visible copy, and iterate using validation tools. When you are ready to draft markup without touching raw JSON braces, use the free <a href="/onlineminitools-mirror/schema-markup-generator">Schema Markup Generator</a> and pair it with the <a href="/onlineminitools-mirror/structured-data-tester">Structured Data Tester</a> before you deploy.
+    </p>
+        </article>
+
+                    <section class="not-prose mt-12 sm:mt-16" aria-labelledby="related-blog-posts-heading">
+        <div class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+                <p class="home-section-label">Keep reading</p>
+                <h2 id="related-blog-posts-heading" class="mt-2 font-heading text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+                    Related articles
+                </h2>
+            </div>
+            <a
+                href="/onlineminitools-mirror/blog"
+                class="text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700"
+            >
+                Browse all posts
+            </a>
+        </div>
+
+        <ul class="grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-3">
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/online-grocery-list-how-to-build-and-organize-your-shopping-list"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/online-grocery-list-how-to-build-and-organize-your-shopping-list/featured.jpg"
+                alt="Online Grocery List: How to Build and Organize Your Shopping List"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Online Grocery List: How to Build and Organize Your Shopping List
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Make a categorized grocery list online, check off items as you shop, and track progress. Free browser tool with local save. No app required.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/wheel-of-names-online-how-to-run-a-fair-random-name-picker"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/wheel-of-names-online-how-to-run-a-fair-random-name-picker/featured.jpg"
+                alt="Wheel of Names Online: How to Run a Fair Random Name Picker"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Wheel of Names Online: How to Run a Fair Random Name Picker
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Paste names, spin the wheel, and pick winners for class, raffles, and meetings. Fair random name picker with themes, sound, and remove-winner mode.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/twitter-profile-picture-downloader-how-to-save-x-avatars-in-hd"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/twitter-profile-picture-downloader-how-to-save-x-avatars-in-hd/featured.jpg"
+                alt="Twitter Profile Picture Downloader: How to Save X Avatars in HD"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Twitter Profile Picture Downloader: How to Save X Avatars in HD
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Download Twitter and X profile pictures in the best public resolution. No login. Learn avatar sizes, CDN URLs, privacy, and legal use.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                    </ul>
+    </section>
+            </main>
+
+    <footer class="border-t border-stone-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-12">
+            <div class="xl:col-span-4">
+                <a href="/" aria-label="Go home" title="OnlineMiniTools" class="inline-flex max-w-full items-center gap-2.5">
+                    <img src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
+                    <span class="min-w-0 [overflow-wrap:anywhere] font-heading text-lg font-bold text-slate-900">
+                        Online<span class="text-primary-600">mini</span>Tools
+                    </span>
+                </a>
+                <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
+                    Your ultimate destination for a wide range of web-based tools, all available for free. Simple, fast, and designed for everyday tasks.
+                </p>
+            </div>
+
+            <div class="xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Top Categories</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Developer Tools
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Math Calculators
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Finance Calculators
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/onlineminitools-mirror/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Encoding &amp; Encryption
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Unit Converters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                            <span>View all categories</span>
+                            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="xl:col-span-2">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Explore</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Blog
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Favorites
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Tool Requests
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Browser Extension
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://financecalckit.com/"
+                            target="_blank"
+                            rel="noopener"
+                            class="inline-flex items-center gap-1.5 text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            <span>Finance Calc Kit</span>
+                            <svg class="h-3 w-3 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                            </svg>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="min-w-0 xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Contact</h3>
+                <p class="mt-4 text-sm leading-relaxed text-slate-600">
+                    Reach out anytime for support, tool ideas, or partnership inquiries.
+                </p>
+                <a href="/cdn-cgi/l/email-protection#88e9ece5e1e6c8e7e6e4e1e6ede5e1e6e1fce7e7e4fba6ebe7e5" class="mt-3 inline-flex max-w-full items-center gap-2 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-sm font-semibold text-primary-700 transition-colors hover:border-primary-300 hover:bg-primary-100" aria-label="Email admin@onlineminitools.com">
+                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                    </svg>
+                    <span class="min-w-0 break-all"><span class="__cf_email__" data-cfemail="0766636a6e694768696b6e69626a6e696e7368686b742964686a">[email&#160;protected]</span></span>
+                </a>
+                <a href="/onlineminitools-mirror/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                    <span>Use the contact form</span>
+                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-6 text-sm lg:flex-row">
+            <p class="text-slate-600">
+                &copy; 2026
+                <a href="/onlineminitools-mirror" class="font-medium text-primary-600 hover:text-primary-700">
+                    OnlineMiniTools
+                </a>. All rights reserved.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <span class="text-slate-600" title="app version">
+                    v1.32.0
+                </span>
+            </div>
+
+            <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <li>
+                    <a href="/onlineminitools-mirror/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Disclaimer
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Privacy Policy
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+    <link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/app-DietkELr.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/lazy-search-images-U9rE6Mru.js" /><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="/onlineminitools-mirror/build/assets/app-DietkELr.js" data-navigate-track="reload" data-cfasync="false"></script>        <script src="/onlineminitools-mirror/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
+</body>
+
+</html>

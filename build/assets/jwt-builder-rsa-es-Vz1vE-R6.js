@@ -1,0 +1,10 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Select-XOYaq_7P.js";import{n as a,r as o,t as s}from"./Right-BAFGYpFE.js";import{t as c}from"./RenderTool-CqGg35qI.js";import{n as l,t as u}from"./jwtAsymmetricCrypto-cpAvH-HW.js";var d=e(t(),1),f={setOptions:{useWorker:!1}},p=n(),m=`{
+  "alg": "RS256",
+  "typ": "JWT",
+  "kid": "demo-key"
+}`,h=`{
+  "sub": "user-42",
+  "name": "Ada Lovelace",
+  "iat": ${Math.floor(Date.now()/1e3)},
+  "exp": ${Math.floor(Date.now()/1e3)+3600}
+}`;function g(){let[e,t]=(0,d.useState)(`RS256`),[n,c]=(0,d.useState)(m),[g,_]=(0,d.useState)(h),[v,y]=(0,d.useState)(``),[b,x]=(0,d.useState)(``),[S,C]=(0,d.useState)(``);return(0,d.useEffect)(()=>{let t=setTimeout(async()=>{if(!v.trim())x(``),C(`Paste a PEM private key or private JWK to sign.`);else try{let t=JSON.parse(n),r=JSON.parse(g),i=await l(t,r,v,e);x(i),C(``)}catch(e){x(``),C(e instanceof Error?e.message:`Signing failed.`)}},250);return()=>clearTimeout(t)},[e,n,g,v]),(0,p.jsxs)(o,{children:[(0,p.jsxs)(a,{children:[(0,p.jsx)(i,{label:`Signing algorithm`,value:e,onChange:e=>t(e.target.value),options:u}),(0,p.jsx)(r,{name:`jwt-header`,label:`JWT header (JSON)`,value:n,onChange:e=>c(e.target.value),rows:6,language:`json`,aceEditorOptions:f}),(0,p.jsx)(r,{name:`jwt-payload`,label:`JWT payload (JSON)`,value:g,onChange:e=>_(e.target.value),rows:8,language:`json`,aceEditorOptions:f}),(0,p.jsx)(r,{name:`jwt-private-key`,label:`Private key (PEM or JWK JSON)`,value:v,onChange:e=>y(e.target.value),rows:8,placeholder:`Paste PKCS#8 PEM or a private JWK object`})]}),(0,p.jsxs)(s,{children:[S&&(0,p.jsx)(`p`,{className:`mb-3 text-sm text-red-600`,role:`alert`,children:S}),(0,p.jsx)(r,{name:`jwt-signed-output`,label:`Signed JWT`,value:b,readOnly:!0,rows:6,showCopyButton:!0,language:`text`})]})]})}c(g);

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="10" width="48" height="44" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="2"/>
+  <text x="14" y="26" font-size="9" font-family="monospace" fill="#047857">rpc</text>
+  <text x="14" y="38" font-size="9" font-family="monospace" fill="#047857">msg</text>
+  <path d="M36 22h16M36 34h12" stroke="#34D399" stroke-width="2" stroke-linecap="round"/>
+</svg>

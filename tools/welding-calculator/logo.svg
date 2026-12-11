@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="tg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+    <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="38" width="28" height="16" rx="4" fill="url(#tg)"/>
+  <path d="M36 38 L48 42 L48 50 L36 54 Z" fill="#DC2626"/>
+  <path d="M48 42 Q62 38 68 46 Q62 54 48 50 Z" fill="#FEF08A"/>
+  <path d="M50 44 Q60 42 64 46 Q60 51 50 49 Z" fill="#F59E0B"/>
+  <circle cx="70" cy="40" r="1.5" fill="#F97316"/>
+  <circle cx="74" cy="48" r="1" fill="#FBBF24"/>
+  <circle cx="68" cy="54" r="1.2" fill="#FB923C"/>
+  <circle cx="76" cy="52" r="0.8" fill="#FCD34D"/>
+  <rect x="10" y="76" width="44" height="12" rx="2" fill="url(#pg)"/>
+  <rect x="56" y="76" width="44" height="12" rx="2" fill="#1D4ED8"/>
+  <path d="M46 82 Q54 72 62 82 Q54 92 46 82 Z" fill="#F97316"/>
+</svg>

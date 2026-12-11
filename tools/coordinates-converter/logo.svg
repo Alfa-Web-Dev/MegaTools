@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="24" fill="#E8F5E9"/>
+  <circle cx="64" cy="44" r="18" fill="#66BB6A" fill-opacity="0.12" stroke="#66BB6A" stroke-width="2.5"/>
+  <path d="M48 36 L64 28 L80 36" stroke="#66BB6A" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M48 52 L64 60 L80 52" stroke="#66BB6A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="64" y1="28" x2="64" y2="60" stroke="#66BB6A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="46" y1="44" x2="82" y2="44" stroke="#66BB6A" stroke-width="1.5" stroke-linecap="round"/>
+
+  <rect x="44" y="72" width="8" height="8" rx="2" fill="#EF5350"/>
+  <text x="56" y="79" font-size="8" fill="#666" font-family="Arial">40.71°N</text>
+  <text x="44" y="92" font-size="7" fill="#999" font-family="Arial">DD · DMS · DDM</text>
+</svg>

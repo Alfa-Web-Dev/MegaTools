@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="travel-title">
+  <title id="travel-title">Road trip car, folded map and destination pin</title>
+  <ellipse cx="48" cy="88" rx="41" ry="4" fill="#123C44" opacity=".12"/>
+  <path d="M10 16L31 8L51 16L73 8V50L51 58L31 50L10 58Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M31 8V50M51 16V58" stroke="#D6A450" stroke-width="2"/>
+  <path d="M12 44L27 32L39 35L53 22L70 26M18 17L29 25L43 20M53 47L60 37L71 40" stroke="#A7F3D0" stroke-width="5"/>
+  <path d="M17 43L26 36L38 41L50 30L61 31" stroke="#F59E0B" stroke-width="2" stroke-dasharray="3 4"/>
+  <path d="M68 7C49 7 46 28 68 44C90 28 87 7 68 7Z" fill="#F97066" stroke="#9A3412" stroke-width="2"/>
+  <circle cx="68" cy="21" r="6" fill="#FFF2D9" stroke="#9A3412" stroke-width="2"/>
+  <path d="M22 59L30 43H61L72 59L84 64V80H10V65Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M32 47H45V59H26ZM49 47H59L67 59H49Z" fill="#BAE6FD" stroke="#075985" stroke-width="2"/>
+  <path d="M12 65H80M39 64H44M53 64H58M13 76H81" stroke="#5EEAD4" stroke-width="2"/>
+  <rect x="9" y="67" width="8" height="6" rx="1" fill="#FFF2D9" stroke="#B78B4F" stroke-width="1.5"/>
+  <rect x="77" y="66" width="8" height="6" rx="1" fill="#FCD34D" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="26" cy="80" r="9" fill="#123C44" stroke="#334E68" stroke-width="2"/>
+  <circle cx="26" cy="80" r="4" fill="#BAE6FD"/>
+  <circle cx="68" cy="80" r="9" fill="#123C44" stroke="#334E68" stroke-width="2"/>
+  <circle cx="68" cy="80" r="4" fill="#BAE6FD"/>
+  <path d="M79 45H89V57H79ZM84 45V40H89" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M89 49C95 49 95 61 89 61" stroke="#B45309" stroke-width="2"/>
+</svg>

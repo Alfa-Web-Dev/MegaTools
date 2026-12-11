@@ -1,0 +1,21 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./ArrowPathIcon-CsrNgr2b.js";import{t as i}from"./Textarea-D63d2z2u.js";import{t as a}from"./Button-DIFakc1b.js";import{t as o}from"./Input-Dr9wXVXA.js";import{t as s}from"./Select-XOYaq_7P.js";import{n as c,r as l,t as u}from"./Right-BAFGYpFE.js";import{t as d}from"./RenderTool-CqGg35qI.js";import{n as f}from"./useUrlSyncedState-DLqj5Qnw.js";var p=e(t(),1),m=n(),h={mode:{default:`financials`,type:`string`},sales:{default:5e5,type:`float`,min:0},variableCosts:{default:2e5,type:`float`,min:0},fixedCosts:{default:15e4,type:`float`,min:0},pctChangeSales:{default:10,type:`float`},pctChangeEbit:{default:25,type:`float`}};function g(){let{state:e,setField:t,reset:n}=f(h),{mode:d,sales:g,variableCosts:_,fixedCosts:v,pctChangeSales:y,pctChangeEbit:b}=e,[x,S]=(0,p.useState)({dol:0,contributionMargin:0,ebit:0,impliedEbitChange:0});(0,p.useEffect)(()=>{if(d===`financials`){let e=Math.max(0,g||0),t=Math.max(0,_||0),n=Math.max(0,v||0),r=Math.max(0,e-t),i=r-n,a=i>0?r/i:0,o=a*10;S({dol:a,contributionMargin:r,ebit:i,impliedEbitChange:o})}else{let e=y||0,t=b||0,n=e===0?0:t/e;S({dol:n,contributionMargin:0,ebit:0,impliedEbitChange:t})}},[d,g,_,v,y,b]);let C=e=>new Intl.NumberFormat(`en-US`,{style:`currency`,currency:`USD`,maximumFractionDigits:2}).format(e||0),w=d===`financials`?`Degree of Operating Leverage (DOL) Breakdown:
+----------------------------------------
+Total Sales (Revenue): ${C(g)}
+Total Variable Costs: ${C(_)}
+Contribution Margin: ${C(x.contributionMargin)}
+Fixed Operating Costs: ${C(v)}
+Operating Income (EBIT): ${C(x.ebit)}
+
+Degree of Operating Leverage (DOL): ${x.dol.toFixed(2)}x
+
+Sensitivity Impact:
+A 1% increase in sales will result in a ${x.dol.toFixed(2)}% increase in EBIT.
+A 10% increase in sales will result in a ${x.impliedEbitChange.toFixed(2)}% increase in EBIT.`:`Degree of Operating Leverage (DOL) Breakdown:
+----------------------------------------
+Percentage Change in Sales: ${y}%
+Percentage Change in EBIT: ${b}%
+
+Degree of Operating Leverage (DOL): ${x.dol.toFixed(2)}x
+
+Sensitivity Impact:
+EBIT changes by ${x.dol.toFixed(2)}% for every 1% change in sales volume.`;return(0,m.jsxs)(l,{children:[(0,m.jsxs)(c,{children:[(0,m.jsx)(s,{label:`Calculation Method`,value:d,onChange:e=>t(`mode`,e.target.value),options:[{label:`Financial Statements (Sales, Variable & Fixed Costs)`,value:`financials`},{label:`Percentage Changes (% Δ Sales & % Δ EBIT)`,value:`percentage`}]}),d===`financials`?(0,m.jsxs)(m.Fragment,{children:[(0,m.jsx)(o,{label:`Total Sales / Revenue`,type:`number`,prefix:`$`,value:g,onChange:e=>t(`sales`,parseFloat(e.target.value)||0)}),(0,m.jsx)(o,{label:`Total Variable Costs`,type:`number`,prefix:`$`,value:_,onChange:e=>t(`variableCosts`,parseFloat(e.target.value)||0)}),(0,m.jsx)(o,{label:`Total Fixed Costs`,type:`number`,prefix:`$`,value:v,onChange:e=>t(`fixedCosts`,parseFloat(e.target.value)||0)})]}):(0,m.jsxs)(m.Fragment,{children:[(0,m.jsx)(o,{label:`Percentage Change in Sales (% Δ Sales)`,type:`number`,suffix:`%`,value:y,onChange:e=>t(`pctChangeSales`,parseFloat(e.target.value)||0)}),(0,m.jsx)(o,{label:`Percentage Change in EBIT (% Δ EBIT)`,type:`number`,suffix:`%`,value:b,onChange:e=>t(`pctChangeEbit`,parseFloat(e.target.value)||0)})]}),(0,m.jsx)(a,{type:`button`,variant:`outline`,icon:r,onClick:n,fullWidth:!0,children:`Reset`})]}),(0,m.jsxs)(u,{children:[(0,m.jsxs)(`div`,{className:`p-4 bg-primary-50 rounded-lg text-center mb-4`,children:[(0,m.jsx)(`p`,{className:`text-sm text-gray-600 mb-1`,children:`Degree of Operating Leverage (DOL)`}),(0,m.jsx)(`p`,{className:`text-3xl font-bold text-primary-600`,children:x.dol?`${x.dol.toFixed(2)}x`:`0.00x`}),(0,m.jsxs)(`p`,{className:`text-xs text-gray-500 mt-1`,children:[`1% sales growth → `,x.dol.toFixed(2),`% EBIT growth`]})]}),(0,m.jsx)(i,{name:`dol-breakdown`,label:`Calculation Details & Operating Risk Analysis`,value:w,readOnly:!0,rows:8,showCopyButton:!0})]})]})}d(g);

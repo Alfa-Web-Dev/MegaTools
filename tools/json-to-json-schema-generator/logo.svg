@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="JSON to JSON Schema logo">
+    <rect width="512" height="512" rx="64" fill="#eef2ff"/>
+    <text x="156" y="288" font-size="120" font-family="ui-monospace,monospace" font-weight="700" fill="#0ea5e9" text-anchor="middle">{ }</text>
+    <path d="M236 232 L284 232 L284 216 L336 256 L284 296 L284 280 L236 280 Z" fill="#1e293b"/>
+    <rect x="332" y="160" width="120" height="192" rx="16" fill="#7c3aed"/>
+    <path d="M362 200 h60 M362 232 h44 M362 264 h60 M362 296 h36" stroke="#ffffff" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <circle cx="350" cy="200" r="6" fill="#fff"/>
+    <circle cx="350" cy="232" r="6" fill="#fff"/>
+    <circle cx="350" cy="264" r="6" fill="#fff"/>
+    <circle cx="350" cy="296" r="6" fill="#fff"/>
+</svg>

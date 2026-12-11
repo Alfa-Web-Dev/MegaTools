@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Outer boundary -->
+  <circle cx="32" cy="32" r="26" stroke="#4F46E5" stroke-width="2.5" fill="#EEF2FF"/>
+  <!-- Orbit path (dashed) -->
+  <circle cx="32" cy="32" r="17" stroke="#818CF8" stroke-width="1.5" stroke-dasharray="2,3"/>
+  <!-- Astrological Mercury Symbol in center -->
+  <!-- Horns (Crescent) -->
+  <path d="M26,17 C27.5,21 36.5,21 38,17" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  <!-- Body (Circle) -->
+  <circle cx="32" cy="27" r="7" stroke="#4F46E5" stroke-width="2" fill="#818CF8" fill-opacity="0.2"/>
+  <!-- Cross -->
+  <line x1="32" y1="34" x2="32" y2="44" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  <line x1="28" y1="39" x2="36" y2="39" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  <!-- Retrograde Indicators -->
+  <path d="M51,26 C51,20 46,14 40,12" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M53,24 L51,27 L48,25" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13,38 C13,44 18,50 24,52" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M11,40 L13,37 L16,39" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

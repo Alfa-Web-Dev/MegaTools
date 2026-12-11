@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="gradLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+    <linearGradient id="gradSun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Sun in background -->
+  <circle cx="50" cy="40" r="18" fill="url(#gradSun)" />
+
+  <!-- Equinox Balance Scale (symbolizing equal night & day) -->
+  <!-- Base & Stand -->
+  <rect x="47" y="58" width="6" height="22" rx="1" fill="#4B5563" />
+  <rect x="35" y="77" width="30" height="4" rx="2" fill="#4B5563" />
+  <!-- Crossbar -->
+  <line x1="25" y1="58" x2="75" y2="58" stroke="#4B5563" stroke-width="4" stroke-linecap="round" />
+  <!-- Pans -->
+  <line x1="28" y1="58" x2="28" y2="68" stroke="#6B7280" stroke-width="2" />
+  <line x1="72" y1="58" x2="72" y2="68" stroke="#6B7280" stroke-width="2" />
+  <path d="M20 68 L36 68 A8 8 0 0 1 20 68 Z" fill="#9CA3AF" />
+  <path d="M64 68 L80 68 A8 8 0 0 1 64 68 Z" fill="#9CA3AF" />
+
+  <!-- Maple/Autumn Leaf on the center-left side -->
+  <path d="M26 42 C24 35 34 32 37 36 C38 31 46 29 45 35 C49 32 53 38 50 42 C53 43 51 51 46 49 C47 54 41 53 41 50 C38 52 35 48 37 45 C32 46 28 44 26 42 Z" fill="url(#gradLeaf)" transform="rotate(-15 38 41)" />
+
+  <!-- A small leaf on the right side -->
+  <path d="M72 45 C71 40 78 38 80 41 C81 37 86 36 85 40 C88 38 90 42 88 45 C90 46 89 51 86 50 C86 53 82 52 82 50 C80 51 78 49 79 47 C76 48 73 46 72 45 Z" fill="url(#gradLeaf)" transform="rotate(20 80 45) scale(0.6)" />
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="manufacturing-title">
+  <title id="manufacturing-title">Precision metal lathe, handwheel and machined nut</title>
+  <ellipse cx="48" cy="88" rx="41" ry="4" fill="#123C44" opacity=".12"/>
+  <path d="M14 77H25V88H14ZM70 77H82V88H70Z" fill="#334E68" stroke="#123C44" stroke-width="2"/>
+  <rect x="7" y="61" width="82" height="21" rx="3" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M10 65H85M14 77H32" stroke="#5EEAD4" stroke-width="2"/>
+  <rect x="10" y="18" width="28" height="45" rx="4" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M15 24H32V34H15Z" fill="#123C44"/>
+  <path d="M18 28H21M25 28H29" stroke="#5EEAD4" stroke-width="2"/>
+  <circle cx="21" cy="46" r="6" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M21 46L24 43" stroke="#123C44" stroke-width="2"/>
+  <rect x="35" y="29" width="12" height="27" rx="2" fill="#94A3B8" stroke="#123C44" stroke-width="2"/>
+  <path d="M38 33H45M38 51H45" stroke="#F0FDFA" stroke-width="2"/>
+  <path d="M47 36H73V49H47" fill="#BAE6FD" stroke="#075985" stroke-width="2"/>
+  <path d="M50 40H71M53 44H70" stroke="#F0FDFA" stroke-width="2"/>
+  <path d="M79 36L69 42L79 48Z" fill="#94A3B8" stroke="#123C44" stroke-width="2"/>
+  <path d="M77 30H87V61H73V51H77Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M56 61V53H68V61M60 53V47H66" stroke="#123C44" stroke-width="3"/>
+  <path d="M57 53H68V58H57Z" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <circle cx="48" cy="73" r="10" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M48 65V81M40 73H56M48 73L56 67" stroke="#B45309" stroke-width="2"/>
+  <circle cx="48" cy="73" r="2.5" fill="#FFF2D9"/>
+  <path d="M76 65L89 72V85L76 92L64 85V72Z" fill="#BAE6FD" stroke="#075985" stroke-width="2"/>
+  <circle cx="76" cy="79" r="6" fill="#123C44" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M76 69L84 74" stroke="#F0FDFA" stroke-width="2"/>
+</svg>

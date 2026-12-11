@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#fffbeb" stroke="#f59e0b" stroke-width="2"/>
+  <!-- Discount Tag -->
+  <path d="M16 16 L34 16 L50 32 L32 50 L16 34 Z" fill="#fde68a" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="24" cy="24" r="3" fill="#b45309"/>
+  <!-- % symbol -->
+  <text x="35" y="38" font-family="system-ui, sans-serif" font-weight="900" font-size="14" fill="#b45309" text-anchor="middle">%</text>
+  <!-- Downward arrow for discount margin reduction -->
+  <path d="M44 40 L54 50 M54 50 L48 50 M54 50 L54 44" fill="none" stroke="#b45309" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

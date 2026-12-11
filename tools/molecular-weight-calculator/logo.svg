@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="4" fill="#3B82F6"/>
+  <circle cx="16" cy="18" r="4" fill="#10B981"/>
+  <circle cx="48" cy="18" r="4" fill="#F59E0B"/>
+  <line x1="28" y1="30" x2="19" y2="21" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="36" y1="30" x2="45" y2="21" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+  <line x1="16" y1="22" x2="16" y2="46" stroke="#10B981" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="48" y1="22" x2="48" y2="46" stroke="#F59E0B" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="16" y1="46" x2="48" y2="46" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="16" cy="46" r="3" fill="#10B981"/>
+  <circle cx="48" cy="46" r="3" fill="#F59E0B"/>
+  <text x="32" y="60" text-anchor="middle" font-size="6" fill="#6B7280" font-family="sans-serif">H₂O</text>
+</svg>

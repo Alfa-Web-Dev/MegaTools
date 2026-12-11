@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+    <!-- Avocado / healthy fat keto shape -->
+    <path d="M24 6C17 6 12 14 12 26C12 35 17 42 24 42C31 42 36 35 36 26C36 14 31 6 24 6Z" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+    <!-- Avocado pit / seed -->
+    <circle cx="24" cy="28" r="7" fill="#B45309"/>
+    <!-- Net carb minus subtraction spark -->
+    <rect x="20" y="14" width="8" height="2.5" rx="1.25" fill="#16A34A"/>
+</svg>

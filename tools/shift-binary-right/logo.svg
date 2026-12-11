@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Definitions for gradients -->
+  <defs>
+    <linearGradient id="roseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#9f1239" />
+    </linearGradient>
+    <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fda4af" />
+      <stop offset="100%" stop-color="#be123c" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Shield/Circle -->
+  <rect width="512" height="512" rx="128" fill="url(#roseGrad)" />
+
+  <!-- Double Right Chevron (>>) representing Shift Right -->
+  <path d="M 292,150 L 402,256 L 292,362 M 162,150 L 272,256 L 162,362" fill="none" stroke="url(#coralGrad)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Central Binary digits flowing right -->
+  <g fill="#ffffff" font-family="monospace, sans-serif" font-weight="900" font-size="80" text-anchor="middle" opacity="0.9">
+    <text x="100" y="276">1</text>
+    <text x="50" y="276" font-size="50" opacity="0.6">1</text>
+  </g>
+</svg>

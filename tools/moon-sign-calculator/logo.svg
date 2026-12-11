@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="24" stroke="#8B5CF6" stroke-width="2.5" fill="#EDE9FE"/>
+  <path d="M36 18 A 14 14 0 0 0 36 46 A 11 11 0 0 1 36 18 Z" fill="#8B5CF6" stroke="#8B5CF6" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Sparkle 1 -->
+  <path d="M46 22 L47.5 24.5 L50 25 L47.5 25.5 L46 28 L44.5 25.5 L42 25 L44.5 24.5 Z" fill="#8B5CF6"/>
+  <!-- Sparkle 2 -->
+  <path d="M20 36 L21 37.5 L22.5 38 L21 38.5 L20 40 L19 38.5 L17.5 38 L19 37.5 Z" fill="#8B5CF6"/>
+</svg>

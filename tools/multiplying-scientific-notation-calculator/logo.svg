@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#EFF6FF"/>
+    <!-- Number 10 Base -->
+    <rect x="8" y="16" width="4" height="18" rx="1.5" fill="#3B82F6"/>
+    <rect x="15" y="16" width="10" height="18" rx="4" stroke="#3B82F6" stroke-width="2.5" fill="none"/>
+    <!-- Multiplication Cross Icon in Middle -->
+    <path d="M28 23L34 29M34 23L28 29" stroke="#EF4444" stroke-width="2" stroke-linecap="round"/>
+    <!-- Superscript Power of 10 Exponent (xⁿ box) -->
+    <rect x="29" y="10" width="11" height="9" rx="2" fill="#2563EB"/>
+    <path d="M32 13L35 16M35 13L32 16" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/>
+    <!-- Dots / Asterisks styling -->
+    <circle cx="21" cy="38" r="1.5" fill="#93C5FD"/>
+    <circle cx="26" cy="38" r="1.5" fill="#93C5FD"/>
+</svg>

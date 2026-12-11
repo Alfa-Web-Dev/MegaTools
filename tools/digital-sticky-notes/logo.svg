@@ -1,0 +1,37 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background sticky note -->
+    <rect x="8" y="12" width="40" height="40" rx="4" fill="#fef3c7" stroke="#f59e0b"
+        stroke-width="2" />
+
+    <!-- Shadow effect -->
+    <rect x="10" y="14" width="40" height="40" rx="4" fill="#fbbf24" opacity="0.3" />
+
+    <!-- Text lines -->
+    <line x1="16" y1="20" x2="40" y2="20" stroke="#92400e" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="24" x2="40" y2="24" stroke="#92400e" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="28" x2="40" y2="28" stroke="#92400e" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="32" x2="36" y2="32" stroke="#92400e" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="36" x2="32" y2="36" stroke="#92400e" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Pin/hole at top -->
+    <circle cx="28" cy="16" r="2" fill="#6b7280" />
+    <circle cx="28" cy="16" r="1" fill="#9ca3af" />
+
+    <!-- Additional sticky note behind -->
+    <rect x="12" y="8" width="40" height="40" rx="4" fill="#dbeafe" stroke="#3b82f6"
+        stroke-width="1" opacity="0.7" />
+    <line x1="20" y1="16" x2="44" y2="16" stroke="#1e40af" stroke-width="1" stroke-linecap="round"
+        opacity="0.7" />
+    <line x1="20" y1="20" x2="44" y2="20" stroke="#1e40af" stroke-width="1" stroke-linecap="round"
+        opacity="0.7" />
+    <line x1="20" y1="24" x2="40" y2="24" stroke="#1e40af" stroke-width="1" stroke-linecap="round"
+        opacity="0.7" />
+
+    <!-- Third sticky note -->
+    <rect x="16" y="4" width="40" height="40" rx="4" fill="#d1fae5" stroke="#10b981"
+        stroke-width="1" opacity="0.5" />
+    <line x1="24" y1="12" x2="48" y2="12" stroke="#065f46" stroke-width="1" stroke-linecap="round"
+        opacity="0.5" />
+    <line x1="24" y1="16" x2="48" y2="16" stroke="#065f46" stroke-width="1" stroke-linecap="round"
+        opacity="0.5" />
+</svg>

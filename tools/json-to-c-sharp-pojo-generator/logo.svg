@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="JSON to C Sharp logo">
+    <rect width="512" height="512" rx="64" fill="#ecfeff"/>
+    <text x="156" y="288" font-size="120" font-family="ui-monospace,monospace" font-weight="700" fill="#0ea5e9" text-anchor="middle">{ }</text>
+    <path d="M236 232 L284 232 L284 216 L336 256 L284 296 L284 280 L236 280 Z" fill="#1e293b"/>
+    <text x="408" y="296" font-size="120" font-family="ui-monospace,monospace" font-weight="700" fill="#7c3aed" text-anchor="middle">C#</text>
+</svg>

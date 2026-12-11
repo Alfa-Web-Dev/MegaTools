@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="100%" height="100%">
+  <!-- Sunglasses Frame and Lenses -->
+  <!-- Left Lens -->
+  <path d="M12 24 C12 20, 26 20, 28 24 C29 27, 28 38, 20 38 C14 38, 12 30, 12 24 Z" fill="#111827" stroke="#374151" stroke-width="2" />
+  <!-- Left Lens Reflection -->
+  <path d="M16 23 L22 23 C18 27, 18 31, 16 33 Z" fill="#FFF" opacity="0.15" />
+
+  <!-- Right Lens -->
+  <path d="M36 24 C38 20, 52 20, 52 24 C52 30, 50 38, 44 38 C36 38, 35 27, 36 24 Z" fill="#111827" stroke="#374151" stroke-width="2" />
+  <!-- Right Lens Reflection -->
+  <path d="M40 23 L46 23 C42 27, 42 31, 40 33 Z" fill="#FFF" opacity="0.15" />
+
+  <!-- Bridge -->
+  <path d="M28 25 Q32 22 36 25" fill="none" stroke="#374151" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Left Hinge / Temple Start -->
+  <path d="M12 24 L6 26" stroke="#374151" stroke-width="2.5" stroke-linecap="round" />
+  <!-- Right Hinge / Temple Start -->
+  <path d="M52 24 L58 26" stroke="#374151" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Size Measurement Caliper/Guidelines (Ergonomic feel) -->
+  <!-- Horizontal Dimension Line -->
+  <line x1="8" y1="46" x2="56" y2="46" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="2 2" />
+  <path d="M8 43 L8 49 M56 43 L56 49" stroke="#2563EB" stroke-width="1.5" />
+  
+  <!-- Dimension arrows -->
+  <path d="M12 46 L16 43 M12 46 L16 49" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" />
+  <path d="M52 46 L48 43 M52 46 L48 49" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round" />
+
+  <!-- Size Label Placeholder -->
+  <rect x="22" y="42" width="20" height="8" rx="2" fill="#2563EB" />
+  <!-- A small line inside represent size label -->
+  <line x1="26" y1="46" x2="38" y2="46" stroke="#FFF" stroke-width="2" stroke-linecap="round" />
+</svg>

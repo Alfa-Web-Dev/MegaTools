@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <rect width="80" height="80" rx="16" fill="#F0FDF4"/>
+  <circle cx="40" cy="35" r="20" fill="#22C55E" stroke="#15803D" stroke-width="2"/>
+  <text x="40" y="32" text-anchor="middle" fill="#FFF" font-size="10" font-weight="bold" font-family="sans-serif">dag</text>
+  <text x="40" y="46" text-anchor="middle" fill="#DCFCE7" font-size="8" font-family="sans-serif">= 10 g</text>
+  <path d="M22 58l18-8 18 8" stroke="#22C55E" stroke-width="2" fill="none"/>
+  <path d="M22 58l2 6" stroke="#22C55E" stroke-width="2"/>
+  <path d="M58 58l-2 6" stroke="#22C55E" stroke-width="2"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Background circle/rounded container -->
+  <rect width="48" height="48" rx="12" fill="#EBF3FF"/>
+  <!-- Trachea / Airway tube -->
+  <rect x="22" y="6" width="4" height="12" rx="2" fill="#3B68FC"/>
+  <!-- Branching bronchi -->
+  <path d="M22 17 C20 20, 15 22, 11 25" stroke="#3B68FC" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M26 17 C28 20, 33 22, 37 25" stroke="#3B68FC" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Left Lung Lobe -->
+  <path d="M10 25 C6 26, 6 38, 12 41 C16 43, 20 40, 21 34 C21 28, 16 24, 10 25 Z" fill="#60A5FA" opacity="0.85"/>
+  <!-- Right Lung Lobe -->
+  <path d="M38 25 C42 26, 42 38, 36 41 C32 43, 28 40, 27 34 C27 28, 32 24, 38 25 Z" fill="#60A5FA" opacity="0.85"/>
+  <!-- Flow / tidal wave indicator across center -->
+  <path d="M15 32 Q24 24 33 32" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <circle cx="24" cy="27" r="1.5" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="10" y="8" width="44" height="36" rx="3" fill="#64748B" />
+  <rect x="10" y="8" width="44" height="8" rx="3" fill="#475569" />
+  <rect x="20" y="20" width="6" height="16" rx="1" fill="#94A3B8" />
+  <rect x="29" y="20" width="6" height="16" rx="1" fill="#94A3B8" />
+  <rect x="38" y="20" width="6" height="16" rx="1" fill="#94A3B8" />
+  <text x="32" y="51" text-anchor="middle" fill="#475569" font-size="10" font-weight="bold" font-family="sans-serif">TAX%</text>
+  <path d="M22 56 L22 48 L16 52" stroke="#EF4444" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M42 56 L42 48 L48 52" stroke="#22C55E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <rect width="512" height="512" rx="128" fill="#fef2f2"/>
+  <!-- House base -->
+  <path d="M 140 220 L 256 100 L 372 220 V 400 H 140 Z" fill="#ffffff" stroke="#ef4444" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Roof line -->
+  <path d="M 120 230 L 256 90 L 392 230" stroke="#ef4444" stroke-width="16" stroke-linecap="round"/>
+  <!-- Windows as % symbols -->
+  <circle cx="210" cy="280" r="16" fill="#ef4444"/>
+  <line x1="190" y1="340" x2="310" y2="240" stroke="#ef4444" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="290" cy="300" r="16" fill="#ef4444"/>
+  
+  <!-- Door as a calculator screen/receipt -->
+  <rect x="226" y="340" width="60" height="60" rx="4" fill="#fee2e2" stroke="#ef4444" stroke-width="6"/>
+</svg>

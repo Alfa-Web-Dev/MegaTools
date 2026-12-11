@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="csrf-token" content="70aGtL4TibGk0usqDaGjV7AWBdTXKEp0HU87UPqP">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Decode Base64 encoded data and convert it to CSV format instantly. Free online Base64 to CSV converter with validation and error handling. Use our free Base64.">
+<title>Base64 to CSV Converter - Convert Base64 to CSV Format</title>
+<link rel="canonical" href="/onlineminitools-mirror/base64-to-csv-converter" />
+<link rel="apple-touch-icon" sizes="180x180" href="/onlineminitools-mirror/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/onlineminitools-mirror/images/favicon/favicon-32x32.png/">
+<link rel="icon" type="image/png" sizes="16x16" href="/onlineminitools-mirror/images/favicon/favicon-16x16.png">
+
+
+
+<style type="text/css">@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}</style>
+
+
+<meta property="og:title" content="Base64 to CSV Converter - Convert Base64 to CSV Format" />
+<meta property="og:description" content="Decode Base64 encoded data and convert it to CSV format instantly. Free online Base64 to CSV converter with validation and error handling. Use our free Base64." />
+<meta property="og:url" content="/onlineminitools-mirror/base64-to-csv-converter" />
+<meta property="og:type" content="website">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Base64 to CSV Converter - Convert Base64 to CSV Format">
+<meta name="twitter:description" content="Decode Base64 encoded data and convert it to CSV format instantly. Free online Base64 to CSV converter with validation and error handling. Use our free Base64.">
+
+    <meta property="og:image:type" content="image/svg+xml">
+    <meta property="og:image" content="/onlineminitools-mirror/tools/base64-to-csv-converter/logo.svg" />
+    <meta name="twitter:image" content="/onlineminitools-mirror/tools/base64-to-csv-converter/logo.svg">
+
+<link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
+            <script async src="https://www.googletagmanager.com/gtag/js?id=G-2MXCWXNEV4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-2MXCWXNEV4');
+</script>
+                <script type="text/javascript">
+    (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() {
+            (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "cf6lgh5wdt");
+</script>
+    
+
+<script type="text/javascript">
+    var toolData = {"name":"Base64 to CSV Converter","slug":"base64-to-csv-converter","logo":"logo.svg","description":"Decode Base64 encoded data and convert it to CSV format instantly. Free online Base64 to CSV converter with validation and error handling."};
+</script>
+
+    
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Base64 to CSV Converter",
+    "operatingSystem": "All",
+    "applicationCategory": "DeveloperApplication",
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    }
+}
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "What happens if my Base64 data contains binary content?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "If the Base64 data decodes to binary content (like images or binary files), the tool will attempt to convert it to CSV, but the output may contain non-printable characters. For binary data, consider using specialized tools for that data type."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I convert CSV back to Base64?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, you can use a Base64 encoder tool to convert CSV data back to Base64. Simply paste your CSV data into a Base64 encoder to get the encoded string."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What's the difference between CSV and TSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "CSV uses commas to separate columns, while TSV uses tabs. CSV is more common and widely supported, but requires careful handling of commas within values. TSV is simpler when your data doesn't contain tabs."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I convert nested JSON to CSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, the tool handles nested JSON objects by converting them to JSON strings in the CSV cells. For complex nested structures, you may want to flatten the JSON first for better CSV representation."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How are special characters handled in CSV?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Values containing commas, quotes, or newlines are automatically wrapped in double quotes. Quotes within quoted values are escaped by doubling them (\"\"). This ensures proper CSV formatting that can be read by all spreadsheet applications."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Is there a file size limit?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "While there's no strict limit, very large Base64 strings may take longer to process or could cause browser performance issues. For files larger than 10MB, consider using desktop tools or processing in smaller chunks."
+            }
+        }
+    ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "/onlineminitools-mirror"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Data Conversion",
+            "item": "/onlineminitools-mirror/category/data-conversion"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Base64 to CSV Converter",
+            "item": "/onlineminitools-mirror/base64-to-csv-converter"
+        }
+    ]
+}
+</script>
+
+    </head>
+
+<body>
+    <nav class="sticky top-0 z-50 border-b border-stone-200/80 bg-white/90 px-2 py-2 backdrop-blur-md md:px-8 lg:px-24">
+    <div class="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:justify-between sm:gap-3">
+        <a href="/"
+            class="order-1 flex flex-shrink-0 items-center gap-2 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+        <img class="rounded-md h-7 w-7" src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
+        <span class="hidden text-base font-extrabold tracking-tight font-heading text-slate-900 md:flex">
+            Online<span class="text-primary-600">mini</span>Tools
+        </span>
+        </a>
+
+        <div class="order-2 ml-auto flex items-center gap-1.5 sm:order-3 sm:ml-0">
+            <button id="navbar_mobile_search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+                class="flex h-11 w-11 min-h-11 min-w-11 items-center justify-center rounded-lg text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900 sm:hidden">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </button>
+
+            <a id="favoritesButton" title="your favorites" href="/onlineminitools-mirror/favorites"
+                class="group flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900">
+                <svg class="w-4 h-4 transition-all duration-300 group-hover:scale-110 group-hover:fill-rose-500 group-hover:stroke-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                    </path>
+                </svg>
+                <span class="hidden text-sm font-semibold md:block">Favorites</span>
+            </a>
+        </div>
+        <div id="navbar_search_container"
+            class="order-3 relative hidden w-full basis-full transition-all duration-300 ease-out sm:order-2 sm:flex sm:basis-auto sm:flex-1 sm:items-center sm:mx-auto sm:max-w-xl ">
+        <label for="navbar_search" class="sr-only">Search tools</label>
+        <input type="text" id="navbar_search" autocomplete="off" aria-busy="false"
+            class="w-full rounded-xl border border-stone-200 bg-stone-50/80 py-2 pl-10 pr-10 text-sm shadow-inner transition-all duration-200 placeholder:text-slate-600 hover:bg-stone-50 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/15"
+            placeholder="Search tools..." />
+
+        <svg id="search_icon" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 transform text-slate-500 transition-opacity duration-200"
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+            stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+
+        <div id="navbar_search_icon_loader" class="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 transform" aria-hidden="true">
+            <svg class="h-4 w-4 animate-spin text-primary-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+        </div>
+
+        <button id="navbar_mobile_search_close" type="button" aria-label="Close search"
+            class="absolute right-2 top-1/2 flex h-11 w-11 min-h-11 min-w-11 -translate-y-1/2 transform items-center justify-center rounded-md text-slate-500 transition-colors duration-200 hover:bg-stone-100 hover:text-slate-700 sm:hidden">
+            <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <kbd id="navbar_search_kbd"
+            class="absolute right-3.5 top-1/2 hidden -translate-y-1/2 transform items-center gap-0.5 rounded-md border border-stone-300 bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-slate-700 transition-opacity duration-200 md:inline-flex">⌘K</kbd>
+
+        <div id="navbar_search_results" style="max-height: 400px"
+            class="absolute left-0 right-0 top-full z-50 mt-2 hidden w-full overflow-auto rounded-2xl border border-stone-200 bg-white shadow-xl shadow-slate-900/5 divide-y divide-stone-100">
+        </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="px-2 mx-auto md:px-8 lg:px-24">
+
+        <nav class="flex min-w-0 max-w-full my-4" aria-label="Breadcrumb">
+    <ol class="flex min-w-0 max-w-full items-center space-x-1 text-xs">
+
+        <li class="flex shrink-0 items-center" >
+            <a href="/" aria-label="home" class="flex items-center font-medium text-gray-700 hover:text-gray-900">
+                <svg class="w-4 h-4 -mt-0.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z">
+                    </path>
+                </svg>
+                
+            </a>
+        </li>
+
+                                    <li class="flex shrink-0 items-center">
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <a href="/onlineminitools-mirror/category/data-conversion"
+                            class="whitespace-nowrap font-medium text-gray-700 hover:text-gray-900">
+                            Data Conversion
+                        </a>
+                    </div>
+                </li>
+                                                
+                <li class="flex min-w-0 items-center" aria-current="page">
+                    <div class="flex min-w-0 items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="min-w-0 truncate font-medium text-gray-500">
+                            Base64 to CSV Converter
+                        </span>
+                    </div>
+                </li>
+                    
+    </ol>
+</nav>
+
+        
+        <div
+            class="relative p-1 border-dotted rounded border-purple-900/40 md:shadow-lg md:border md:p-4 tool border-spacing-2" id="tool-container">
+                        <div class="absolute top-0 right-0 flex justify-end text-sm">
+
+    
+    
+    <button id="openReportDialog" aria-label="Report"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
+        </svg>
+        <span class="hidden md:block">Report</span>
+    </button>
+
+    <button id="share-button" aria-label="Share"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="w-4 h-4">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M7.217 10.907a2.25 2.25 0 1 0 0 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186 9.566-5.314m-9.566 7.5 9.566 5.314m0 0a2.25 2.25 0 1 0 3.935 2.186 2.25 2.25 0 0 0-3.935-2.186Zm0-12.814a2.25 2.25 0 1 0 3.933-2.185 2.25 2.25 0 0 0-3.933 2.185Z" />
+        </svg>
+        <span class="hidden md:block">Share</span>
+    </button>
+
+    <button id="favoriteToolToggle" title="Add to favorites" aria-label="Favorite"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+        </svg>
+        <span class="hidden md:block">Favorite</span>
+    </button>
+</div>
+
+
+<dialog id="reportDialog"
+    class="w-full max-w-lg rounded-xl border border-slate-200 bg-white shadow-2xl open:block open:p-0">
+    <div class="px-6 pt-6 pb-2">
+        <div class="flex items-start justify-between">
+            <div class="flex items-center gap-3">
+                <span
+                    class="flex h-10 w-10 items-center justify-center rounded-full bg-primary-50 text-primary-600">
+                    <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
+                    </svg>
+                </span>
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-900">Report</h3>
+                    <p class="text-sm text-slate-500">Help us improve this tool</p>
+                </div>
+            </div>
+            <button type="button" id="closeReportDialog"
+                class="-mr-1.5 -mt-1.5 flex h-8 w-8 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-600">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </div>
+    <div class="px-6 pb-6 pt-4">
+        <form id="reportForm" method="POST" action="/onlineminitools-mirror/feedbacks"
+            data-csrf-endpoint="/onlineminitools-mirror/csrf-token">
+            <input type="hidden" name="tool_id" value="668">
+            <div class="hidden" aria-hidden="true">
+                <label for="reportWebsite">Website</label>
+                <input type="text" id="reportWebsite" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="space-y-1.5">
+                <label for="reportMessage" class="text-sm font-medium text-slate-700">
+                    Message
+                </label>
+                <textarea id="reportMessage" required rows="5" name="message"
+                    placeholder="Describe the issue or share your suggestion..."
+                    class="w-full resize-none rounded-lg border border-slate-300 px-3.5 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/20"></textarea>
+            </div>
+            <p id="reportStatus" role="status" aria-live="polite" class="mt-3 hidden text-sm"></p>
+            <div class="mt-6 flex items-center justify-end gap-3">
+                <button type="button" id="closeReportDialogBtn"
+                    class="rounded-lg px-4 py-2.5 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100">
+                    Cancel
+                </button>
+                <button type="submit" id="reportSubmit"
+                    class="rounded-lg bg-primary-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500/40 active:bg-primary-800 disabled:cursor-not-allowed disabled:opacity-60">
+                    Send Feedback
+                </button>
+            </div>
+        </form>
+    </div>
+</dialog>
+
+            <div class="max-w-3xl pt-6 pb-2 mx-auto text-center">
+    <h1
+        class="pb-1 pt-2 text-2xl font-bold leading-tight md:text-3xl lg:text-4xl 1">
+                    Base64 to CSV Converter
+            </h1>
+    <p class="pb-4 text-gray-600">
+                    Decode Base64 encoded data and convert it to CSV format instantly. Free online Base64 to CSV converter with validation and error handling.
+            </p>
+</div>
+            
+                <div id="tool-root" class="w-full pb-4 notranslate" translate="no" style="min-height: 400px;" data-props='{"name":"Base64 to CSV Converter","slug":"base64-to-csv-converter","seo_title":"Base64 to CSV Converter - Convert Base64 to CSV Format","short_description":"Decode Base64 encoded data and convert it to CSV format instantly. Free online Base64 to CSV converter with validation and error handling.","permalink":"https:\/\/onlineminitools.com\/base64-to-csv-converter","logo_url":"https:\/\/onlineminitools.com\/tools\/base64-to-csv-converter\/logo.svg"}'>
+    
+    <div class="flex items-center justify-center w-full" style="height: 360px;">
+    <div class="flex items-center justify-center w-20 h-20 rounded-2xl bg-slate-900 shadow-lg md:w-24 md:h-24" role="status" aria-label="Loading tool">
+        <div class="flex gap-0.5 font-heading text-2xl font-extrabold tracking-tight text-white md:text-3xl">
+            <span class="omt-loading-letter">O</span>
+            <span class="omt-loading-letter">M</span>
+            <span class="omt-loading-letter">T</span>
+        </div>
+    </div>
+</div>
+</div>
+        </div>
+
+
+        
+        <div class="grid grid-cols-4 gap-4 my-4 md:my-8">
+
+            <div class="w-full col-span-4 md:col-span-3">
+                <div style="min-height: 320px; width:100%; display:block;" class="w-full my-4 d-block">
+                    <ins style="display:inline-block; min-width:100%; max-width:970px; height:320px"
+                class="w-full h-full adsbygoogle" data-ad-client="ca-pub-1912506339651213" data-ad-slot="6523182990"
+                data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            </div>
+                                <div class="w-full px-2 my-6 prose md:prose-md lg:prose-lg max-w-prose md:my-10">
+                    
+    <h2>Base64 to CSV Converter - Convert Base64 to Comma-Separated Values</h2>
+
+    <p class="mb-4">
+        Our <strong>Base64 to CSV Converter</strong> is a powerful online tool that allows you to decode Base64 encoded data and convert it to CSV (Comma-Separated Values) format. CSV is a widely-used text format for storing tabular data where columns are separated by commas and rows are separated by newlines. This tool is essential for developers working with data conversion, spreadsheet applications, and data analysis tasks.
+    </p>
+
+    <h3 class="text-xl font-semibold mb-3">What is Base64?</h3>
+    <p class="mb-4">
+        Base64 is a binary-to-text encoding scheme that represents binary data in an ASCII string format. It uses a set of 64 characters (A-Z, a-z, 0-9, +, /) to encode data, making it safe for transmission over text-based protocols. Base64 encoding is commonly used when binary data needs to be stored or transmitted over media designed for textual data.
+    </p>
+
+    <h3 class="text-xl font-semibold mb-3">What is CSV?</h3>
+    <p class="mb-4">
+        CSV (Comma-Separated Values) is a simple text format for storing tabular data. It uses:
+    </p>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Commas (,)</strong> to separate columns</li>
+        <li><strong>Newlines (\n)</strong> to separate rows</li>
+        <li><strong>Quotes (")</strong> around values that contain commas, newlines, or quotes</li>
+    </ul>
+    <p class="mb-4">
+        CSV format is the most widely supported format for spreadsheet applications like Microsoft Excel, Google Sheets, and data analysis tools. It's the standard format for data import/export operations.
+    </p>
+
+    <h3 class="text-xl font-semibold mb-3">Key Features</h3>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Base64 Decoding:</strong> Decodes Base64 encoded strings to their original content</li>
+        <li><strong>Automatic Format Detection:</strong> Automatically detects if decoded content is JSON, TSV, or plain text</li>
+        <li><strong>JSON to CSV:</strong> Converts JSON objects and arrays to CSV format with headers</li>
+        <li><strong>TSV to CSV:</strong> Converts tab-separated values to comma-separated values</li>
+        <li><strong>Proper CSV Escaping:</strong> Automatically escapes commas, quotes, and newlines in values</li>
+        <li><strong>Real-time Conversion:</strong> Converts data automatically as you type or paste</li>
+        <li><strong>Error Handling:</strong> Clear error messages for invalid Base64 or conversion issues</li>
+        <li><strong>Sample Data:</strong> Includes example Base64 data to help you get started</li>
+        <li><strong>Download Support:</strong> Download the CSV output as a .csv file</li>
+    </ul>
+
+    <h3 class="text-xl font-semibold mb-3">How to Use the Base64 to CSV Converter</h3>
+    <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li><strong>Enter Base64 Data:</strong> Paste your Base64 encoded string into the input field, or click "Sample" to load example data</li>
+        <li><strong>Automatic Conversion:</strong> The tool automatically decodes the Base64 and converts it to CSV format</li>
+        <li><strong>Review Output:</strong> Check the CSV output in the right panel</li>
+        <li><strong>Copy or Download:</strong> Use the copy button to copy the CSV data, or download it as a .csv file</li>
+    </ol>
+
+    <h3 class="text-xl font-semibold mb-3">Conversion Examples</h3>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Example 1: Base64 Encoded CSV</h4>
+    <p class="mb-2">If your Base64 contains already-formatted CSV data:</p>
+    <pre class="bg-gray-100 p-4 rounded mb-4 overflow-x-auto"><code>Base64: TmFtZSxBZ2UsQ2l0eQpKb2huIERvZSwzMCxOZXcgWW9yawpKYW5lIFNtaXRoLDI1LExvbmRvbg==
+Decoded CSV:
+Name,Age,City
+John Doe,30,New York
+Jane Smith,25,London</code></pre>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Example 2: Base64 Encoded JSON</h4>
+    <p class="mb-2">If your Base64 contains JSON data, it will be converted to CSV:</p>
+    <pre class="bg-gray-100 p-4 rounded mb-4 overflow-x-auto"><code>Base64: W3sibmFtZSI6IkpvaG4gRG9lIiwiYWdlIjozMCwiY2l0eSI6Ik5ldyBZb3JrIn1d
+Decoded JSON: [{"name":"John Doe","age":30,"city":"New York"}]
+Converted CSV:
+name,age,city
+John Doe,30,New York</code></pre>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Example 3: Base64 Encoded TSV</h4>
+    <p class="mb-2">If your Base64 contains TSV data, tabs will be replaced with commas:</p>
+    <pre class="bg-gray-100 p-4 rounded mb-4 overflow-x-auto"><code>Base64: TmFtZQlBZ2UJQ2l0eQpKb2huIERvZQkzMAlOZXcgWW9yawpKYW5lIFNtaXRoCTI1CUxvbmRvbg==
+Decoded TSV: Name    Age    City
+John Doe    30    New York
+Jane Smith    25    London
+Converted CSV:
+Name,Age,City
+John Doe,30,New York
+Jane Smith,25,London</code></pre>
+
+    <h3 class="text-xl font-semibold mb-3">Use Cases</h3>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Data Import/Export</h4>
+    <p class="mb-4">
+        Convert Base64-encoded data to CSV format for importing into spreadsheet applications like Excel, Google Sheets, or database systems that support CSV import.
+    </p>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">API Data Processing</h4>
+    <p class="mb-4">
+        Decode Base64-encoded API responses and convert them to CSV format for data analysis, reporting, or further processing in spreadsheet tools.
+    </p>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Data Migration</h4>
+    <p class="mb-4">
+        Convert Base64-encoded data from one system to CSV format for migration to another system that requires comma-separated values.
+    </p>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Data Analysis</h4>
+    <p class="mb-4">
+        Decode and convert Base64 data to CSV for analysis in data science tools, statistical software, or business intelligence platforms.
+    </p>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Configuration Management</h4>
+    <p class="mb-4">
+        Decode Base64-encoded configuration data and convert it to CSV format for easier viewing and editing in spreadsheet applications.
+    </p>
+
+    <h3 class="text-xl font-semibold mb-3">CSV Format Guidelines</h3>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Column Separation:</strong> Use commas (,) to separate columns</li>
+        <li><strong>Row Separation:</strong> Use newline characters (\n) to separate rows</li>
+        <li><strong>Quoting:</strong> Values containing commas, newlines, or quotes are wrapped in double quotes</li>
+        <li><strong>Escaping:</strong> Quotes within quoted values are escaped by doubling them ("")</li>
+        <li><strong>Header Row:</strong> First row usually contains column names</li>
+    </ul>
+
+    <p>For related conversions, try our <a data-link_type="tool_link" href="/onlineminitools-mirror/csv-viewer">CSV Viewer</a> to preview CSV data, the <a data-link_type="tool_link" href="/onlineminitools-mirror/tsv-to-csv-converter">TSV to CSV Converter</a> for tab-separated files, or the <a data-link_type="tool_link" href="/onlineminitools-mirror/base64-to-json-converter">Base64 to JSON Converter</a> for Base64-encoded JSON data.</p>
+
+    <h3 class="text-xl font-semibold mb-3">Best Practices</h3>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Validate Base64:</strong> Ensure your input is valid Base64 encoded data</li>
+        <li><strong>Check Output:</strong> Review the CSV output to ensure it matches your expectations</li>
+        <li><strong>Handle Large Data:</strong> For very large datasets, consider processing in chunks</li>
+        <li><strong>Preserve Data Types:</strong> Be aware that CSV stores everything as text; numeric types may need conversion</li>
+        <li><strong>Test with Sample:</strong> Use the sample data feature to understand the conversion process</li>
+        <li><strong>Special Characters:</strong> Values with commas, quotes, or newlines are automatically escaped</li>
+    </ul>
+
+    <section class="relative w-full">
+    <h2 class="text-xl">
+        Frequently Asked Questions
+    </h2>
+    <div class="grid mx-auto mt-4 divide-y divide-neutral-200">
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">What happens if my Base64 data contains binary content?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">If the Base64 data decodes to binary content (like images or binary files), the tool will attempt to convert it to CSV, but the output may contain non-printable characters. For binary data, consider using specialized tools for that data type. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Can I convert CSV back to Base64?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Yes, you can use a Base64 encoder tool to convert CSV data back to Base64. Simply paste your CSV data into a Base64 encoder to get the encoded string. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">What's the difference between CSV and TSV?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">CSV uses commas to separate columns, while TSV uses tabs. CSV is more common and widely supported, but requires careful handling of commas within values. TSV is simpler when your data doesn't contain tabs. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Can I convert nested JSON to CSV?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Yes, the tool handles nested JSON objects by converting them to JSON strings in the CSV cells. For complex nested structures, you may want to flatten the JSON first for better CSV representation. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">How are special characters handled in CSV?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Values containing commas, quotes, or newlines are automatically wrapped in double quotes. Quotes within quoted values are escaped by doubling them (""). This ensures proper CSV formatting that can be read by all spreadsheet applications. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Is there a file size limit?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">While there's no strict limit, very large Base64 strings may take longer to process or could cause browser performance issues. For files larger than 10MB, consider using desktop tools or processing in smaller chunks. </p>
+</details>
+    </div>
+</section>
+
+    <h3 class="text-xl font-semibold mb-3">Technical Details</h3>
+    <p class="mb-4">
+        This Base64 to CSV Converter:
+    </p>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Validates Base64 input using standard Base64 character set</li>
+        <li>Decodes Base64 using browser's native <code>atob()</code> function</li>
+        <li>Automatically detects data format (CSV, JSON, TSV, or plain text)</li>
+        <li>Converts JSON arrays and objects to CSV with proper headers</li>
+        <li>Handles TSV to CSV conversion by replacing tabs with commas</li>
+        <li>Preserves existing CSV format if the decoded content is already CSV</li>
+        <li>Properly escapes special characters (commas, quotes, newlines) in CSV values</li>
+        <li>Provides real-time conversion with immediate feedback</li>
+    </ul>
+
+    <p class="mb-4">
+        All conversion is performed entirely in your browser using JavaScript. Your data never leaves your device, ensuring complete privacy and security.
+    </p>
+
+                </div>
+            </div>
+
+
+            <div class="col-span-4 md:col-span-1">
+                <div class="sticky top-20 space-y-6">
+    <div>
+        <h3 class="font-heading text-sm font-semibold tracking-wider text-slate-500 uppercase">Related Tools</h3>
+        <div class="flex flex-col gap-1.5 mt-3">
+                            <a href="/onlineminitools-mirror/base64-to-tsv-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/base64-to-tsv-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Base64 to TSV Converter icon" loading="lazy">
+                    <span class="truncate">Base64 to TSV Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/base64-decode-jpg"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/base64-decode-jpg/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Base64 Decode JPG icon" loading="lazy">
+                    <span class="truncate">Base64 Decode JPG</span>
+                </a>
+                            <a href="/onlineminitools-mirror/base64-to-json-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/base64-to-json-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Base64 to JSON Converter icon" loading="lazy">
+                    <span class="truncate">Base64 to JSON Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/base64-to-xml-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/base64-to-xml-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Base64 to XML Converter icon" loading="lazy">
+                    <span class="truncate">Base64 to XML Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/yaml-to-base64-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/yaml-to-base64-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="YAML to Base64 Converter icon" loading="lazy">
+                    <span class="truncate">YAML to Base64 Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/base64-decode-png"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/base64-decode-png/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Base64 Decode Png icon" loading="lazy">
+                    <span class="truncate">Base64 Decode Png</span>
+                </a>
+                            <a href="/onlineminitools-mirror/csv-escape-unescape"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/csv-escape-unescape/logo.svg" class="w-6 h-6 flex-shrink-0" alt="CSV Escape Unescape icon" loading="lazy">
+                    <span class="truncate">CSV Escape Unescape</span>
+                </a>
+                            <a href="/onlineminitools-mirror/convert-base64-to-gif"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/convert-base64-to-gif/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Convert Base64 To Gif icon" loading="lazy">
+                    <span class="truncate">Convert Base64 To Gif</span>
+                </a>
+                            <a href="/onlineminitools-mirror/base64-encode-jpg"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/base64-encode-jpg/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Base64 Encode JPG icon" loading="lazy">
+                    <span class="truncate">Base64 Encode JPG</span>
+                </a>
+                            <a href="/onlineminitools-mirror/convert-base64-to-bmp"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/convert-base64-to-bmp/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Convert Base64 To Bmp icon" loading="lazy">
+                    <span class="truncate">Convert Base64 To Bmp</span>
+                </a>
+                            <a href="/onlineminitools-mirror/mp3-to-base64-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/mp3-to-base64-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="MP3 to Base64 Converter icon" loading="lazy">
+                    <span class="truncate">MP3 to Base64 Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/convert-base64-to-webp"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/convert-base64-to-webp/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Convert Base64 To Webp icon" loading="lazy">
+                    <span class="truncate">Convert Base64 To Webp</span>
+                </a>
+                            <a href="/onlineminitools-mirror/csv-to-json"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/csv-to-json/logo.svg" class="w-6 h-6 flex-shrink-0" alt="CSV to JSON icon" loading="lazy">
+                    <span class="truncate">CSV to JSON</span>
+                </a>
+                            <a href="/onlineminitools-mirror/octal-to-base64-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/octal-to-base64-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Octal to Base64 Converter icon" loading="lazy">
+                    <span class="truncate">Octal to Base64 Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/zlib-decompress"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/zlib-decompress/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Zlib Decompress icon" loading="lazy">
+                    <span class="truncate">Zlib Decompress</span>
+                </a>
+                            <a href="/onlineminitools-mirror/impact-test-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/impact-test-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Impact Test Calculator icon" loading="lazy">
+                    <span class="truncate">Impact Test Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/sql-to-xml-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/sql-to-xml-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Sql To Xml Converter icon" loading="lazy">
+                    <span class="truncate">Sql To Xml Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/overweight-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/overweight-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Overweight Calculator icon" loading="lazy">
+                    <span class="truncate">Overweight Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/dns-propagation-checker"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/dns-propagation-checker/logo.svg" class="w-6 h-6 flex-shrink-0" alt="DNS Propagation Checker icon" loading="lazy">
+                    <span class="truncate">DNS Propagation Checker</span>
+                </a>
+                            <a href="/onlineminitools-mirror/css-minifier"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/css-minifier/logo.svg" class="w-6 h-6 flex-shrink-0" alt="CSS Minifier icon" loading="lazy">
+                    <span class="truncate">CSS Minifier</span>
+                </a>
+                    </div>
+    </div>
+
+    <div>
+        <h3 class="font-heading text-sm font-semibold tracking-wider text-slate-500 uppercase">Recent Visits</h3>
+        <div class="flex flex-col gap-1.5 mt-3 recentlyVisitedToolsContainer"></div>
+    </div>
+
+    
+    </div>
+            </div>
+        </div>
+
+        <div style="min-height: 400px; width:100%; display:block;" class="w-full my-4 d-block">
+                    <ins style="display:inline-block; min-width:100%; max-width:970px; height:400px"
+                class="w-full h-full adsbygoogle" data-ad-client="ca-pub-1912506339651213" data-ad-slot="8971880539"
+                data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            </div>
+
+    </main>
+
+
+    <footer class="border-t border-stone-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-12">
+            <div class="xl:col-span-4">
+                <a href="/" aria-label="Go home" title="OnlineMiniTools" class="inline-flex max-w-full items-center gap-2.5">
+                    <img src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
+                    <span class="min-w-0 [overflow-wrap:anywhere] font-heading text-lg font-bold text-slate-900">
+                        Online<span class="text-primary-600">mini</span>Tools
+                    </span>
+                </a>
+                <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
+                    Your ultimate destination for a wide range of web-based tools, all available for free. Simple, fast, and designed for everyday tasks.
+                </p>
+            </div>
+
+            <div class="xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Top Categories</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Developer Tools
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Math Calculators
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Finance Calculators
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/onlineminitools-mirror/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Encoding &amp; Encryption
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Unit Converters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                            <span>View all categories</span>
+                            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="xl:col-span-2">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Explore</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Blog
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Favorites
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Tool Requests
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Browser Extension
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://financecalckit.com/"
+                            target="_blank"
+                            rel="noopener"
+                            class="inline-flex items-center gap-1.5 text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            <span>Finance Calc Kit</span>
+                            <svg class="h-3 w-3 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                            </svg>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="min-w-0 xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Contact</h3>
+                <p class="mt-4 text-sm leading-relaxed text-slate-600">
+                    Reach out anytime for support, tool ideas, or partnership inquiries.
+                </p>
+                <a href="/cdn-cgi/l/email-protection#b9d8ddd4d0d7f9d6d7d5d0d7dcd4d0d7d0cdd6d6d5ca97dad6d4" class="mt-3 inline-flex max-w-full items-center gap-2 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-sm font-semibold text-primary-700 transition-colors hover:border-primary-300 hover:bg-primary-100" aria-label="Email admin@onlineminitools.com">
+                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                    </svg>
+                    <span class="min-w-0 break-all"><span class="__cf_email__" data-cfemail="b2d3d6dfdbdcf2dddcdedbdcd7dfdbdcdbc6dddddec19cd1dddf">[email&#160;protected]</span></span>
+                </a>
+                <a href="/onlineminitools-mirror/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                    <span>Use the contact form</span>
+                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-6 text-sm lg:flex-row">
+            <p class="text-slate-600">
+                &copy; 2026
+                <a href="/onlineminitools-mirror" class="font-medium text-primary-600 hover:text-primary-700">
+                    OnlineMiniTools
+                </a>. All rights reserved.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <span class="text-slate-600" title="app version">
+                    v1.32.0
+                </span>
+            </div>
+
+            <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <li>
+                    <a href="/onlineminitools-mirror/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Disclaimer
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Privacy Policy
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        globalThis.process = globalThis.process || {
+            env: { NODE_ENV: 'production' },
+            cwd: () => '/',
+            browser: true,
+            version: '',
+            versions: {},
+            hrtime: (time) => {
+                const now = performance.now() / 1000;
+
+                if (!time) {
+                    const seconds = Math.floor(now);
+                    const nanoseconds = Math.floor((now - seconds) * 1e9);
+                    return [seconds, nanoseconds];
+                }
+
+                const elapsed = now - (time[0] + time[1] / 1e9);
+                const seconds = Math.floor(elapsed);
+                const nanoseconds = Math.floor((elapsed - seconds) * 1e9);
+
+                return [seconds, nanoseconds];
+            },
+        };
+    </script>
+    <link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/lazy-search-images-C1JnRZbe.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><script type="module" src="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" data-navigate-track="reload" data-cfasync="false"></script>        <link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/base64-to-csv-converter-GlD-8uU3.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/rolldown-runtime-BCiCTKAo.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/jsx-runtime-B2ExMGYk.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/react-toastify.esm-DkPqw72L.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Textarea-D63d2z2u.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ArrowDownTrayIcon-lg8-mCbk.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ArrowPathIcon-CsrNgr2b.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ArrowsPointingOutIcon-DlF1UJZZ.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/CheckIcon-C5kmvMH-.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ClipboardDocumentCheckIcon-ChJrCK4F.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/TrashIcon-BgNfncY-.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/XMarkIcon-DQJDJq5r.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Label-3Q80F3IX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/controlStyles-DdwWFlm2.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/preload-helper-C9GL6vw5.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Right-BAFGYpFE.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/RenderTool-CqGg35qI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" data-navigate-track="reload" /><script type="module" src="/onlineminitools-mirror/build/assets/base64-to-csv-converter-GlD-8uU3.js" data-navigate-track="reload" data-cfasync="false"></script>    <script>
+        (function() {
+            if (window.__adsenseScriptRequested) {
+                return;
+            }
+
+            var scriptUrl =
+                'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1912506339651213';
+
+            function loadAdSense() {
+                if (window.__adsenseScriptRequested) {
+                    return;
+                }
+
+                window.__adsenseScriptRequested = true;
+
+                var script = document.createElement('script');
+                script.src = scriptUrl;
+                script.async = true;
+                script.crossOrigin = 'anonymous';
+                script.setAttribute('data-overlays', 'bottom');
+                document.head.appendChild(script);
+            }
+
+            ['scroll', 'touchstart', 'keydown', 'mousemove'].forEach(function(eventName) {
+                window.addEventListener(eventName, loadAdSense, {
+                    passive: true,
+                    once: true
+                });
+            });
+
+            if ('requestIdleCallback' in window) {
+                requestIdleCallback(loadAdSense, {
+                    timeout: 4000
+                });
+            } else {
+                window.addEventListener('load', function() {
+                    setTimeout(loadAdSense, 3000);
+                }, {
+                    once: true
+                });
+            }
+        })();
+    </script>
+    <script src="/onlineminitools-mirror/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
+</body>
+
+</html>

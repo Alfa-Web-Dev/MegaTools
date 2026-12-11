@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="4" y="10" width="56" height="44" rx="3" fill="#7C3AED" />
+  <line x1="4" y1="44" x2="60" y2="44" stroke="#DDD6FE" stroke-width="2" />
+  <line x1="4" y1="27" x2="60" y2="27" stroke="#DDD6FE" stroke-width="2" />
+  <text x="32" y="23" text-anchor="middle" fill="#EDE9FE" font-size="8" font-weight="bold" font-family="sans-serif">PRICE</text>
+  <path d="M8 42 Q16 35 24 40 Q32 45 40 38 Q48 31 56 36" stroke="#F59E0B" stroke-width="3" fill="none" stroke-linecap="round" />
+  <circle cx="24" cy="40" r="3" fill="#F59E0B" />
+  <circle cx="40" cy="38" r="3" fill="#F59E0B" />
+  <path d="M32 58 L30 50 L34 50 Z" fill="#DDD6FE" />
+  <text x="22" y="56" text-anchor="middle" fill="#A78BFA" font-size="6" font-family="sans-serif">DUR</text>
+</svg>

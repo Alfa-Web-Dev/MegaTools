@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background Shield or Shape -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+  
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+
+  <!-- Growing Bars (Revenue vs Cost) -->
+  <rect x="120" y="280" width="50" height="120" rx="10" fill="#64748b" />
+  <rect x="200" y="200" width="50" height="200" rx="10" fill="url(#accentGrad)" />
+  <rect x="280" y="120" width="50" height="280" rx="10" fill="url(#greenGrad)" />
+
+  <!-- Trending Margin Line -->
+  <path d="M 145 270 L 225 190 L 305 110 L 390 140" fill="none" stroke="#f59e0b" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="390" cy="140" r="18" fill="#f59e0b" />
+
+  <!-- Dollar Symbol representing profits/financials -->
+  <text x="360" y="320" font-family="system-ui, sans-serif" font-size="120" font-weight="bold" fill="#34d399" text-anchor="middle">$</text>
+  <!-- Percentage Symbol representing margin -->
+  <text x="360" y="400" font-family="system-ui, sans-serif" font-size="80" font-weight="bold" fill="#38bdf8" text-anchor="middle">%</text>
+</svg>

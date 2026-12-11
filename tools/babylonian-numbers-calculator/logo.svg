@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+    <rect width="64" height="64" rx="14" fill="#FEF3C7" />
+    <path d="M12 16C12 13.7909 13.7909 12 16 12H48C50.2091 12 52 13.7909 52 16V48C52 50.2091 50.2091 52 48 52H16C13.7909 52 12 50.2091 12 48V16Z" fill="#FDE68A" stroke="#D97706" stroke-width="2" />
+    <!-- Vertical wedge 1 -->
+    <path d="M22 20L26 26H18L22 20Z" fill="#92400E" />
+    <path d="M20.5 25H23.5V44H20.5V25Z" fill="#92400E" />
+    <!-- Corner wedge 10 -->
+    <path d="M42 24L32 32L42 40L38 32L42 24Z" fill="#B45309" />
+    <path d="M44 26L36 32L44 38L41 32L44 26Z" fill="#92400E" />
+    <!-- Dots for 60 base -->
+    <circle cx="22" cy="48" r="1.5" fill="#78350F" />
+    <circle cx="32" cy="48" r="1.5" fill="#78350F" />
+    <circle cx="42" cy="48" r="1.5" fill="#78350F" />
+</svg>

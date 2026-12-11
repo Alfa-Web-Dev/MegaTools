@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="160" fill="#059669"/>
+  <rect x="160" y="160" width="480" height="480" rx="8" fill="none" stroke="#fff" stroke-width="4"/>
+  <line x1="160" y1="400" x2="640" y2="400" stroke="#fff" stroke-width="2" opacity="0.3"/>
+  <line x1="400" y1="160" x2="400" y2="640" stroke="#fff" stroke-width="2" opacity="0.3"/>
+  <text x="280" y="320" font-family="serif" font-size="72" fill="#A7F3D0" text-anchor="middle" font-weight="bold">L</text>
+  <text x="520" y="320" font-family="serif" font-size="72" fill="#FDE68A" text-anchor="middle" font-weight="bold">U</text>
+  <text x="280" y="560" font-family="serif" font-size="32" fill="#fff" text-anchor="middle" opacity="0.6">lower</text>
+  <text x="520" y="560" font-family="serif" font-size="32" fill="#fff" text-anchor="middle" opacity="0.6">upper</text>
+  <text x="400" y="720" font-family="serif" font-size="48" fill="#fff" text-anchor="middle">PA = LU</text>
+</svg>

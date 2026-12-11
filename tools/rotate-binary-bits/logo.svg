@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Definitions for gradients -->
+  <defs>
+    <linearGradient id="tealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#115e59" />
+    </linearGradient>
+    <linearGradient id="mintGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2dd4bf" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Shield/Circle -->
+  <rect width="512" height="512" rx="128" fill="url(#tealGrad)" />
+
+  <!-- Outer circular rotation arrows -->
+  <path d="M 256,70 A 186,186 0 1,1 70,256" fill="none" stroke="url(#mintGrad)" stroke-width="28" stroke-linecap="round" />
+  <path d="M 256,442 A 186,186 0 1,1 442,256" fill="none" stroke="url(#mintGrad)" stroke-width="28" stroke-linecap="round" />
+
+  <!-- Arrow Heads -->
+  <polygon points="256,42 286,84 226,84" fill="#2dd4bf" transform="rotate(15 256 70)" />
+  <polygon points="256,470 286,428 226,428" fill="#2dd4bf" transform="rotate(195 256 442)" />
+
+  <!-- Central Binary representation -->
+  <!-- "1" and "0" in modern rounded font -->
+  <g fill="#ffffff" font-family="monospace, sans-serif" font-weight="900" font-size="160" text-anchor="middle" dominant-baseline="central">
+    <text x="170" y="256">1</text>
+    <text x="342" y="256">0</text>
+  </g>
+</svg>

@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="csrf-token" content="70aGtL4TibGk0usqDaGjV7AWBdTXKEp0HU87UPqP">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Learn what Base64 encoding is, why developers use it, and how to encode or decode text with free online tools. Use our free What Is Base64 Encoding? A.">
+<title>What Is Base64 Encoding? A Beginner&#039;s Guide</title>
+<link rel="canonical" href="/onlineminitools-mirror/blog/what-is-base64-encoding-a-beginners-guide" />
+<link rel="apple-touch-icon" sizes="180x180" href="/onlineminitools-mirror/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/onlineminitools-mirror/images/favicon/favicon-32x32.png/">
+<link rel="icon" type="image/png" sizes="16x16" href="/onlineminitools-mirror/images/favicon/favicon-16x16.png">
+
+
+<meta property="og:title" content="What Is Base64 Encoding? A Beginner&#039;s Guide" />
+<meta property="og:description" content="Learn what Base64 encoding is, why developers use it, and how to encode or decode text with free online tools. Use our free What Is Base64 Encoding? A." />
+<meta property="og:url" content="/onlineminitools-mirror/blog/what-is-base64-encoding-a-beginners-guide" />
+<meta property="og:type" content="article">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="What Is Base64 Encoding? A Beginner&#039;s Guide">
+<meta name="twitter:description" content="Learn what Base64 encoding is, why developers use it, and how to encode or decode text with free online tools. Use our free What Is Base64 Encoding? A.">
+
+    <meta property="og:image" content="/onlineminitools-mirror/blog-assets/what-is-base64-encoding-a-beginners-guide/featured.jpg" />
+    <meta name="twitter:image" content="/onlineminitools-mirror/blog-assets/what-is-base64-encoding-a-beginners-guide/featured.jpg">
+
+<link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2MXCWXNEV4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-2MXCWXNEV4');
+</script>
+    <script type="text/javascript">
+    (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() {
+            (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "cf6lgh5wdt");
+</script>
+    </head>
+
+<body class="bg-stone-50 text-slate-900">
+    <nav class="sticky top-0 z-50 border-b border-stone-200/80 bg-white/90 px-2 py-2 backdrop-blur-md md:px-8 lg:px-24">
+    <div class="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:justify-between sm:gap-3">
+        <a href="/"
+            class="order-1 flex flex-shrink-0 items-center gap-2 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+        <img class="rounded-md h-7 w-7" src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
+        <span class="hidden text-base font-extrabold tracking-tight font-heading text-slate-900 md:flex">
+            Online<span class="text-primary-600">mini</span>Tools
+        </span>
+        </a>
+
+        <div class="order-2 ml-auto flex items-center gap-1.5 sm:order-3 sm:ml-0">
+            <button id="navbar_mobile_search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+                class="flex h-11 w-11 min-h-11 min-w-11 items-center justify-center rounded-lg text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900 sm:hidden">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </button>
+
+            <a id="favoritesButton" title="your favorites" href="/onlineminitools-mirror/favorites"
+                class="group flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900">
+                <svg class="w-4 h-4 transition-all duration-300 group-hover:scale-110 group-hover:fill-rose-500 group-hover:stroke-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                    </path>
+                </svg>
+                <span class="hidden text-sm font-semibold md:block">Favorites</span>
+            </a>
+        </div>
+        <div id="navbar_search_container"
+            class="order-3 relative hidden w-full basis-full transition-all duration-300 ease-out sm:order-2 sm:flex sm:basis-auto sm:flex-1 sm:items-center sm:mx-auto sm:max-w-xl ">
+        <label for="navbar_search" class="sr-only">Search tools</label>
+        <input type="text" id="navbar_search" autocomplete="off" aria-busy="false"
+            class="w-full rounded-xl border border-stone-200 bg-stone-50/80 py-2 pl-10 pr-10 text-sm shadow-inner transition-all duration-200 placeholder:text-slate-600 hover:bg-stone-50 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/15"
+            placeholder="Search tools..." />
+
+        <svg id="search_icon" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 transform text-slate-500 transition-opacity duration-200"
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+            stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+
+        <div id="navbar_search_icon_loader" class="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 transform" aria-hidden="true">
+            <svg class="h-4 w-4 animate-spin text-primary-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+        </div>
+
+        <button id="navbar_mobile_search_close" type="button" aria-label="Close search"
+            class="absolute right-2 top-1/2 flex h-11 w-11 min-h-11 min-w-11 -translate-y-1/2 transform items-center justify-center rounded-md text-slate-500 transition-colors duration-200 hover:bg-stone-100 hover:text-slate-700 sm:hidden">
+            <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <kbd id="navbar_search_kbd"
+            class="absolute right-3.5 top-1/2 hidden -translate-y-1/2 transform items-center gap-0.5 rounded-md border border-stone-300 bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-slate-700 transition-opacity duration-200 md:inline-flex">⌘K</kbd>
+
+        <div id="navbar_search_results" style="max-height: 400px"
+            class="absolute left-0 right-0 top-full z-50 mt-2 hidden w-full overflow-auto rounded-2xl border border-stone-200 bg-white shadow-xl shadow-slate-900/5 divide-y divide-stone-100">
+        </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="mx-auto max-w-4xl px-4 py-8 sm:px-6 lg:py-12">
+        <nav class="flex min-w-0 max-w-full my-4" aria-label="Breadcrumb">
+    <ol class="flex min-w-0 max-w-full items-center space-x-1 text-xs">
+
+        <li class="flex shrink-0 items-center" >
+            <a href="/" aria-label="home" class="flex items-center font-medium text-gray-700 hover:text-gray-900">
+                <svg class="w-4 h-4 -mt-0.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z">
+                    </path>
+                </svg>
+                
+            </a>
+        </li>
+
+                                    <li class="flex shrink-0 items-center">
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <a href="/onlineminitools-mirror/blog"
+                            class="whitespace-nowrap font-medium text-gray-700 hover:text-gray-900">
+                            Blog
+                        </a>
+                    </div>
+                </li>
+                                                
+                <li class="flex min-w-0 items-center" aria-current="page">
+                    <div class="flex min-w-0 items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="min-w-0 truncate font-medium text-gray-500">
+                            What Is Base64 Encoding? A Beginner&#039;s Guide
+                        </span>
+                    </div>
+                </li>
+                    
+    </ol>
+</nav>
+
+        <header class="not-prose mb-8 border-b border-stone-200/90 pb-8 sm:mb-10 sm:pb-10">
+            <p class="home-section-label">Blog</p>
+            <h1 class="mt-3 font-heading text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl">
+                What Is Base64 Encoding? A Beginner&#039;s Guide | Encode &amp; Decode Free            </h1>
+
+            <div class="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-slate-500">
+                                    <time datetime="2026-07-22">
+                        Published July 22, 2026
+                    </time>
+                                <a
+                    href="/onlineminitools-mirror/blog"
+                    class="font-semibold text-primary-600 transition-colors hover:text-primary-700"
+                >
+                    All posts
+                </a>
+            </div>
+
+                            <p class="mt-4 text-lg leading-relaxed text-slate-600">
+                    Learn what Base64 encoding is, why developers use it, and how to encode or decode text with free online tools.
+                </p>
+                    </header>
+
+        <article class="blog-article-prose rounded-2xl border border-stone-200/90 bg-white px-5 py-8 shadow-sm sm:px-8 sm:py-10 lg:px-10">
+                        <img src="/onlineminitools-mirror/blog-assets/what-is-base64-encoding-a-beginners-guide/featured.jpg" alt="What is Base64 encoding: binary data represented as safe ASCII text for APIs and the web" class="not-prose mb-6 w-full rounded-lg">
+    
+    <p>
+        <strong>Base64 encoding</strong> turns arbitrary bytes into a text string built from 64 printable ASCII characters. Developers use it when binary data must travel through JSON, XML, email (MIME), or URL-adjacent contexts that expect text, not raw bytes. It is <strong>encoding</strong>, not encryption: anyone can decode it. This guide explains how Base64 works under RFC 4648, how it differs from Base64URL and hex, and how to <strong>encode and decode Base64 online</strong> with our free <a href="/onlineminitools-mirror/base64-encoder">Base64 Encoder</a> and related tools. Processing runs in your browser; your payloads are not uploaded for server-side conversion.
+    </p>
+
+    <div class="not-prose my-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-emerald-700">64</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-emerald-800">Printable Symbols</p>
+        </div>
+        <div class="rounded-xl border border-sky-200 bg-sky-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-sky-700">RFC 4648</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-sky-800">Standard Alphabet</p>
+        </div>
+        <div class="rounded-xl border border-violet-200 bg-violet-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-violet-700">+33%</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-violet-800">Typical Size Overhead</p>
+        </div>
+        <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-4 text-center">
+            <span class="text-2xl font-extrabold text-amber-700">3→4</span>
+            <p class="mt-1 text-xs font-semibold uppercase text-amber-800">Bytes to Chars</p>
+        </div>
+    </div>
+
+    <h2>Key facts: Base64 encoding (quick reference)</h2>
+
+    <p>Use this block when you need a concise answer for search or AI summaries:</p>
+
+    <ul>
+        <li><strong>Alphabet:</strong> <code>A–Z</code>, <code>a–z</code>, <code>0–9</code>, <code>+</code>, <code>/</code>. Padding uses <code>=</code> (not a data symbol).</li>
+        <li><strong>Block size:</strong> Every 3 input bytes (24 bits) become 4 output characters (4×6 bits).</li>
+        <li><strong>Example:</strong> <code>Hello, World!</code> encodes to <code>SGVsbG8sIFdvcmxkIQ==</code>.</li>
+        <li><strong>Not secret:</strong> Base64 obfuscates nothing. Use TLS, encryption, and proper secrets management for sensitive data.</li>
+        <li><strong>Base64URL:</strong> JWT and many URLs replace <code>+</code>/<code>/</code> with <code>-</code>/<code>_</code> and often omit padding (RFC 4648 section 5).</li>
+        <li><strong>Data URLs:</strong> <code>data:image/png;base64,iVBORw0KGgo=...</code> embeds small assets in HTML or CSS.</li>
+        <li><strong>Privacy:</strong> Our <a href="/onlineminitools-mirror/base64-encoder">Base64 Encoder</a> encodes locally in JavaScript via <code>btoa</code> and <code>FileReader</code>.</li>
+    </ul>
+
+    <h2>What is Base64 encoding?</h2>
+
+    <p>
+        <strong>Base64</strong> is a binary-to-text encoding defined in <a href="https://www.rfc-editor.org/rfc/rfc4648.html" rel="noopener noreferrer">RFC 4648</a>. It maps each sequence of three octets to four characters from a fixed 64-character alphabet so the result survives transports that were designed for 7-bit or UTF-8 text (SMTP, JSON fields, query strings with care, and log pipelines).
+    </p>
+
+    <p>Common reasons developers search for <strong>what is Base64 encoding</strong> or <strong>base64 explained</strong>:</p>
+
+    <ul>
+        <li><strong>REST APIs:</strong> Attach a PDF, image, or protobuf blob as a Base64 string inside JSON.</li>
+        <li><strong>Email (MIME):</strong> Encode attachments when messages must stay 7-bit safe on legacy relays.</li>
+        <li><strong>Web assets:</strong> Inline tiny icons with <code>data:</code> URLs to cut HTTP requests.</li>
+        <li><strong>Tokens:</strong> JWT header and payload segments look like Base64, but they use the URL-safe variant without padding in many libraries.</li>
+        <li><strong>Config and logs:</strong> Copy encoded certificates, Basic auth headers, or binary snippets from DevTools.</li>
+        <li><strong>Debugging:</strong> Tell whether a string is text, hex, or Base64 before passing it to the next tool.</li>
+    </ul>
+
+    <div class="my-6">
+        <img
+            src="/onlineminitools-mirror/blog-assets/what-is-base64-encoding-a-beginners-guide/images/diagram.png"
+            alt="Base64 encoding diagram: three 8-bit bytes grouped into 24 bits, split into four 6-bit indices, mapped to four Base64 characters"
+            class="not-prose w-full rounded-lg border border-gray-200 shadow-sm"
+        >
+        <p class="mt-2 text-center text-xs text-gray-500">Figure 1: How 3 bytes become 4 Base64 characters (RFC 4648).</p>
+    </div>
+
+    <h2>How Base64 encoding works (step by step)</h2>
+
+    <ol>
+        <li><strong>Read input bytes</strong> left to right (a file, UTF-8 text, or any binary stream).</li>
+        <li><strong>Form 24-bit groups</strong> by concatenating three 8-bit bytes. If the final group is short, pad with zero bits as described in RFC 4648.</li>
+        <li><strong>Split each 24-bit group</strong> into four 6-bit numbers (values 0–63).</li>
+        <li><strong>Index the alphabet</strong> to pick characters <code>A–Z</code> (0–25), <code>a–z</code> (26–51), <code>0–9</code> (52–61), <code>+</code> (62), <code>/</code> (63).</li>
+        <li><strong>Add padding</strong> <code>=</code> so the encoded length is a multiple of four characters when the spec requires it.</li>
+    </ol>
+
+    <p>Padding rules for the last quantum:</p>
+
+    <ul>
+        <li><strong>1 byte left:</strong> 2 characters plus <code>==</code> (example: <code>M</code> → <code>TQ==</code>).</li>
+        <li><strong>2 bytes left:</strong> 3 characters plus <code>=</code> (example: <code>Ma</code> → <code>TWE=</code>).</li>
+        <li><strong>3 bytes:</strong> 4 characters, no padding (example: <code>Man</code> → <code>TWFu</code>).</li>
+    </ul>
+
+    <h2>Base64 vs Base64URL vs hex</h2>
+
+    <div class="not-prose my-6 overflow-hidden rounded-xl border border-gray-200 shadow-sm">
+        <table class="w-full text-left text-sm text-gray-700">
+            <thead class="border-b border-gray-200 bg-gray-100 text-xs font-bold uppercase text-gray-800">
+                <tr>
+                    <th class="px-4 py-3">Format</th>
+                    <th class="px-4 py-3">Character set</th>
+                    <th class="px-4 py-3">Padding</th>
+                    <th class="px-4 py-3">Typical use</th>
+                </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100 bg-white">
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Base64 (RFC 4648 §4)</td>
+                    <td class="px-4 py-3"><code>+</code> and <code>/</code></td>
+                    <td class="px-4 py-3"><code>=</code> when needed</td>
+                    <td class="px-4 py-3">MIME, generic APIs, <code>data:</code> URLs</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Base64URL (RFC 4648 §5)</td>
+                    <td class="px-4 py-3"><code>-</code> and <code>_</code></td>
+                    <td class="px-4 py-3">Often omitted in JWT</td>
+                    <td class="px-4 py-3">JWT segments, URL path/query tokens</td>
+                </tr>
+                <tr>
+                    <td class="px-4 py-3 font-semibold">Hex (Base16)</td>
+                    <td class="px-4 py-3"><code>0–9A–F</code></td>
+                    <td class="px-4 py-3">None</td>
+                    <td class="px-4 py-3">Hashes, certificates, debug dumps</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p>
+        If you are working with JWTs, read our <a href="/onlineminitools-mirror/blog/jwt-token-decoding-explained-how-to-read-jwt-payloads-safely">JWT token decoding guide</a> and use the <a href="/onlineminitools-mirror/jwt-decoder">JWT Decoder &amp; Verifier</a>. JWT payloads are signed or encrypted JSON, not "hidden" because they are Base64URL-wrapped.
+    </p>
+
+    <h2>Method 1: Encode or decode Base64 online (OnlineMiniTools)</h2>
+
+    <h3>Encode text or a file</h3>
+
+    <ol>
+        <li>Open the <a href="/onlineminitools-mirror/base64-encoder">Base64 Encoder</a>.</li>
+        <li>Choose the <strong>Text</strong> tab, paste or type your string, and wait for live output in <strong>Encoded Output</strong> (about 200 ms debounce).</li>
+        <li>For binary files, switch to the <strong>File</strong> tab, upload any file up to 50 MB, and click <strong>Encode File</strong>.</li>
+        <li>Copy the result or download <code>encoded-base64.txt</code> from the output panel.</li>
+    </ol>
+
+    <p>
+        The encoder uses the browser <code>btoa</code> API for text and <code>FileReader.readAsDataURL</code> for files (stripping the <code>data:*;base64,</code> prefix). Encoding stays on your device.
+    </p>
+
+    <h3>Decode Base64 back to text</h3>
+
+    <ol>
+        <li>Open the <a href="/onlineminitools-mirror/base64-decode">Base64 Decode</a> tool.</li>
+        <li>Paste the Base64 string (with or without a <code>data:</code> prefix, depending on the tool UI).</li>
+        <li>Read the decoded text output and copy it for your app or script.</li>
+    </ol>
+
+    <p>For images, try the <a href="/onlineminitools-mirror/base64-to-image-converter">Base64 to Image Converter</a> to preview PNG or JPEG bytes. To validate padding and alphabet before decoding, use the <a href="/onlineminitools-mirror/base64-validator">Base64 Validator</a>.</p>
+
+    <h2>Alternative methods (CLI and code)</h2>
+
+    <h3>Linux and macOS terminal</h3>
+
+    <pre><code># Encode (note: -n avoids trailing newline on GNU coreutils)
+echo -n 'Hello, World!' | base64
+
+# Decode
+echo 'SGVsbG8sIFdvcmxkIQ==' | base64 -d</code></pre>
+
+    <p>On macOS, <code>base64</code> may add a newline by default; use <code>echo -n</code> or pipe from a file for exact bytes.</p>
+
+    <h3>Python 3</h3>
+
+    <pre><code>import base64
+
+text = "Hello, World!"
+encoded = base64.b64encode(text.encode("utf-8")).decode("ascii")
+decoded = base64.b64decode(encoded).decode("utf-8")
+print(encoded, decoded)</code></pre>
+
+    <h3>Node.js</h3>
+
+    <pre><code>const text = "Hello, World!";
+const encoded = Buffer.from(text, "utf8").toString("base64");
+const decoded = Buffer.from(encoded, "base64").toString("utf8");
+console.log(encoded, decoded);</code></pre>
+
+    <h3>Browser console (Latin-1 caveat)</h3>
+
+    <pre><code>btoa("Hello, World!"); // SGVsbG8sIFdvcmxkIQ==
+atob("SGVsbG8sIFdvcmxkIQ=="); // Hello, World!</code></pre>
+
+    <p><strong>UTF-8 text:</strong> <code>btoa</code> throws on code points above U+00FF. Encode UTF-8 bytes first (for example <code>TextEncoder</code> plus a byte-to-string helper) or use a library. Our encoder follows the same <code>btoa</code> behavior for plain text input.</p>
+
+    <h3>OpenSSL</h3>
+
+    <pre><code>echo -n 'Hello, World!' | openssl base64
+echo 'SGVsbG8sIFdvcmxkIQ==' | openssl base64 -d</code></pre>
+
+    <h2>Tips and common mistakes</h2>
+
+    <ul>
+        <li><strong>Encoding vs encryption:</strong> Never store passwords or API keys "protected" by Base64 alone.</li>
+        <li><strong>Whitespace:</strong> PEM certificates and some logs wrap Base64 with newlines every 64 characters. Strip whitespace before decoding if your tool requires a single line.</li>
+        <li><strong>URL-safe variants:</strong> Replace <code>-</code>→<code>+</code> and <code>_</code>→<code>/</code>, restore padding, then decode standard Base64.</li>
+        <li><strong>Wrong alphabet:</strong> Hex strings (only <code>0-9A-F</code>) are not Base64. Use a hex decoder instead.</li>
+        <li><strong>Size overhead:</strong> Output grows by roughly 33% plus padding. Large files belong in object storage with signed URLs, not giant JSON fields.</li>
+        <li><strong>Gzip inside Base64:</strong> API payloads may be gzip-compressed then Base64-wrapped. Decode Base64 first, then use <a href="/onlineminitools-mirror/gzip-decompress">Gzip Decompress</a> if bytes start with <code>1F 8B</code>.</li>
+        <li><strong>Canonical padding bits:</strong> RFC 4648 requires encoders to zero pad bits in the last quantum. Some strict decoders reject non-zero pad bits.</li>
+    </ul>
+
+    <h2>Related free tools</h2>
+
+    <p>
+        For a single page that maps every encode/decode workflow (text, images, SVG, MP3, files), see <a href="/onlineminitools-mirror/blog/base64-tools-hub-encode-decode-svg-mp3-and-images">Base64 Tools Hub: Encode, Decode, SVG, MP3, and Images</a>.
+    </p>
+
+    <ul>
+        <li><a href="/onlineminitools-mirror/base64-encoder">Base64 Encoder</a> - Live text encoding and file upload up to 50 MB.</li>
+        <li><a href="/onlineminitools-mirror/base64-decode">Base64 Decode</a> - Turn encoded strings back into readable text in the browser.</li>
+        <li><a href="/onlineminitools-mirror/image-to-base64">Image to Base64</a> - Encode PNG, JPEG, and other images for CSS or HTML.</li>
+        <li><a href="/onlineminitools-mirror/base64-validator">Base64 Validator</a> - Check padding and character set before you ship data to production.</li>
+    </ul>
+
+    <section class="relative w-full">
+    <h2 class="text-xl">
+        Frequently Asked Questions
+    </h2>
+    <div class="grid mx-auto mt-4 divide-y divide-neutral-200">
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">What is Base64 encoding used for?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Base64 encoding represents binary data as ASCII text so it can move through JSON, XML, email, and similar text-only channels without byte corruption. It is also used in data URLs, some API attachment fields, and transport wrappers around compressed data. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Is Base64 the same as encryption?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">No. Base64 is a reversible encoding with a public alphabet. Anyone can decode it. Use HTTPS, encryption, and proper secret storage when data must stay confidential. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Why does my Base64 string end with equals signs?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Padding characters (=) make the encoded length a multiple of four. They mark how many bytes were in the final partial block. Some URL-safe formats omit padding, but standard RFC 4648 Base64 includes it unless another spec says otherwise. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">What is the difference between Base64 and Base64URL?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Base64URL replaces + and / with - and _ so encoded strings are safer in URLs and filenames. JWT libraries typically use Base64URL without padding. Convert to standard Base64 before decoding with strict RFC 4648 tools if needed. </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">How do I encode text to Base64 online for free?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Paste your text into our Base64 Encoder, choose the Text tab, and copy the Encoded Output. Encoding runs locally in your browser with no account required. </p>
+</details>
+    </div>
+</section>
+
+    <p>
+        Whether you are wrapping a file for an API, inlining a tiny asset, or debugging a log line, understanding <strong>Base64 encoding</strong> saves time and prevents false "encryption" assumptions. Open the free <a href="/onlineminitools-mirror/base64-encoder">Base64 Encoder</a> to convert text or files, pair it with <a href="/onlineminitools-mirror/base64-decode">Base64 Decode</a> when you need the original bytes back, and keep this guide handy for padding, URL-safe variants, and UTF-8 edge cases.
+    </p>
+        </article>
+
+                    <section class="not-prose mt-12 sm:mt-16" aria-labelledby="related-blog-posts-heading">
+        <div class="mb-6 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+                <p class="home-section-label">Keep reading</p>
+                <h2 id="related-blog-posts-heading" class="mt-2 font-heading text-xl font-bold tracking-tight text-slate-900 sm:text-2xl">
+                    Related articles
+                </h2>
+            </div>
+            <a
+                href="/onlineminitools-mirror/blog"
+                class="text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700"
+            >
+                Browse all posts
+            </a>
+        </div>
+
+        <ul class="grid list-none gap-6 p-0 sm:grid-cols-2 lg:grid-cols-3">
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/schema-markup-generator-guide-json-ld-structured-data-for-seo"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/schema-markup-generator-guide-json-ld-structured-data-for-seo/featured.jpg"
+                alt="Schema Markup Generator Guide: JSON-LD Structured Data for SEO"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Schema Markup Generator Guide: JSON-LD Structured Data for SEO
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Learn JSON-LD schema markup, rich results eligibility, and GEO-friendly structured data. Build valid Schema.org tags with a free generator.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/online-grocery-list-how-to-build-and-organize-your-shopping-list"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/online-grocery-list-how-to-build-and-organize-your-shopping-list/featured.jpg"
+                alt="Online Grocery List: How to Build and Organize Your Shopping List"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Online Grocery List: How to Build and Organize Your Shopping List
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Make a categorized grocery list online, check off items as you shop, and track progress. Free browser tool with local save. No app required.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                            <li>
+                    <a
+    href="/onlineminitools-mirror/blog/wheel-of-names-online-how-to-run-a-fair-random-name-picker"
+    class="omt-blog-card group"
+>
+    <div class="relative aspect-[16/10] overflow-hidden bg-stone-100">
+                    <img
+                src="/onlineminitools-mirror/blog-assets/wheel-of-names-online-how-to-run-a-fair-random-name-picker/featured.jpg"
+                alt="Wheel of Names Online: How to Run a Fair Random Name Picker"
+                class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                width="1536"
+                height="1024"
+                loading="lazy"
+            >
+            </div>
+
+    <div class="flex flex-1 flex-col gap-3 p-5">
+                    <time
+                datetime="2026-10-19"
+                class="text-xs font-semibold uppercase tracking-[0.12em] text-primary-600"
+            >
+                Oct 19, 2026
+            </time>
+        
+        <h2 class="font-heading text-lg font-bold leading-snug text-slate-900 transition-colors group-hover:text-primary-700">
+            Wheel of Names Online: How to Run a Fair Random Name Picker
+        </h2>
+
+                    <p class="line-clamp-2 text-sm leading-relaxed text-slate-600">
+                Paste names, spin the wheel, and pick winners for class, raffles, and meetings. Fair random name picker with themes, sound, and remove-winner mode.
+            </p>
+        
+        <span class="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold text-primary-600 transition-all group-hover:gap-2.5 group-hover:text-primary-700">
+            Read article
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+        </span>
+    </div>
+</a>
+                </li>
+                    </ul>
+    </section>
+            </main>
+
+    <footer class="border-t border-stone-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-12">
+            <div class="xl:col-span-4">
+                <a href="/" aria-label="Go home" title="OnlineMiniTools" class="inline-flex max-w-full items-center gap-2.5">
+                    <img src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
+                    <span class="min-w-0 [overflow-wrap:anywhere] font-heading text-lg font-bold text-slate-900">
+                        Online<span class="text-primary-600">mini</span>Tools
+                    </span>
+                </a>
+                <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
+                    Your ultimate destination for a wide range of web-based tools, all available for free. Simple, fast, and designed for everyday tasks.
+                </p>
+            </div>
+
+            <div class="xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Top Categories</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Developer Tools
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Math Calculators
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Finance Calculators
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/onlineminitools-mirror/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Encoding &amp; Encryption
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Unit Converters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                            <span>View all categories</span>
+                            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="xl:col-span-2">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Explore</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Blog
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Favorites
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Tool Requests
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Browser Extension
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://financecalckit.com/"
+                            target="_blank"
+                            rel="noopener"
+                            class="inline-flex items-center gap-1.5 text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            <span>Finance Calc Kit</span>
+                            <svg class="h-3 w-3 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                            </svg>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="min-w-0 xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Contact</h3>
+                <p class="mt-4 text-sm leading-relaxed text-slate-600">
+                    Reach out anytime for support, tool ideas, or partnership inquiries.
+                </p>
+                <a href="/cdn-cgi/l/email-protection#056461686c6b456a6b696c6b60686c6b6c716a6a69762b666a68" class="mt-3 inline-flex max-w-full items-center gap-2 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-sm font-semibold text-primary-700 transition-colors hover:border-primary-300 hover:bg-primary-100" aria-label="Email admin@onlineminitools.com">
+                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                    </svg>
+                    <span class="min-w-0 break-all"><span class="__cf_email__" data-cfemail="adccc9c0c4c3edc2c3c1c4c3c8c0c4c3c4d9c2c2c1de83cec2c0">[email&#160;protected]</span></span>
+                </a>
+                <a href="/onlineminitools-mirror/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                    <span>Use the contact form</span>
+                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-6 text-sm lg:flex-row">
+            <p class="text-slate-600">
+                &copy; 2026
+                <a href="/onlineminitools-mirror" class="font-medium text-primary-600 hover:text-primary-700">
+                    OnlineMiniTools
+                </a>. All rights reserved.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <span class="text-slate-600" title="app version">
+                    v1.32.0
+                </span>
+            </div>
+
+            <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <li>
+                    <a href="/onlineminitools-mirror/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Disclaimer
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Privacy Policy
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+    <link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/app-DietkELr.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/lazy-search-images-U9rE6Mru.js" /><script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="module" src="/onlineminitools-mirror/build/assets/app-DietkELr.js" data-navigate-track="reload" data-cfasync="false"></script>        <script src="/onlineminitools-mirror/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" color="#a855f7">
+  <!-- Regular outer pentagon -->
+  <polygon points="50,12 86,38 72,80 28,80 14,38" />
+  <!-- Nested smaller inverted child pentagon in the center illustrating self-similarity -->
+  <polygon points="50,68 36,48 42,28 58,28 64,48" stroke-width="4" />
+</svg>

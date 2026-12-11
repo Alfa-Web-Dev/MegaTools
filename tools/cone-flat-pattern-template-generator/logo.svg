@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <!-- Annular sector (flat layout template) -->
+  <path d="M22.3 20.3 C 28.5 15.0, 35.5 15.0, 41.7 20.3 L 37.6 29.5 C 34.8 27.2, 29.2 27.2, 26.4 29.5 Z" fill="#93c5fd" stroke="#2563eb" stroke-width="2" />
+  
+  <!-- Dashed center layout lines -->
+  <path d="M32 40 L 22.3 20.3 M32 40 L 41.7 20.3" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3 2" />
+  <circle cx="32" cy="40" r="2.5" fill="#ef4444" />
+  
+  <!-- Curved dimension double-arrow -->
+  <path d="M18 35 A 25 25 0 0 1 46 35" stroke="#10b981" stroke-width="2" stroke-dasharray="2 2" stroke-linecap="round" />
+  <path d="M19 31 l -2 4 l 4 1 M43 36 l 4 -1 l -2 -4" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0284C7" />
+  <!-- Dollar note base -->
+  <rect x="12" y="16" width="40" height="24" rx="4" fill="#38BDF8" stroke="#F0F9FF" stroke-width="2" />
+  <circle cx="32" cy="28" r="5" fill="#F0F9FF" />
+  <!-- Overtime clock badge -->
+  <circle cx="44" cy="44" r="11" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2" />
+  <path d="M44 44 L44 37" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+  <path d="M44 44 L50 44" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+  <circle cx="44" cy="44" r="1.5" fill="#FFFFFF" />
+  <!-- Plus bolt icon -->
+  <path d="M20 42 L20 48 M17 45 L23 45" stroke="#FDE047" stroke-width="3" stroke-linecap="round" />
+</svg>

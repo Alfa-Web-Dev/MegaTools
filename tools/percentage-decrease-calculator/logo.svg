@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 80 80">
+  <path stroke="#EF4444" stroke-width="3" stroke-linecap="round" d="M24 32l16 32 16-32"/>
+  <path stroke="#3B82F6" stroke-width="3" stroke-linecap="round" d="M28 32l12 24 12-24"/>
+  <text x="30" y="16" font-family="Arial" font-size="13" fill="#EF4444" font-weight="bold">-</text>
+  <text x="55" y="72" font-family="Arial" font-size="18" fill="#F59E0B" font-weight="bold">%</text>
+</svg>

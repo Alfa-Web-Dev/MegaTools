@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect x="10" y="22" width="80" height="56" rx="4" stroke="#7c3aed" stroke-width="3" fill="none"/>
+  <line x1="10" y1="50" x2="90" y2="50" stroke="#7c3aed" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="28" y="44" font-size="22" font-weight="bold" fill="#6d28d9" font-family="Arial, sans-serif">a</text>
+  <text x="42" y="38" font-size="12" fill="#6d28d9" font-family="Arial, sans-serif">x 10</text>
+  <text x="62" y="36" font-size="10" font-weight="bold" fill="#7c3aed" font-family="Arial, sans-serif">b</text>
+  <text x="28" y="74" font-size="14" fill="#a78bfa" font-family="Arial, sans-serif">1 ≤ |a| &lt; 10</text>
+</svg>

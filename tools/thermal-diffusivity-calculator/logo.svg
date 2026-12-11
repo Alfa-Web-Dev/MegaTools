@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="22" fill="#F59E0B" fill-opacity="0.15" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="32" cy="32" r="14" fill="#F59E0B" fill-opacity="0.1" stroke="#F59E0B" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="6" fill="#F59E0B" fill-opacity="0.2" stroke="#D97706" stroke-width="1.5"/>
+  <path d="M32 10 L32 54" stroke="#D97706" stroke-width="1" stroke-dasharray="2,3" opacity="0.5"/>
+  <path d="M10 32 L54 32" stroke="#D97706" stroke-width="1" stroke-dasharray="2,3" opacity="0.5"/>
+  <text x="32" y="35" text-anchor="middle" font-size="9" fill="#D97706" font-weight="bold">α</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="12" y="22" width="40" height="28" rx="4" fill="#0EA5E9" opacity="0.25"/>
+  <rect x="16" y="26" width="32" height="20" rx="3" fill="#38BDF8"/>
+  <path d="M18 34 Q24 30 30 34 Q36 38 42 34" stroke="white" stroke-width="2" fill="none" opacity="0.7"/>
+  <path d="M18 40 Q26 44 32 40 Q38 36 44 40" stroke="white" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <rect x="28" y="10" width="8" height="14" rx="2" fill="#6366F1"/>
+  <circle cx="32" cy="8" r="4" fill="#818CF8"/>
+  <text x="32" y="10" text-anchor="middle" font-size="5" font-weight="bold" fill="white">gal</text>
+</svg>

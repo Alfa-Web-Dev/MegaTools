@@ -1,0 +1,20 @@
+<svg width="64px" height="64px" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#000000">
+    <!-- Main image rectangle -->
+    <rect x="16" y="16" width="32" height="32" rx="4" ry="4" stroke-width="2" fill="#f3f4f6"/>
+    
+    <!-- Inner content (simplified image) -->
+    <circle cx="32" cy="28" r="6" fill="#3b82f6"/>
+    <path d="M26 36 L32 30 L38 36" stroke="#3b82f6" stroke-width="2" fill="none"/>
+    
+    <!-- Stroke outline effect -->
+    <rect x="12" y="12" width="40" height="40" rx="6" ry="6" stroke="#ef4444" stroke-width="3" fill="none"/>
+    
+    <!-- Stroke style indicators -->
+    <path d="M8 8 L12 8" stroke="#ef4444" stroke-width="2" stroke-dasharray="2 2"/>
+    <path d="M52 8 L56 8" stroke="#ef4444" stroke-width="2" stroke-dasharray="2 2"/>
+    <path d="M8 56 L12 56" stroke="#ef4444" stroke-width="2" stroke-dasharray="2 2"/>
+    <path d="M52 56 L56 56" stroke="#ef4444" stroke-width="2" stroke-dasharray="2 2"/>
+    
+    <!-- Corner accent -->
+    <circle cx="56" cy="8" r="3" fill="#ef4444"/>
+</svg>

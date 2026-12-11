@@ -1,0 +1,13 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Checkbox-DdoanHl1.js";import{t as a}from"./Input-Dr9wXVXA.js";import{n as o,r as s,t as c}from"./Right-BAFGYpFE.js";import{t as l}from"./RenderTool-CqGg35qI.js";import{t as u}from"./json2xml-B1_a90Lb.js";import{t as d}from"./parseJavaScriptLiteral-PXkSjEM6.js";var f=e(t(),1),p=n(),m={setOptions:{useWorker:!1}},h=`{
+  product: {
+    sku: "WL-204",
+    name: "Wireless Label Printer",
+    inStock: true,
+    tags: ["office", "hardware"],
+    dimensions: { widthCm: 18, depthCm: 22, heightCm: 12 },
+  },
+  warehouse: {
+    code: "SEA-01",
+    aisle: 14,
+  },
+}`,g=e=>{let t=`${e}`.replace(/[^a-zA-Z0-9_.-]/g,`_`);return/^[0-9]/.test(t)?`item_${t}`:t||`item`},_=e=>Array.isArray(e)?e.map(e=>typeof e==`object`&&e?_(e):String(e??``)):typeof e==`object`&&e?Object.fromEntries(Object.entries(e).map(([e,t])=>[g(e),_(t)])):e==null?``:typeof e==`boolean`?e?`true`:`false`:String(e);function v(){let[e,t]=(0,f.useState)(h),[n,l]=(0,f.useState)(`root`),[v,y]=(0,f.useState)(!0),{output:b,error:x,keyCount:S}=(0,f.useMemo)(()=>{if(!e.trim())return{output:``,error:``,keyCount:0};try{let t=d(e);if(t===null)return{output:``,error:``,keyCount:0};let r=g(n.trim()||`root`),i=new u({ignoreAttributes:!1,format:v,suppressEmptyNode:!0}),a={[r]:_(t)};return{output:`<?xml version="1.0" encoding="UTF-8"?>\n${i.build(a)}`,error:``,keyCount:typeof t==`object`&&t?Object.keys(t).length:0}}catch(e){return{output:``,error:e instanceof Error?e.message:`Could not convert the JavaScript literal to XML.`,keyCount:0}}},[e,n,v]);return(0,p.jsxs)(s,{children:[(0,p.jsxs)(o,{children:[(0,p.jsx)(`div`,{className:`grid grid-cols-1 gap-3 mb-3 md:grid-cols-2`,children:(0,p.jsx)(a,{label:`Root XML element`,value:n,onChange:e=>l(e.target.value)})}),(0,p.jsx)(`div`,{className:`mb-3`,children:(0,p.jsx)(i,{label:`Pretty-print XML`,isChecked:v,onChange:()=>y(!v)})}),(0,p.jsx)(r,{label:`JavaScript object or array`,language:`javascript`,aceEditorOptions:m,value:e,onChange:e=>t(e.target.value),sample:h,rows:14,showFileUploadButton:!0})]}),(0,p.jsxs)(c,{children:[S>0&&!x&&(0,p.jsxs)(`div`,{className:`p-4 mb-4 text-center rounded-lg bg-primary-50`,children:[(0,p.jsx)(`p`,{className:`mb-1 text-sm text-gray-600`,children:`Top-level keys`}),(0,p.jsx)(`p`,{className:`text-3xl font-bold text-primary-600`,children:S})]}),x&&(0,p.jsx)(`p`,{className:`mb-3 text-sm text-red-600`,children:x}),(0,p.jsx)(r,{label:`XML output`,name:`javascript-object-to-xml-output`,language:`xml`,value:b,readOnly:!0,rows:14,showCopyButton:!0,downloadFileName:`export.xml`})]})]})}l(v);

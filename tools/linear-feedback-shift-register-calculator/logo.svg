@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor">
+  <rect width="64" height="64" rx="12" fill="#4F46E5" fill-opacity="0.08"/>
+  <!-- Flip-flop boxes -->
+  <rect x="8" y="24" width="10" height="16" rx="2" fill="#4F46E5" fill-opacity="0.2" stroke="#4F46E5" stroke-width="2"/>
+  <rect x="22" y="24" width="10" height="16" rx="2" fill="#4F46E5" fill-opacity="0.2" stroke="#4F46E5" stroke-width="2"/>
+  <rect x="36" y="24" width="10" height="16" rx="2" fill="#4F46E5" fill-opacity="0.2" stroke="#4F46E5" stroke-width="2"/>
+  <rect x="50" y="24" width="10" height="16" rx="2" fill="#4F46E5" fill-opacity="0.2" stroke="#4F46E5" stroke-width="2"/>
+  <!-- Shift arrows -->
+  <path d="M18 32H22M32 32H36M46 32H50" stroke="#4F46E5" stroke-width="2" stroke-linecap="round"/>
+  <!-- Feedback lines & XOR circle -->
+  <path d="M55 40V48H27V44" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13 40V48" stroke="#6366F1" stroke-width="2" stroke-linecap="round"/>
+  <!-- XOR circle -->
+  <circle cx="27" cy="48" r="4" fill="#6366F1" stroke="#4F46E5" stroke-width="1.5"/>
+  <path d="M27 45V51M24 48H30" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Feedback to input -->
+  <path d="M27 52V56H4V32H8" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

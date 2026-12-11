@@ -1,0 +1,3 @@
+var e=/^[a-zA-Z_$][\w$]*$/,t=e=>e.replace(/\\/g,`\\\\`).replace(/'/g,`\\'`).replace(/\r/g,`\\r`).replace(/\n/g,`\\n`).replace(/\t/g,`\\t`),n=(r,i=0)=>{let a=`  `.repeat(i),o=`  `.repeat(i+1);if(r===null)return`null`;if(typeof r==`boolean`||typeof r==`number`)return String(r);if(typeof r==`string`)return`'${t(r)}'`;if(Array.isArray(r))return r.length===0?`[]`:`[\n${r.map(e=>`${o}${n(e,i+1)}`).join(`,
+`)}\n${a}]`;if(typeof r==`object`){let s=Object.entries(r);return s.length===0?`{}`:`{\n${s.map(([r,a])=>{let s=e.test(r)?r:`'${t(r)}'`;return`${o}${s}: ${n(a,i+1)}`}).join(`,
+`)}\n${a}}`}return`undefined`},r=e=>{let t=String(e??``).trim();return t?n(JSON.parse(t)):``};export{n,r as t};

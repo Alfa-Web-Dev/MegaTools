@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#EEF2FF"/>
+  <rect x="8" y="16" width="22" height="32" rx="6" fill="#4F46E5"/>
+  <rect x="34" y="16" width="22" height="32" rx="6" fill="#10B981"/>
+  <text x="19" y="36" text-anchor="middle" font-size="10" font-family="Arial, sans-serif" fill="#FFFFFF">rem</text>
+  <text x="45" y="36" text-anchor="middle" font-size="10" font-family="Arial, sans-serif" fill="#FFFFFF">px</text>
+  <path d="M30 32h4" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36 32l-4-4m4 4l-4 4" stroke="#111827" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

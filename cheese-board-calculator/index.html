@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="csrf-token" content="70aGtL4TibGk0usqDaGjV7AWBdTXKEp0HU87UPqP">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Calculate exactly how much cheese, crackers, cured meats, and accompaniments you need for the perfect cheese board based on guest count, occasion, and appetite.">
+<title>Cheese Board Calculator - Plan the Perfect Cheese Board</title>
+<link rel="canonical" href="/onlineminitools-mirror/cheese-board-calculator" />
+<link rel="apple-touch-icon" sizes="180x180" href="/onlineminitools-mirror/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/onlineminitools-mirror/images/favicon/favicon-32x32.png/">
+<link rel="icon" type="image/png" sizes="16x16" href="/onlineminitools-mirror/images/favicon/favicon-16x16.png">
+
+
+
+<style type="text/css">@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}</style>
+
+
+<meta property="og:title" content="Cheese Board Calculator - Plan the Perfect Cheese Board" />
+<meta property="og:description" content="Calculate exactly how much cheese, crackers, cured meats, and accompaniments you need for the perfect cheese board based on guest count, occasion, and appetite." />
+<meta property="og:url" content="/onlineminitools-mirror/cheese-board-calculator" />
+<meta property="og:type" content="website">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cheese Board Calculator - Plan the Perfect Cheese Board">
+<meta name="twitter:description" content="Calculate exactly how much cheese, crackers, cured meats, and accompaniments you need for the perfect cheese board based on guest count, occasion, and appetite.">
+
+    <meta property="og:image:type" content="image/svg+xml">
+    <meta property="og:image" content="/onlineminitools-mirror/tools/cheese-board-calculator/logo.svg" />
+    <meta name="twitter:image" content="/onlineminitools-mirror/tools/cheese-board-calculator/logo.svg">
+
+<link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
+            <script async src="https://www.googletagmanager.com/gtag/js?id=G-2MXCWXNEV4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-2MXCWXNEV4');
+</script>
+                <script type="text/javascript">
+    (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() {
+            (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "cf6lgh5wdt");
+</script>
+    
+
+<script type="text/javascript">
+    var toolData = {"name":"Cheese Board Calculator","slug":"cheese-board-calculator","logo":"logo.svg","description":"Calculate exactly how much cheese, crackers, cured meats, and accompaniments you need for the perfect cheese board based on guest count, occasion, and appetite."};
+</script>
+
+    
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Cheese Board Calculator",
+    "operatingSystem": "All",
+    "applicationCategory": "DeveloperApplication",
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    }
+}
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "How much cheese per person should I put on a cheese board?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The amount depends on the occasion and appetite. For a cocktail party, plan on 3 ounces of cheese per person. For a wine and cheese night where cheese is the main focus, use 3.5 ounces per person. For a pre-dinner appetizer, 2 ounces per person is sufficient since a meal follows. The Cheese Board Calculator adjusts these base amounts based on your appetite level and event duration."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How many different cheeses should I include on a board?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A classic cheese board features 3 to 5 cheeses. The calculator splits your total cheese weight into three categories: hard cheeses (40 percent), soft cheeses (35 percent), and blue cheeses (25 percent). This ensures variety in texture and flavor. For small boards serving 2 to 4 people, stick to 3 cheeses. For larger boards serving 8 or more, 4 to 5 cheeses work well."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Should I take cheese out of the fridge before serving?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Cheese should be served at room temperature for the best flavor and texture. Remove hard cheeses from the refrigerator 30 to 45 minutes before serving, and soft cheeses about 20 to 30 minutes before. This allows the fats to soften and the aromas to develop fully. The calculator includes an event duration adjustment so you can plan your prep timeline accordingly."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How do I build a vegetarian cheese board?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Select the \"No Cured Meats (Vegetarian)\" option in the calculator. The tool automatically replaces cured meats with 20 percent more cheese and 50 percent more fruits. You can also choose the \"Extra Cheese, Less Accompaniments\" option to lean even more heavily into the cheeses. For vegetarian boards, add extra nuts, dried fruits, honey, and fig jam to fill the space typically occupied by meats."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How many boards do I need for a large party?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The calculator recommends one standard cheese board (roughly 12 by 16 inches) for every 8 guests. For 20 guests, you would need 3 boards. Using multiple boards prevents overcrowding, makes it easier for guests to reach food, and allows you to create different cheese and accompaniment combinations on each board."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "How do I keep a cheese board from drying out during a long event?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The calculator accounts for events longer than 2 hours by adding 15 percent more food for each additional hour. To keep cheese fresh, cut and arrange the board in stages. Start with a fully stocked board, then replenish with fresh cuts every hour or so. Cover cheeses with slightly damp cheese paper or a clean kitchen towel between stages to prevent them from drying out."
+            }
+        }
+    ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "/onlineminitools-mirror"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Food Cooking",
+            "item": "/onlineminitools-mirror/category/food-cooking"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cheese Board Calculator",
+            "item": "/onlineminitools-mirror/cheese-board-calculator"
+        }
+    ]
+}
+</script>
+
+    </head>
+
+<body>
+    <nav class="sticky top-0 z-50 border-b border-stone-200/80 bg-white/90 px-2 py-2 backdrop-blur-md md:px-8 lg:px-24">
+    <div class="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:justify-between sm:gap-3">
+        <a href="/"
+            class="order-1 flex flex-shrink-0 items-center gap-2 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+        <img class="rounded-md h-7 w-7" src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
+        <span class="hidden text-base font-extrabold tracking-tight font-heading text-slate-900 md:flex">
+            Online<span class="text-primary-600">mini</span>Tools
+        </span>
+        </a>
+
+        <div class="order-2 ml-auto flex items-center gap-1.5 sm:order-3 sm:ml-0">
+            <button id="navbar_mobile_search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+                class="flex h-11 w-11 min-h-11 min-w-11 items-center justify-center rounded-lg text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900 sm:hidden">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </button>
+
+            <a id="favoritesButton" title="your favorites" href="/onlineminitools-mirror/favorites"
+                class="group flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900">
+                <svg class="w-4 h-4 transition-all duration-300 group-hover:scale-110 group-hover:fill-rose-500 group-hover:stroke-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                    </path>
+                </svg>
+                <span class="hidden text-sm font-semibold md:block">Favorites</span>
+            </a>
+        </div>
+        <div id="navbar_search_container"
+            class="order-3 relative hidden w-full basis-full transition-all duration-300 ease-out sm:order-2 sm:flex sm:basis-auto sm:flex-1 sm:items-center sm:mx-auto sm:max-w-xl ">
+        <label for="navbar_search" class="sr-only">Search tools</label>
+        <input type="text" id="navbar_search" autocomplete="off" aria-busy="false"
+            class="w-full rounded-xl border border-stone-200 bg-stone-50/80 py-2 pl-10 pr-10 text-sm shadow-inner transition-all duration-200 placeholder:text-slate-600 hover:bg-stone-50 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/15"
+            placeholder="Search tools..." />
+
+        <svg id="search_icon" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 transform text-slate-500 transition-opacity duration-200"
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+            stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+
+        <div id="navbar_search_icon_loader" class="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 transform" aria-hidden="true">
+            <svg class="h-4 w-4 animate-spin text-primary-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+        </div>
+
+        <button id="navbar_mobile_search_close" type="button" aria-label="Close search"
+            class="absolute right-2 top-1/2 flex h-11 w-11 min-h-11 min-w-11 -translate-y-1/2 transform items-center justify-center rounded-md text-slate-500 transition-colors duration-200 hover:bg-stone-100 hover:text-slate-700 sm:hidden">
+            <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <kbd id="navbar_search_kbd"
+            class="absolute right-3.5 top-1/2 hidden -translate-y-1/2 transform items-center gap-0.5 rounded-md border border-stone-300 bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-slate-700 transition-opacity duration-200 md:inline-flex">⌘K</kbd>
+
+        <div id="navbar_search_results" style="max-height: 400px"
+            class="absolute left-0 right-0 top-full z-50 mt-2 hidden w-full overflow-auto rounded-2xl border border-stone-200 bg-white shadow-xl shadow-slate-900/5 divide-y divide-stone-100">
+        </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="px-2 mx-auto md:px-8 lg:px-24">
+
+        <nav class="flex min-w-0 max-w-full my-4" aria-label="Breadcrumb">
+    <ol class="flex min-w-0 max-w-full items-center space-x-1 text-xs">
+
+        <li class="flex shrink-0 items-center" >
+            <a href="/" aria-label="home" class="flex items-center font-medium text-gray-700 hover:text-gray-900">
+                <svg class="w-4 h-4 -mt-0.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z">
+                    </path>
+                </svg>
+                
+            </a>
+        </li>
+
+                                    <li class="flex shrink-0 items-center">
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <a href="/onlineminitools-mirror/category/food-cooking"
+                            class="whitespace-nowrap font-medium text-gray-700 hover:text-gray-900">
+                            Food Cooking
+                        </a>
+                    </div>
+                </li>
+                                                
+                <li class="flex min-w-0 items-center" aria-current="page">
+                    <div class="flex min-w-0 items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="min-w-0 truncate font-medium text-gray-500">
+                            Cheese Board Calculator
+                        </span>
+                    </div>
+                </li>
+                    
+    </ol>
+</nav>
+
+        
+        <div
+            class="relative p-1 border-dotted rounded border-purple-900/40 md:shadow-lg md:border md:p-4 tool border-spacing-2" id="tool-container">
+                        <div class="absolute top-0 right-0 flex justify-end text-sm">
+
+    
+    
+    <button id="openReportDialog" aria-label="Report"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
+        </svg>
+        <span class="hidden md:block">Report</span>
+    </button>
+
+    <button id="share-button" aria-label="Share"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="w-4 h-4">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M7.217 10.907a2.25 2.25 0 1 0 0 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186 9.566-5.314m-9.566 7.5 9.566 5.314m0 0a2.25 2.25 0 1 0 3.935 2.186 2.25 2.25 0 0 0-3.935-2.186Zm0-12.814a2.25 2.25 0 1 0 3.933-2.185 2.25 2.25 0 0 0-3.933 2.185Z" />
+        </svg>
+        <span class="hidden md:block">Share</span>
+    </button>
+
+    <button id="favoriteToolToggle" title="Add to favorites" aria-label="Favorite"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+        </svg>
+        <span class="hidden md:block">Favorite</span>
+    </button>
+</div>
+
+
+<dialog id="reportDialog"
+    class="w-full max-w-lg rounded-xl border border-slate-200 bg-white shadow-2xl open:block open:p-0">
+    <div class="px-6 pt-6 pb-2">
+        <div class="flex items-start justify-between">
+            <div class="flex items-center gap-3">
+                <span
+                    class="flex h-10 w-10 items-center justify-center rounded-full bg-primary-50 text-primary-600">
+                    <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
+                    </svg>
+                </span>
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-900">Report</h3>
+                    <p class="text-sm text-slate-500">Help us improve this tool</p>
+                </div>
+            </div>
+            <button type="button" id="closeReportDialog"
+                class="-mr-1.5 -mt-1.5 flex h-8 w-8 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-600">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </div>
+    <div class="px-6 pb-6 pt-4">
+        <form id="reportForm" method="POST" action="/onlineminitools-mirror/feedbacks"
+            data-csrf-endpoint="/onlineminitools-mirror/csrf-token">
+            <input type="hidden" name="tool_id" value="1976">
+            <div class="hidden" aria-hidden="true">
+                <label for="reportWebsite">Website</label>
+                <input type="text" id="reportWebsite" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="space-y-1.5">
+                <label for="reportMessage" class="text-sm font-medium text-slate-700">
+                    Message
+                </label>
+                <textarea id="reportMessage" required rows="5" name="message"
+                    placeholder="Describe the issue or share your suggestion..."
+                    class="w-full resize-none rounded-lg border border-slate-300 px-3.5 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/20"></textarea>
+            </div>
+            <p id="reportStatus" role="status" aria-live="polite" class="mt-3 hidden text-sm"></p>
+            <div class="mt-6 flex items-center justify-end gap-3">
+                <button type="button" id="closeReportDialogBtn"
+                    class="rounded-lg px-4 py-2.5 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100">
+                    Cancel
+                </button>
+                <button type="submit" id="reportSubmit"
+                    class="rounded-lg bg-primary-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500/40 active:bg-primary-800 disabled:cursor-not-allowed disabled:opacity-60">
+                    Send Feedback
+                </button>
+            </div>
+        </form>
+    </div>
+</dialog>
+
+            <div class="max-w-3xl pt-6 pb-2 mx-auto text-center">
+    <h1
+        class="pb-1 pt-2 text-2xl font-bold leading-tight md:text-3xl lg:text-4xl 1">
+                    Cheese Board Calculator
+            </h1>
+    <p class="pb-4 text-gray-600">
+                    Calculate exactly how much cheese, crackers, cured meats, and accompaniments you need for the perfect cheese board based on guest count, occasion, and appetite.
+            </p>
+</div>
+            
+                <div id="tool-root" class="w-full pb-4 notranslate" translate="no" style="min-height: 400px;" data-props='{"name":"Cheese Board Calculator","slug":"cheese-board-calculator","seo_title":"Cheese Board Calculator - Plan the Perfect Cheese Board","short_description":"Calculate exactly how much cheese, crackers, cured meats, and accompaniments you need for the perfect cheese board based on guest count, occasion, and appetite.","permalink":"https:\/\/onlineminitools.com\/cheese-board-calculator","logo_url":"https:\/\/onlineminitools.com\/tools\/cheese-board-calculator\/logo.svg"}'>
+    
+    <div class="flex items-center justify-center w-full" style="height: 360px;">
+    <div class="flex items-center justify-center w-20 h-20 rounded-2xl bg-slate-900 shadow-lg md:w-24 md:h-24" role="status" aria-label="Loading tool">
+        <div class="flex gap-0.5 font-heading text-2xl font-extrabold tracking-tight text-white md:text-3xl">
+            <span class="omt-loading-letter">O</span>
+            <span class="omt-loading-letter">M</span>
+            <span class="omt-loading-letter">T</span>
+        </div>
+    </div>
+</div>
+</div>
+        </div>
+
+
+        
+        <div class="grid grid-cols-4 gap-4 my-4 md:my-8">
+
+            <div class="w-full col-span-4 md:col-span-3">
+                <div style="min-height: 320px; width:100%; display:block;" class="w-full my-4 d-block">
+                    <ins style="display:inline-block; min-width:100%; max-width:970px; height:320px"
+                class="w-full h-full adsbygoogle" data-ad-client="ca-pub-1912506339651213" data-ad-slot="6523182990"
+                data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            </div>
+                                <div class="w-full px-2 my-6 prose md:prose-md lg:prose-lg max-w-prose md:my-10">
+                    
+    <h2>How to Plan the Perfect Cheese Board</h2>
+
+    <p>
+        Hosting a gathering with a cheese board is a wonderful way to entertain, but figuring out how much cheese to buy and what accompaniments to include can be tricky. Buy too little and your guests run out. Buy too much and you are left with expensive leftovers. Our Cheese Board Calculator takes the guesswork out of planning by calculating exact quantities based on your guest count, occasion type, appetite level, event duration, and dietary preferences.
+    </p>
+
+    <p>
+        Whether you are hosting a casual wine and cheese night, a holiday party, a picnic, or a brunch, this tool helps you build a perfectly proportioned board with the right balance of cheeses, crackers, cured meats, fruits, nuts, and olives.
+    </p>
+
+    <h3>How the Cheese Board Calculator Works</h3>
+
+    <p>
+        The calculator starts with a base cheese amount per person determined by the type of occasion. A cocktail party calls for about 3 ounces per person, while a wine and cheese night bumps that to 3.5 ounces since cheese is the main event. A pre-dinner appetizer setting uses 2 ounces per person since a full meal follows.
+    </p>
+
+    <p>
+        This base amount is then adjusted using an appetite multiplier. Light nibblers get 0.8x the base portion, average grazers receive the full amount, and generous portions use a 1.3x multiplier. The event duration also plays a role -- events longer than 2 hours get a 15 percent increase in food for each additional hour, ensuring your board stays stocked throughout the party.
+    </p>
+
+    <p>
+        Your dietary preference further refines the calculations. If you choose the no-meat (vegetarian) option, cured meats are replaced with 20 percent more cheese and 50 percent more fruits. The extra cheese option increases the cheese total by 30 percent, while the heavy fruits and veggies option doubles the fruit portion. The tool then splits the total cheese weight into the classic 40-35-25 ratio across hard, soft, and blue cheese varieties.
+    </p>
+
+    <h3>Cheese Selection and the Three-Category Breakdown</h3>
+
+    <p>
+        A well-rounded cheese board features a variety of textures, milk types, and flavor intensities. The calculator divides your total cheese into three categories to ensure variety and balance.
+    </p>
+
+    <p>
+        <strong>Hard Cheeses (40 percent):</strong> These aged, firm cheeses form the backbone of your board. They are easy to slice and pair well with almost everything. Examples include aged cheddar, Manchego, Gruyere, Comte, Parmigiano-Reggiano, and Gouda. Hard cheeses offer savory, nutty, and crystalline textures that contrast beautifully with soft cheeses.
+    </p>
+
+    <p>
+        <strong>Soft Cheeses (35 percent):</strong> Creamy, spreadable cheeses add richness and indulgence to the board. Classic choices include Brie, Camembert, triple-cream cheeses like Brillat-Savarin, and fresh chèvre (goat cheese). These cheeses pair wonderfully with fresh fruit, honey, and crusty bread.
+    </p>
+
+    <p>
+        <strong>Blue Cheeses (25 percent):</strong> Bold, pungent blue-veined cheeses provide a sharp contrast to the milder cheeses on the board. Popular options include Roquefort, Gorgonzola, Stilton, and Maytag Blue. A little blue cheese goes a long way, which is why this category is the smallest portion of the total.
+    </p>
+
+    <h3>Accompaniments and Pairing Suggestions</h3>
+
+    <p>
+        The magic of a great cheese board lies in the accompaniments that surround the cheeses. The calculator estimates quantities for five key accompaniments based on your guest count and settings.
+    </p>
+
+    <p>
+        <strong>Crackers and Bread:</strong> The calculator allocates half the total cheese weight in crackers. For 12 guests with 36 ounces of cheese, you would need about 18 ounces of crackers. Choose a mix of neutral water crackers, whole wheat crisps, and artisan breadsticks. Gluten-free options are widely available and work just as well.
+    </p>
+
+    <p>
+        <strong>Cured Meats:</strong> When included, the tool estimates 1.5 ounces of cured meats per person. Prosciutto, salami, soppressata, and chorizo are popular choices. Arrange them in loose folds or ribbons on the board for an elegant look. If you select the vegetarian option, these are replaced with extra cheese and fruits.
+    </p>
+
+    <p>
+        <strong>Fruits:</strong> The calculator uses 2 ounces of fresh and dried fruit per person (adjusted upward for the heavy fruits option). Fresh grapes, sliced apples, pears, dried apricots, and figs add sweetness and color. Seasonal fruit choices keep the board fresh and visually appealing.
+    </p>
+
+    <p>
+        <strong>Nuts and Olives:</strong> Nuts are estimated at about 0.3 ounces per person -- roughly a small handful per guest. Marcona almonds, candied pecans, and spiced walnuts add crunch. Olives are calculated at 3.5 pieces per person. A mix of green and black olives, or marinated olives with herbs, adds a briny, savory element.
+    </p>
+
+    <h3>Board Styles and Presentation</h3>
+
+    <p>
+        The calculator offers four board styles that influence the overall aesthetic and serving suggestion. The Classic European style emphasizes traditional cheese selections with simple, elegant accompaniments. The Rustic Farmhouse style focuses on hearty breads, chutneys, and a more casual, abundant arrangement. The Modern Minimalist style keeps the board clean and deliberate with fewer, higher-quality components. The Luxury or Premium option suggests upgraded ingredients like truffle-infused cheeses, prosciutto di Parma, and artisanal crackers.
+    </p>
+
+    <p>
+        The tool also estimates how many service boards you need based on the number of guests. One standard board (roughly 12 by 16 inches) serves about 8 people. For larger parties, multiple boards or platters are recommended to prevent overcrowding and make serving easier for guests.
+    </p>
+
+    <h3>Budget Planning</h3>
+
+    <p>
+        Cheese boards can range from an affordable weeknight snack to an extravagant centerpiece. The optional budget per person field allows you to enter a cost target, and the tool calculates the total estimated cost for the board. This helps you plan your shopping list and adjust portions or ingredient quality to stay within budget.
+    </p>
+
+    <h3>Related Tools</h3>
+
+    <p>
+        If you are planning a larger spread, our <a data-link_type="tool_link" href="/onlineminitools-mirror/bbq-calculator">BBQ Calculator</a> helps you plan meat, sides, and drinks for cookouts and tailgates. For the perfect wine pairing with your cheese board, check out the Sous Vide Calculator for precision cooking tips. Need to convert between measurement units for recipes? Use the <a data-link_type="tool_link" href="/onlineminitools-mirror/cooking-converter">Cooking Converter</a> to switch between cups, tablespoons, milliliters, and more. For scaling baked goods to serve alongside your cheese board, the <a data-link_type="tool_link" href="/onlineminitools-mirror/baking-pan-size-converter">Baking Pan Size Converter</a> is a great resource. And if you are planning a pizza-themed gathering instead, our Pizza Party Planner estimates exactly how many pizzas to order.
+    </p>
+
+    <section class="relative w-full">
+    <h2 class="text-xl">
+        Frequently Asked Questions
+    </h2>
+    <div class="grid mx-auto mt-4 divide-y divide-neutral-200">
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                How much cheese per person should I put on a cheese board?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                The amount depends on the occasion and appetite. For a cocktail party, plan on 3 ounces of cheese per person. For a wine and cheese night where cheese is the main focus, use 3.5 ounces per person. For a pre-dinner appetizer, 2 ounces per person is sufficient since a meal follows. The Cheese Board Calculator adjusts these base amounts based on your appetite level and event duration.
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                How many different cheeses should I include on a board?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                A classic cheese board features 3 to 5 cheeses. The calculator splits your total cheese weight into three categories: hard cheeses (40 percent), soft cheeses (35 percent), and blue cheeses (25 percent). This ensures variety in texture and flavor. For small boards serving 2 to 4 people, stick to 3 cheeses. For larger boards serving 8 or more, 4 to 5 cheeses work well.
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                Should I take cheese out of the fridge before serving?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                Yes. Cheese should be served at room temperature for the best flavor and texture. Remove hard cheeses from the refrigerator 30 to 45 minutes before serving, and soft cheeses about 20 to 30 minutes before. This allows the fats to soften and the aromas to develop fully. The calculator includes an event duration adjustment so you can plan your prep timeline accordingly.
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                How do I build a vegetarian cheese board?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                Select the "No Cured Meats (Vegetarian)" option in the calculator. The tool automatically replaces cured meats with 20 percent more cheese and 50 percent more fruits. You can also choose the "Extra Cheese, Less Accompaniments" option to lean even more heavily into the cheeses. For vegetarian boards, add extra nuts, dried fruits, honey, and fig jam to fill the space typically occupied by meats.
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                How many boards do I need for a large party?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                The calculator recommends one standard cheese board (roughly 12 by 16 inches) for every 8 guests. For 20 guests, you would need 3 boards. Using multiple boards prevents overcrowding, makes it easier for guests to reach food, and allows you to create different cheese and accompaniment combinations on each board.
+             </p>
+</details>
+
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">
+                How do I keep a cheese board from drying out during a long event?
+            </span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">
+                The calculator accounts for events longer than 2 hours by adding 15 percent more food for each additional hour. To keep cheese fresh, cut and arrange the board in stages. Start with a fully stocked board, then replenish with fresh cuts every hour or so. Cover cheeses with slightly damp cheese paper or a clean kitchen towel between stages to prevent them from drying out.
+             </p>
+</details>
+    </div>
+</section>
+    
+                </div>
+            </div>
+
+
+            <div class="col-span-4 md:col-span-1">
+                <div class="sticky top-20 space-y-6">
+    <div>
+        <h3 class="font-heading text-sm font-semibold tracking-wider text-slate-500 uppercase">Related Tools</h3>
+        <div class="flex flex-col gap-1.5 mt-3">
+                            <a href="/onlineminitools-mirror/lymphocyte-count-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/lymphocyte-count-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Lymphocyte Count Calculator icon" loading="lazy">
+                    <span class="truncate">Lymphocyte Count Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/sperm-analysis-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/sperm-analysis-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Sperm Analysis Calculator icon" loading="lazy">
+                    <span class="truncate">Sperm Analysis Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/sharpen-image"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/sharpen-image/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Sharpen Image icon" loading="lazy">
+                    <span class="truncate">Sharpen Image</span>
+                </a>
+                            <a href="/onlineminitools-mirror/random-tsv-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-tsv-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random TSV Generator icon" loading="lazy">
+                    <span class="truncate">Random TSV Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/perfect-pancake-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/perfect-pancake-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Perfect Pancake Calculator icon" loading="lazy">
+                    <span class="truncate">Perfect Pancake Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/apply-dithering-to-image"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/apply-dithering-to-image/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Apply Dithering to Image icon" loading="lazy">
+                    <span class="truncate">Apply Dithering to Image</span>
+                </a>
+                            <a href="/onlineminitools-mirror/rabbit-cage-size-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/rabbit-cage-size-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Rabbit Cage Size Calculator icon" loading="lazy">
+                    <span class="truncate">Rabbit Cage Size Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/average-triathlon-finish-times-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/average-triathlon-finish-times-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Average Triathlon Finish Times Calculator icon" loading="lazy">
+                    <span class="truncate">Average Triathlon Finish Times Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/octal-to-ip-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/octal-to-ip-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Octal to IP Converter icon" loading="lazy">
+                    <span class="truncate">Octal to IP Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/tube-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/tube-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Tube Calculator icon" loading="lazy">
+                    <span class="truncate">Tube Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/http-message-parser"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/http-message-parser/logo.svg" class="w-6 h-6 flex-shrink-0" alt="HTTP Message Parser icon" loading="lazy">
+                    <span class="truncate">HTTP Message Parser</span>
+                </a>
+                            <a href="/onlineminitools-mirror/tennis-balls-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/tennis-balls-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Tennis Balls Calculator icon" loading="lazy">
+                    <span class="truncate">Tennis Balls Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/lottery-number-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/lottery-number-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Lottery Number Generator icon" loading="lazy">
+                    <span class="truncate">Lottery Number Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/state-tax-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/state-tax-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="State Tax Calculator icon" loading="lazy">
+                    <span class="truncate">State Tax Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/dog-water-intake-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/dog-water-intake-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Dog Water Intake Calculator icon" loading="lazy">
+                    <span class="truncate">Dog Water Intake Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/brick-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/brick-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Brick Calculator icon" loading="lazy">
+                    <span class="truncate">Brick Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/log-base-2-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/log-base-2-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Log Base 2 Calculator icon" loading="lazy">
+                    <span class="truncate">Log Base 2 Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/power-factor-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/power-factor-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Power Factor Calculator icon" loading="lazy">
+                    <span class="truncate">Power Factor Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/waist-to-height-ratio-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/waist-to-height-ratio-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Waist to Height Ratio Calculator icon" loading="lazy">
+                    <span class="truncate">Waist to Height Ratio Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/distance-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/distance-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Distance Calculator icon" loading="lazy">
+                    <span class="truncate">Distance Calculator</span>
+                </a>
+                    </div>
+    </div>
+
+    <div>
+        <h3 class="font-heading text-sm font-semibold tracking-wider text-slate-500 uppercase">Recent Visits</h3>
+        <div class="flex flex-col gap-1.5 mt-3 recentlyVisitedToolsContainer"></div>
+    </div>
+
+    
+    </div>
+            </div>
+        </div>
+
+        <div style="min-height: 400px; width:100%; display:block;" class="w-full my-4 d-block">
+                    <ins style="display:inline-block; min-width:100%; max-width:970px; height:400px"
+                class="w-full h-full adsbygoogle" data-ad-client="ca-pub-1912506339651213" data-ad-slot="8971880539"
+                data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            </div>
+
+    </main>
+
+
+    <footer class="border-t border-stone-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-12">
+            <div class="xl:col-span-4">
+                <a href="/" aria-label="Go home" title="OnlineMiniTools" class="inline-flex max-w-full items-center gap-2.5">
+                    <img src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
+                    <span class="min-w-0 [overflow-wrap:anywhere] font-heading text-lg font-bold text-slate-900">
+                        Online<span class="text-primary-600">mini</span>Tools
+                    </span>
+                </a>
+                <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
+                    Your ultimate destination for a wide range of web-based tools, all available for free. Simple, fast, and designed for everyday tasks.
+                </p>
+            </div>
+
+            <div class="xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Top Categories</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Developer Tools
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Math Calculators
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Finance Calculators
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/onlineminitools-mirror/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Encoding &amp; Encryption
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Unit Converters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                            <span>View all categories</span>
+                            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="xl:col-span-2">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Explore</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Blog
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Favorites
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Tool Requests
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Browser Extension
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://financecalckit.com/"
+                            target="_blank"
+                            rel="noopener"
+                            class="inline-flex items-center gap-1.5 text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            <span>Finance Calc Kit</span>
+                            <svg class="h-3 w-3 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                            </svg>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="min-w-0 xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Contact</h3>
+                <p class="mt-4 text-sm leading-relaxed text-slate-600">
+                    Reach out anytime for support, tool ideas, or partnership inquiries.
+                </p>
+                <a href="/cdn-cgi/l/email-protection#a6c7c2cbcfc8e6c9c8cacfc8c3cbcfc8cfd2c9c9cad588c5c9cb" class="mt-3 inline-flex max-w-full items-center gap-2 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-sm font-semibold text-primary-700 transition-colors hover:border-primary-300 hover:bg-primary-100" aria-label="Email admin@onlineminitools.com">
+                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                    </svg>
+                    <span class="min-w-0 break-all"><span class="__cf_email__" data-cfemail="1776737a7e795778797b7e79727a7e797e6378787b643974787a">[email&#160;protected]</span></span>
+                </a>
+                <a href="/onlineminitools-mirror/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                    <span>Use the contact form</span>
+                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-6 text-sm lg:flex-row">
+            <p class="text-slate-600">
+                &copy; 2026
+                <a href="/onlineminitools-mirror" class="font-medium text-primary-600 hover:text-primary-700">
+                    OnlineMiniTools
+                </a>. All rights reserved.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <span class="text-slate-600" title="app version">
+                    v1.32.0
+                </span>
+            </div>
+
+            <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <li>
+                    <a href="/onlineminitools-mirror/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Disclaimer
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Privacy Policy
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        globalThis.process = globalThis.process || {
+            env: { NODE_ENV: 'production' },
+            cwd: () => '/',
+            browser: true,
+            version: '',
+            versions: {},
+            hrtime: (time) => {
+                const now = performance.now() / 1000;
+
+                if (!time) {
+                    const seconds = Math.floor(now);
+                    const nanoseconds = Math.floor((now - seconds) * 1e9);
+                    return [seconds, nanoseconds];
+                }
+
+                const elapsed = now - (time[0] + time[1] / 1e9);
+                const seconds = Math.floor(elapsed);
+                const nanoseconds = Math.floor((elapsed - seconds) * 1e9);
+
+                return [seconds, nanoseconds];
+            },
+        };
+    </script>
+    <link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/lazy-search-images-C1JnRZbe.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><script type="module" src="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" data-navigate-track="reload" data-cfasync="false"></script>        <link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/cheese-board-calculator-B9xaHDaN.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/rolldown-runtime-BCiCTKAo.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/jsx-runtime-B2ExMGYk.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Input-Dr9wXVXA.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/CheckIcon-C5kmvMH-.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/DocumentDuplicateIcon-ChDG1xjJ.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/EyeSlashIcon-DtnbDvhL.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/EyeIcon-DpPfDNNX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Label-3Q80F3IX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/controlStyles-DdwWFlm2.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/bundle-mjs-oQ4Y14yp.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Select-XOYaq_7P.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Right-BAFGYpFE.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/RenderTool-CqGg35qI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/react-toastify.esm-DkPqw72L.js" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" data-navigate-track="reload" /><script type="module" src="/onlineminitools-mirror/build/assets/cheese-board-calculator-B9xaHDaN.js" data-navigate-track="reload" data-cfasync="false"></script>    <script>
+        (function() {
+            if (window.__adsenseScriptRequested) {
+                return;
+            }
+
+            var scriptUrl =
+                'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1912506339651213';
+
+            function loadAdSense() {
+                if (window.__adsenseScriptRequested) {
+                    return;
+                }
+
+                window.__adsenseScriptRequested = true;
+
+                var script = document.createElement('script');
+                script.src = scriptUrl;
+                script.async = true;
+                script.crossOrigin = 'anonymous';
+                script.setAttribute('data-overlays', 'bottom');
+                document.head.appendChild(script);
+            }
+
+            ['scroll', 'touchstart', 'keydown', 'mousemove'].forEach(function(eventName) {
+                window.addEventListener(eventName, loadAdSense, {
+                    passive: true,
+                    once: true
+                });
+            });
+
+            if ('requestIdleCallback' in window) {
+                requestIdleCallback(loadAdSense, {
+                    timeout: 4000
+                });
+            } else {
+                window.addEventListener('load', function() {
+                    setTimeout(loadAdSense, 3000);
+                }, {
+                    once: true
+                });
+            }
+        })();
+    </script>
+    <script src="/onlineminitools-mirror/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
+</body>
+
+</html>

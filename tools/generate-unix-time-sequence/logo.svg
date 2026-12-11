@@ -1,0 +1,39 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Clock face -->
+    <circle cx="32" cy="32" r="20" fill="white" stroke="#1E40AF" stroke-width="1" />
+
+    <!-- Clock hands -->
+    <line x1="32" y1="32" x2="32" y2="20" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" />
+    <line x1="32" y1="32" x2="38" y2="32" stroke="#1E40AF" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Center dot -->
+    <circle cx="32" cy="32" r="2" fill="#1E40AF" />
+
+    <!-- Numbers on clock -->
+    <text x="32" y="16" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#1E40AF">12</text>
+    <text x="48" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#1E40AF">3</text>
+    <text x="32" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#1E40AF">6</text>
+    <text x="16" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#1E40AF">9</text>
+
+    <!-- Sequence indicators (dots) -->
+    <circle cx="8" cy="8" r="2" fill="#10B981" />
+    <circle cx="16" cy="8" r="2" fill="#10B981" />
+    <circle cx="24" cy="8" r="2" fill="#10B981" />
+    <circle cx="40" cy="8" r="2" fill="#10B981" />
+    <circle cx="48" cy="8" r="2" fill="#10B981" />
+    <circle cx="56" cy="8" r="2" fill="#10B981" />
+
+    <circle cx="8" cy="56" r="2" fill="#10B981" />
+    <circle cx="16" cy="56" r="2" fill="#10B981" />
+    <circle cx="24" cy="56" r="2" fill="#10B981" />
+    <circle cx="40" cy="56" r="2" fill="#10B981" />
+    <circle cx="48" cy="56" r="2" fill="#10B981" />
+    <circle cx="56" cy="56" r="2" fill="#10B981" />
+</svg>

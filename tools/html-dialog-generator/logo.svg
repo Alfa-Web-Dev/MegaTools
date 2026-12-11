@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#F8FAFC"/>
+  <rect x="12" y="18" width="40" height="30" rx="4" fill="#E2E8F0" stroke="#64748B" stroke-width="2"/>
+  <rect x="18" y="24" width="28" height="8" rx="2" fill="#94A3B8"/>
+  <circle cx="32" cy="40" r="4" fill="#475569"/>
+  <text x="32" y="58" text-anchor="middle" font-size="6" font-family="ui-sans-serif" fill="#334155">&lt;dialog&gt;</text>
+</svg>

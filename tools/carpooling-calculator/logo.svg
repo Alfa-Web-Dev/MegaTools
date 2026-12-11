@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="20" fill="#E0F2FE"/>
+  <!-- Car body -->
+  <path d="M12 60 L18 42 L22 40 L28 36 L72 36 L78 40 L82 42 L88 60 L85 62 L82 64 L78 64 L76 60 L24 60 L22 64 L18 64 L15 62 L12 60Z" fill="#0EA5E9" stroke="#0284C7" stroke-width="2"/>
+  <!-- Windshield -->
+  <path d="M30 38 L26 58 L42 58 L42 38Z" fill="#BAE6FD" opacity="0.6" stroke="#0284C7" stroke-width="1.5"/>
+  <!-- Rear window -->
+  <path d="M70 38 L74 58 L58 58 L58 38Z" fill="#BAE6FD" opacity="0.6" stroke="#0284C7" stroke-width="1.5"/>
+  <!-- Roof -->
+  <rect x="42" y="34" width="16" height="8" rx="2" fill="#0284C7"/>
+  <!-- Wheels -->
+  <circle cx="28" cy="64" r="8" fill="#1E293B"/>
+  <circle cx="28" cy="64" r="4" fill="#64748B"/>
+  <circle cx="72" cy="64" r="8" fill="#1E293B"/>
+  <circle cx="72" cy="64" r="4" fill="#64748B"/>
+  <!-- People icons -->
+  <circle cx="48" cy="28" r="4" fill="#F97316"/>
+  <circle cx="60" cy="28" r="4" fill="#22C55E"/>
+  <circle cx="36" cy="28" r="4" fill="#A855F7"/>
+  <!-- Dollar sign -->
+  <text x="50" y="78" text-anchor="middle" font-size="12" font-weight="bold" fill="#16A34A">$</text>
+</svg>

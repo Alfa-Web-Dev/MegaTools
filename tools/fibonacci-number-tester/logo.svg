@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gradient background -->
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="url(#bgGrad)"/>
+  <!-- Fibonacci spiral using quarter-circle arcs -->
+  <!-- Start at center (32,40), spiral outward -->
+  <!-- Radius 4: bottom-left quarter -->
+  <path d="M 32 44 A 4 4 0 0 0 28 40" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Radius 4: top-right small -->
+  <path d="M 28 40 A 4 4 0 0 0 32 36" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Radius 8: bottom-right quarter -->
+  <path d="M 32 36 A 8 8 0 0 1 40 44" stroke="white" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  <!-- Radius 12: top quarter -->
+  <path d="M 40 44 A 12 12 0 0 1 28 32" stroke="white" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+  <!-- Radius 20: right quarter -->
+  <path d="M 28 32 A 20 20 0 0 1 48 52" stroke="white" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <!-- Sequence dots: 1, 1, 2, 3, 5 -->
+  <circle cx="10" cy="54" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="15" cy="54" r="1.5" fill="white" opacity="0.9"/>
+  <circle cx="21" cy="54" r="2" fill="white" opacity="0.9"/>
+  <circle cx="28" cy="54" r="2.5" fill="white" opacity="0.9"/>
+  <circle cx="36" cy="54" r="3" fill="white"/>
+  <!-- "Fib" text label -->
+  <text x="8" y="18" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="white">Fib</text>
+  <!-- Question mark -->
+  <text x="44" y="22" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="white" opacity="0.9">?</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+    
+    <!-- Link chain icon -->
+    <path d="M 20 28 L 24 28 L 24 32 L 20 32 Z" fill="#1976D2"/>
+    <path d="M 24 28 L 28 28 L 28 32 L 24 32 Z" fill="#1976D2" opacity="0.5"/>
+    <path d="M 28 28 L 32 28 L 32 32 L 28 32 Z" fill="#1976D2" opacity="0.3"/>
+    
+    <path d="M 32 28 L 36 28 L 36 32 L 32 32 Z" fill="#1976D2" opacity="0.3"/>
+    <path d="M 36 28 L 40 28 L 40 32 L 36 32 Z" fill="#1976D2" opacity="0.5"/>
+    <path d="M 40 28 L 44 28 L 44 32 L 40 32 Z" fill="#1976D2"/>
+    
+    <!-- HTML tag brackets -->
+    <path d="M 18 40 L 22 40 L 22 44 L 20 44 L 20 42 L 18 42 Z" fill="#1976D2"/>
+    <path d="M 46 40 L 50 40 L 50 42 L 48 42 L 48 44 L 46 44 Z" fill="#1976D2"/>
+    
+    <!-- "a" text -->
+    <text x="32" y="52" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#1976D2" text-anchor="middle">a</text>
+</svg>

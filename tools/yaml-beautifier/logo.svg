@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- YAML representation (Y with formatting lines) -->
+    <path d="M32 12 L24 28 L32 28 L40 28 L32 12 Z" fill="#FF6B6B" stroke="#E63946" stroke-width="1.5"/>
+    <path d="M24 28 L24 44" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round"/>
+    <path d="M40 28 L40 44" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- Formatting/beautification lines -->
+    <line x1="16" y1="48" x2="48" y2="48" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round"/>
+    <line x1="18" y1="52" x2="46" y2="52" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round"/>
+    <line x1="20" y1="56" x2="44" y2="56" stroke="#4ECDC4" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- Sparkle/beautify icon -->
+    <circle cx="48" cy="16" r="3" fill="#FFD93D"/>
+    <path d="M48 12 L48 20 M44 16 L52 16" stroke="#FFD93D" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

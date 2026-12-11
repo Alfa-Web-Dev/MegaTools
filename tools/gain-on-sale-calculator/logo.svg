@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <rect width="80" height="80" rx="16" fill="#FFF3E0"/>
+  <rect x="14" y="28" width="52" height="32" rx="4" fill="#fff" stroke="#E65100" stroke-width="2"/>
+  <path d="M14 36 L66 36" stroke="#FFF3E0" stroke-width="1"/>
+  <rect x="20" y="30" width="20" height="4" rx="1" fill="#4CAF50"/>
+  <rect x="44" y="30" width="16" height="4" rx="1" fill="#EF5350"/>
+  <path d="M24 44 L30 50 L36 44 L42 50 L48 44 L54 50 L58 44" stroke="#E65100" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="30" cy="50" r="2" fill="#4CAF50"/>
+  <circle cx="42" cy="50" r="2" fill="#EF5350"/>
+  <circle cx="54" cy="50" r="2" fill="#4CAF50"/>
+  <path d="M30 56 L40 52 L50 56" stroke="#E65100" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="68" text-anchor="middle" font-size="8" fill="#E65100" font-family="monospace">GOS = SP - AB</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="hexRomanBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+    <!-- Accent Gradient -->
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="90" height="90" x="5" y="5" rx="20" fill="url(#hexRomanBg)" />
+
+  <!-- Stylized Large "X" and "V" (Roman Numeral Indicators) -->
+  <path d="M 24,24 L 44,56 L 24,88 M 44,24 L 24,56 L 44,88" fill="none" stroke="#FFFFFF" stroke-dasharray="0" stroke-width="6" stroke-linecap="round" opacity="0.3" />
+  
+  <path d="M 52,24 L 64,52 L 76,24" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  
+  <path d="M 68,52 L 80,84 L 92,52" fill="none" stroke="url(#accentGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Code/Hex Text Label overlay at the bottom -->
+  <text x="32" y="74" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="900" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.5">0x</text>
+  
+  <!-- Right arrow pointing to Roman output -->
+  <path d="M 44,50 L 58,50 M 52,44 L 58,50 L 52,56" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

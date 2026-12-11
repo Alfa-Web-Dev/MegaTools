@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#faf5ff"/>
+  <text x="14" y="38" font-size="14" font-weight="700" fill="#7c3aed" font-family="system-ui,sans-serif">pt</text>
+  <path d="M30 32h14" stroke="#a78bfa" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 28l6 4-6 4" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linejoin="round"/>
+  <text x="14" y="54" font-size="14" font-weight="700" fill="#4c1d95" font-family="system-ui,sans-serif">px</text>
+</svg>

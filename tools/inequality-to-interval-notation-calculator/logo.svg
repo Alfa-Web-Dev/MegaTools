@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+    <rect width="128" height="128" rx="28" fill="#10B981"/>
+    <!-- Number line horizontal axis -->
+    <line x1="18" y1="64" x2="110" y2="64" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="114,64 104,59 104,69" fill="#FFFFFF"/>
+    <polygon points="14,64 24,59 24,69" fill="#FFFFFF"/>
+    <!-- Shaded interval segment -->
+    <line x1="42" y1="64" x2="86" y2="64" stroke="#FDE047" stroke-width="8" stroke-linecap="round"/>
+    <!-- Endpoints: left closed dot, right open circle -->
+    <circle cx="42" cy="64" r="8" fill="#F59E0B" stroke="#FFFFFF" stroke-width="3"/>
+    <circle cx="86" cy="64" r="8" fill="#10B981" stroke="#FFFFFF" stroke-width="3.5"/>
+    <!-- Interval brackets graphic overlay [ ) -->
+    <path d="M36 34 H30 V94 H36" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    <path d="M92 34 C100 48 100 80 92 94" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+</svg>

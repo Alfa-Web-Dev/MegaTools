@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+    <defs>
+        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#06B6D4" />
+            <stop offset="100%" stop-color="#4F46E5" />
+        </linearGradient>
+    </defs>
+    <!-- Background Circle -->
+    <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+    
+    <!-- Graphic Elements -->
+    <g stroke="#ffffff" stroke-width="16" stroke-linecap="round" fill="none">
+        <!-- Ampersand Sign -->
+        <text x="256" y="290" font-family="'Courier New', Courier, monospace" font-size="190" font-weight="900" fill="#ffffff" text-anchor="middle">&amp;</text>
+        
+        <!-- Hex values floating -->
+        <circle cx="100" cy="120" r="35" fill="none" stroke="#ffffff" stroke-width="8" />
+        <circle cx="412" cy="120" r="35" fill="none" stroke="#ffffff" stroke-width="8" />
+        <circle cx="100" cy="360" r="35" fill="none" stroke="#ffffff" stroke-width="8" />
+        <circle cx="412" cy="360" r="35" fill="none" stroke="#ffffff" stroke-width="8" />
+    </g>
+    
+    <!-- Floating Hex text inside circles -->
+    <text x="100" y="132" font-family="'Courier New', Courier, monospace" font-size="36" font-weight="900" fill="#ffffff" text-anchor="middle">1</text>
+    <text x="412" y="132" font-family="'Courier New', Courier, monospace" font-size="36" font-weight="900" fill="#ffffff" text-anchor="middle">0</text>
+    <text x="100" y="372" font-family="'Courier New', Courier, monospace" font-size="36" font-weight="900" fill="#ffffff" text-anchor="middle">0</text>
+    <text x="412" y="372" font-family="'Courier New', Courier, monospace" font-size="36" font-weight="900" fill="#ffffff" text-anchor="middle">0</text>
+
+    <!-- Bottom Text -->
+    <text x="256" y="440" font-family="'Courier New', Courier, monospace" font-size="64" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="4">BITWISE AND</text>
+</svg>

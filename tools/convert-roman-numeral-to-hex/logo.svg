@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+    <!-- Definitions for gradients and drop shadows -->
+    <defs>
+        <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#4F46E5" />
+            <stop offset="100%" stop-color="#06B6D4" />
+        </linearGradient>
+        <linearGradient id="text-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF" />
+            <stop offset="100%" stop-color="#E0F2FE" />
+        </linearGradient>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+            <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.15" />
+        </filter>
+    </defs>
+
+    <!-- Background circle with smooth gradient -->
+    <rect width="512" height="512" rx="128" fill="url(#bg-grad)" />
+
+    <!-- Overlapping abstract geometric path representing translation/conversion -->
+    <path d="M120 180 L392 180 M256 120 L256 392" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="24" stroke-linecap="round" />
+
+    <!-- Roman numeral element "X" in a majestic serif style -->
+    <g filter="url(#shadow)">
+        <text x="180" y="290" font-family="'Times New Roman', Georgia, serif" font-size="140" font-weight="900" fill="url(#text-grad)" text-anchor="middle">X</text>
+    </g>
+
+    <!-- Transfer Arrow -->
+    <g filter="url(#shadow)">
+        <path d="M226 256 L286 256 M266 236 L286 256 L266 276" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Hexadecimal prefix element "0x" -->
+    <g filter="url(#shadow)">
+        <text x="340" y="290" font-family="'Courier New', monospace, sans-serif" font-size="110" font-weight="bold" fill="#F0FDFA" text-anchor="middle">0x</text>
+    </g>
+
+    <!-- Subtitle decoration -->
+    <text x="256" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="bold" fill="#E0F2FE" letter-spacing="4" text-anchor="middle">ROMAN ➔ HEX</text>
+</svg>

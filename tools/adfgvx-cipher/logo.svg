@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Steel Blue/Navy Background -->
+  <rect width="100" height="100" rx="20" fill="url(#bg-gradient)" />
+  
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A8A" />
+      <stop offset="50%" stop-color="#1D4ED8" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    
+    <!-- Highlight cell gradient -->
+    <linearGradient id="glow-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- 6x6 Matrix Layout (A, D, F, G, V, X) -->
+  <!-- Outer grid frame -->
+  <rect x="22" y="22" width="56" height="56" rx="6" fill="none" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="2" />
+  
+  <!-- Grid Lines -->
+  <!-- Horizontal -->
+  <line x1="22" y1="31.3" x2="78" y2="31.3" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="22" y1="40.6" x2="78" y2="40.6" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="22" y1="50.0" x2="78" y2="50.0" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="22" y1="59.3" x2="78" y2="59.3" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="22" y1="68.6" x2="78" y2="68.6" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  
+  <!-- Vertical -->
+  <line x1="31.3" y1="22" x2="31.3" y2="78" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="40.6" y1="22" x2="40.6" y2="78" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="50.0" y1="22" x2="50.0" y2="78" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="59.3" y1="22" x2="59.3" y2="78" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+  <line x1="68.6" y1="22" x2="68.6" y2="78" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1" />
+
+  <!-- Headers: A D F G V X on the outer border -->
+  <!-- Top Headers -->
+  <text x="26.6" y="16" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">A</text>
+  <text x="36.0" y="16" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">D</text>
+  <text x="45.3" y="16" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">F</text>
+  <text x="54.6" y="16" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">G</text>
+  <text x="64.0" y="16" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">V</text>
+  <text x="73.3" y="16" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">X</text>
+
+  <!-- Left Headers -->
+  <text x="14" y="29.0" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">A</text>
+  <text x="14" y="38.3" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">D</text>
+  <text x="14" y="47.6" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">F</text>
+  <text x="14" y="57.0" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">G</text>
+  <text x="14" y="66.3" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">V</text>
+  <text x="14" y="75.6" font-family="sans-serif" font-size="7" font-weight="bold" fill="#F8FAFC" fill-opacity="0.9" text-anchor="middle">X</text>
+
+  <!-- Fractionating Highlights showing mapping of a character & digit -->
+  <!-- Target Cell highlight at row V (66.3), col G (54.6) -->
+  <rect x="51" y="60.3" width="7.3" height="7.3" rx="1.5" fill="url(#glow-gradient)" />
+  <text x="54.6" y="66" font-family="monospace" font-size="5.5" font-weight="bold" fill="#1E293B">9</text>
+
+  <!-- Highlight coordinates lines showing mapping -->
+  <!-- Horizontal map line -->
+  <line x1="22" y1="64" x2="51" y2="64" stroke="#FBBF24" stroke-width="1.2" />
+  <!-- Vertical map line -->
+  <line x1="54.6" y1="22" x2="54.6" y2="60.3" stroke="#FBBF24" stroke-width="1.2" stroke-dasharray="2 1" />
+
+  <!-- Sample digit and character placements inside grid -->
+  <text x="26.6" y="28" font-family="monospace" font-size="5.5" fill="#F8FAFC" fill-opacity="0.6" text-anchor="middle">7</text>
+  <text x="36" y="47" font-family="monospace" font-size="5.5" fill="#F8FAFC" fill-opacity="0.6" text-anchor="middle">M</text>
+  <text x="45.3" y="38" font-family="monospace" font-size="5.5" fill="#F8FAFC" fill-opacity="0.6" text-anchor="middle">1</text>
+  <text x="64" y="28" font-family="monospace" font-size="5.5" fill="#F8FAFC" fill-opacity="0.6" text-anchor="middle">Z</text>
+  <text x="73.3" y="66" font-family="monospace" font-size="5.5" fill="#F8FAFC" fill-opacity="0.6" text-anchor="middle">B</text>
+
+  <!-- Transposition layout representation at the bottom -->
+  <g transform="translate(0, 8)">
+    <rect x="25" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.3" />
+    <rect x="36" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.2" />
+    <rect x="47" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.4" />
+    <rect x="58" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.2" />
+    <rect x="69" y="78" width="8" height="6" rx="1" fill="#FFFFFF" fill-opacity="0.3" />
+    
+    <!-- Arrows showing sorting swap -->
+    <path d="M 31 81 Q 40 85, 47 81" fill="none" stroke="#60A5FA" stroke-width="1" marker-end="url(#arrow)" />
+  </g>
+</svg>

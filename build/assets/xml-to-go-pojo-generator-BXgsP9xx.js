@@ -1,0 +1,18 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./ArrowPathIcon-CsrNgr2b.js";import{t as i}from"./Textarea-D63d2z2u.js";import{t as a}from"./Button-DIFakc1b.js";import{t as o}from"./Input-Dr9wXVXA.js";import{n as s,r as c,t as l}from"./Right-BAFGYpFE.js";import{t as u}from"./RenderTool-CqGg35qI.js";import{n as d}from"./useUrlSyncedState-DLqj5Qnw.js";import{t as f}from"./XMLParser-CAcsqrRq.js";var p=e(t(),1),m=n(),h=`<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+  <book id="bk101">
+    <title>XML Developer's Guide</title>
+    <author>Gambardella, Matthew</author>
+    <price>44.95</price>
+    <available>true</available>
+  </book>
+  <book id="bk102">
+    <title>Midnight Rain</title>
+    <author>Ralls, Kim</author>
+    <price>5.95</price>
+    <available>false</available>
+  </book>
+</bookstore>`;function g(e){return e.replace(/[^a-zA-Z0-9]+/g,` `).trim().split(/\s+/).filter(Boolean).map(e=>e.charAt(0).toUpperCase()+e.slice(1)).join(``)}function _(e){return e===`#text`?`Text`:e.startsWith(`@_`)?e.slice(2):e}function v(e){return e==null?`interface{}`:typeof e==`boolean`?`bool`:typeof e==`number`?Number.isInteger(e)?`int64`:`float64`:typeof e==`string`?/^(true|false)$/i.test(e)?`bool`:/^-?\d+$/.test(e)?`int64`:/^-?\d+\.\d+$/.test(e)?`float64`:`string`:`interface{}`}function y(e){let t=new f({ignoreAttributes:!1,attributeNamePrefix:`@_`,textNodeName:`#text`,parseAttributeValue:!0,parseTagValue:!0,trimValues:!0,arrayMode:!1}).parse(e.trim());t&&typeof t==`object`&&`?xml`in t&&delete t[`?xml`];let n=Object.keys(t||{});return n.length===1?t[n[0]]:t}var b={className:{default:`Bookstore`,type:`string`}};function x(){let{state:e,setField:t,reset:n}=d(b),{className:u}=e,[f,x]=(0,p.useState)(``),S=(0,p.useMemo)(()=>{if(!f.trim())return``;try{let e=y(f);if(!e||typeof e==`object`&&Object.keys(e).length===0)return`// Parsed XML is empty. Check your document has a root element.`;let t=Array.isArray(e)?{items:e}:e,n=g(u)||`RootModel`,r=new Map,i=[],a=e=>{r.has(e)||(r.set(e,[]),i.push(e))},o=(e,t,n)=>{if(Array.isArray(e)){if(e.length===0)return`[]interface{}`;let r=e.find(e=>e!=null);return r===void 0?`[]interface{}`:`[]${o(r,t,n)}`}if(e&&typeof e==`object`){let r=g(`${n}_${_(t)}`)||`NestedObject`;return s(r,e),r}return v(e)},s=(e,t)=>{a(e);let n=r.get(e);Object.entries(t).forEach(([t,r])=>{let i=g(_(t))||`Field`,a=o(r,t,e);n.push({fieldName:i,goType:a})})};return s(n,t),`package main\n\n${i.slice().reverse().map(e=>{let t=r.get(e)||[];return`type ${e} struct {\n${t.length?t.map(e=>`\t${e.fieldName} ${e.goType}`).join(`
+`):`	// no fields`}\n}`}).join(`
+
+`)}\n`}catch(e){return`// Invalid XML: ${e instanceof Error?e.message:String(e)}`}},[u,f]);return(0,m.jsxs)(c,{children:[(0,m.jsx)(s,{children:(0,m.jsxs)(`div`,{className:`flex flex-col gap-4 w-full`,children:[(0,m.jsx)(o,{label:`Root Struct Name`,value:u,onChange:e=>t(`className`,e.target.value)}),(0,m.jsx)(i,{label:`XML Input`,rows:18,language:`xml`,value:f,onChange:e=>x(e.target.value),sample:h,showFileUploadButton:!0,fileUploadAccepts:`.xml,text/xml,application/xml`,placeholder:`Paste XML here...`,name:`xml-input`}),(0,m.jsx)(a,{type:`button`,variant:`outline`,icon:r,onClick:n,fullWidth:!0,children:`Reset`})]})}),(0,m.jsx)(l,{children:(0,m.jsx)(i,{label:`Go Output`,rows:18,language:`go`,value:S,readOnly:!0,showFileUploadButton:!1,downloadFileName:`models.go`,name:`go-output`,placeholder:`Generated Go structs will appear here...`})})]})}u(x);

@@ -1,0 +1,32 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2" />
+
+    <!-- JPG image icon -->
+    <rect x="12" y="16" width="24" height="20" rx="2" fill="#FEF3C7" stroke="#F59E0B"
+        stroke-width="1.5" />
+    <text x="24" y="28" text-anchor="middle" fill="#92400E" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">JPG</text>
+
+    <!-- Compression arrows -->
+    <path d="M8 40 L16 40 M12 36 L16 40 L12 44" stroke="#059669" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <path d="M48 40 L40 40 M44 36 L40 40 L44 44" stroke="#059669" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+    <!-- Optimized JPG icon -->
+    <rect x="28" y="40" width="24" height="20" rx="2" fill="#D1FAE5" stroke="#059669"
+        stroke-width="1.5" />
+    <text x="40" y="52" text-anchor="middle" fill="#065F46" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">OPT</text>
+
+    <!-- Quality indicator -->
+    <circle cx="48" cy="20" r="2" fill="#3B82F6" opacity="0.6" />
+    <text x="48" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="3"
+        fill="#1E40AF">Q</text>
+
+    <!-- File size indicator -->
+    <circle cx="16" cy="20" r="2" fill="#EF4444" opacity="0.6" />
+    <text x="16" y="22" text-anchor="middle" font-family="Arial, sans-serif" font-size="3"
+        fill="#DC2626">S</text>
+</svg>

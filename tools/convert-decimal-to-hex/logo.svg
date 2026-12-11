@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+    <!-- Definitions for gradients and drop shadows -->
+    <defs>
+        <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0F172A" />
+            <stop offset="100%" stop-color="#1E293B" />
+        </linearGradient>
+        <linearGradient id="glow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#10B981" />
+            <stop offset="100%" stop-color="#3B82F6" />
+        </linearGradient>
+        <linearGradient id="text-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF" />
+            <stop offset="100%" stop-color="#D1FAF5" />
+        </linearGradient>
+        <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+            <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.3" />
+        </filter>
+    </defs>
+
+    <!-- Background circle with smooth gradient -->
+    <rect width="512" height="512" rx="128" fill="url(#bg-grad)" />
+
+    <!-- Neon glow outline circles/grids representing digital/matrix bases -->
+    <circle cx="256" cy="256" r="180" fill="none" stroke="url(#glow-grad)" stroke-width="4" stroke-opacity="0.3" stroke-dasharray="10, 15" />
+
+    <!-- Left side: Decimal "10" representational element -->
+    <g filter="url(#shadow)">
+        <text x="170" y="290" font-family="system-ui, -apple-system, sans-serif" font-size="120" font-weight="900" fill="url(#text-grad)" text-anchor="middle">10</text>
+    </g>
+
+    <!-- Glowing futuristic transfer indicator -->
+    <g filter="url(#shadow)">
+        <path d="M226 256 L286 256 M266 236 L286 256 L266 276" fill="none" stroke="#10B981" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Right side: Hex "16" representational element -->
+    <g filter="url(#shadow)">
+        <text x="340" y="290" font-family="'Courier New', monospace, sans-serif" font-size="110" font-weight="bold" fill="#10B981" text-anchor="middle">0x</text>
+    </g>
+
+    <!-- Bottom label -->
+    <text x="256" y="420" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="bold" fill="#94A3B8" letter-spacing="4" text-anchor="middle">DECIMAL ➔ HEX</text>
+</svg>

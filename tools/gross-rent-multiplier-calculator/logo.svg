@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="20" width="48" height="32" rx="3" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <rect x="12" y="24" width="18" height="12" rx="1" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="34" y="24" width="18" height="12" rx="1" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="21" y="33" text-anchor="middle" fill="#0369a1" font-size="8" font-weight="bold">MV</text>
+  <text x="43" y="33" text-anchor="middle" fill="#0369a1" font-size="8" font-weight="bold">GSI</text>
+  <line x1="21" y1="40" x2="21" y2="46" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="43" y1="40" x2="43" y2="46" stroke="#0284c7" stroke-width="1.5"/>
+  <line x1="21" y1="46" x2="43" y2="46" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="32" y="17" text-anchor="middle" fill="#0284c7" font-size="7" font-weight="bold">GRM</text>
+  <text x="32" y="50" text-anchor="middle" fill="#0369a1" font-size="6">MV/GSI</text>
+</svg>

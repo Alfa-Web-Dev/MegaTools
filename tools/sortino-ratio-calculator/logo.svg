@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Target / minimum acceptable return line -->
+  <line x1="6" y1="30" x2="58" y2="30" stroke="#D1D5DB" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="3 3"/>
+  <!-- Portfolio return line (mostly above target) -->
+  <path d="M8 44l6-10 6-8 6-12 6-6 6-2 6 4 6-2" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Downside deviation highlight (below target) -->
+  <rect x="28" y="30" width="14" height="14" rx="2" fill="#EF4444" opacity="0.15"/>
+  <line x1="32" y1="30" x2="32" y2="42" stroke="#EF4444" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="38" y1="30" x2="38" y2="44" stroke="#EF4444" stroke-width="1.8" stroke-linecap="round"/>
+  <!-- Upward deviation dots (above target, not penalized) -->
+  <circle cx="20" cy="22" r="2" fill="#10B981" opacity="0.5"/>
+  <circle cx="26" cy="18" r="2" fill="#10B981" opacity="0.5"/>
+  <!-- Sortino formula badge -->
+  <circle cx="50" cy="14" r="8" fill="#3B82F6"/>
+  <text x="43" y="18" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#fff">R/&#963;&#8595;</text>
+  <!-- Downward arrow on badge -->
+  <path d="M55 24l-3 6h6z" fill="#EF4444"/>
+</svg>

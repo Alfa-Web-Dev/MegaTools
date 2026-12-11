@@ -1,0 +1,7 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{n as i,r as a,t as o}from"./Right-BAFGYpFE.js";import{t as s}from"./RenderTool-CqGg35qI.js";import{t as c}from"./jsonrepair-l9bPlKi9.js";var l=e(t(),1),u=n(),d=`{
+  user: 'Alice',
+  active: True,
+  metadata: {
+    city: "Berlin",
+  },
+}`;function f(){let[e,t]=(0,l.useState)(d),{output:n,error:s}=(0,l.useMemo)(()=>{if(!e.trim())return{output:``,error:``};try{let t=c(e),n=JSON.parse(t);return{output:JSON.stringify(n,null,2),error:``}}catch(e){return{output:``,error:e instanceof Error?e.message:`Unable to repair JSON input.`}}},[e]);return(0,u.jsxs)(a,{children:[(0,u.jsx)(i,{children:(0,u.jsx)(r,{label:`Invalid JSON Input`,language:`json`,value:e,onChange:e=>t(e.target.value),sample:d,showFileUploadButton:!0,fileUploadAccepts:`.json,text/plain,application/json`,rows:18,placeholder:`Paste invalid JSON here...`})}),(0,u.jsxs)(o,{children:[(0,u.jsx)(r,{label:`Fixed JSON Output`,language:`json`,value:n,readOnly:!0,showClearButton:!1,rows:18,downloadFileName:`fixed.json`,placeholder:`Repaired JSON appears here...`}),s&&(0,u.jsx)(`p`,{className:`mt-2 text-sm text-red-600`,children:s})]})]})}s(f);

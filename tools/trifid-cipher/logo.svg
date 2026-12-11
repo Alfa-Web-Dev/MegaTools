@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background with slight rounded corners -->
+  <rect width="100" height="100" rx="20" fill="url(#bg-gradient)" />
+  
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#DB2777" />
+    </linearGradient>
+    
+    <!-- Cell Highlight Gradient -->
+    <linearGradient id="highlight-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+  </defs>
+
+  <!-- 3D Layer Stack Representing 3x3x3 Cube Fractionation -->
+  <!-- Layer 3 (Bottom) -->
+  <g transform="translate(0, 20)">
+    <path d="M50 20 L80 32 L50 44 L20 32 Z" fill="#FFFFFF" fill-opacity="0.15" stroke="#FFFFFF" stroke-opacity="0.3" stroke-width="1.5" />
+    <!-- Highlights or coordinate points -->
+    <circle cx="50" cy="32" r="3" fill="#FFFFFF" fill-opacity="0.5" />
+  </g>
+  
+  <!-- Layer 2 (Middle) -->
+  <g transform="translate(0, 0)">
+    <path d="M50 20 L80 32 L50 44 L20 32 Z" fill="#FFFFFF" fill-opacity="0.25" stroke="#FFFFFF" stroke-opacity="0.4" stroke-width="1.5" />
+    <circle cx="65" cy="26" r="3.5" fill="url(#highlight-gradient)" />
+  </g>
+
+  <!-- Layer 1 (Top) -->
+  <g transform="translate(0, -20)">
+    <path d="M50 20 L80 32 L50 44 L20 32 Z" fill="#FFFFFF" fill-opacity="0.35" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.5" />
+    <circle cx="35" cy="26" r="3.5" fill="url(#highlight-gradient)" />
+  </g>
+
+  <!-- Fractionation lines connecting layers -->
+  <line x1="35" y1="6" x2="65" y2="26" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="2 2" stroke-linecap="round" />
+  <line x1="65" y1="26" x2="50" y2="52" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" />
+</svg>

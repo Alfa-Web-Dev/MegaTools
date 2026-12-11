@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect width="100%" height="100%" rx="20" fill="#0b0f19"/>
+  <!-- Stylized Cantor Set levels -->
+  <!-- Level 0 -->
+  <rect x="15" y="20" width="70" height="8" rx="2" fill="#ef4444"/>
+  
+  <!-- Level 1 -->
+  <rect x="15" y="38" width="22" height="8" rx="2" fill="#f97316"/>
+  <rect x="63" y="38" width="22" height="8" rx="2" fill="#f97316"/>
+  
+  <!-- Level 2 -->
+  <rect x="15" y="56" width="6" height="8" rx="1.5" fill="#f59e0b"/>
+  <rect x="31" y="56" width="6" height="8" rx="1.5" fill="#f59e0b"/>
+  <rect x="63" y="56" width="6" height="8" rx="1.5" fill="#f59e0b"/>
+  <rect x="79" y="56" width="6" height="8" rx="1.5" fill="#f59e0b"/>
+
+  <!-- Level 3 -->
+  <rect x="15" y="74" width="2" height="8" rx="1" fill="#eab308"/>
+  <rect x="19" y="74" width="2" height="8" rx="1" fill="#eab308"/>
+  <rect x="31" y="74" width="2" height="8" rx="1" fill="#eab308"/>
+  <rect x="35" y="74" width="2" height="8" rx="1" fill="#eab308"/>
+  <rect x="63" y="74" width="2" height="8" rx="1" fill="#eab308"/>
+  <rect x="67" y="74" width="2" height="8" rx="1" fill="#eab308"/>
+  <rect x="79" y="74" width="2" height="8" rx="1" fill="#eab308"/>
+  <rect x="83" y="74" width="2" height="8" rx="1" fill="#eab308"/>
+</svg>

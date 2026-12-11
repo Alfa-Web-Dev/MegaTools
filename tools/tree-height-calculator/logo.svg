@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="20" fill="#F0FDF4"/>
+  <rect x="44" y="55" width="12" height="35" rx="3" fill="#92400E"/>
+  <circle cx="50" cy="25" r="22" fill="#16A34A" opacity="0.15"/>
+  <circle cx="50" cy="25" r="22" fill="none" stroke="#16A34A" stroke-width="2"/>
+  <path d="M50 47 L50 3" stroke="#16A34A" stroke-width="2" stroke-dasharray="3,3"/>
+  <line x1="15" y1="85" x2="85" y2="85" stroke="#D1D5DB" stroke-width="2"/>
+  <line x1="16" y1="70" x2="34" y2="70" stroke="#2563EB" stroke-width="2"/>
+  <line x1="16" y1="70" x2="12" y2="64" stroke="#2563EB" stroke-width="1.5"/>
+  <line x1="16" y1="70" x2="12" y2="76" stroke="#2563EB" stroke-width="1.5"/>
+  <line x1="34" y1="70" x2="38" y2="64" stroke="#2563EB" stroke-width="1.5"/>
+  <line x1="34" y1="70" x2="38" y2="76" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="25" y="66" text-anchor="middle" font-size="7" font-weight="bold" fill="#2563EB">d</text>
+  <line x1="50" y1="85" x2="50" y2="45" stroke="#DC2626" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <text x="53" y="60" font-size="7" fill="#DC2626">h</text>
+</svg>

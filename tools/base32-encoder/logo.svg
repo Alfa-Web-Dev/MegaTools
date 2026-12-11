@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- Base32 representation: "32" -->
+    <rect x="12" y="16" width="40" height="32" rx="4" fill="#3B82F6" stroke="#2563EB" stroke-width="2"/>
+    
+    <!-- Number "32" -->
+    <text x="32" y="42" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#FFFFFF" text-anchor="middle">32</text>
+    
+    <!-- Encoding arrows/symbols -->
+    <circle cx="20" cy="12" r="3" fill="#10B981"/>
+    <circle cx="44" cy="12" r="3" fill="#10B981"/>
+    <path d="M18 12 L14 8" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <path d="M46 12 L50 8" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+</svg>

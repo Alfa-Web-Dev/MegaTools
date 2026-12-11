@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+    <rect width="120" height="120" rx="24" fill="#3B82F6"/>
+    <!-- Binary 1 top-left block -->
+    <rect x="22" y="24" width="22" height="30" rx="4" fill="#FFFFFF"/>
+    <!-- Fractional dot -->
+    <circle cx="52" cy="48" r="5" fill="#FBBF24"/>
+    <!-- Binary 0 block -->
+    <rect x="62" y="24" width="22" height="30" rx="4" fill="#93C5FD"/>
+    <!-- Binary 1 block -->
+    <rect x="88" y="24" width="10" height="30" rx="4" fill="#FFFFFF"/>
+    
+    <!-- Fraction divider bar -->
+    <line x1="22" y1="68" x2="98" y2="68" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Denominator 2^n power icon -->
+    <circle cx="38" cy="88" r="12" fill="#1D4ED8"/>
+    <text x="38" y="93" font-family="monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">½</text>
+    
+    <circle cx="68" cy="88" r="12" fill="#1D4ED8"/>
+    <text x="68" y="93" font-family="monospace" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">¼</text>
+    
+    <circle cx="94" cy="88" r="10" fill="#60A5FA"/>
+    <text x="94" y="92" font-family="monospace" font-size="11" font-weight="bold" fill="#FFFFFF" text-anchor="middle">⅛</text>
+</svg>

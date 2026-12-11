@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background Card -->
+  <rect x="80" y="80" width="352" height="352" rx="32" fill="#F3F4F6" stroke="#4B5563" stroke-width="20" />
+  
+  <!-- Remaining Employees (Group of 3) -->
+  <!-- Left person -->
+  <circle cx="170" cy="200" r="30" fill="#3B82F6" />
+  <path d="M120 300 C120 260, 220 260, 220 300 V330 H120 Z" fill="#3B82F6" />
+  
+  <!-- Center person -->
+  <circle cx="256" cy="200" r="30" fill="#1D4ED8" />
+  <path d="M206 300 C206 260, 306 260, 306 300 V330 H206 Z" fill="#1D4ED8" />
+  
+  <!-- Leaving Employee (Departing to the right) -->
+  <g transform="translate(45, 0)">
+    <!-- Head -->
+    <circle cx="330" cy="200" r="30" fill="#EF4444" />
+    <!-- Body -->
+    <path d="M280 300 C280 260, 380 260, 380 300 V330 H280 Z" fill="#EF4444" />
+    <!-- Departing Arrow -->
+    <path d="M370 240 H420" stroke="#EF4444" stroke-width="10" stroke-linecap="round" />
+    <polygon points="420,230 435,240 420,250" fill="#EF4444" />
+  </g>
+</svg>

@@ -1,0 +1,30 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#7C3AED" />
+
+    <!-- Regex pattern representation -->
+    <g transform="translate(8, 8)">
+        <!-- Regex symbols -->
+        <text x="4" y="12" font-family="monospace" font-size="6" font-weight="bold" fill="white">
+            \d{3}-\d{3}-\d{4}</text>
+        <text x="4" y="22" font-family="monospace" font-size="6" font-weight="bold" fill="white">
+            [a-z]+@[a-z]+\.[a-z]{2,}</text>
+        <text x="4" y="32" font-family="monospace" font-size="6" font-weight="bold" fill="white">
+            \w{8,}</text>
+
+        <!-- Generated data examples -->
+        <text x="4" y="44" font-family="monospace" font-size="5" fill="white" opacity="0.8">
+            123-456-7890</text>
+        <text x="4" y="50" font-family="monospace" font-size="5" fill="white" opacity="0.8">
+            user@domain.com</text>
+
+        <!-- Regex symbols -->
+        <circle cx="2" cy="6" r="1" fill="white" opacity="0.6" />
+        <circle cx="46" cy="6" r="1" fill="white" opacity="0.6" />
+        <circle cx="2" cy="38" r="1" fill="white" opacity="0.6" />
+        <circle cx="46" cy="38" r="1" fill="white" opacity="0.6" />
+
+        <!-- Arrow indicating generation -->
+        <path d="M24 2L28 6L24 10" stroke="white" stroke-width="1.5" fill="none"
+            stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+</svg>

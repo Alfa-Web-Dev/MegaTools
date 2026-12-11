@@ -1,0 +1,15 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+  <rect width="32" height="32" rx="6" fill="#F0F5FF"/>
+  <!-- Equals Sign in center -->
+  <rect x="8" y="12" width="16" height="3" rx="1.5" fill="#3B82F6"/>
+  <rect x="8" y="17" width="16" height="3" rx="1.5" fill="#3B82F6"/>
+  <!-- Abstract variable representations around it -->
+  <!-- Triangle/Delta representing variable 1 -->
+  <path d="M 7 5 L 11 9 L 7 9 Z" fill="#10B981" />
+  <!-- Circle representing variable 2 -->
+  <circle cx="25" cy="7" r="2.5" fill="#EC4899" />
+  <!-- Square representing variable 3 -->
+  <rect x="6" y="23" width="4" height="4" rx="1" fill="#F59E0B" />
+  <!-- Diamond representing variable 4 -->
+  <path d="M 25 21 L 28 24 L 25 27 L 22 24 Z" fill="#8B5CF6" />
+</svg>

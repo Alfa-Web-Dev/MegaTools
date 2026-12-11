@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <rect width="80" height="80" rx="16" fill="#FFF7ED"/>
+  <path d="M22 18h36l-4 44H26L22 18z" fill="#F97316"/>
+  <path d="M26 18h28l-3 44H29L26 18z" fill="#FB923C"/>
+  <rect x="34" y="14" width="12" height="6" rx="2" fill="#F97316"/>
+  <path d="M52 30l-12-6-12 6" stroke="#FDBA74" stroke-width="2" fill="none"/>
+  <text x="40" y="52" text-anchor="middle" fill="#FFF" font-size="12" font-weight="bold" font-family="sans-serif">P</text>
+</svg>

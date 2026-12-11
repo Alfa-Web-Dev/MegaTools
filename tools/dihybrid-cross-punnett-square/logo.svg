@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Background Grid Frame -->
+  <rect x="6" y="6" width="52" height="52" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="3" />
+  
+  <!-- Division Lines (2x2 Grid representation) -->
+  <line x1="32" y1="6" x2="32" y2="58" stroke="#94A3B8" stroke-width="2" stroke-dasharray="3,3" />
+  <line x1="6" y1="32" x2="58" y2="32" stroke="#94A3B8" stroke-width="2" stroke-dasharray="3,3" />
+  
+  <!-- Grid quadrants with representative trait phenotypes (different shapes/colors) -->
+  <!-- Top Left: Both Dominant (Blue circle) -->
+  <circle cx="19" cy="19" r="9" fill="#3B68FC" />
+  <circle cx="19" cy="19" r="5" fill="#93C5FD" />
+
+  <!-- Top Right: One Dominant, One Recessive (Green diamond) -->
+  <rect x="42" y="10" width="12" height="12" rx="2" transform="rotate(45 48 16)" fill="#10B981" />
+
+  <!-- Bottom Left: One Recessive, One Dominant (Orange triangle) -->
+  <path d="M 19 39 L 28 51 L 10 51 Z" fill="#F59E0B" />
+
+  <!-- Bottom Right: Both Recessive (Red small square) -->
+  <rect x="40" y="40" width="14" height="14" rx="2" fill="#EF4444" />
+</svg>

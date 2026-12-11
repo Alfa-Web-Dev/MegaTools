@@ -1,0 +1,15 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./react-toastify.esm-DkPqw72L.js";import{t as i}from"./Textarea-D63d2z2u.js";import{t as a}from"./Button-DIFakc1b.js";import{n as o,r as s,t as c}from"./Right-BAFGYpFE.js";import{t as l}from"./RenderTool-CqGg35qI.js";import{t as u}from"./papaparse.min-RM5yaZAn.js";import{t as d}from"./XMLParser-CAcsqrRq.js";var f=e(t(),1),p=e(u(),1),m=n();l(()=>{let[e,t]=(0,f.useState)(``),[n,l]=(0,f.useState)(``),[u,h]=(0,f.useState)(``),g=(e,t=``)=>{let n={};for(let r in e)if(e.hasOwnProperty(r)){let i=t?`${t}.${r}`:r;typeof e[r]==`object`&&e[r]!==null&&!Array.isArray(e[r])?Object.assign(n,g(e[r],i)):n[i]=Array.isArray(e[r])?JSON.stringify(e[r]):e[r]}return n},_=e=>{if(!e.trim())l(``),h(``);else try{let t=new d({ignoreAttributes:!1,attributeNamePrefix:`@_`,textNodeName:`#text`,parseAttributeValue:!0,parseTrueNumberOnly:!1,arrayMode:!1}).parse(e);t&&typeof t==`object`&&`?xml`in t&&delete t[`?xml`];let n=t,r=Object.keys(t);if(r.length===1){let e=t[r[0]];if(Array.isArray(e))n=e;else if(typeof e==`object`&&e){let t=Object.keys(e).find(t=>Array.isArray(e[t]));n=t?e[t]:[e]}else n=[t]}else Array.isArray(n)||(n=[n]);let i=n.map(e=>g(e)),a=p.default.unparse(i,{delimiter:`	`,newline:`
+`});l(a),h(``)}catch(e){h(e.message),l(``),r.error(`Error converting XML to TSV: `+e.message)}};return(0,f.useEffect)(()=>{let t=setTimeout(()=>{_(e)},300);return()=>clearTimeout(t)},[e]),(0,m.jsxs)(s,{children:[(0,m.jsxs)(o,{children:[(0,m.jsx)(i,{label:`XML Input`,value:e,onChange:e=>t(e.target.value),placeholder:`Enter XML code here...`,rows:14,showFileUploadButton:!0,sample:`<?xml version="1.0" encoding="UTF-8"?>
+<users>
+    <user>
+        <name>John Doe</name>
+        <email>john@example.com</email>
+        <age>30</age>
+    </user>
+    <user>
+        <name>Jane Smith</name>
+        <email>jane@example.com</email>
+        <age>25</age>
+    </user>
+</users>`,language:`xml`}),u&&(0,m.jsx)(`div`,{className:`mt-4 p-3 bg-red-50 border border-red-200 rounded-md`,children:(0,m.jsx)(`p`,{className:`text-sm text-red-600`,children:u})}),(0,m.jsx)(`div`,{className:`mt-4`,children:(0,m.jsx)(a,{onClick:()=>{t(``),l(``),h(``)},variant:`outline`,className:`w-full`,children:`Clear All`})})]}),(0,m.jsxs)(c,{children:[(0,m.jsx)(i,{label:`TSV Output`,value:n,readOnly:!0,rows:14,showCopyButton:!0,showDownloadButton:!0,downloadFileName:`output.tsv`,placeholder:`TSV output will appear here...`}),n&&(0,m.jsxs)(`div`,{className:`mt-4 p-4 bg-blue-50 border border-blue-200 rounded-lg`,children:[(0,m.jsx)(`h4`,{className:`font-semibold text-blue-900 mb-2 text-sm`,children:`Conversion Info:`}),(0,m.jsxs)(`div`,{className:`text-xs text-blue-800 space-y-1`,children:[(0,m.jsxs)(`div`,{children:[(0,m.jsx)(`strong`,{children:`Original length:`}),` `,e.length,` characters`]}),(0,m.jsxs)(`div`,{children:[(0,m.jsx)(`strong`,{children:`TSV length:`}),` `,n.length,` `,`characters`]}),(0,m.jsxs)(`div`,{children:[(0,m.jsx)(`strong`,{children:`Lines:`}),` `,n.split(`
+`).length]})]})]})]})]})});

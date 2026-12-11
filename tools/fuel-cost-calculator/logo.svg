@@ -1,0 +1,17 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="4" y="4" width="56" height="56" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2" />
+    <!-- Gas Pump Body -->
+    <rect x="16" y="20" width="24" height="30" rx="3" fill="#EF4444" stroke="#DC2626" stroke-width="1.5" />
+    <!-- Screen -->
+    <rect x="20" y="24" width="16" height="8" rx="1" fill="#1F2937" />
+    <!-- Currency sign on screen -->
+    <text x="28" y="30" text-anchor="middle" fill="#10B981" font-family="monospace" font-size="7" font-weight="bold">$</text>
+    
+    <!-- Hose & Nozzle -->
+    <path d="M40 32C46 32 48 36 48 42C48 45 46 47 43 47" stroke="#4B5563" stroke-width="2" stroke-linecap="round" />
+    <path d="M43 45L45 49" stroke="#4B5563" stroke-width="3" stroke-linecap="round" />
+    
+    <!-- Big Dollar sign next to pump -->
+    <circle cx="46" cy="22" r="10" fill="#10B981" />
+    <text x="46" y="26" text-anchor="middle" fill="white" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">$</text>
+</svg>

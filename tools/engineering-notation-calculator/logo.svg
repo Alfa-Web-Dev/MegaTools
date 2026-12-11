@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+    <rect width="120" height="120" rx="24" fill="#F5F3FF"/>
+    <!-- Circuit grid lines / engineering ruler -->
+    <line x1="20" y1="90" x2="100" y2="90" stroke="#DDD6FE" stroke-width="2"/>
+    <line x1="20" y1="85" x2="20" y2="95" stroke="#DDD6FE" stroke-width="2"/>
+    <line x1="40" y1="87" x2="40" y2="93" stroke="#DDD6FE" stroke-width="1.5"/>
+    <line x1="60" y1="85" x2="60" y2="95" stroke="#DDD6FE" stroke-width="2"/>
+    <line x1="80" y1="87" x2="80" y2="93" stroke="#DDD6FE" stroke-width="1.5"/>
+    <line x1="100" y1="85" x2="100" y2="95" stroke="#DDD6FE" stroke-width="2"/>
+    
+    <!-- Central Engineering '10³' badge -->
+    <rect x="24" y="30" width="72" height="46" rx="10" fill="#7C3AED"/>
+    <!-- '1' -->
+    <rect x="36" y="42" width="5" height="22" rx="2.5" fill="#FFFFFF"/>
+    <!-- '0' -->
+    <rect x="47" y="42" width="14" height="22" rx="5" fill="none" stroke="#FFFFFF" stroke-width="4.5"/>
+    <!-- Superscript '3' -->
+    <circle cx="73" cy="42" r="4.5" fill="none" stroke="#FDE047" stroke-width="2.5"/>
+    <circle cx="73" cy="49" r="4.5" fill="none" stroke="#FDE047" stroke-width="2.5"/>
+    <line x1="68" y1="46" x2="73" y2="46" stroke="#7C3AED" stroke-width="2.5"/>
+</svg>

@@ -1,0 +1,9 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{n as i,r as a,t as o}from"./Right-BAFGYpFE.js";import{t as s}from"./RenderTool-CqGg35qI.js";import{n as c}from"./fast-json-patch-B6Y3MMrT.js";var l=e(t(),1),u=n(),d=`{
+  "name": "widget",
+  "count": 4,
+  "tags": ["sale", "new"]
+}`,f=`[
+  { "op": "replace", "path": "/count", "value": 9 },
+  { "op": "add", "path": "/tags/-", "value": "featured" },
+  { "op": "remove", "path": "/tags/0" }
+]`;function p(){let[e,t]=(0,l.useState)(d),[n,s]=(0,l.useState)(f),{output:p,error:m}=(0,l.useMemo)(()=>{if(!e.trim())return{output:``,error:``};if(!n.trim())return{output:``,error:`Paste an RFC 6902 patch array.`};try{let t=JSON.parse(e),r=JSON.parse(n);if(!Array.isArray(r))return{output:``,error:`Patch must be a JSON array of operations.`};let i=c(t,r,!0,!1).newDocument;return{output:JSON.stringify(i,null,2),error:``}}catch(e){return{output:``,error:e instanceof Error?e.message:`Unable to apply JSON Patch.`}}},[e,n]);return(0,u.jsxs)(a,{children:[(0,u.jsxs)(i,{children:[(0,u.jsx)(r,{name:`json-patch-document`,label:`Source JSON document`,language:`json`,rows:10,value:e,onChange:e=>t(e.target.value),sample:d,showFileUploadButton:!0,downloadFileName:`document.json`}),(0,u.jsx)(r,{name:`json-patch-operations`,label:`RFC 6902 patch (JSON array)`,language:`json`,rows:10,value:n,onChange:e=>s(e.target.value),sample:f,downloadFileName:`patch.json`})]}),(0,u.jsxs)(o,{children:[m&&(0,u.jsx)(`p`,{className:`text-sm text-red-600 mb-3 font-medium`,children:m}),(0,u.jsx)(r,{name:`json-patch-result`,label:`Patched document`,language:`json`,rows:18,value:p,readOnly:!0,showCopyButton:!0,downloadFileName:`patched.json`})]})]})}s(p);

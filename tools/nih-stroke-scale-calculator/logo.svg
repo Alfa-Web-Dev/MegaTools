@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+    <!-- Brain outline -->
+    <path d="M24 10C19 10 16 13 14 16C12 19 12 24 14 28C16 32 18 36 24 38C30 36 32 32 34 28C36 24 36 19 34 16C32 13 29 10 24 10Z" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+    <!-- Cerebral hemisphere dividing fissure -->
+    <path d="M24 10V38" stroke="#2563EB" stroke-width="1.5" stroke-dasharray="2 2"/>
+    <!-- Acute stroke focal deficit pulse indicator on right hemisphere -->
+    <circle cx="30" cy="22" r="4" fill="#EF4444"/>
+    <path d="M20 20C18 22 18 26 20 28" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

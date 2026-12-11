@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2"/>
+  
+  <!-- ASCII "A" -->
+  <text x="20" y="25" font-family="monospace" font-size="16" font-weight="bold" fill="white">A</text>
+  
+  <!-- Arrow -->
+  <path d="M28 32 L36 32 M34 30 L36 32 L34 34" stroke="white" stroke-width="2" fill="none"/>
+  
+  <!-- Unicode "A" -->
+  <text x="42" y="25" font-family="monospace" font-size="16" font-weight="bold" fill="white">A</text>
+  
+  <!-- Code point indicator -->
+  <text x="32" y="45" font-family="monospace" font-size="8" fill="white" text-anchor="middle">U+0041</text>
+</svg>

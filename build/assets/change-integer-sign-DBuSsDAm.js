@@ -1,0 +1,7 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Checkbox-DdoanHl1.js";import{t as a}from"./Select-XOYaq_7P.js";import{n as o,r as s,t as c}from"./Right-BAFGYpFE.js";import{t as l}from"./RenderTool-CqGg35qI.js";var u=e(t(),1),d=n(),f=[{value:`flip`,label:`Flip Sign`},{value:`positive`,label:`Convert to Positive`},{value:`negative`,label:`Convert to Negative`}];function p(){let[e,t]=(0,u.useState)(`123
+-456
+789
+0
+-10`),[n,l]=(0,u.useState)(``),[p,m]=(0,u.useState)(`flip`),[h,g]=(0,u.useState)(!1);return(0,u.useEffect)(()=>{(()=>{let t=e.split(`
+`).map(e=>e.replace(/-?\d+/g,e=>{try{let t=BigInt(e);p===`flip`?t=-t:p===`positive`?t<0n&&(t=-t):p===`negative`&&t>0n&&(t=-t);let n=t.toString();return h&&t>=0n&&(n=`+`+n),n}catch{return e}}));l(t.join(`
+`))})()},[e,p,h]),(0,d.jsxs)(s,{children:[(0,d.jsxs)(o,{children:[(0,d.jsx)(a,{label:`Sign Action`,options:f,value:p,onChange:e=>m(e.target.value)}),(0,d.jsx)(i,{label:`Force Sign Character (+/-)`,isChecked:h,onChange:()=>g(!h)}),(0,d.jsx)(r,{label:`Input Integers`,value:e,onChange:e=>t(e.target.value),language:`text`,name:`input-integers`})]}),(0,d.jsx)(c,{children:(0,d.jsx)(r,{label:`Integers with Changed Signs`,value:n,readOnly:!0,language:`text`,name:`output-integers`})})]})}l(p);

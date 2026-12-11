@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="gradientSrtCsv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="80" height="80" rx="16" fill="url(#gradientSrtCsv)" />
+  <rect x="22" y="25" width="56" height="50" rx="6" fill="#ffffff" />
+  <!-- Grid columns for CSV -->
+  <line x1="42" y1="25" x2="42" y2="75" stroke="#cbd5e1" stroke-width="2" />
+  <line x1="60" y1="25" x2="60" y2="75" stroke="#cbd5e1" stroke-width="2" />
+  <!-- Grid rows -->
+  <line x1="22" y1="42" x2="78" y2="42" stroke="#cbd5e1" stroke-width="2" />
+  <line x1="22" y1="58" x2="78" y2="58" stroke="#cbd5e1" stroke-width="2" />
+  <!-- Simple dots/lines inside the grid representing subtitle text and numbers -->
+  <circle cx="32" cy="33" r="3" fill="#0ea5e9" />
+  <circle cx="32" cy="50" r="3" fill="#0ea5e9" />
+  <circle cx="32" cy="66" r="3" fill="#0ea5e9" />
+  
+  <rect x="47" y="31" width="8" height="4" rx="1" fill="#64748b" />
+  <rect x="47" y="48" width="8" height="4" rx="1" fill="#64748b" />
+  <rect x="47" y="64" width="8" height="4" rx="1" fill="#64748b" />
+  
+  <rect x="65" y="31" width="8" height="4" rx="1" fill="#10b981" />
+  <rect x="65" y="48" width="8" height="4" rx="1" fill="#10b981" />
+  <rect x="65" y="64" width="8" height="4" rx="1" fill="#10b981" />
+</svg>

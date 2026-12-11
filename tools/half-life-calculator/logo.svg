@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <!-- Decay curve -->
+  <path d="M10 18 C18 18, 22 20, 30 26 C38 32, 44 44, 52 52 C58 58, 64 60, 72 61" stroke="#8B5CF6" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Initial point -->
+  <circle cx="10" cy="18" r="3" fill="#8B5CF6"/>
+  <!-- Half-life point (first halving) -->
+  <circle cx="30" cy="26" r="3" fill="#8B5CF6"/>
+  <!-- Quarter point (second halving) -->
+  <circle cx="52" cy="52" r="3" fill="#8B5CF6"/>
+  <!-- Dashed vertical line from first halving point down to bottom -->
+  <line x1="30" y1="26" x2="30" y2="68" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.4"/>
+  <!-- Dashed horizontal line from y=26 to left edge -->
+  <line x1="10" y1="26" x2="30" y2="26" stroke="#8B5CF6" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.4"/>
+  <!-- Half-life bracket at bottom -->
+  <line x1="10" y1="68" x2="30" y2="68" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="10" y1="65" x2="10" y2="71" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="30" y1="65" x2="30" y2="71" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Half-life label -->
+  <text x="20" y="66" text-anchor="middle" font-size="7" fill="#8B5CF6" font-family="monospace" font-weight="bold">t &#189;</text>
+  <!-- N0 label -->
+  <text x="10" y="14" text-anchor="middle" font-size="7" fill="#6B7280" font-family="monospace">N&#8320;</text>
+  <!-- N0/2 label -->
+  <text x="8" y="24" text-anchor="middle" font-size="6" fill="#6B7280" font-family="monospace">N&#8320;/2</text>
+  <!-- N0/4 label -->
+  <text x="56" y="56" text-anchor="middle" font-size="6" fill="#6B7280" font-family="monospace">N&#8320;/4</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#3B82F6" />
+    <!-- PEMDAS Parentheses & Modulo geometric design -->
+    <!-- Left parenthesis arc -->
+    <path d="M12 14C9 19 9 29 12 34" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Right parenthesis arc -->
+    <path d="M36 14C39 19 39 29 36 34" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Modulo slash -->
+    <line x1="29" y1="16" x2="19" y2="32" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Modulo top-left circle -->
+    <circle cx="20" cy="19" r="2.5" fill="#FFFFFF" />
+    <!-- Modulo bottom-right circle -->
+    <circle cx="28" cy="29" r="2.5" fill="#FFFFFF" />
+    <!-- Small math priority dots -->
+    <circle cx="24" cy="11" r="1.5" fill="#93C5FD" />
+    <circle cx="24" cy="37" r="1.5" fill="#93C5FD" />
+</svg>

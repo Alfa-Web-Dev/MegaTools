@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- JSON brackets on the left -->
+    <text x="12" y="32" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#3B82F6">{</text>
+    <text x="20" y="32" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#3B82F6">}</text>
+    
+    <!-- Arrow pointing right -->
+    <path d="M32 32 L40 32" stroke="#6B7280" stroke-width="2" stroke-linecap="round" />
+    <path d="M38 28 L40 32 L38 36" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    
+    <!-- Text lines on the right -->
+    <line x1="44" y1="20" x2="56" y2="20" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+    <line x1="44" y1="28" x2="56" y2="28" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+    <line x1="44" y1="36" x2="52" y2="36" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+    <line x1="44" y1="44" x2="56" y2="44" stroke="#212121" stroke-width="2" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="12" fill="#F59E0B"/>
+  <text x="32" y="16" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="9" font-weight="bold">a · b</text>
+  <text x="32" y="32" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10" font-weight="bold">=</text>
+  <text x="32" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="6">a₁b₁ + a₂b₂</text>
+</svg>

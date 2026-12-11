@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#D97706"/>
+  <rect x="14" y="26" width="36" height="24" rx="2" fill="#fff" opacity="0.9"/>
+  <rect x="18" y="34" width="28" height="12" rx="1" fill="#D97706" opacity="0.3"/>
+  <path d="M28 50v6M36 50v6" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <path d="M22 18c0-6 20-6 20 0l-4 8H26l-4-8z" fill="#fff" opacity="0.7"/>
+  <text x="32" y="58" text-anchor="middle" font-size="7" font-family="Arial,sans-serif" fill="#fff" font-weight="bold">THRUST</text>
+</svg>

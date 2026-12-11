@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- JSON brackets -->
+    <text x="16" y="20" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4A90E2">{</text>
+    <text x="48" y="20" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4A90E2">}</text>
+    
+    <!-- Multi-line representation (before) -->
+    <line x1="20" y1="28" x2="44" y2="28" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="20" y1="34" x2="40" y2="34" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="20" y1="40" x2="42" y2="40" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- Arrow pointing to one line -->
+    <path d="M32 46 L32 52" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <path d="M28 50 L32 54 L36 50" stroke="#10B981" stroke-width="2" stroke-linecap="round" fill="none"/>
+    
+    <!-- One line representation (after) -->
+    <line x1="12" y1="56" x2="52" y2="56" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+</svg>

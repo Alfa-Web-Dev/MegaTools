@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="lifestyle-title">
+  <title id="lifestyle-title">Popcorn, favorite book and cinema tickets</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <g transform="rotate(-12 26 45)">
+    <rect x="8" y="12" width="34" height="62" rx="4" fill="#115E59" stroke="#123C44" stroke-width="2"/>
+    <path d="M12 11H39V67H13C8 67 8 74 13 74H42" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+    <path d="M15 68H39V72H15" fill="#FFF2D9"/>
+    <path d="M15 20H32M15 25H26" stroke="#5EEAD4" stroke-width="2"/>
+    <path d="M24 34L27 41L35 42L29 47L31 55L24 51L17 55L19 47L13 42L21 41Z" fill="#FCD34D" stroke="#B45309" stroke-width="1.5"/>
+    <path d="M31 12V30L35 26L39 30V12" fill="#F97066"/>
+  </g>
+  <path d="M40 42C32 41 31 29 39 26C33 15 47 9 53 17C55 5 71 7 72 18C84 11 92 25 83 32C92 36 88 47 81 47Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M41 24C46 20 50 24 49 29M59 15C64 13 67 17 66 21M75 26C80 24 83 29 80 32" stroke="#FBBF24" stroke-width="3"/>
+  <path d="M35 41H87L80 84C69 90 52 90 42 84Z" fill="#FFF2D9" stroke="#9A3412" stroke-width="2"/>
+  <path d="M42 42H51L55 86L46 85ZM59 42H68V88H59ZM76 42H85L78 85L70 87Z" fill="#F97066"/>
+  <path d="M36 43H86M40 79C54 86 69 86 82 79" stroke="#9A3412" stroke-width="2"/>
+  <g transform="rotate(-18 27 77)">
+    <path d="M6 66H46V72C39 72 39 81 46 81V87H6V81C13 81 13 72 6 72Z" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+    <path d="M34 69V72M34 77V80M34 84V85M16 74H27M16 79H24" stroke="#B45309" stroke-width="2"/>
+  </g>
+</svg>

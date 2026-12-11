@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Premium Dark Emerald/Teal Gradient Background -->
+  <rect width="100" height="100" rx="20" fill="url(#bg-gradient)" />
+  
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="60%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    
+    <!-- Active Grid Cell Glow -->
+    <radialGradient id="active-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="1" />
+      <stop offset="100%" stop-color="#047857" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Tap ripple gradient -->
+    <radialGradient id="ripple-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.8" />
+      <stop offset="60%" stop-color="#34D399" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- 5x5 Polybius Grid Frame -->
+  <g opacity="0.35">
+    <rect x="24" y="24" width="52" height="52" rx="4" fill="none" stroke="#F8FAFC" stroke-width="1.5" />
+    <!-- Grid Lines -->
+    <line x1="34.4" y1="24" x2="34.4" y2="76" stroke="#F8FAFC" stroke-width="1" />
+    <line x1="44.8" y1="24" x2="44.8" y2="76" stroke="#F8FAFC" stroke-width="1" />
+    <line x1="55.2" y1="24" x2="55.2" y2="76" stroke="#F8FAFC" stroke-width="1" />
+    <line x1="65.6" y1="24" x2="65.6" y2="76" stroke="#F8FAFC" stroke-width="1" />
+    
+    <line x1="24" y1="34.4" x2="76" y2="34.4" stroke="#F8FAFC" stroke-width="1" />
+    <line x1="24" y1="44.8" x2="76" y2="44.8" stroke="#F8FAFC" stroke-width="1" />
+    <line x1="24" y1="55.2" x2="76" y2="55.2" stroke="#F8FAFC" stroke-width="1" />
+    <line x1="24" y1="65.6" x2="76" y2="65.6" stroke="#F8FAFC" stroke-width="1" />
+  </g>
+
+  <!-- Highlights indicating the Row/Col taps (Row 3, Col 4 -> letter 'O') -->
+  <!-- Target cell highlight -->
+  <rect x="56.2" y="45.8" width="8.4" height="8.4" rx="2" fill="url(#active-glow)" />
+  <circle cx="60.4" cy="50" r="1.5" fill="#F8FAFC" />
+
+  <!-- Tap Code Knocks Soundwave Ripples -->
+  <circle cx="60.4" cy="50" r="8" fill="url(#ripple-glow)" stroke="#A7F3D0" stroke-opacity="0.3" stroke-width="0.75" />
+  <circle cx="60.4" cy="50" r="14" fill="none" stroke="#34D399" stroke-opacity="0.2" stroke-width="0.75" stroke-dasharray="3 2" />
+
+  <!-- Tap Knocks representation at the top (3 dots for Row 3) -->
+  <g transform="translate(34, 15)">
+    <circle cx="0" cy="0" r="2.5" fill="#34D399" />
+    <circle cx="7" cy="0" r="2.5" fill="#34D399" />
+    <circle cx="14" cy="0" r="2.5" fill="#34D399" />
+    <!-- Row connector label -->
+    <path d="M -3 6 L 17 6" stroke="#34D399" stroke-opacity="0.6" stroke-width="1" />
+    <text x="7" y="12" font-family="sans-serif" font-size="5" fill="#A7F3D0" text-anchor="middle" font-weight="bold">ROW 3</text>
+  </g>
+
+  <!-- Tap Knocks representation at the right (4 dots for Col 4) -->
+  <g transform="translate(82, 39)">
+    <circle cx="0" cy="0" r="2.5" fill="#FBBF24" />
+    <circle cx="0" cy="7" r="2.5" fill="#FBBF24" />
+    <circle cx="0" cy="14" r="2.5" fill="#FBBF24" />
+    <circle cx="0" cy="21" r="2.5" fill="#FBBF24" />
+    <!-- Col connector label -->
+    <path d="M -6 -3 L -6 24" stroke="#FBBF24" stroke-opacity="0.6" stroke-width="1" />
+    <text x="-12" y="12" font-family="sans-serif" font-size="5" fill="#FDE68A" text-anchor="middle" font-weight="bold" transform="rotate(-90 -12 12)">COL 4</text>
+  </g>
+
+  <!-- Central letter overlay being tapped -->
+  <text x="60.4" y="52" font-family="sans-serif" font-size="7" font-weight="extrabold" fill="#F8FAFC" text-anchor="middle" opacity="0.9">O</text>
+</svg>

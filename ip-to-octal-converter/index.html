@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="csrf-token" content="70aGtL4TibGk0usqDaGjV7AWBdTXKEp0HU87UPqP">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Convert IP addresses to octal format. Free online IP to octal converter supporting both IPv4 and IPv6 addresses. Use our free IP to Octal Converter on.">
+<title>IP to Octal Converter - Convert IP Address to Octal</title>
+<link rel="canonical" href="/onlineminitools-mirror/ip-to-octal-converter" />
+<link rel="apple-touch-icon" sizes="180x180" href="/onlineminitools-mirror/images/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/onlineminitools-mirror/images/favicon/favicon-32x32.png/">
+<link rel="icon" type="image/png" sizes="16x16" href="/onlineminitools-mirror/images/favicon/favicon-16x16.png">
+
+
+
+<style type="text/css">@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;src:url(/cf-fonts/v/plus-jakarta-sans/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:400;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:500;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:600;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/greek-ext/wght/normal.woff2);unicode-range:U+1F00-1FFF;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'Inter';font-style:normal;font-weight:700;src:url(/cf-fonts/v/inter/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/greek/wght/normal.woff2);unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin-ext/wght/normal.woff2);unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(/cf-fonts/v/jetbrains-mono/5.2.8/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}</style>
+
+
+<meta property="og:title" content="IP to Octal Converter - Convert IP Address to Octal" />
+<meta property="og:description" content="Convert IP addresses to octal format. Free online IP to octal converter supporting both IPv4 and IPv6 addresses. Use our free IP to Octal Converter on." />
+<meta property="og:url" content="/onlineminitools-mirror/ip-to-octal-converter" />
+<meta property="og:type" content="website">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IP to Octal Converter - Convert IP Address to Octal">
+<meta name="twitter:description" content="Convert IP addresses to octal format. Free online IP to octal converter supporting both IPv4 and IPv6 addresses. Use our free IP to Octal Converter on.">
+
+    <meta property="og:image:type" content="image/svg+xml">
+    <meta property="og:image" content="/onlineminitools-mirror/tools/ip-to-octal-converter/logo.svg" />
+    <meta name="twitter:image" content="/onlineminitools-mirror/tools/ip-to-octal-converter/logo.svg">
+
+<link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/app-B7890DHM.css" data-navigate-track="reload" />
+            <script async src="https://www.googletagmanager.com/gtag/js?id=G-2MXCWXNEV4"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'G-2MXCWXNEV4');
+</script>
+                <script type="text/javascript">
+    (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() {
+            (c[a].q = c[a].q || []).push(arguments)
+        };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+    })(window, document, "clarity", "script", "cf6lgh5wdt");
+</script>
+    
+
+<script type="text/javascript">
+    var toolData = {"name":"IP to Octal Converter","slug":"ip-to-octal-converter","logo":"logo.svg","description":"Convert IP addresses to octal format. Free online IP to octal converter supporting both IPv4 and IPv6 addresses."};
+</script>
+
+    
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "IP to Octal Converter",
+    "operatingSystem": "All",
+    "applicationCategory": "DeveloperApplication",
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+    }
+}
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "Why are octal values padded with leading zeros?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Padding ensures consistent formatting and makes it easier to read and compare octal IP addresses. IPv4 octets are padded to 3 digits (since max value 255 = 377 in octal), and IPv6 groups are padded to 6 digits."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Can I convert octal IP addresses back to standard format?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, you can convert octal back to decimal and then to standard IP format. Each octal octet/group is converted to decimal, then formatted as a standard IP address."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Why use octal instead of decimal or hexadecimal?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Octal is less common today but was historically important in computing. It's still used in some Unix/Linux file permissions and certain legacy systems. Hexadecimal is more common for IP addresses, but octal can be useful for specific applications or educational purposes."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "Does the tool support compressed IPv6 notation?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, the tool handles IPv6 compressed notation (::) by expanding it to the full 8 groups before conversion. For example, \"::1\" is expanded to \"0000:0000:0000:0000:0000:0000:0000:0001\" before conversion."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "What's the maximum value for an IPv4 octet in octal?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The maximum IPv4 octet value is 255 (decimal), which equals 377 in octal. That's why IPv4 octets are padded to 3 digits in octal format."
+            }
+        }
+    ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "/onlineminitools-mirror"
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Network Tools",
+            "item": "/onlineminitools-mirror/category/network-tools"
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "IP to Octal Converter",
+            "item": "/onlineminitools-mirror/ip-to-octal-converter"
+        }
+    ]
+}
+</script>
+
+    </head>
+
+<body>
+    <nav class="sticky top-0 z-50 border-b border-stone-200/80 bg-white/90 px-2 py-2 backdrop-blur-md md:px-8 lg:px-24">
+    <div class="flex flex-wrap items-center gap-2 sm:flex-nowrap sm:justify-between sm:gap-3">
+        <a href="/"
+            class="order-1 flex flex-shrink-0 items-center gap-2 transition-transform duration-200 hover:scale-[1.02] active:scale-[0.98]">
+        <img class="rounded-md h-7 w-7" src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" width="28" height="28">
+        <span class="hidden text-base font-extrabold tracking-tight font-heading text-slate-900 md:flex">
+            Online<span class="text-primary-600">mini</span>Tools
+        </span>
+        </a>
+
+        <div class="order-2 ml-auto flex items-center gap-1.5 sm:order-3 sm:ml-0">
+            <button id="navbar_mobile_search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+                class="flex h-11 w-11 min-h-11 min-w-11 items-center justify-center rounded-lg text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900 sm:hidden">
+                <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                    stroke="currentColor" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+                </svg>
+            </button>
+
+            <a id="favoritesButton" title="your favorites" href="/onlineminitools-mirror/favorites"
+                class="group flex shrink-0 items-center gap-1 rounded-lg px-2.5 py-1.5 text-slate-500 transition-colors duration-200 hover:bg-stone-50 hover:text-slate-900">
+                <svg class="w-4 h-4 transition-all duration-300 group-hover:scale-110 group-hover:fill-rose-500 group-hover:stroke-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z">
+                    </path>
+                </svg>
+                <span class="hidden text-sm font-semibold md:block">Favorites</span>
+            </a>
+        </div>
+        <div id="navbar_search_container"
+            class="order-3 relative hidden w-full basis-full transition-all duration-300 ease-out sm:order-2 sm:flex sm:basis-auto sm:flex-1 sm:items-center sm:mx-auto sm:max-w-xl ">
+        <label for="navbar_search" class="sr-only">Search tools</label>
+        <input type="text" id="navbar_search" autocomplete="off" aria-busy="false"
+            class="w-full rounded-xl border border-stone-200 bg-stone-50/80 py-2 pl-10 pr-10 text-sm shadow-inner transition-all duration-200 placeholder:text-slate-600 hover:bg-stone-50 focus:border-primary-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-primary-500/15"
+            placeholder="Search tools..." />
+
+        <svg id="search_icon" class="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 transform text-slate-500 transition-opacity duration-200"
+            xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+            stroke="currentColor" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
+        </svg>
+
+        <div id="navbar_search_icon_loader" class="pointer-events-none absolute left-3 top-1/2 hidden -translate-y-1/2 transform" aria-hidden="true">
+            <svg class="h-4 w-4 animate-spin text-primary-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8H4z"></path>
+            </svg>
+        </div>
+
+        <button id="navbar_mobile_search_close" type="button" aria-label="Close search"
+            class="absolute right-2 top-1/2 flex h-11 w-11 min-h-11 min-w-11 -translate-y-1/2 transform items-center justify-center rounded-md text-slate-500 transition-colors duration-200 hover:bg-stone-100 hover:text-slate-700 sm:hidden">
+            <svg class="h-4 w-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                stroke="currentColor" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+        </button>
+
+        <kbd id="navbar_search_kbd"
+            class="absolute right-3.5 top-1/2 hidden -translate-y-1/2 transform items-center gap-0.5 rounded-md border border-stone-300 bg-stone-100 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-slate-700 transition-opacity duration-200 md:inline-flex">⌘K</kbd>
+
+        <div id="navbar_search_results" style="max-height: 400px"
+            class="absolute left-0 right-0 top-full z-50 mt-2 hidden w-full overflow-auto rounded-2xl border border-stone-200 bg-white shadow-xl shadow-slate-900/5 divide-y divide-stone-100">
+        </div>
+        </div>
+    </div>
+</nav>
+
+    <main class="px-2 mx-auto md:px-8 lg:px-24">
+
+        <nav class="flex min-w-0 max-w-full my-4" aria-label="Breadcrumb">
+    <ol class="flex min-w-0 max-w-full items-center space-x-1 text-xs">
+
+        <li class="flex shrink-0 items-center" >
+            <a href="/" aria-label="home" class="flex items-center font-medium text-gray-700 hover:text-gray-900">
+                <svg class="w-4 h-4 -mt-0.5" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z">
+                    </path>
+                </svg>
+                
+            </a>
+        </li>
+
+                                    <li class="flex shrink-0 items-center">
+                    <div class="flex items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <a href="/onlineminitools-mirror/category/network-tools"
+                            class="whitespace-nowrap font-medium text-gray-700 hover:text-gray-900">
+                            Network Tools
+                        </a>
+                    </div>
+                </li>
+                                                
+                <li class="flex min-w-0 items-center" aria-current="page">
+                    <div class="flex min-w-0 items-center">
+                        <svg class="w-5 h-5 shrink-0 text-gray-500" fill="currentColor" viewBox="0 0 20 20"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd"
+                                d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
+                                clip-rule="evenodd"></path>
+                        </svg>
+                        <span class="min-w-0 truncate font-medium text-gray-500">
+                            IP to Octal Converter
+                        </span>
+                    </div>
+                </li>
+                    
+    </ol>
+</nav>
+
+        
+        <div
+            class="relative p-1 border-dotted rounded border-purple-900/40 md:shadow-lg md:border md:p-4 tool border-spacing-2" id="tool-container">
+                        <div class="absolute top-0 right-0 flex justify-end text-sm">
+
+    
+    
+    <button id="openReportDialog" aria-label="Report"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
+        </svg>
+        <span class="hidden md:block">Report</span>
+    </button>
+
+    <button id="share-button" aria-label="Share"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor" class="w-4 h-4">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M7.217 10.907a2.25 2.25 0 1 0 0 2.186m0-2.186c.18.324.283.696.283 1.093s-.103.77-.283 1.093m0-2.186 9.566-5.314m-9.566 7.5 9.566 5.314m0 0a2.25 2.25 0 1 0 3.935 2.186 2.25 2.25 0 0 0-3.935-2.186Zm0-12.814a2.25 2.25 0 1 0 3.933-2.185 2.25 2.25 0 0 0-3.933 2.185Z" />
+        </svg>
+        <span class="hidden md:block">Share</span>
+    </button>
+
+    <button id="favoriteToolToggle" title="Add to favorites" aria-label="Favorite"
+        class="flex items-center gap-1 px-2 py-1 text-gray-600 cursor-pointer hover:text-primary-600">
+        <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+            stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12Z" />
+        </svg>
+        <span class="hidden md:block">Favorite</span>
+    </button>
+</div>
+
+
+<dialog id="reportDialog"
+    class="w-full max-w-lg rounded-xl border border-slate-200 bg-white shadow-2xl open:block open:p-0">
+    <div class="px-6 pt-6 pb-2">
+        <div class="flex items-start justify-between">
+            <div class="flex items-center gap-3">
+                <span
+                    class="flex h-10 w-10 items-center justify-center rounded-full bg-primary-50 text-primary-600">
+                    <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                        stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3 3v1.5M3 21v-6m0 0 2.77-.693a9 9 0 0 1 6.208.682l.108.054a9 9 0 0 0 6.086.71l3.114-.732a48.524 48.524 0 0 1-.005-10.499l-3.11.732a9 9 0 0 1-6.085-.711l-.108-.054a9 9 0 0 0-6.208-.682L3 4.5M3 15V4.5" />
+                    </svg>
+                </span>
+                <div>
+                    <h3 class="text-lg font-semibold text-slate-900">Report</h3>
+                    <p class="text-sm text-slate-500">Help us improve this tool</p>
+                </div>
+            </div>
+            <button type="button" id="closeReportDialog"
+                class="-mr-1.5 -mt-1.5 flex h-8 w-8 items-center justify-center rounded-lg text-slate-500 transition-colors hover:bg-slate-100 hover:text-slate-600">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </div>
+    <div class="px-6 pb-6 pt-4">
+        <form id="reportForm" method="POST" action="/onlineminitools-mirror/feedbacks"
+            data-csrf-endpoint="/onlineminitools-mirror/csrf-token">
+            <input type="hidden" name="tool_id" value="568">
+            <div class="hidden" aria-hidden="true">
+                <label for="reportWebsite">Website</label>
+                <input type="text" id="reportWebsite" name="website" tabindex="-1" autocomplete="off">
+            </div>
+            <div class="space-y-1.5">
+                <label for="reportMessage" class="text-sm font-medium text-slate-700">
+                    Message
+                </label>
+                <textarea id="reportMessage" required rows="5" name="message"
+                    placeholder="Describe the issue or share your suggestion..."
+                    class="w-full resize-none rounded-lg border border-slate-300 px-3.5 py-3 text-sm text-slate-900 placeholder-slate-400 transition-colors focus:border-primary-500 focus:outline-none focus:ring-2 focus:ring-primary-500/20"></textarea>
+            </div>
+            <p id="reportStatus" role="status" aria-live="polite" class="mt-3 hidden text-sm"></p>
+            <div class="mt-6 flex items-center justify-end gap-3">
+                <button type="button" id="closeReportDialogBtn"
+                    class="rounded-lg px-4 py-2.5 text-sm font-medium text-slate-600 transition-colors hover:bg-slate-100">
+                    Cancel
+                </button>
+                <button type="submit" id="reportSubmit"
+                    class="rounded-lg bg-primary-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500/40 active:bg-primary-800 disabled:cursor-not-allowed disabled:opacity-60">
+                    Send Feedback
+                </button>
+            </div>
+        </form>
+    </div>
+</dialog>
+
+            <div class="max-w-3xl pt-6 pb-2 mx-auto text-center">
+    <h1
+        class="pb-1 pt-2 text-2xl font-bold leading-tight md:text-3xl lg:text-4xl 1">
+                    IP to Octal Converter
+            </h1>
+    <p class="pb-4 text-gray-600">
+                    Convert IP addresses to octal format. Free online IP to octal converter supporting both IPv4 and IPv6 addresses.
+            </p>
+</div>
+            
+                <div id="tool-root" class="w-full pb-4 notranslate" translate="no" style="min-height: 400px;" data-props='{"name":"IP to Octal Converter","slug":"ip-to-octal-converter","seo_title":"IP to Octal Converter - Convert IP Address to Octal","short_description":"Convert IP addresses to octal format. Free online IP to octal converter supporting both IPv4 and IPv6 addresses.","permalink":"https:\/\/onlineminitools.com\/ip-to-octal-converter","logo_url":"https:\/\/onlineminitools.com\/tools\/ip-to-octal-converter\/logo.svg"}'>
+    
+    <div class="flex items-center justify-center w-full" style="height: 360px;">
+    <div class="flex items-center justify-center w-20 h-20 rounded-2xl bg-slate-900 shadow-lg md:w-24 md:h-24" role="status" aria-label="Loading tool">
+        <div class="flex gap-0.5 font-heading text-2xl font-extrabold tracking-tight text-white md:text-3xl">
+            <span class="omt-loading-letter">O</span>
+            <span class="omt-loading-letter">M</span>
+            <span class="omt-loading-letter">T</span>
+        </div>
+    </div>
+</div>
+</div>
+        </div>
+
+
+        
+        <div class="grid grid-cols-4 gap-4 my-4 md:my-8">
+
+            <div class="w-full col-span-4 md:col-span-3">
+                <div style="min-height: 320px; width:100%; display:block;" class="w-full my-4 d-block">
+                    <ins style="display:inline-block; min-width:100%; max-width:970px; height:320px"
+                class="w-full h-full adsbygoogle" data-ad-client="ca-pub-1912506339651213" data-ad-slot="6523182990"
+                data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            </div>
+                                <div class="w-full px-2 my-6 prose md:prose-md lg:prose-lg max-w-prose md:my-10">
+                    
+    <h2>IP to Octal Converter - Convert IP Address to Octal Format</h2>
+
+    <p class="mb-4">
+        Our <strong>IP to Octal Converter</strong> is a powerful networking tool that converts IP addresses (both IPv4 and IPv6) into their octal representations. Octal is a base-8 numbering system that uses digits 0-7. This conversion is useful for network programming, system administration, and various networking applications where IP addresses need to be represented in octal format. For other IP conversions, try our <a data-link_type="tool_link" href="/onlineminitools-mirror/ip-to-decimal-converter">IP to Decimal Converter</a> or <a data-link_type="tool_link" href="/onlineminitools-mirror/ip-to-hex-converter">IP to Hex Converter</a>.
+    </p>
+
+    <h3 class="text-xl font-semibold mb-3">What is Octal?</h3>
+    <p class="mb-4">
+        Octal is a base-8 numbering system that uses eight digits: 0, 1, 2, 3, 4, 5, 6, and 7. Each position in an octal number represents a power of 8. Octal was historically used in computing because it's easier to convert between binary and octal than between binary and decimal. While less common today, octal is still used in some system administration tasks, file permissions (Unix/Linux), and certain programming contexts.
+    </p>
+
+    <h3 class="text-xl font-semibold mb-3">Key Features</h3>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>IPv4 Support:</strong> Convert IPv4 addresses to octal with each octet converted separately</li>
+        <li><strong>IPv6 Support:</strong> Handle IPv6 addresses with each group converted to octal</li>
+        <li><strong>Detailed Breakdown:</strong> Shows the conversion process for each octet or group</li>
+        <li><strong>Real-time Conversion:</strong> Converts automatically as you type</li>
+        <li><strong>Validation:</strong> Validates IP address format before conversion</li>
+        <li><strong>Sample Data:</strong> Quick access to test IP addresses</li>
+        <li><strong>Copy Functionality:</strong> Easy copying of octal results to clipboard</li>
+    </ul>
+
+    <h3 class="text-xl font-semibold mb-3">How to Use the IP to Octal Converter</h3>
+    <ol class="list-decimal pl-6 mb-4 space-y-2">
+        <li><strong>Enter IP Address:</strong> Input your IPv4 or IPv6 address in the input field</li>
+        <li><strong>Use Sample Data:</strong> Click "Sample" to load a test IP address (192.168.1.1)</li>
+        <li><strong>View Results:</strong> The octal representation appears automatically in the output area</li>
+        <li><strong>Review Details:</strong> Check the conversion details showing how each octet/group was converted</li>
+        <li><strong>Copy Result:</strong> Copy the octal output to clipboard for use in your applications</li>
+    </ol>
+
+    <h3 class="text-xl font-semibold mb-3">Understanding IP to Octal Conversion</h3>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">IPv4 to Octal Conversion</h4>
+    <p class="mb-4">
+        IPv4 addresses consist of four octets (8-bit numbers) separated by dots. Each octet is converted to octal independently:
+    </p>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Each octet (0-255 in decimal) is converted to octal</li>
+        <li>Octal values are padded to 3 digits with leading zeros</li>
+        <li>The result maintains the dot-separated format</li>
+    </ul>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Example IPv4 Conversion</h4>
+    <pre class="bg-gray-100 p-4 rounded mb-4 overflow-x-auto"><code>IP Address: 192.168.1.1
+
+Octet 1: 192 (decimal) = 300 (octal) → 0300 (padded)
+Octet 2: 168 (decimal) = 250 (octal) → 0250 (padded)
+Octet 3: 1 (decimal) = 1 (octal) → 001 (padded)
+Octet 4: 1 (decimal) = 1 (octal) → 001 (padded)
+
+Octal Result: 0300.0250.0001.0001</code></pre>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">IPv6 to Octal Conversion</h4>
+    <p class="mb-4">
+        IPv6 addresses consist of eight groups of four hexadecimal digits. Each group is converted to octal:
+    </p>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Each group (0-FFFF in hex) is first converted to decimal</li>
+        <li>Then converted to octal</li>
+        <li>Octal values are padded to 6 digits with leading zeros</li>
+        <li>The result maintains the colon-separated format</li>
+    </ul>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Example IPv6 Conversion</h4>
+    <pre class="bg-gray-100 p-4 rounded mb-4 overflow-x-auto"><code>IP Address: 2001:0db8:85a3:0000:0000:8a2e:0370:7334
+
+Group 1: 2001 (hex) = 8193 (decimal) = 20001 (octal) → 020001 (padded)
+Group 2: 0db8 (hex) = 3512 (decimal) = 6670 (octal) → 006670 (padded)
+... (and so on for all 8 groups)
+
+Octal Result: 020001:006670:0102643:000000:000000:035056:000670:071464</code></pre>
+
+    <h3 class="text-xl font-semibold mb-3">Use Cases</h3>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">System Administration</h4>
+    <p class="mb-4">
+        Some Unix/Linux systems and network configuration tools use octal representations for IP addresses in certain contexts, particularly when working with file permissions or network masks.
+    </p>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Network Programming</h4>
+    <p class="mb-4">
+        Developers working with legacy systems or specific network protocols may need to convert IP addresses to octal format for compatibility or debugging purposes.
+    </p>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Educational Purposes</h4>
+    <p class="mb-4">
+        Learning about different number systems and how IP addresses can be represented in various formats helps understand networking fundamentals and number system conversions.
+    </p>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Data Analysis</h4>
+    <p class="mb-4">
+        Network analysts may need octal representations for specific analysis tools, log parsing, or data processing tasks that require octal format.
+    </p>
+
+    <h4 class="text-lg font-semibold mb-2 mt-4">Legacy System Support</h4>
+    <p class="mb-4">
+        Some older systems or specialized network equipment may require or display IP addresses in octal format, making this conversion necessary for compatibility.
+    </p>
+
+    <h3 class="text-xl font-semibold mb-3">Octal Number System Basics</h3>
+    <p class="mb-4">
+        Understanding octal conversion:
+    </p>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Base-8 System:</strong> Uses digits 0-7 (8 possible values per digit)</li>
+        <li><strong>Positional Notation:</strong> Each position represents a power of 8</li>
+        <li><strong>Conversion:</strong> Divide by 8 repeatedly and collect remainders</li>
+        <li><strong>Example:</strong> 192 in decimal = 3×8² + 0×8¹ + 0×8⁰ = 300 in octal</li>
+    </ul>
+
+    <h3 class="text-xl font-semibold mb-3">Best Practices</h3>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li><strong>Verify IP Format:</strong> Ensure your IP address is in valid IPv4 or IPv6 format</li>
+        <li><strong>Check Padding:</strong> Octal values are padded with leading zeros for consistency</li>
+        <li><strong>Understand Context:</strong> Know why you need octal format before converting</li>
+        <li><strong>Preserve Format:</strong> The converter maintains the original IP address structure (dots for IPv4, colons for IPv6)</li>
+        <li><strong>Test with Samples:</strong> Use the sample data to understand the conversion process</li>
+    </ul>
+
+    <section class="relative w-full">
+    <h2 class="text-xl">
+        Frequently Asked Questions
+    </h2>
+    <div class="grid mx-auto mt-4 divide-y divide-neutral-200">
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Why are octal values padded with leading zeros?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Padding ensures consistent formatting and makes it easier to read and compare octal IP addresses. IPv4 octets are padded to 3 digits (since max value 255 = 377 in octal), and IPv6 groups are padded to 6 digits. </p>
+</details>
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Can I convert octal IP addresses back to standard format?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Yes, you can convert octal back to decimal and then to standard IP format. Each octal octet/group is converted to decimal, then formatted as a standard IP address. </p>
+</details>
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Why use octal instead of decimal or hexadecimal?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Octal is less common today but was historically important in computing. It's still used in some Unix/Linux file permissions and certain legacy systems. Hexadecimal is more common for IP addresses, but octal can be useful for specific applications or educational purposes. </p>
+</details>
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">Does the tool support compressed IPv6 notation?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">Yes, the tool handles IPv6 compressed notation (::) by expanding it to the full 8 groups before conversion. For example, "::1" is expanded to "0000:0000:0000:0000:0000:0000:0000:0001" before conversion. </p>
+</details>
+        <details class="py-4 group">
+    <summary class="flex items-center justify-between font-medium list-none cursor-pointer">
+        <span class="select-none">What's the maximum value for an IPv4 octet in octal?</span>
+        <span class="transition group-open:rotate-180">
+            <svg fill="none" height="24" shape-rendering="geometricPrecision" stroke="currentColor"
+                stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24">
+                <path d="M6 9l6 6 6-6"></path>
+            </svg>
+        </span>
+    </summary>
+    <p class="mt-3">The maximum IPv4 octet value is 255 (decimal), which equals 377 in octal. That's why IPv4 octets are padded to 3 digits in octal format. </p>
+</details>
+    </div>
+</section>
+
+    <h3 class="text-xl font-semibold mb-3">Technical Details</h3>
+    <p class="mb-4">
+        The IP to Octal Converter:
+    </p>
+    <ul class="list-disc pl-6 mb-4 space-y-2">
+        <li>Validates IP addresses using standard IPv4 and IPv6 regex patterns</li>
+        <li>Converts each octet (IPv4) or group (IPv6) independently to octal</li>
+        <li>Pads octal values with leading zeros for consistent formatting</li>
+        <li>Handles IPv6 compressed notation by expanding it first</li>
+        <li>Provides detailed conversion breakdown showing decimal-to-octal steps</li>
+        <li>Performs all conversions in real-time as you type</li>
+        <li>Processes all data locally in your browser for privacy and security</li>
+    </ul>
+
+    <p class="mb-4">
+        All conversion is performed entirely in your browser using JavaScript. Your IP addresses never leave your device, ensuring complete privacy and security.
+    </p>
+
+                </div>
+            </div>
+
+
+            <div class="col-span-4 md:col-span-1">
+                <div class="sticky top-20 space-y-6">
+    <div>
+        <h3 class="font-heading text-sm font-semibold tracking-wider text-slate-500 uppercase">Related Tools</h3>
+        <div class="flex flex-col gap-1.5 mt-3">
+                            <a href="/onlineminitools-mirror/ip-to-decimal-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/ip-to-decimal-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="IP to Decimal Converter icon" loading="lazy">
+                    <span class="truncate">IP to Decimal Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/hex-to-octal-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/hex-to-octal-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Hex to Octal Converter icon" loading="lazy">
+                    <span class="truncate">Hex to Octal Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/octal-to-base64-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/octal-to-base64-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Octal to Base64 Converter icon" loading="lazy">
+                    <span class="truncate">Octal to Base64 Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/binary-to-octal-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/binary-to-octal-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Binary to Octal Converter icon" loading="lazy">
+                    <span class="truncate">Binary to Octal Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/base-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/base-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Base Calculator icon" loading="lazy">
+                    <span class="truncate">Base Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/hostname-to-ip"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/hostname-to-ip/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Hostname to IP icon" loading="lazy">
+                    <span class="truncate">Hostname to IP</span>
+                </a>
+                            <a href="/onlineminitools-mirror/convert-ascii-to-octal"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/convert-ascii-to-octal/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Convert Ascii To Octal icon" loading="lazy">
+                    <span class="truncate">Convert Ascii To Octal</span>
+                </a>
+                            <a href="/onlineminitools-mirror/convert-octal-to-ascii"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/convert-octal-to-ascii/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Convert Octal To Ascii icon" loading="lazy">
+                    <span class="truncate">Convert Octal To Ascii</span>
+                </a>
+                            <a href="/onlineminitools-mirror/ipv4-to-ipv6-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/ipv4-to-ipv6-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="IPv4 to IPv6 Converter icon" loading="lazy">
+                    <span class="truncate">IPv4 to IPv6 Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/ipv6-to-ipv4-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/ipv6-to-ipv4-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="IPv6 to IPv4 Converter icon" loading="lazy">
+                    <span class="truncate">IPv6 to IPv4 Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/all-number-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/all-number-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="All Number Converter icon" loading="lazy">
+                    <span class="truncate">All Number Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/cidr-calculator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/cidr-calculator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="CIDR Calculator icon" loading="lazy">
+                    <span class="truncate">CIDR Calculator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/convert-arbitrary-base-to-ascii"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/convert-arbitrary-base-to-ascii/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Convert Arbitrary Base To Ascii icon" loading="lazy">
+                    <span class="truncate">Convert Arbitrary Base To Ascii</span>
+                </a>
+                            <a href="/onlineminitools-mirror/random-octal-numbers-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-octal-numbers-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random Octal Numbers Generator icon" loading="lazy">
+                    <span class="truncate">Random Octal Numbers Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/random-ip-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/random-ip-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Random IP Generator icon" loading="lazy">
+                    <span class="truncate">Random IP Generator</span>
+                </a>
+                            <a href="/onlineminitools-mirror/hex-to-decimal-converter"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/hex-to-decimal-converter/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Hex to Decimal Converter icon" loading="lazy">
+                    <span class="truncate">Hex to Decimal Converter</span>
+                </a>
+                            <a href="/onlineminitools-mirror/convert-code-points-to-unicode"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/convert-code-points-to-unicode/logo.svg" class="w-6 h-6 flex-shrink-0" alt="Convert Code Points to Unicode icon" loading="lazy">
+                    <span class="truncate">Convert Code Points to Unicode</span>
+                </a>
+                            <a href="/onlineminitools-mirror/and-hex-numbers"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/and-hex-numbers/logo.svg" class="w-6 h-6 flex-shrink-0" alt="AND Hex Numbers icon" loading="lazy">
+                    <span class="truncate">AND Hex Numbers</span>
+                </a>
+                            <a href="/onlineminitools-mirror/url-encoder-decoder"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/url-encoder-decoder/logo.svg" class="w-6 h-6 flex-shrink-0" alt="URL Encoder/Decoder icon" loading="lazy">
+                    <span class="truncate">URL Encoder/Decoder</span>
+                </a>
+                            <a href="/onlineminitools-mirror/yaml-to-c-sharp-pojo-generator"
+                    class="flex items-center gap-3 py-2.5 pr-2.5 rounded-xl text-sm font-medium text-slate-700 hover:bg-slate-100 hover:text-primary-600 transition-colors">
+                    <img src="/onlineminitools-mirror/tools/yaml-to-c-sharp-pojo-generator/logo.svg" class="w-6 h-6 flex-shrink-0" alt="YAML to C Sharp POJO Generator icon" loading="lazy">
+                    <span class="truncate">YAML to C Sharp POJO Generator</span>
+                </a>
+                    </div>
+    </div>
+
+    <div>
+        <h3 class="font-heading text-sm font-semibold tracking-wider text-slate-500 uppercase">Recent Visits</h3>
+        <div class="flex flex-col gap-1.5 mt-3 recentlyVisitedToolsContainer"></div>
+    </div>
+
+    
+    </div>
+            </div>
+        </div>
+
+        <div style="min-height: 400px; width:100%; display:block;" class="w-full my-4 d-block">
+                    <ins style="display:inline-block; min-width:100%; max-width:970px; height:400px"
+                class="w-full h-full adsbygoogle" data-ad-client="ca-pub-1912506339651213" data-ad-slot="8971880539"
+                data-ad-format="auto" data-full-width-responsive="true"></ins>
+            <script>
+                (adsbygoogle = window.adsbygoogle || []).push({});
+            </script>
+            </div>
+
+    </main>
+
+
+    <footer class="border-t border-stone-200 bg-white">
+    <div class="mx-auto max-w-7xl px-4 pt-12 pb-8 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 xl:grid-cols-12">
+            <div class="xl:col-span-4">
+                <a href="/" aria-label="Go home" title="OnlineMiniTools" class="inline-flex max-w-full items-center gap-2.5">
+                    <img src="/onlineminitools-mirror/images/logo.svg" alt="OnlineMiniTools logo" class="h-8 w-8 rounded-lg" width="32" height="32">
+                    <span class="min-w-0 [overflow-wrap:anywhere] font-heading text-lg font-bold text-slate-900">
+                        Online<span class="text-primary-600">mini</span>Tools
+                    </span>
+                </a>
+                <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
+                    Your ultimate destination for a wide range of web-based tools, all available for free. Simple, fast, and designed for everyday tasks.
+                </p>
+            </div>
+
+            <div class="xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Top Categories</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/category/developer-tools" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Developer Tools
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/math-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Math Calculators
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/finance-calculators" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Finance Calculators
+                        </a>
+                    </li>
+                    
+                    <li>
+                        <a href="/onlineminitools-mirror/category/encoding-encryption" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Encoding &amp; Encryption
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category/unit-converters" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Unit Converters
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/category" class="inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                            <span>View all categories</span>
+                            <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="xl:col-span-2">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Explore</h3>
+                <ul class="mt-4 space-y-3">
+                    <li>
+                        <a href="/onlineminitools-mirror/blog" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Blog
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/favorites" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Favorites
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror/tool-requests" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Tool Requests
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/onlineminitools-mirror#browser-extension" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            Browser Extension
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://financecalckit.com/"
+                            target="_blank"
+                            rel="noopener"
+                            class="inline-flex items-center gap-1.5 text-sm text-slate-600 transition-colors hover:text-primary-600">
+                            <span>Finance Calc Kit</span>
+                            <svg class="h-3 w-3 text-slate-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 0 0 3 8.25v10.5A2.25 2.25 0 0 0 5.25 21h10.5A2.25 2.25 0 0 0 18 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                            </svg>
+                        </a>
+                    </li>
+                    
+                </ul>
+            </div>
+
+            <div class="min-w-0 xl:col-span-3">
+                <h3 class="text-xs font-semibold uppercase tracking-widest text-slate-600">Contact</h3>
+                <p class="mt-4 text-sm leading-relaxed text-slate-600">
+                    Reach out anytime for support, tool ideas, or partnership inquiries.
+                </p>
+                <a href="/cdn-cgi/l/email-protection#1f7e7b7276715f70717376717a727671766b7070736c317c7072" class="mt-3 inline-flex max-w-full items-center gap-2 rounded-lg border border-primary-200 bg-primary-50 px-3 py-2 text-sm font-semibold text-primary-700 transition-colors hover:border-primary-300 hover:bg-primary-100" aria-label="Email admin@onlineminitools.com">
+                    <svg class="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                    </svg>
+                    <span class="min-w-0 break-all"><span class="__cf_email__" data-cfemail="4322272e2a2d032c2d2f2a2d262e2a2d2a372c2c2f306d202c2e">[email&#160;protected]</span></span>
+                </a>
+                <a href="/onlineminitools-mirror/contact" class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-primary-600 transition-colors hover:text-primary-700">
+                    <span>Use the contact form</span>
+                    <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="mt-10 flex flex-col items-center justify-between gap-4 border-t border-stone-200 pt-6 text-sm lg:flex-row">
+            <p class="text-slate-600">
+                &copy; 2026
+                <a href="/onlineminitools-mirror" class="font-medium text-primary-600 hover:text-primary-700">
+                    OnlineMiniTools
+                </a>. All rights reserved.
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center gap-4">
+                <span class="text-slate-600" title="app version">
+                    v1.32.0
+                </span>
+            </div>
+
+            <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+                <li>
+                    <a href="/onlineminitools-mirror/about" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        About
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/contact" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Contact
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/disclaimer" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Disclaimer
+                    </a>
+                </li>
+                <li>
+                    <a href="/onlineminitools-mirror/privacy-policy" class="text-sm text-slate-600 transition-colors hover:text-primary-600">
+                        Privacy Policy
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        globalThis.process = globalThis.process || {
+            env: { NODE_ENV: 'production' },
+            cwd: () => '/',
+            browser: true,
+            version: '',
+            versions: {},
+            hrtime: (time) => {
+                const now = performance.now() / 1000;
+
+                if (!time) {
+                    const seconds = Math.floor(now);
+                    const nanoseconds = Math.floor((now - seconds) * 1e9);
+                    return [seconds, nanoseconds];
+                }
+
+                const elapsed = now - (time[0] + time[1] / 1e9);
+                const seconds = Math.floor(elapsed);
+                const nanoseconds = Math.floor((elapsed - seconds) * 1e9);
+
+                return [seconds, nanoseconds];
+            },
+        };
+    </script>
+    <link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/lazy-search-images-C1JnRZbe.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><script type="module" src="/onlineminitools-mirror/build/assets/app-rgrTwHfI.js" data-navigate-track="reload" data-cfasync="false"></script>        <link rel="preload" as="style" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ip-to-octal-converter-mwGqrqCG.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/rolldown-runtime-BCiCTKAo.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/jsx-runtime-B2ExMGYk.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/react-toastify.esm-DkPqw72L.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Textarea-D63d2z2u.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ArrowDownTrayIcon-lg8-mCbk.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ArrowPathIcon-CsrNgr2b.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ArrowsPointingOutIcon-DlF1UJZZ.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/CheckIcon-C5kmvMH-.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/ClipboardDocumentCheckIcon-ChJrCK4F.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/TrashIcon-BgNfncY-.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/XMarkIcon-DQJDJq5r.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Label-3Q80F3IX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/controlStyles-DdwWFlm2.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/preload-helper-C9GL6vw5.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Input-Dr9wXVXA.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/DocumentDuplicateIcon-ChDG1xjJ.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/EyeSlashIcon-DtnbDvhL.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/EyeIcon-DpPfDNNX.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/bundle-mjs-oQ4Y14yp.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/Right-BAFGYpFE.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/RenderTool-CqGg35qI.js" /><link rel="modulepreload" as="script" href="/onlineminitools-mirror/build/assets/frontend-errors-Bc6CC2Eb.js" /><link rel="stylesheet" href="/onlineminitools-mirror/build/assets/ReactToastify-QLmc7JW0.css" data-navigate-track="reload" /><script type="module" src="/onlineminitools-mirror/build/assets/ip-to-octal-converter-mwGqrqCG.js" data-navigate-track="reload" data-cfasync="false"></script>    <script>
+        (function() {
+            if (window.__adsenseScriptRequested) {
+                return;
+            }
+
+            var scriptUrl =
+                'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1912506339651213';
+
+            function loadAdSense() {
+                if (window.__adsenseScriptRequested) {
+                    return;
+                }
+
+                window.__adsenseScriptRequested = true;
+
+                var script = document.createElement('script');
+                script.src = scriptUrl;
+                script.async = true;
+                script.crossOrigin = 'anonymous';
+                script.setAttribute('data-overlays', 'bottom');
+                document.head.appendChild(script);
+            }
+
+            ['scroll', 'touchstart', 'keydown', 'mousemove'].forEach(function(eventName) {
+                window.addEventListener(eventName, loadAdSense, {
+                    passive: true,
+                    once: true
+                });
+            });
+
+            if ('requestIdleCallback' in window) {
+                requestIdleCallback(loadAdSense, {
+                    timeout: 4000
+                });
+            } else {
+                window.addEventListener('load', function() {
+                    setTimeout(loadAdSense, 3000);
+                }, {
+                    once: true
+                });
+            }
+        })();
+    </script>
+    <script src="/onlineminitools-mirror/vendor/prajwal89/analytics/an.js?v=0.1.3" defer></script>
+</body>
+
+</html>

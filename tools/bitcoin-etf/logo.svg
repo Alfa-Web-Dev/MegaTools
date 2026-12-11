@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background circle with smooth gradient representation (flat colors to abide by rule if no gradients allowed, wait, the rule says "No gradient backgrounds (e.g. bg-gradient-to-br) - use flat/solid colors" for UI, but for SVG icons gradients are fine, let's use a nice solid/clean design to be safe, or nice flat orange and dark blue combo) -->
+  <circle cx="50" cy="50" r="46" fill="#FFF5E6" stroke="#F2A900" stroke-width="4" />
+  
+  <!-- Bitcoin Icon Symbol (B) in center -->
+  <path d="M40 30h16c5.5 0 10 4.5 10 10s-4.5 10-10 10c5.5 0 10 4.5 10 10s-4.5 10-10 10H40V30zm6 6v10h10c2.2 0 4-1.8 4-4s-1.8-4-4-4H46zm0 16v12h10c2.2 0 4-1.8 4-4s-1.8-4-4-4H46z" fill="#F2A900" />
+  
+  <!-- Bitcoin protruding vertical lines -->
+  <rect x="45" y="24" width="3" height="7" rx="1.5" fill="#F2A900" />
+  <rect x="52" y="24" width="3" height="7" rx="1.5" fill="#F2A900" />
+  <rect x="45" y="69" width="3" height="7" rx="1.5" fill="#F2A900" />
+  <rect x="52" y="69" width="3" height="7" rx="1.5" fill="#F2A900" />
+
+  <!-- ETF Representation: A bar chart / basket in the bottom-right corner -->
+  <rect x="62" y="55" width="6" height="20" rx="1" fill="#3B68FC" />
+  <rect x="71" y="47" width="6" height="28" rx="1" fill="#3B68FC" />
+  <rect x="80" y="38" width="6" height="37" rx="1" fill="#3B68FC" />
+  
+  <!-- Trending upwards arrow for the ETF performance -->
+  <path d="M60 52l12-12 8 8 12-14" fill="none" stroke="#10B981" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M86 34h6v6" fill="none" stroke="#10B981" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

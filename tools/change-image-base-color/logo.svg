@@ -1,0 +1,36 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2" />
+
+    <!-- Image frame -->
+    <rect x="14" y="16" width="36" height="24" rx="2" fill="#ffffff" stroke="#cbd5e1"
+        stroke-width="1.5" />
+
+    <!-- Original image representation -->
+    <rect x="16" y="18" width="32" height="20" rx="1" fill="#ef4444" />
+    <rect x="20" y="22" width="8" height="4" fill="#ffffff" />
+    <rect x="30" y="22" width="8" height="4" fill="#ffffff" />
+    <rect x="20" y="28" width="8" height="4" fill="#ffffff" />
+    <rect x="30" y="28" width="8" height="4" fill="#ffffff" />
+
+    <!-- Arrow indicating change -->
+    <path d="M52 28 L58 28 M56 26 L58 28 L56 30" stroke="#6b7280" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Changed image representation -->
+    <rect x="60" y="16" width="36" height="24" rx="2" fill="#ffffff" stroke="#cbd5e1"
+        stroke-width="1.5" />
+    <rect x="62" y="18" width="32" height="20" rx="1" fill="#3b82f6" />
+    <rect x="66" y="22" width="8" height="4" fill="#ffffff" />
+    <rect x="76" y="22" width="8" height="4" fill="#ffffff" />
+    <rect x="66" y="28" width="8" height="4" fill="#ffffff" />
+    <rect x="76" y="28" width="8" height="4" fill="#ffffff" />
+
+    <!-- Color picker indicators -->
+    <circle cx="20" cy="46" r="4" fill="#ef4444" stroke="#ffffff" stroke-width="2" />
+    <circle cx="32" cy="46" r="4" fill="#3b82f6" stroke="#ffffff" stroke-width="2" />
+
+    <!-- Change text -->
+    <text x="32" y="58" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        text-anchor="middle" fill="#475569">CHANGE</text>
+</svg>

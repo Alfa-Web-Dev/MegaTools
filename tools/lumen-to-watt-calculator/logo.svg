@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Light bulb base -->
+    <rect x="28" y="50" width="8" height="8" rx="2" fill="#4B5563" />
+
+    <!-- Light bulb body -->
+    <ellipse cx="32" cy="35" rx="12" ry="15" fill="#FCD34D" stroke="#F59E0B" stroke-width="2" />
+
+    <!-- Light bulb filament -->
+    <path d="M26 30 Q32 25 38 30" stroke="#374151" stroke-width="2" fill="none" />
+    <path d="M26 35 Q32 30 38 35" stroke="#374151" stroke-width="2" fill="none" />
+    <path d="M26 40 Q32 35 38 40" stroke="#374151" stroke-width="2" fill="none" />
+
+    <!-- Light rays -->
+    <path d="M20 20 L24 16" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" />
+    <path d="M32 12 L32 8" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" />
+    <path d="M44 20 L40 16" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" />
+    <path d="M16 32 L12 32" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" />
+    <path d="M48 32 L52 32" stroke="#FCD34D" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Watt symbol (W) -->
+    <text x="32" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#374151">W</text>
+</svg>

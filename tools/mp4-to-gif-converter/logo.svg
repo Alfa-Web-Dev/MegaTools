@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background circle with smooth border representation -->
+  <circle cx="50" cy="50" r="46" fill="#F0FDF4" stroke="#22C55E" stroke-width="4" />
+  
+  <!-- Video camera symbol (left side - representing MP4 input) -->
+  <rect x="20" y="38" width="22" height="24" rx="3" fill="#3B82F6" />
+  <polygon points="42,42 52,36 52,64 42,58" fill="#3B82F6" />
+
+  <!-- Arrow pointing right (representing conversion) -->
+  <path d="M57 50 L63 50 M61 46 L66 50 L61 54" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+
+  <!-- Image stack/burst indicating GIF/animation (right side) -->
+  <!-- Stack item 1 (behind) -->
+  <rect x="71" y="34" width="15" height="18" rx="2" fill="#86EFAC" opacity="0.6" />
+  <!-- Stack item 2 (middle) -->
+  <rect x="73" y="38" width="15" height="18" rx="2" fill="#4ADE80" opacity="0.8" />
+  <!-- Stack item 3 (front) -->
+  <rect x="75" y="42" width="15" height="18" rx="2" fill="#22C55E" />
+  
+  <!-- Little star/sparkle decoration indicating animation frame -->
+  <path d="M78 30 L80 27 L83 30 L80 33 Z" fill="#EAB308" />
+</svg>

@@ -1,0 +1,37 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background rectangle -->
+    <rect x="8" y="8" width="48" height="48" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" />
+
+    <!-- Binary digits representing ASCII bits -->
+    <circle cx="16" cy="20" r="3" fill="#3b82f6" />
+    <circle cx="24" cy="20" r="3" fill="#ef4444" />
+    <circle cx="32" cy="20" r="3" fill="#3b82f6" />
+    <circle cx="40" cy="20" r="3" fill="#ef4444" />
+
+    <circle cx="16" cy="28" r="3" fill="#ef4444" />
+    <circle cx="24" cy="28" r="3" fill="#3b82f6" />
+    <circle cx="32" cy="28" r="3" fill="#ef4444" />
+    <circle cx="40" cy="28" r="3" fill="#3b82f6" />
+
+    <circle cx="16" cy="36" r="3" fill="#3b82f6" />
+    <circle cx="24" cy="36" r="3" fill="#ef4444" />
+    <circle cx="32" cy="36" r="3" fill="#3b82f6" />
+    <circle cx="40" cy="36" r="3" fill="#ef4444" />
+
+    <!-- Arrows showing shuffling -->
+    <path d="M20 44 L28 44" stroke="#6b7280" stroke-width="2" stroke-linecap="round"
+        marker-end="url(#arrowhead)" />
+    <path d="M28 44 L20 44" stroke="#6b7280" stroke-width="2" stroke-linecap="round"
+        marker-end="url(#arrowhead)" />
+    <path d="M36 44 L44 44" stroke="#6b7280" stroke-width="2" stroke-linecap="round"
+        marker-end="url(#arrowhead)" />
+    <path d="M44 44 L36 44" stroke="#6b7280" stroke-width="2" stroke-linecap="round"
+        marker-end="url(#arrowhead)" />
+
+    <!-- Arrow marker definition -->
+    <defs>
+        <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#6b7280" />
+        </marker>
+    </defs>
+</svg>

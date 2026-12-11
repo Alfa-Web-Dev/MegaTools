@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+    <path d="M20 48 L32 16 L44 48 Z" stroke="#3B82F6" stroke-width="2" fill="none"/>
+    <rect x="28" y="36" width="8" height="12" rx="1" fill="#3B82F6" opacity="0.3"/>
+    <path d="M32 8 L32 14 M32 14 L28 20 M32 14 L36 20" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    <text x="32" y="58" text-anchor="middle" fill="#3B82F6" font-family="Arial, sans-serif" font-size="7" font-weight="bold">Δv</text>
+</svg>

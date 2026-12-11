@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="8" width="48" height="48" rx="8" fill="#7c3aed"/>
+  <line x1="18" y1="18" x2="18" y2="46" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+  <line x1="22" y1="18" x2="22" y2="46" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+  <line x1="42" y1="18" x2="42" y2="46" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+  <line x1="46" y1="18" x2="46" y2="46" stroke="#c4b5fd" stroke-width="3" stroke-linecap="round"/>
+  <line x1="28" y1="18" x2="28" y2="30" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <line x1="28" y1="34" x2="28" y2="46" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <line x1="36" y1="18" x2="36" y2="30" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <line x1="36" y1="34" x2="36" y2="46" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <line x1="28" y1="22" x2="36" y2="22" stroke="#8b5cf6" stroke-width="1.5"/>
+  <line x1="28" y1="42" x2="36" y2="42" stroke="#8b5cf6" stroke-width="1.5"/>
+  <path d="M32 22 L32 42" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="2,2"/>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad-college" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="cap-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e0e7ff" />
+    </linearGradient>
+  </defs>
+  <!-- Background Round Rect -->
+  <rect width="512" height="512" rx="128" fill="url(#bg-grad-college)" />
+
+  <!-- Coin Stack (representing savings) -->
+  <g transform="translate(130, 290)" fill="#ffffff" opacity="0.85">
+    <ellipse cx="60" cy="100" rx="45" ry="15" />
+    <path d="M 15 100 L 15 115 A 45 15 0 0 0 105 115 L 105 100 Z" />
+    <path d="M 15 115 L 15 130 A 45 15 0 0 0 105 130 L 105 115 Z" />
+    <path d="M 15 130 L 15 145 A 45 15 0 0 0 105 145 L 105 130 Z" />
+  </g>
+  <g transform="translate(222, 250)" fill="#ffffff">
+    <ellipse cx="60" cy="100" rx="45" ry="15" fill="#38bdf8" />
+    <path d="M 15 100 L 15 115 A 45 15 0 0 0 105 115 L 105 100 Z" fill="#0284c7" />
+    <path d="M 15 115 L 15 130 A 45 15 0 0 0 105 130 L 105 115 Z" fill="#0369a1" />
+    <path d="M 15 130 L 15 145 A 45 15 0 0 0 105 145 L 105 130 Z" fill="#075985" />
+  </g>
+
+  <!-- Graduation Cap (Mortarboard) -->
+  <g transform="translate(0, -20)">
+    <!-- Tassel -->
+    <path d="M 256 160 L 350 200 L 350 250" stroke="#f43f5e" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <circle cx="350" cy="260" r="12" fill="#f43f5e" />
+    
+    <!-- Cap Diamond -->
+    <polygon points="256,90 410,160 256,230 102,160" fill="url(#cap-grad)" filter="drop-shadow(0px 8px 12px rgba(0,0,0,0.15))" />
+    
+    <!-- Skull Cap Underneath -->
+    <path d="M 170 190 L 170 230 C 170 270, 342 270, 342 230 L 342 190 Z" fill="#312e81" opacity="0.9" />
+  </g>
+</svg>

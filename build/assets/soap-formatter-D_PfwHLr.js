@@ -1,0 +1,8 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{n as i,r as a,t as o}from"./Right-BAFGYpFE.js";import{t as s}from"./RenderTool-CqGg35qI.js";import{t as c}from"./js-Wgffvl_b.js";var l=e(t(),1),u=e(c(),1),d=n(),f=`<?xml version="1.0"?>
+<soap:Envelope xmlns:soap="http://www.w3.org/2003/05/soap-envelope/">
+<soap:Body xmlns:m="http://www.example.org/stock">
+<m:GetStockPrice>
+<m:StockName>AAPL</m:StockName><m:StockName>MSFT</m:StockName><m:StockName>AMZN</m:StockName>
+</m:GetStockPrice>
+</soap:Body>
+</soap:Envelope>`;function p(){let[e,t]=(0,l.useState)(``),[n,s]=(0,l.useState)(``);return(0,l.useEffect)(()=>{if(!e.trim())s(``);else try{if(new DOMParser().parseFromString(e,`text/xml`).querySelector(`parsererror`)){s(`Invalid SOAP/XML. Fix syntax and try again.`);return}s(u.default.html(e,{indent_size:2,wrap_line_length:80,preserve_newlines:!0,end_with_newline:!0,indent_inner_html:!0}))}catch{s(`Unable to format SOAP input.`)}},[e]),(0,d.jsxs)(a,{children:[(0,d.jsx)(i,{children:(0,d.jsx)(r,{language:`xml`,label:`SOAP Input`,value:e,onChange:e=>t(e.target.value),placeholder:`Paste SOAP XML request/response here...`,rows:12,sample:f,downloadFileName:`soap-input.xml`,showFileUploadButton:!0,aceEditorOptions:{setOptions:{enableBasicAutocompletion:!0,enableLiveAutocompletion:!0,enableSnippets:!0,useWorker:!1}}})}),(0,d.jsx)(o,{children:(0,d.jsx)(r,{language:`xml`,label:`Formatted SOAP`,value:n,readOnly:!0,rows:12,showClearButton:!1,downloadFileName:`soap-formatted.xml`,aceEditorOptions:{setOptions:{enableBasicAutocompletion:!0,enableLiveAutocompletion:!0,enableSnippets:!0,useWorker:!1}}})})]})}s(p);

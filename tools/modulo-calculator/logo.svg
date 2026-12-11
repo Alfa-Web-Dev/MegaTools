@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#E0F2FE"/>
+  <text x="32" y="28" text-anchor="middle" font-family="serif" font-size="14" fill="#0284C7" font-weight="bold" font-style="italic">a</text>
+  <text x="32" y="28" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#0369A1" dy="2">mod</text>
+  <text x="32" y="28" text-anchor="middle" font-family="serif" font-size="14" fill="#0284C7" font-weight="bold" font-style="italic" dy="14">b</text>
+  <line x1="20" y1="46" x2="44" y2="46" stroke="#0284C7" stroke-width="2"/>
+  <text x="32" y="58" text-anchor="middle" font-family="serif" font-size="16" fill="#0369A1" font-weight="bold">= r</text>
+</svg>

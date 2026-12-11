@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#7c3aed"/>
+  <text x="32" y="26" text-anchor="middle" fill="#ddd6fe" font-family="serif" font-style="italic" font-size="13">f(π)</text>
+  <line x1="16" y1="36" x2="48" y2="36" stroke="#a78bfa" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <path d="M18 48 Q32 32, 46 48" stroke="#c4b5fd" stroke-width="2" fill="none"/>
+  <circle cx="32" cy="40" r="2" fill="#a78bfa"/>
+</svg>

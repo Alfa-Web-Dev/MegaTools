@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+    <path d="M8 48 Q20 36 32 40 T56 48" stroke="#3B82F6" stroke-width="2" fill="none"/>
+    <path d="M24 44 L40 28 L48 36 L56 24" stroke="#3B82F6" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+    <circle cx="40" cy="28" r="2" fill="#3B82F6"/>
+    <line x1="8" y1="48" x2="56" y2="48" stroke="#3B82F6" stroke-width="1" opacity="0.4"/>
+    <text x="32" y="16" text-anchor="middle" fill="#3B82F6" font-family="Arial, sans-serif" font-size="6" font-weight="bold">DA</text>
+</svg>

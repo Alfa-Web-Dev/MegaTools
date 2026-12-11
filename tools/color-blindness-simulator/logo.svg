@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="24" fill="#EEF2FF"/>
+  <clipPath id="eye-clip">
+    <path d="M16 64 C34 40 94 40 112 64 C94 88 34 88 16 64 Z"/>
+  </clipPath>
+  <path d="M16 64 C34 40 94 40 112 64 C94 88 34 88 16 64 Z" fill="#FFFFFF"/>
+  <path d="M64 42 A22 22 0 0 1 86 64 L64 64 Z" fill="#10B981"/>
+  <path d="M86 64 A22 22 0 0 1 64 86 L64 64 Z" fill="#3B82F6"/>
+  <path d="M64 86 A22 22 0 0 1 42 64 L64 64 Z" fill="#F59E0B"/>
+  <path d="M42 64 A22 22 0 0 1 64 42 L64 64 Z" fill="#EF4444"/>
+  <circle cx="64" cy="64" r="6" fill="#1E293B"/>
+  <rect x="64" y="30" width="60" height="70" fill="#64748B" opacity="0.45" clip-path="url(#eye-clip)"/>
+  <path d="M16 64 C34 40 94 40 112 64 C94 88 34 88 16 64 Z" stroke="#4F46E5" stroke-width="3" fill="none"/>
+</svg>

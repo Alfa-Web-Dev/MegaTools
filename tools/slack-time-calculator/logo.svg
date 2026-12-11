@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Grid lines -->
+  <line x1="16" y1="8" x2="16" y2="56" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="2 2" />
+  <line x1="32" y1="8" x2="32" y2="56" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="2 2" />
+  <line x1="48" y1="8" x2="48" y2="56" stroke="#e2e8f0" stroke-width="1.5" stroke-dasharray="2 2" />
+  
+  <!-- Task 1 (Solid Blue) -->
+  <rect x="8" y="16" width="24" height="10" rx="3" fill="#3b82f6" />
+  
+  <!-- Task 2 with Slack Buffer (Dashed/Outline) -->
+  <!-- Earliest portion (Solid Purple) -->
+  <rect x="16" y="34" width="16" height="10" rx="3" fill="#8b5cf6" />
+  
+  <!-- Slack gap (Green/Yellow background) -->
+  <rect x="32" y="34" width="16" height="10" rx="3" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-width="1.5" stroke-dasharray="3 2" />
+  
+  <!-- Double arrow indicator for float -->
+  <path d="M35 39 L32 39 M32 39 L35 36 M32 39 L35 42 M45 39 L48 39 M48 39 L45 36 M48 39 L45 42 M32 39 H48" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

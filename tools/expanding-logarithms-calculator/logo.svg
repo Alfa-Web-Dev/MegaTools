@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#F0FDF4"/>
+    <!-- Central compact log node -->
+    <rect x="6" y="18" width="12" height="12" rx="3" fill="#16A34A"/>
+    <!-- Diverging expansion arrows -->
+    <path d="M19 21 L28 14" stroke="#15803D" stroke-width="2" stroke-linecap="round"/>
+    <path d="M28 14 L24 13 M28 14 L27 18" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <path d="M19 24 L28 24" stroke="#15803D" stroke-width="2" stroke-linecap="round"/>
+    <path d="M28 24 L24 22 M28 24 L24 26" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <path d="M19 27 L28 34" stroke="#15803D" stroke-width="2" stroke-linecap="round"/>
+    <path d="M28 34 L27 30 M28 34 L24 35" stroke="#15803D" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- Expanded individual output nodes -->
+    <circle cx="36" cy="14" r="5" fill="#4ADE80"/>
+    <circle cx="36" cy="24" r="5" fill="#4ADE80"/>
+    <circle cx="36" cy="34" r="5" fill="#4ADE80"/>
+</svg>

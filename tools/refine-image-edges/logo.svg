@@ -1,0 +1,40 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2" />
+
+    <!-- Image frame -->
+    <rect x="12" y="16" width="40" height="28" rx="2" fill="#ffffff" stroke="#cbd5e1"
+        stroke-width="1.5" />
+
+    <!-- Original image representation with soft edges -->
+    <rect x="14" y="18" width="36" height="24" rx="1" fill="#f1f5f9" />
+    <rect x="18" y="22" width="8" height="4" fill="#cbd5e1" />
+    <rect x="28" y="22" width="8" height="4" fill="#cbd5e1" />
+    <rect x="18" y="28" width="8" height="4" fill="#cbd5e1" />
+    <rect x="28" y="28" width="8" height="4" fill="#cbd5e1" />
+    <rect x="18" y="34" width="8" height="4" fill="#cbd5e1" />
+    <rect x="28" y="34" width="8" height="4" fill="#cbd5e1" />
+
+    <!-- Edge detection lines -->
+    <path d="M16 20 L48 20" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M16 24 L48 24" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M16 28 L48 28" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M16 32 L48 32" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M16 36 L48 36" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M16 40 L48 40" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Vertical edge lines -->
+    <path d="M20 18 L20 44" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M28 18 L28 44" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M36 18 L36 44" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M44 18 L44 44" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Processing indicator -->
+    <circle cx="32" cy="48" r="3" fill="#10b981" />
+    <path d="M30 48 L32 50 L34 46" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"
+        stroke-linejoin="round" />
+
+    <!-- Edge refinement text -->
+    <text x="32" y="58" font-family="Arial, sans-serif" font-size="7" font-weight="bold"
+        text-anchor="middle" fill="#475569">EDGES</text>
+</svg>

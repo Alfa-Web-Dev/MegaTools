@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+    <defs>
+        <linearGradient id="prismGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#06b6d4" />
+            <stop offset="100%" stop-color="#0891b2" />
+        </linearGradient>
+    </defs>
+    <!-- 3D style Octagonal Prism representation -->
+    <!-- Top base (smaller perspective octagon) -->
+    <polygon points="40,15 60,15 70,23 70,33 60,41 40,41 30,33 30,23" fill="none" stroke="url(#prismGrad)" stroke-width="2.5" />
+    
+    <!-- Bottom base (shifted down) -->
+    <polygon points="40,55 60,55 70,63 70,73 60,81 40,81 30,73 30,63" fill="none" stroke="url(#prismGrad)" stroke-width="2.5" />
+    
+    <!-- Vertical connecting edges -->
+    <line x1="40" y1="15" x2="40" y2="55" stroke="url(#prismGrad)" stroke-width="2" />
+    <line x1="60" y1="15" x2="60" y2="55" stroke="url(#prismGrad)" stroke-width="2" />
+    <line x1="70" y1="23" x2="70" y2="63" stroke="url(#prismGrad)" stroke-width="2" />
+    <line x1="70" y1="33" x2="70" y2="73" stroke="url(#prismGrad)" stroke-width="2" />
+    <line x1="60" y1="41" x2="60" y2="81" stroke="url(#prismGrad)" stroke-width="2" />
+    <line x1="40" y1="41" x2="40" y2="81" stroke="url(#prismGrad)" stroke-width="2" />
+    <line x1="30" y1="33" x2="30" y2="73" stroke="url(#prismGrad)" stroke-width="2" />
+    <line x1="30" y1="23" x2="30" y2="63" stroke="url(#prismGrad)" stroke-width="2" />
+
+    <!-- Shading accents -->
+    <polygon points="40,41 60,41 60,81 40,81" fill="url(#prismGrad)" opacity="0.15" />
+</svg>
