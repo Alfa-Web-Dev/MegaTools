@@ -4,5 +4,32 @@
   "siteUrl": "",
   "basePath": "",
   "iconsDir": "../tools",
-  "inventory": "../data/inventory.json"
+  "inventory": "../data/inventory.json",
+  "featured": [
+    "mortgage-calculator-with-taxes-and-insurance",
+    "50-30-20-rule-budget-calculator",
+    "working-days",
+    "calendar-countdown",
+    "45-day-calculator",
+    "lbs-to-kg-converter",
+    "inch-to-meter-converter",
+    "ounces-to-pounds-converter",
+    "cups-to-teaspoons-converter",
+    "convert-12hr-to-24hr",
+    "tip-from-net-price-calculator",
+    "percentage-point-calculator",
+    "z-test-calculator",
+    "waist-to-height-ratio-calculator",
+    "stopping-distance-calculator",
+    "projectile-motion-calculator",
+    "salary-with-overtime-calculator",
+    "prorated-rent-calculator",
+    "uncooked-to-cooked-rice-calculator",
+    "capitalization-rate-calculator",
+    "return-on-invested-capital-calculator",
+    "24v-wire-size-calculator",
+    "yards-to-meters-converter",
+    "meter-to-mile-converter"
+  ],
+  "homeTools": 24
 }

@@ -30,7 +30,7 @@ async function run() {
     a.querySelector('span').textContent = t.n;
     return a;
   }));
-  if (!hits.length) { const p = document.createElement('p'); p.style.cssText = 'padding:12px 14px;margin:0;color:var(--muted)'; p.textContent = 'No tools found'; box.replaceChildren(p); }
+  if (!hits.length) { const p = document.createElement('p'); p.className = 'no-results'; p.textContent = 'No tools found'; box.replaceChildren(p); }
   box.style.display = 'block';
 }
 input.addEventListener('input', run);
