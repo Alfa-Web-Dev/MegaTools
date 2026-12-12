@@ -238,3 +238,9 @@ html.js-anim [data-r=blur-up]{filter:blur(12px);transform:translateY(26px)}
 html.js-anim [data-r=zoom]{transform:scale(.88)}
 html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 @media(prefers-reduced-motion:reduce){[data-r]{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
+
+/* Favorites heart */
+.head{position:relative}
+.fav-btn{margin-left:auto;flex:none;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.7);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform .15s,background .15s}
+.fav-btn:hover{transform:scale(1.08);background:#fff}
+.fav-btn[aria-pressed=true]{color:#e5322d}.fav-btn[aria-pressed=true] svg{fill:currentColor}

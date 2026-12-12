@@ -55,7 +55,7 @@ for (const t of legacy) { fs.mkdirSync(path.join(OUT, 'assets/legacy'), { recurs
 if (legacy.length) copyDir(path.join(legacyDir, 'build'), path.join(OUT, 'build'));
 
 // Version stamp for cache busting: changes whenever any shared asset changes.
-const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'reveal.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).digest('hex').slice(0, 8);
+const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'reveal.js', 'favorites.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).digest('hex').slice(0, 8);
 const T = makeTemplates({ cfg, tools, cats, title, esc, abs, ver });
 const write = (p, s) => { fs.mkdirSync(path.dirname(path.join(OUT, p)), { recursive: true }); fs.writeFileSync(path.join(OUT, p), s); };
 for (const t of tools) write(`${t.slug}/index.html`, T.toolPage(t));
@@ -69,7 +69,7 @@ write('index.html', T.homePage());
 write('404.html', T.notFound());
 write('assets/search-index.json', JSON.stringify(tools.map((t) => ({ s: t.slug, n: t.name, d: t.description.slice(0, 60), a: t.aliases }))));
 write('robots.txt', `User-agent: *\nAllow: /\n${cfg.siteUrl ? `Sitemap: ${cfg.siteUrl.replace(/\/$/, '')}/sitemap.xml\n` : ''}`);
-if (cfg.siteUrl) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...tools.filter((t) => !t.draft).map((t) => t.slug + '/'), 'categories/', 'about/', 'privacy/', 'contact/', ...Object.keys(cats).map((c) => `category/${c}/`)].map((p) => `<url><loc>${abs(p)}</loc></url>`).join('\n')}\n</urlset>\n`);
+if (cfg.siteUrl) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...tools.filter((t) => !t.draft).map((t) => t.slug + '/'), 'categories/', 'about/', 'privacy/', 'contact/', 'disclaimer/', 'tool-requests/', ...Object.keys(cats).map((c) => `category/${c}/`)].map((p) => `<url><loc>${abs(p)}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`${tools.filter((t) => t.draft).length} tools still have draft copy (noindex until draft is removed from meta.json)`);
 console.log(`${legacy.length} tools run through the legacy bridge (${hosts} frames, ${legacy.filter((t) => t.hostMissing).length} without a tool root)`);
 console.log(`Built ${tools.length} tools, ${Object.keys(cats).length} categories (${catPages} category pages) into dist/ (inventory: ${inv.length} tools total)`);

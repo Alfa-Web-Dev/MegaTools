@@ -19,7 +19,7 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <a class="brand" href="${rel || './'}" aria-label="${esc(cfg.siteName)} home"><img src="${rel}assets/logo.svg" alt="" width="30" height="30"><span>${esc(cfg.siteName)}</span></a>
 <button class="search-btn" type="button" aria-label="Search all tools" aria-controls="sheet">${searchIcon}</button>
 <button class="nav-toggle" type="button" aria-label="Open or close menu" aria-controls="menu" aria-expanded="false"><svg class="i-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-<nav id="menu" class="menu" aria-label="Main"><a href="${rel}categories/">Categories</a><a href="${rel || './'}#popular">Popular</a><a href="${rel}about/">About</a><a class="btn small" href="${cfg.suggestUrl}" rel="noopener">Suggest a tool</a></nav>
+<nav id="menu" class="menu" aria-label="Main"><a href="${rel}categories/">Categories</a><a href="${rel || './'}#popular">Popular</a><a href="${rel}favorites/">Favorites</a><a href="${rel}about/">About</a><a class="btn small" href="${rel}tool-requests/">Suggest a tool</a></nav>
 </div>
 <div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Search all tools"><div class="sheet-top"><button class="sheet-close" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="search"><input type="search" placeholder="Search all ${many} tools…" autocomplete="off" aria-label="Search tools"><div class="results"></div></div></div></div></header>`;
 
@@ -27,8 +27,8 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <div class="foot-top">
 <div class="foot-brand"><a class="brand light" href="${rel || './'}"><img src="${rel}assets/logo.svg" alt="" width="30" height="30"><span>${esc(cfg.siteName)}</span></a><p>${esc(cfg.tagline)}. Fast, simple and free, with no sign-up.</p></div>
 <div><p class="foot-h">Topics</p><ul>${topCats().slice(0, 6).map(([c]) => `<li><a href="${rel}category/${c}/">${esc(title(c))}</a></li>`).join('')}<li><a href="${rel}categories/">All categories</a></li></ul></div>
-<div><p class="foot-h">Site</p><ul><li><a href="${rel}about/">About</a></li><li><a href="${rel}privacy/">Privacy</a></li><li><a href="${rel}contact/">Contact</a></li></ul></div>
-<div><p class="foot-h">Help us grow</p><ul><li><a href="${cfg.suggestUrl}" rel="noopener">Suggest a tool</a></li><li><a href="${cfg.suggestUrl}" rel="noopener">Report a problem</a></li></ul></div>
+<div><p class="foot-h">Site</p><ul><li><a href="${rel}about/">About</a></li><li><a href="${rel}favorites/">Favorites</a></li><li><a href="${rel}privacy/">Privacy</a></li><li><a href="${rel}disclaimer/">Disclaimer</a></li><li><a href="${rel}contact/">Contact</a></li></ul></div>
+<div><p class="foot-h">Help us grow</p><ul><li><a href="${rel}tool-requests/">Suggest a tool</a></li><li><a href="${rel}tool-requests/">Report a problem</a></li></ul></div>
 </div>
 <p class="wordmark" aria-hidden="true">${esc(cfg.siteName)}</p>
 <div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(cfg.siteName)}. All rights reserved.</span><span>${many} free tools</span></div>
@@ -51,6 +51,7 @@ ${header(rel, heroSearch)}
 ${footer(rel)}
 <script type="module" src="${rel}assets/core/search.js?v=${ver}"></script>
 <script type="module" src="${rel}assets/core/reveal.js?v=${ver}"></script>
+<script type="module" src="${rel}assets/core/favorites.js?v=${ver}"></script>
 <script src="${rel}assets/core/nav.js?v=${ver}" defer></script>
 </body></html>`;
 
@@ -78,7 +79,7 @@ ${extra}`;
       ? `<script>addEventListener('message',function(e){if(e.data&&e.data.tool==='${t.slug}'){document.getElementById('toolframe').style.height=Math.max(300,e.data.h)+'px'}})</script>`
       : `<script type="module">import { mount } from '../assets/core/ui.js?v=${ver}'; import spec from '../assets/tools/${t.slug}/tool.js'; mount(document.getElementById('tool'), spec);</script>`;
     const body = `<nav class="crumbs"><a href="../">Home</a>${t.categories[0] ? ` › <a href="../category/${t.categories[0]}/">${esc(title(t.categories[0]))}</a>` : ''} › ${esc(t.name)}</nav>
-<div class="head ${tint(t.slug)}"><img src="../assets/icons/${t.slug}.svg" alt=""><div><h1>${esc(t.name)}</h1></div></div>
+<div class="head ${tint(t.slug)}"><img src="../assets/icons/${t.slug}.svg" alt=""><div><h1>${esc(t.name)}</h1></div><button class="fav-btn" type="button" data-fav="${t.slug}" aria-pressed="false" aria-label="Save to favorites" title="Save to favorites"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21.3l7.8-7.8 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></svg></button></div>
 <p class="lead">${esc(t.description)}</p>
 ${toolBox}
 ${t.howto?.length ? `<h2>How to use</h2><ol>${t.howto.map((x) => `<li>${esc(x)}</li>`).join('')}</ol>` : ''}
@@ -154,6 +155,9 @@ ${searchBox}
     { path: 'about/index.html', html: textPage('about/', 'About', `About ${cfg.siteName}`, `<p>${esc(cfg.siteName)} is a collection of free online calculators, converters and everyday tools. The goal is simple: open a page, enter your numbers and get a clear answer without sign-ups or clutter.</p><p>Each tool explains how it works and shows the formula behind the result. Tools run in your browser, so the values you type are not sent to a server.</p><p>New tools are added regularly. If something is missing or a result looks wrong, please <a href="${cfg.suggestUrl}" rel="noopener">tell us</a>.</p>`) },
     { path: 'privacy/index.html', html: textPage('privacy/', 'Privacy', `Privacy policy of ${cfg.siteName}`, `<p>Tools on ${esc(cfg.siteName)} calculate in your browser. The numbers and text you enter are not uploaded to our servers.</p><p>We may use privacy-friendly analytics to count page visits and improve the site. If advertising or analytics services are added, this page will list them and explain the cookies they use.</p><p>Questions about privacy can be sent through the <a href="../contact/">contact page</a>.</p>`) },
     { path: 'contact/index.html', html: textPage('contact/', 'Contact', `Contact ${cfg.siteName}`, `<p>The fastest way to reach us is to <a href="${cfg.suggestUrl}" rel="noopener">open an issue</a> to suggest a tool or report a problem.</p>${cfg.contactEmail ? `<p>Email: <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a></p>` : ''}`) },
+    { path: 'disclaimer/index.html', html: textPage('disclaimer/', 'Disclaimer', `Disclaimer for ${cfg.siteName}`, `<p>The calculators, converters and tools on ${esc(cfg.siteName)} are provided for general information and everyday convenience only.</p><p><strong>Not professional advice.</strong> Results about money, health, taxes, law, construction or electrical work are estimates. They are not financial, medical, legal or engineering advice. Please check important numbers yourself and talk to a qualified professional before you act on them.</p><p><strong>No guarantee.</strong> We work to keep every formula correct, but we cannot promise that every result is free of errors or right for your situation. Use the tools at your own risk.</p><p><strong>External links.</strong> Links to other websites are for your convenience. We are not responsible for what those sites contain.</p><p>If you find a mistake, please <a href="../tool-requests/">tell us</a> so we can fix it.</p>`) },
+    { path: 'tool-requests/index.html', html: textPage('tool-requests/', 'Request a tool', `Suggest a new tool or report a problem on ${cfg.siteName}`, `<p>Can\'t find the calculator or converter you need? Or did a result look wrong? Tell us and we will look at it.</p><p><a class="btn" href="${cfg.suggestUrl}/new" rel="noopener">Send a request</a></p><h2>What to include</h2><ul><li>The name of the tool you want, or the page where you found a problem.</li><li>An example: the numbers you entered and the result you expected.</li><li>Any formula or source you know of, if you have one.</li></ul><p>Requests are public on GitHub, so please do not include personal details.</p>`) },
+    { path: 'favorites/index.html', html: textPage('favorites/', 'Favorites', `Your saved tools on ${cfg.siteName}`, `<p class="lead">Tools you saved with the heart button. They are stored only in this browser, on this device.</p><div id="fav-list" class="grid"></div><p id="fav-empty" class="muted" hidden>Nothing saved yet. Open any tool and tap the heart next to its title.</p>`) },
   ];
 
   const notFound = () => layout({ rel: '/', head: '<title>Page not found</title>', body: '<h1>Page not found</h1><p><a href="/">Back to home</a></p>' });
