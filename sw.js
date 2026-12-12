@@ -1,6 +1,6 @@
 // Service worker: keeps pages, icons and scripts on the device so the site opens instantly and works with a weak connection.
 // The version marker below is replaced at build time, so every new build starts a fresh cache and removes the old one.
-const VER = '80b2b35f';
+const VER = 'c4945720';
 const CACHE = 'mt-' + VER;
 const MAX = 15000;
 

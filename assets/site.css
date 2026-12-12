@@ -274,7 +274,3 @@ html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 .all-grid .tile{content-visibility:auto;contain-intrinsic-size:auto 116px}
 .all-grid{overscroll-behavior-y:auto}
 html.js-anim .all-grid [data-r]{will-change:auto}
-
-/* Tool pages: no glass blur behind the header (it is costly while a tool scrolls), plain solid bar instead */
-html.is-tool header.site::before{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
-html.is-tool .menu{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none}
