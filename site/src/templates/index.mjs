@@ -1,5 +1,5 @@
 // All page HTML lives here. Change the markup in this file; build.mjs only prepares data.
-export function makeTemplates({ cfg, tools, cats, title, esc, abs }) {
+export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
   const PER_PAGE = 48;
   const COLORS = ['coral', 'sky', 'sun', 'mint', 'lilac'];
   const hash = (s) => [...s].reduce((a, c) => a + c.charCodeAt(0), 0);
@@ -35,14 +35,14 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs }) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${head}
 <link rel="icon" href="${rel}assets/logo.svg">
-<link rel="stylesheet" href="${rel}assets/site.css">
+<link rel="stylesheet" href="${rel}assets/site.css?v=${ver}">
 </head>
 <body>
 ${header(rel, heroSearch)}
 <main id="main">${bare ? body : `<div class="wrap page">${body}</div>`}</main>
 ${footer(rel)}
-<script type="module" src="${rel}assets/core/search.js"></script>
-<script src="${rel}assets/core/nav.js" defer></script>
+<script type="module" src="${rel}assets/core/search.js?v=${ver}"></script>
+<script src="${rel}assets/core/nav.js?v=${ver}" defer></script>
 </body></html>`;
 
   const meta = (t, extra = '') => `<title>${esc(t.title)}</title>
@@ -67,7 +67,7 @@ ${extra}`;
       : `<div class="card tool-box"><div id="tool"></div><noscript>Please enable JavaScript to use this tool.</noscript></div>\n<h2>About this tool</h2><p>${esc(t.intro || t.description)}</p>`;
     const script = t.legacy
       ? `<script>addEventListener('message',function(e){if(e.data&&e.data.tool==='${t.slug}'){document.getElementById('toolframe').style.height=Math.max(300,e.data.h)+'px'}})</script>`
-      : `<script type="module">import { mount } from '../assets/core/ui.js'; import spec from '../assets/tools/${t.slug}/tool.js'; mount(document.getElementById('tool'), spec);</script>`;
+      : `<script type="module">import { mount } from '../assets/core/ui.js?v=${ver}'; import spec from '../assets/tools/${t.slug}/tool.js'; mount(document.getElementById('tool'), spec);</script>`;
     const body = `<nav class="crumbs"><a href="../">Home</a>${t.categories[0] ? ` › <a href="../category/${t.categories[0]}/">${esc(title(t.categories[0]))}</a>` : ''} › ${esc(t.name)}</nav>
 <div class="head ${tint(t.slug)}"><img src="../assets/icons/${t.slug}.svg" alt=""><div><h1>${esc(t.name)}</h1></div></div>
 <p class="lead">${esc(t.description)}</p>

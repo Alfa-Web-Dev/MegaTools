@@ -2,6 +2,7 @@
 // Data and file output live here; all HTML lives in src/templates/index.mjs; all styling in src/styles/.
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import { makeTemplates } from './src/templates/index.mjs';
 const here = path.dirname(new URL(import.meta.url).pathname);
 const cfg = JSON.parse(fs.readFileSync(path.join(here, 'config.json'), 'utf8'));
@@ -61,7 +62,9 @@ let hosts = 0;
 for (const t of legacy) { const h = hostPage(t.slug); if (h) { fs.mkdirSync(path.join(OUT, 'assets/legacy'), { recursive: true }); fs.writeFileSync(path.join(OUT, 'assets/legacy', t.slug + '.html'), h); hosts++; } else t.hostMissing = true; }
 if (legacy.length) copyDir(path.join(legacyRoot, 'build'), path.join(OUT, 'build'));
 
-const T = makeTemplates({ cfg, tools, cats, title, esc, abs });
+// Version stamp for cache busting: changes whenever any shared asset changes.
+const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).digest('hex').slice(0, 8);
+const T = makeTemplates({ cfg, tools, cats, title, esc, abs, ver });
 const write = (p, s) => { fs.mkdirSync(path.dirname(path.join(OUT, p)), { recursive: true }); fs.writeFileSync(path.join(OUT, p), s); };
 for (const t of tools) write(`${t.slug}/index.html`, T.toolPage(t));
 let catPages = 0;
