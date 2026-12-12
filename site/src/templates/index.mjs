@@ -89,7 +89,7 @@ ${script}`;
   function categoryPages(c) {
     const list = cats[c]; const pages = Math.max(1, Math.ceil(list.length / PER_PAGE)); const out = [];
     for (let p = 1; p <= pages; p++) {
-      const rel = p === 1 ? '../../' : '../../../';
+      const rel = p === 1 ? '../../' : '../../../../';
       const name = title(c);
       const t = { title: `${name}${p > 1 ? ` – Page ${p}` : ''} – ${cfg.siteName}`, description: `Free online ${name.toLowerCase()} tools.`, path: p === 1 ? `category/${c}/` : `category/${c}/page/${p}/`, draft: false };
       const pager = pages > 1 ? `<nav class="pager" aria-label="Pages">${Array.from({ length: pages }, (_, i) => i + 1).map((n) => (n === p ? `<span class="on">${n}</span>` : `<a href="${n === 1 ? (p === 1 ? './' : '../../') : (p === 1 ? `page/${n}/` : `../${n}/`)}">${n}</a>`)).join('')}</nav>` : '';
