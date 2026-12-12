@@ -12,12 +12,12 @@ const CYCLE = ['left', 'up', 'right', 'down'];
 const ALT = ['left', 'right'];
 const els = [];
 for (const [sel, kind] of RULES) {
+  const count = new Map(); // position of each element among its matching siblings (counted once per parent, so thousands of cards stay fast)
   document.querySelectorAll(sel).forEach((el) => {
-    if (el.dataset.r || el.closest('[data-noreveal]')) return;
-    const sibs = el.parentElement ? [...el.parentElement.children].filter((c) => c.matches(sel)) : [el];
-    const i = Math.max(0, sibs.indexOf(el));
-    el.dataset.r = kind === 'cycle' ? CYCLE[i % 4] : kind === 'alt' ? ALT[i % 2] : kind;
-    el.style.setProperty('--d', (i % 6) * 70 + 'ms');
+    const n = count.get(el.parentElement) || 0; count.set(el.parentElement, n + 1);
+    if (el.dataset.r) return;
+    el.dataset.r = kind === 'cycle' ? CYCLE[n % 4] : kind === 'alt' ? ALT[n % 2] : kind;
+    el.style.setProperty('--d', (n % 6) * 70 + 'ms');
     els.push(el);
   });
 }

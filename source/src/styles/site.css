@@ -238,3 +238,4 @@ html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 .scope-toggle{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
 /* All tools page: same cards as category pages; the browser skips drawing off-screen cards, so thousands stay fast */
 .all-grid .tile{content-visibility:auto;contain-intrinsic-size:auto 116px}
+html.js-anim .all-grid [data-r]{will-change:auto}
