@@ -34,8 +34,8 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(cfg.siteName)}. All rights reserved.</span><span>${many} free tools</span></div>
 </div></footer>`;
 
-  const layout = ({ rel, head, body, heroSearch, bare, scope }) => `<!doctype html>
-<html lang="en" data-root="${rel}"${scope ? ` data-scope="${scope}" data-scope-name="${esc(title(scope))}"` : ''}>
+  const layout = ({ rel, head, body, heroSearch, bare, scope, tool }) => `<!doctype html>
+<html lang="en"${tool ? ' class="is-tool"' : ''} data-root="${rel}"${scope ? ` data-scope="${scope}" data-scope-name="${esc(title(scope))}"` : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -88,7 +88,7 @@ ${t.faq?.length ? `<h2>Frequently asked questions</h2>${t.faq.map(([q, a]) => `<
 ${t.aliases.length ? `<p class="lead also">Also searched as: ${t.aliases.map(esc).join(', ')}.</p>` : ''}
 ${related.length ? `<h2>Related tools</h2><div class="grid">${related.map((x) => tile(x, rel)).join('')}</div>` : ''}
 ${script}`;
-    return layout({ rel, head: meta(t, ld(schema)), body });
+    return layout({ rel, head: meta(t, ld(schema)), body, tool: true });
   }
 
   function categoryPages(c) {

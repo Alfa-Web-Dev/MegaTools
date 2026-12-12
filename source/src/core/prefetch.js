@@ -40,4 +40,4 @@ async function run() {
     try { localStorage.setItem('mt-pf', JSON.stringify(done)); } catch (e) {}
   }
 }
-if (!slow && secure) addEventListener('load', () => idle(run));
+if (!slow && secure && !document.documentElement.classList.contains('is-tool')) addEventListener('load', () => idle(run));
