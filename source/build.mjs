@@ -55,7 +55,24 @@ for (const t of legacy) { fs.mkdirSync(path.join(OUT, 'assets/legacy'), { recurs
 if (legacy.length) copyDir(path.join(legacyDir, 'build'), path.join(OUT, 'build'));
 
 // Version stamp for cache busting: changes whenever any shared asset changes.
-const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'reveal.js', 'favorites.js', 'request.js', 'alltools.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).digest('hex').slice(0, 8);
+const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'reveal.js', 'favorites.js', 'request.js', 'prefetch.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).update(fs.readFileSync(path.join(SRC, 'sw.js'))).digest('hex').slice(0, 8);
+// Background-download manifest and service worker (see src/core/prefetch.js and src/sw.js)
+{
+  const slugs = tools.map((t) => t.slug);
+  const catKeys = Object.keys(cats);
+  const catPages = catKeys.flatMap((c) => { const n = Math.ceil(cats[c].length / 48); return [`category/${c}/`, ...Array.from({ length: n - 1 }, (_, k) => `category/${c}/page/${k + 2}/`)]; });
+  const feat = (cfg.featured || []).filter((s) => slugs.includes(s));
+  const toolFiles = (s) => { const t = tools.find((x) => x.slug === s); return [`${s}/`, t.legacy ? `assets/legacy/${s}.html` : `assets/tools/${s}/tool.js`]; };
+  const manifest = { v: ver, tiers: [
+    { name: 'core', threads: 4, urls: ['', 'categories/', 'all-tools/', 'favorites/', 'tool-requests/', 'about/', 'assets/search-index.json', 'assets/logo.svg', 'assets/hero-shapes.svg', 'assets/fonts/dm-sans.woff', '404.html', ...catKeys.map((c) => `assets/cats/${c}.svg`)] },
+    { name: 'categories', threads: 4, urls: catPages },
+    { name: 'popular', threads: 4, urls: feat.flatMap((s) => [...toolFiles(s), `assets/icons/${s}.svg`]) },
+    { name: 'icons', threads: 6, urls: slugs.map((s) => `assets/icons/${s}.svg`) },
+    { name: 'pages', fastOnly: true, threads: 4, urls: slugs.flatMap((s) => toolFiles(s)) },
+  ] };
+  fs.writeFileSync(path.join(OUT, 'assets/prefetch.json'), JSON.stringify(manifest));
+  fs.writeFileSync(path.join(OUT, 'sw.js'), fs.readFileSync(path.join(SRC, 'sw.js'), 'utf8').split('__VER__').join(ver));
+}
 const T = makeTemplates({ cfg, tools, cats, title, esc, abs, ver });
 const write = (p, s) => { fs.mkdirSync(path.dirname(path.join(OUT, p)), { recursive: true }); fs.writeFileSync(path.join(OUT, p), s); };
 for (const t of tools) write(`${t.slug}/index.html`, T.toolPage(t));

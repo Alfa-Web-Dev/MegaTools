@@ -52,6 +52,7 @@ ${footer(rel)}
 <script type="module" src="${rel}assets/core/search.js?v=${ver}"></script>
 <script type="module" src="${rel}assets/core/reveal.js?v=${ver}"></script>
 <script type="module" src="${rel}assets/core/favorites.js?v=${ver}"></script>
+<script type="module" src="${rel}assets/core/prefetch.js?v=${ver}"></script>
 <script src="${rel}assets/core/nav.js?v=${ver}" defer></script>
 </body></html>`;
 
@@ -117,8 +118,7 @@ ${script}`;
     const sortKey = (n) => n.replace(/^[^a-z0-9]+/i, ''); // ".htaccess" sorts under H
     const sorted = [...tools].sort((a, b) => sortKey(a.name).localeCompare(sortKey(b.name), 'en', { numeric: true, sensitivity: 'base' }));
     const body = `<nav class="crumbs"><a href="../">Home</a> › All tools</nav><h1>All tools</h1>
-<div class="grid all-grid">${sorted.map((x) => tile(x, rel)).join('')}</div>
-<script type="module" src="${rel}assets/core/alltools.js?v=${ver}"></script>`;
+<div class="grid all-grid">${sorted.map((x) => tile(x, rel)).join('')}</div>`;
     return layout({ rel, head: meta(t), body });
   }
   const catRow = (c, l, i, rel) => `<li><a class="row c-${COLORS[i % 5]}" href="${rel}category/${c}/"><span class="row-icon"><img src="${catIcon(c, rel)}" alt="" width="34" height="34" loading="lazy"></span><span class="row-main"><span class="row-kicker">Topic</span><span class="row-name">${esc(title(c))}</span></span><span class="row-text">${esc(short(l.slice(0, 3).map((x) => x.name).join(', '), 70))}</span><span class="row-count"><b>${l.length.toLocaleString('en-US')}</b> tools</span></a></li>`;
