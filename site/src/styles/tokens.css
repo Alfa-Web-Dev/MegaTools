@@ -1,11 +1,11 @@
 /* Design tokens: change colors, radius and fonts here. Everything else reads these variables. */
 :root{
   color-scheme:light;
-  --bg:#fffaf1;
+  --bg:#ffffff;
   --card:#fff;
   --ink:#1f1a17;
   --muted:#6b625b;
-  --line:#eadfce;
+  --line:#e7e9ef;
   --brand:#ff6b4a;
   --brand-dark:#e5502f;
   --coral:#ffd9cf;
@@ -13,7 +13,7 @@
   --sun:#ffe9a8;
   --mint:#c9f1dc;
   --lilac:#e2d8ff;
-  --soft:#fff1d6;
+  --soft:#f6f7fb;
   --radius:18px;
   --font:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
   --shadow:6px 6px 0 var(--ink)
