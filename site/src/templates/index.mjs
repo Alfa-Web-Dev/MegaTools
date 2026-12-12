@@ -9,13 +9,16 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
   const topCats = () => Object.entries(cats).sort((a, b) => b[1].length - a[1].length);
   const by = Object.fromEntries(tools.map((x) => [x.slug, x]));
   const arrow = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
-  const searchBox = '<div class="search"><input id="q" type="search" placeholder="Search tools…" autocomplete="off" aria-label="Search tools"><div id="results" class="results"></div></div>';
+  const searchBox = '<div class="search"><input type="search" placeholder="Search tools…" autocomplete="off" aria-label="Search tools"><div class="results"></div></div>';
+  const searchIcon = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>';
 
   const header = (rel, heroSearch) => `<header class="site"><a class="skip" href="#main">Skip to content</a><div class="wrap bar">
 <a class="brand" href="${rel || './'}" aria-label="${esc(cfg.siteName)} home"><img src="${rel}assets/logo.svg" alt="" width="30" height="30"><span>${esc(cfg.siteName)}</span></a>
+<button class="search-btn" type="button" aria-label="Search all tools" aria-controls="sheet">${searchIcon}</button>
 <button class="nav-toggle" type="button" aria-label="Open or close menu" aria-controls="menu" aria-expanded="false"><svg class="i-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-<nav id="menu" class="menu" aria-label="Main"><a href="${rel}categories/">Categories</a><a href="${rel || './'}#popular">Popular</a><a href="${rel}about/">About</a>${heroSearch ? '' : searchBox}<a class="btn small" href="${cfg.suggestUrl}" rel="noopener">Suggest a tool</a></nav>
-</div></header>`;
+<nav id="menu" class="menu" aria-label="Main"><a href="${rel}categories/">Categories</a><a href="${rel || './'}#popular">Popular</a><a href="${rel}about/">About</a><a class="btn small" href="${cfg.suggestUrl}" rel="noopener">Suggest a tool</a></nav>
+</div>
+<div id="sheet" class="sheet" hidden><div class="wrap"><div class="sheet-row">${searchBox}<button class="sheet-close" type="button" aria-label="Close search">Close</button></div></div></div></header>`;
 
   const footer = (rel) => `<footer class="site"><div class="wrap">
 <div class="foot-top">

@@ -1,7 +1,5 @@
 // Header search: loads a small JSON index and filters it on the client.
 const root = document.documentElement.dataset.root || '';
-const input = document.getElementById('q');
-const box = document.getElementById('results');
 let index = null;
 async function load() {
   if (index) return index;
@@ -18,7 +16,7 @@ function score(t, words) {
   }
   return s;
 }
-async function run() {
+async function run(input, box) {
   const q = norm(input.value);
   if (!q) { box.style.display = 'none'; return; }
   const words = q.split(' ');
@@ -33,7 +31,24 @@ async function run() {
   if (!hits.length) { const p = document.createElement('p'); p.className = 'no-results'; p.textContent = 'No tools found'; box.replaceChildren(p); }
   box.style.display = 'block';
 }
-input.addEventListener('input', run);
-input.addEventListener('focus', run);
-document.addEventListener('click', (e) => { if (!e.target.closest('.search')) box.style.display = 'none'; });
-input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { const a = box.querySelector('a'); if (a) location.href = a.href; } });
+document.querySelectorAll('.search').forEach((wrap) => {
+  const input = wrap.querySelector('input'), box = wrap.querySelector('.results');
+  input.addEventListener('input', () => run(input, box));
+  input.addEventListener('focus', () => run(input, box));
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { const a = box.querySelector('a'); if (a) location.href = a.href; } });
+});
+document.addEventListener('click', (e) => {
+  document.querySelectorAll('.search').forEach((w) => { if (!w.contains(e.target)) w.querySelector('.results').style.display = 'none'; });
+});
+// Header search icon opens a search bar under the header, on every page.
+const sheet = document.getElementById('sheet'), sbtn = document.querySelector('.search-btn');
+if (sheet && sbtn) {
+  const sIn = sheet.querySelector('input');
+  const toggle = (open) => { sheet.hidden = !open; if (open) { document.body.classList.remove('menu-open'); sIn.focus(); } };
+  sbtn.addEventListener('click', () => toggle(sheet.hidden));
+  sheet.querySelector('.sheet-close').addEventListener('click', () => toggle(false));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') toggle(false);
+    if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); toggle(true); }
+  });
+}
