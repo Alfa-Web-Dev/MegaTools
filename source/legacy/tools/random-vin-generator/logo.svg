@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="20" fill="#DC2626"/>
+  <rect x="18" y="28" width="64" height="44" rx="5" stroke="#fff" stroke-width="2.5" fill="none"/>
+  <text x="50" y="55" font-family="monospace" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle" dominant-baseline="middle">VIN</text>
+  <line x1="18" y1="42" x2="82" y2="42" stroke="#FCA5A5" stroke-width="1.5"/>
+  <line x1="18" y1="58" x2="82" y2="58" stroke="#FCA5A5" stroke-width="1.5"/>
+</svg>

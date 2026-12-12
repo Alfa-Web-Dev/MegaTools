@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="100%" height="100%">
+  <!-- Background rounded rect -->
+  <rect x="4" y="4" width="40" height="40" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <!-- Cartesian Axes -->
+  <line x1="8" y1="24" x2="40" y2="24" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <line x1="24" y1="8" x2="24" y2="40" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <!-- Polynomial curve (wavy S-curve with roots) -->
+  <path d="M 8 36 C 14 36, 16 12, 24 24 C 32 36, 34 12, 40 12" fill="none" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+  <!-- Plus Sign Circle -->
+  <circle cx="13" cy="14" r="5" fill="#22C55E"/>
+  <line x1="13" y1="11.5" x2="13" y2="16.5" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="10.5" y1="14" x2="15.5" y2="14" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Minus Sign Circle -->
+  <circle cx="35" cy="34" r="5" fill="#EF4444"/>
+  <line x1="32.5" y1="34" x2="37.5" y2="34" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Transition Arrow Indicator -->
+  <path d="M 20 14 L 28 14 M 26 12 L 28 14 L 26 16" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

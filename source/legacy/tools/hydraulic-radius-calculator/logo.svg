@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect x="15" y="30" width="70" height="50" rx="5" stroke="#4F46E5" stroke-width="3" fill="#EEF2FF"/>
+  <line x1="15" y1="50" x2="85" y2="50" stroke="#4F46E5" stroke-width="2" stroke-dasharray="4,3"/>
+  <path d="M25,50 Q40,35 55,50 Q70,65 85,50" stroke="#4F46E5" stroke-width="2.5" fill="none"/>
+  <text x="50" y="72" text-anchor="middle" font-size="9" fill="#6B7280">Pw</text>
+  <text x="88" y="55" font-size="8" fill="#4F46E5">A</text>
+  <text x="50" y="48" text-anchor="middle" font-size="7" fill="#4F46E5">Rh = A/Pw</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="HTML emphasize tags logo">
+    <rect width="512" height="512" rx="64" fill="#ecfeff"/>
+    <path d="M148 392V120l216 272H148z" fill="#0ea5e9" opacity="0.25"/>
+    <text x="256" y="310" font-size="120" font-family="ui-monospace,monospace" font-weight="700" fill="#0369a1" text-anchor="middle">&lt;em&gt;</text>
+</svg>

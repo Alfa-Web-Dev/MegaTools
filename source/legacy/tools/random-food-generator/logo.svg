@@ -1,0 +1,32 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#F59E0B" stroke="#D97706" stroke-width="2"/>
+  
+  <!-- Plate -->
+  <circle cx="32" cy="32" r="20" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  
+  <!-- Pizza slice -->
+  <path d="M32 12 L44 32 L32 44 Z" fill="#EF4444" stroke="#DC2626" stroke-width="1"/>
+  <circle cx="36" cy="28" r="1.5" fill="#FEF3C7"/>
+  <circle cx="40" cy="32" r="1.5" fill="#FEF3C7"/>
+  <circle cx="38" cy="36" r="1.5" fill="#FEF3C7"/>
+  
+  <!-- Sushi roll -->
+  <rect x="20" y="28" width="8" height="4" rx="2" fill="#10B981" stroke="#059669" stroke-width="1"/>
+  <rect x="22" y="26" width="4" height="8" rx="2" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1"/>
+  
+  <!-- Apple -->
+  <path d="M16 20 C16 16, 20 16, 22 18 C24 16, 28 16, 28 20 C28 24, 24 28, 22 28 C20 28, 16 24, 16 20 Z" fill="#EF4444" stroke="#DC2626" stroke-width="1"/>
+  <path d="M22 16 L22 18" stroke="#10B981" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M20 18 L24 18" stroke="#10B981" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Random dots around -->
+  <circle cx="12" cy="12" r="1.5" fill="#F59E0B"/>
+  <circle cx="52" cy="12" r="1.5" fill="#F59E0B"/>
+  <circle cx="12" cy="52" r="1.5" fill="#F59E0B"/>
+  <circle cx="52" cy="52" r="1.5" fill="#F59E0B"/>
+  <circle cx="32" cy="8" r="1" fill="#F59E0B"/>
+  <circle cx="32" cy="56" r="1" fill="#F59E0B"/>
+  <circle cx="8" cy="32" r="1" fill="#F59E0B"/>
+  <circle cx="56" cy="32" r="1" fill="#F59E0B"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#2563EB"/>
+    <line x1="16" y1="48" x2="48" y2="48" stroke="#BFDBFE" stroke-width="2"/>
+    <line x1="16" y1="48" x2="16" y2="16" stroke="#BFDBFE" stroke-width="2"/>
+    <path d="M16 48 L40 48" stroke="#FDE68A" stroke-width="3"/>
+    <polygon points="40,48 34,44 34,52" fill="#FDE68A"/>
+    <path d="M16 48 L16 28" stroke="#FCA5A5" stroke-width="3"/>
+    <polygon points="16,28 12,34 20,34" fill="#FCA5A5"/>
+    <path d="M16 48 L36 30" stroke="#86EFAC" stroke-width="3"/>
+    <polygon points="36,30 30,32 34,36" fill="#86EFAC"/>
+</svg>

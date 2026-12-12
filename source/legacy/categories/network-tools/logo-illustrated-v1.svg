@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="network-title">
+  <title id="network-title">Network globe, wireless router and Ethernet cable</title>
+  <ellipse cx="48" cy="88" rx="41" ry="4" fill="#123C44" opacity=".12"/>
+  <circle cx="56" cy="29" r="23" fill="#BAE6FD" stroke="#075985" stroke-width="2"/>
+  <ellipse cx="56" cy="29" rx="10" ry="23" stroke="#0D9488" stroke-width="2"/>
+  <path d="M34 29H78M38 17C48 23 65 23 74 17M38 41C48 35 65 35 74 41" stroke="#0D9488" stroke-width="2"/>
+  <circle cx="45" cy="20" r="3" fill="#FCD34D" stroke="#B45309" stroke-width="1.5"/>
+  <circle cx="66" cy="37" r="3" fill="#F97066" stroke="#9A3412" stroke-width="1.5"/>
+  <path d="M15 52V30M15 27V24M71 53V39" stroke="#123C44" stroke-width="5"/>
+  <path d="M8 16C12 12 18 12 22 16M3 10C10 3 21 3 28 10M12 22C14 20 16 20 18 22" stroke="#0D9488" stroke-width="2.5"/>
+  <path d="M8 56L22 45H66L79 56V70H8Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M8 56H79V70C79 74 8 74 8 70Z" fill="#123C44" stroke="#115E59" stroke-width="2"/>
+  <path d="M22 50H61" stroke="#5EEAD4" stroke-width="2"/>
+  <g fill="#4ADE80"><circle cx="17" cy="64" r="2"/><circle cx="25" cy="64" r="2"/><circle cx="33" cy="64" r="2"/></g>
+  <path d="M49 62H57V68H49ZM61 62H69V68H61Z" fill="#334E68" stroke="#94A3B8" stroke-width="1.5"/>
+  <path d="M54 69V80C54 91 82 93 82 78V65" stroke="#B45309" stroke-width="5"/>
+  <path d="M54 69V80C54 91 82 93 82 78V65" stroke="#FCD34D" stroke-width="3"/>
+  <path d="M74 52H89V65H74Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M77 52V46H86V52M77 57V62M81 57V62M85 57V62" stroke="#B78B4F" stroke-width="2"/>
+</svg>

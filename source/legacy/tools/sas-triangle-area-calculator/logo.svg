@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <!-- Card Background -->
+  <rect width="120" height="120" rx="16" fill="#f0fdfa"/>
+  
+  <!-- Triangle Area Fill -->
+  <polygon points="25,95 100,95 45,30" fill="#0d9488" fill-opacity="0.2" stroke="#0f766e" stroke-width="2" stroke-linejoin="round"/>
+  
+  <!-- Side 1 Highlight (Base b) -->
+  <line x1="25" y1="95" x2="100" y2="95" stroke="#0d9488" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Side 2 Highlight (Side a) -->
+  <line x1="25" y1="95" x2="45" y2="30" stroke="#0284c7" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Third Side (Dotted/Thin) -->
+  <line x1="45" y1="30" x2="100" y2="95" stroke="#64748b" stroke-width="2" stroke-dasharray="4,4"/>
+  
+  <!-- Included Angle Arc at Vertex (25,95) -->
+  <path d="M 45 95 A 20 20 0 0 0 31 75" fill="none" stroke="#e11d48" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="25" cy="95" r="4" fill="#0f766e"/>
+  
+  <!-- Vertex Nodes -->
+  <circle cx="100" cy="95" r="4" fill="#0f766e"/>
+  <circle cx="45" cy="30" r="4" fill="#0f766e"/>
+</svg>

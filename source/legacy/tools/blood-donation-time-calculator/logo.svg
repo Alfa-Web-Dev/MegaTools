@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="32" cy="32" r="30" fill="#FEF2F2" stroke="#FECACA" stroke-width="2" />
+    <path d="M32 12 C38 18 42 24 42 30 C42 36 38 40 32 46 C26 40 22 36 22 30 C22 24 26 18 32 12Z" fill="#EF4444" />
+    <path d="M32 16 C36 20 38 24 38 28 C38 32 36 35 32 38 C28 35 26 32 26 28 C26 24 28 20 32 16Z" fill="#FCA5A5" />
+    <path d="M20 50 Q26 54 32 50 Q38 46 44 50" stroke="#FECACA" stroke-width="2" fill="none" stroke-linecap="round" />
+</svg>

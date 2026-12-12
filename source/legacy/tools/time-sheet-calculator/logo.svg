@@ -1,0 +1,49 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Clock face -->
+    <circle cx="32" cy="32" r="20" fill="white" stroke="#1E40AF" stroke-width="1" />
+
+    <!-- Clock center dot -->
+    <circle cx="32" cy="32" r="2" fill="#1E40AF" />
+
+    <!-- Hour hand -->
+    <line x1="32" y1="32" x2="32" y2="20" stroke="#1E40AF" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Minute hand -->
+    <line x1="32" y1="32" x2="38" y2="26" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Clock numbers -->
+    <text x="32" y="12" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#1E40AF">12</text>
+    <text x="52" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#1E40AF">3</text>
+    <text x="32" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#1E40AF">6</text>
+    <text x="12" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#1E40AF">9</text>
+
+    <!-- Calculator elements -->
+    <rect x="8" y="8" width="12" height="8" rx="2" fill="#10B981" stroke="#059669" stroke-width="1" />
+    <rect x="22" y="8" width="12" height="8" rx="2" fill="#10B981" stroke="#059669" stroke-width="1" />
+    <rect x="36" y="8" width="12" height="8" rx="2" fill="#10B981" stroke="#059669" stroke-width="1" />
+    <rect x="50" y="8" width="6" height="8" rx="2" fill="#10B981" stroke="#059669" stroke-width="1" />
+
+    <!-- Plus sign -->
+    <line x1="14" y1="10" x2="14" y2="14" stroke="white" stroke-width="1" />
+    <line x1="12" y1="12" x2="16" y2="12" stroke="white" stroke-width="1" />
+
+    <!-- Dollar sign -->
+    <text x="28" y="14" text-anchor="middle" font-family="Arial, sans-serif" font-size="6"
+        font-weight="bold" fill="white">$</text>
+
+    <!-- Time symbol -->
+    <text x="42" y="14" text-anchor="middle" font-family="Arial, sans-serif" font-size="6"
+        font-weight="bold" fill="white">T</text>
+
+    <!-- Document lines -->
+    <line x1="8" y1="48" x2="56" y2="48" stroke="#1E40AF" stroke-width="1" />
+    <line x1="8" y1="52" x2="48" y2="52" stroke="#1E40AF" stroke-width="1" />
+    <line x1="8" y1="56" x2="40" y2="56" stroke="#1E40AF" stroke-width="1" />
+</svg>

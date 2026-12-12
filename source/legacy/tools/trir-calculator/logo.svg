@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="64" height="64" fill="none">
+  <!-- Shield Background -->
+  <path d="M12 2L3 5v6c0 5.5 4.5 10 9 10s9-4.5 9-10V5l-9-3z" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Safety Cross -->
+  <path d="M12 7v10M7 12h10" stroke="#0284C7" stroke-width="3" stroke-linecap="round"/>
+  <!-- Checkmark or small indicator -->
+  <circle cx="17" cy="7" r="2" fill="#10B981"/>
+</svg>

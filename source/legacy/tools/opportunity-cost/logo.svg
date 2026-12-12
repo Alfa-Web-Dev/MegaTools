@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="96" y="80" width="320" height="352" rx="16" fill="#D97706" />
+  <rect x="128" y="112" width="256" height="288" rx="8" fill="#92400E" />
+  <circle cx="196" cy="278" r="48" fill="#FBBF24" opacity="0.9" />
+  <text x="196" y="285" text-anchor="middle" fill="#92400E" font-size="22" font-family="Arial" font-weight="bold">$</text>
+  <line x1="244" y1="278" x2="296" y2="278" stroke="#FCD34D" stroke-width="4" stroke-dasharray="8,6" />
+  <path d="M 308 248 L 334 278 L 308 308 Z" fill="#FCD34D" opacity="0.8" />
+  <text x="316" y="285" text-anchor="middle" fill="#92400E" font-size="16" font-family="Arial" font-weight="bold">$</text>
+  <rect x="152" y="350" width="208" height="40" rx="6" fill="#B45309" opacity="0.6" />
+  <text x="256" y="376" text-anchor="middle" fill="#FCD34D" font-size="14" font-family="Arial" font-weight="bold">SPEND vs INVEST</text>
+  <circle cx="416" cy="160" r="8" fill="#F59E0B" />
+  <circle cx="432" cy="176" r="6" fill="#FBBF24" />
+  <circle cx="400" cy="176" r="6" fill="#FBBF24" />
+</svg>

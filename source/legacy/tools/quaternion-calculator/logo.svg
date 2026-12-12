@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#4F46E5" fill-opacity="0.1"/>
+    <!-- Central sphere / orientation sphere -->
+    <circle cx="24" cy="24" r="16" stroke="#4F46E5" stroke-width="2" stroke-dasharray="3 2" fill="none" opacity="0.6"/>
+    <!-- 3D coordinate axes representing i, j, k -->
+    <path d="M24 10V38" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M12 24H36" stroke="#06B6D4" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M15 33L33 15" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Axis arrows / indicators -->
+    <circle cx="24" cy="10" r="2.5" fill="#4F46E5"/>
+    <circle cx="36" cy="24" r="2.5" fill="#06B6D4"/>
+    <circle cx="33" cy="15" r="2.5" fill="#10B981"/>
+    <!-- Quaternion symbol 'q' or letter badge -->
+    <rect x="18" y="18" width="12" height="12" rx="3" fill="#4F46E5"/>
+    <text x="24" y="27" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="bold" font-size="9" fill="#ffffff">q</text>
+</svg>

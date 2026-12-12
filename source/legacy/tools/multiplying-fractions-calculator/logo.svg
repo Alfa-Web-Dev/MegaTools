@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="50" cy="50" r="45" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- First fraction -->
+    <text x="25" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+        fill="white">2</text>
+    <line x1="20" y1="40" x2="30" y2="40" stroke="white" stroke-width="2" />
+    <text x="25" y="55" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+        fill="white">3</text>
+
+    <!-- Multiplication symbol -->
+    <text x="50" y="45" font-family="Arial, sans-serif" font-size="20" font-weight="bold"
+        fill="white">×</text>
+
+    <!-- Second fraction -->
+    <text x="70" y="35" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+        fill="white">1</text>
+    <line x1="65" y1="40" x2="75" y2="40" stroke="white" stroke-width="2" />
+    <text x="70" y="55" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+        fill="white">4</text>
+
+    <!-- Equals sign -->
+    <line x1="40" y1="70" x2="60" y2="70" stroke="white" stroke-width="2" />
+    <line x1="40" y1="75" x2="60" y2="75" stroke="white" stroke-width="2" />
+
+    <!-- Result fraction -->
+    <text x="50" y="90" font-family="Arial, sans-serif" font-size="14" font-weight="bold"
+        fill="white">2/12</text>
+</svg>

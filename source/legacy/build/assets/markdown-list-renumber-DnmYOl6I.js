@@ -1,0 +1,13 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Checkbox-DdoanHl1.js";import{t as a}from"./Input-Dr9wXVXA.js";import{t as o}from"./Select-XOYaq_7P.js";import{n as s,r as c,t as l}from"./Right-BAFGYpFE.js";import{t as u}from"./RenderTool-CqGg35qI.js";var d=e(t(),1),f=/^(\s*)([-*+]|(\d+)[.)])\s+(.*)$/;function p(e){return e.replace(/\t/g,`    `).length}function m(e,t={}){let n=t.startAt??1,r=t.markerMode??`preserve`,i=t.orderedStyle??`dot`,a=t.bulletChar??`-`,o=i===`paren`?`)`:`.`,s=new Map;return e.split(/\n/).map(e=>{let t=e.match(f);if(!t)return e;let i=t[1],c=t[2],l=t[4],u=p(i),d=/^\d+$/.test(c)||/^\d+[.)]/.test(e);for(let e of[...s.keys()])e>u&&s.delete(e);let m=c;if(r===`ordered`||r===`preserve`&&d){let e=(s.get(u)??n-1)+1;s.set(u,e),m=`${e}${o}`}else(r===`bullet`||r===`preserve`&&!d)&&(m=a);return`${i}${m} ${l}`}).join(`
+`)}var h=n(),g=`## Release checklist
+
+1. Run unit tests
+3. Bump version
+2. Publish docs
+
+- Draft announcement
+- Schedule social post
+
+  1. Write thread
+  4. Add link
+`,_=[{value:`preserve`,label:`Preserve list type (renumber ordered only)`},{value:`ordered`,label:`Convert all items to ordered lists`},{value:`bullet`,label:`Convert all items to bullet lists`}],v=[{value:`dot`,label:`1. 2. 3.`},{value:`paren`,label:`1) 2) 3)`}],y=[{value:`-`,label:`Hyphen (-)`},{value:`*`,label:`Asterisk (*)`},{value:`+`,label:`Plus (+)`}];function b(){let[e,t]=(0,d.useState)(g),[n,u]=(0,d.useState)(1),[f,p]=(0,d.useState)(`preserve`),[b,x]=(0,d.useState)(`dot`),[S,C]=(0,d.useState)(`-`),[w,T]=(0,d.useState)(!1),E=(0,d.useMemo)(()=>m(e,{startAt:Math.max(1,parseInt(String(n),10)||1),markerMode:f,orderedStyle:b,bulletChar:S}),[e,n,f,b,S]),D=w?E.replace(/[ \t]+$/gm,``):E;return(0,h.jsxs)(c,{children:[(0,h.jsxs)(s,{children:[(0,h.jsxs)(`div`,{className:`grid grid-cols-1 gap-3 mb-3 md:grid-cols-2`,children:[(0,h.jsx)(a,{label:`Start numbering at`,type:`number`,min:1,max:999,value:n,onChange:e=>u(e.target.value)}),(0,h.jsx)(o,{label:`List marker mode`,value:f,options:_,onChange:e=>p(e.target.value)}),(0,h.jsx)(o,{label:`Ordered marker style`,value:b,options:v,onChange:e=>x(e.target.value)}),(0,h.jsx)(o,{label:`Bullet character`,value:S,options:y,onChange:e=>C(e.target.value)})]}),(0,h.jsx)(i,{label:`Trim trailing spaces on each line`,isChecked:w,onChange:()=>T(!w)}),(0,h.jsx)(r,{label:`Markdown input`,value:e,onChange:e=>t(e.target.value),rows:18,language:`markdown`,sample:g})]}),(0,h.jsx)(l,{children:(0,h.jsx)(r,{name:`markdown-list-renumber-output`,label:`Renumbered Markdown`,value:D,readOnly:!0,rows:22,language:`markdown`,showCopyButton:!0})})]})}u(b);

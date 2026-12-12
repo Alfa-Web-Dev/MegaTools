@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="gradient-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#311042" />
+    </linearGradient>
+    <linearGradient id="glow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#d946ef" />
+    </linearGradient>
+  </defs>
+  <!-- Background Card -->
+  <rect width="512" height="512" rx="128" fill="url(#gradient-bg)" />
+
+  <!-- Code/Text Block on left -->
+  <rect x="64" y="112" width="180" height="200" rx="16" fill="#1e293b" stroke="#475569" stroke-width="6" />
+  <text x="80" y="152" font-family="monospace" font-size="20" font-weight="bold" fill="#38bdf8">255, 0, 0</text>
+  <text x="80" y="192" font-family="monospace" font-size="20" font-weight="bold" fill="#34d399">0, 255, 0</text>
+  <text x="80" y="232" font-family="monospace" font-size="20" font-weight="bold" fill="#f472b6">0, 0, 255</text>
+  <text x="80" y="272" font-family="monospace" font-size="20" font-weight="bold" fill="#fbbf24">255,255,0</text>
+
+  <!-- Big Arrow pointing right with glowing gradient -->
+  <path d="M280 212 L330 212 L330 190 L370 230 L330 270 L330 248 L280 248 Z" fill="url(#glow-grad)" />
+
+  <!-- Pixel Canvas on right -->
+  <rect x="296" y="248" width="152" height="152" rx="16" fill="#ffffff" stroke="#4f46e5" stroke-width="8" />
+  
+  <!-- Mini Pixel grid rendering within canvas -->
+  <rect x="312" y="264" width="36" height="36" rx="4" fill="#ef4444" />
+  <rect x="354" y="264" width="36" height="36" rx="4" fill="#10b981" />
+  <rect x="396" y="264" width="36" height="36" rx="4" fill="#3b82f6" />
+
+  <rect x="312" y="306" width="36" height="36" rx="4" fill="#eab308" />
+  <rect x="354" y="306" width="36" height="36" rx="4" fill="#f97316" />
+  <rect x="396" y="306" width="36" height="36" rx="4" fill="#a855f7" />
+
+  <rect x="312" y="348" width="36" height="36" rx="4" fill="#06b6d4" />
+  <rect x="354" y="348" width="36" height="36" rx="4" fill="#ec4899" />
+  <rect x="396" y="348" width="36" height="36" rx="4" fill="#64748b" />
+</svg>

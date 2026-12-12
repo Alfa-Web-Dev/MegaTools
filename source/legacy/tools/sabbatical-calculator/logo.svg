@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0D9488" />
+  <circle cx="46" cy="18" r="7" fill="#FDE047" />
+  <path d="M12 50 C20 44, 30 48, 40 44 C48 41, 52 46, 52 50 Z" fill="#2DD4BF" opacity="0.6" />
+  <path d="M12 52 C22 47, 34 51, 52 52 Z" fill="#14B8A6" />
+  <!-- Palm tree stem -->
+  <path d="M26 50 Q 28 36, 34 26" stroke="#FEF08A" stroke-width="3" fill="none" stroke-linecap="round" />
+  <!-- Palm leaves -->
+  <path d="M34 26 Q 24 20, 18 24" stroke="#CCFBF1" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <path d="M34 26 Q 28 16, 26 12" stroke="#CCFBF1" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <path d="M34 26 Q 42 16, 46 20" stroke="#CCFBF1" stroke-width="2.5" fill="none" stroke-linecap="round" />
+  <path d="M34 26 Q 44 26, 48 30" stroke="#CCFBF1" stroke-width="2.5" fill="none" stroke-linecap="round" />
+</svg>

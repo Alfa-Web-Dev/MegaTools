@@ -1,0 +1,39 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circles for visual balance -->
+    <circle cx="20" cy="20" r="6" fill="#FF6B6B" />
+    <circle cx="44" cy="44" r="6" fill="#4ECDC4" />
+
+    <!-- JPEG representation (left side) -->
+    <g transform="translate(16, 16)">
+        <!-- JPEG logo-like shape -->
+        <rect x="0" y="0" width="16" height="16" rx="3" fill="#FF6B6B" />
+        <rect x="2" y="2" width="12" height="12" rx="2" fill="white" />
+        <!-- JPEG text representation -->
+        <text x="8" y="6" font-family="Arial, sans-serif" font-size="6" font-weight="bold"
+            text-anchor="middle" fill="#FF6B6B">J</text>
+        <text x="8" y="10" font-family="Arial, sans-serif" font-size="4" font-weight="bold"
+            text-anchor="middle" fill="#FF6B6B">PEG</text>
+        <!-- JPEG character pattern -->
+        <text x="4" y="13" font-family="monospace" font-size="3" fill="#FF6B6B">JPEG</text>
+    </g>
+
+    <!-- Arrow indicating conversion -->
+    <g transform="translate(32, 32)">
+        <path d="M-8 0 L8 0 M4 -4 L8 0 L4 4" stroke="#6B7280" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- GIF representation (right side) -->
+    <g transform="translate(40, 16)">
+        <!-- GIF logo-like shape -->
+        <rect x="0" y="0" width="16" height="16" rx="3" fill="#4ECDC4" />
+        <rect x="2" y="2" width="12" height="12" rx="2" fill="white" />
+        <!-- GIF text representation -->
+        <text x="8" y="6" font-family="Arial, sans-serif" font-size="6" font-weight="bold"
+            text-anchor="middle" fill="#4ECDC4">G</text>
+        <text x="8" y="10" font-family="Arial, sans-serif" font-size="4" font-weight="bold"
+            text-anchor="middle" fill="#4ECDC4">IF</text>
+        <!-- GIF character pattern -->
+        <text x="4" y="13" font-family="monospace" font-size="3" fill="#4ECDC4">GIF</text>
+    </g>
+</svg>

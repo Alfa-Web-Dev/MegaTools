@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#f0fdf4"/>
+  <circle cx="32" cy="32" r="18" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <circle cx="26" cy="28" r="5" fill="#86efac" stroke="#22c55e" stroke-width="1.5"/>
+  <circle cx="38" cy="34" r="4" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5"/>
+  <circle cx="32" cy="38" r="3" fill="#4ade80"/>
+  <path d="M20 44 L28 36 M36 30 L44 22" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
+  <rect x="12" y="48" width="40" height="6" rx="2" fill="#bbf7d0"/>
+  <text x="32" y="52.5" text-anchor="middle" font-size="5" font-family="sans-serif" fill="#166534" font-weight="bold">ALC</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Reverse Hex logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="url(#bg)"/>
+
+  <rect x="11" y="14" width="19" height="36" rx="6" fill="#334155"/>
+  <text x="20.5" y="30" fill="#E2E8F0" font-family="Arial, sans-serif" font-size="8" text-anchor="middle">HEX</text>
+  <circle cx="20.5" cy="39" r="5.5" fill="#475569"/>
+  <text x="20.5" y="41.5" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="6" text-anchor="middle">A</text>
+
+  <path d="M36 24h14" stroke="#22D3EE" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="m44 19 6 5-6 5" stroke="#22D3EE" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 40H36" stroke="#F59E0B" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="m42 35-6 5 6 5" stroke="#F59E0B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

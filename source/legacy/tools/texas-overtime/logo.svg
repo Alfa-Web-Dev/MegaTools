@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Shield / Badge backdrop -->
+  <rect x="8" y="8" width="48" height="48" rx="8" fill="#FFFFFF" stroke="#002868" stroke-width="2.5"/>
+  <!-- Red stripe at the bottom -->
+  <path d="M8 32 H56 V48 A8 8 0 0 1 48 56 H16 A8 8 0 0 1 8 48 Z" fill="#BF0A30"/>
+  <!-- Blue vertical block on the left (Texas flag style) -->
+  <path d="M8 8 H24 V56 H16 A8 8 0 0 1 8 48 Z" fill="#002868"/>
+  <!-- Single White Star on Blue -->
+  <path d="M16 26 L18 29 L21 29 L19 31 L20 34 L16 32 L12 34 L13 31 L11 29 L14 29 Z" fill="#FFFFFF"/>
+  <!-- Dollar sign overlay with 1.5x text or clocks -->
+  <circle cx="42" cy="24" r="12" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+  <path d="M42 16 L42 32 M39 19 H43 A3 3 0 0 1 46 22 L46 22 A3 3 0 0 1 43 25 H41 A3 3 0 0 1 38 28 L38 28 A3 3 0 0 1 41 31 H45" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="44" text-anchor="middle" font-size="7" font-family="sans-serif" fill="#FFFFFF" font-weight="bold">1.5x</text>
+</svg>

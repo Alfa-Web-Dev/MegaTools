@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0891B2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" ry="90" fill="url(#bgGrad)" />
+
+  <!-- CSV grid rows -->
+  <rect x="56" y="120" width="400" height="44" rx="7" fill="rgba(255,255,255,0.18)" />
+  <rect x="56" y="176" width="400" height="44" rx="7" fill="rgba(255,255,255,0.07)" />
+  <rect x="56" y="232" width="400" height="44" rx="7" fill="rgba(255,255,255,0.12)" />
+  <rect x="56" y="288" width="400" height="44" rx="7" fill="rgba(255,255,255,0.07)" />
+
+  <!-- Column dividers -->
+  <line x1="188" y1="110" x2="188" y2="345" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <line x1="320" y1="110" x2="320" y2="345" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+
+  <!-- Row content placeholders -->
+  <rect x="72" y="133" width="100" height="18" rx="4" fill="rgba(255,255,255,0.5)" />
+  <rect x="200" y="133" width="100" height="18" rx="4" fill="rgba(255,255,255,0.5)" />
+  <rect x="332" y="133" width="100" height="18" rx="4" fill="rgba(255,255,255,0.5)" />
+
+  <rect x="72" y="189" width="80" height="18" rx="4" fill="rgba(255,255,255,0.3)" />
+  <rect x="200" y="189" width="90" height="18" rx="4" fill="rgba(255,255,255,0.3)" />
+  <rect x="332" y="189" width="70" height="18" rx="4" fill="rgba(255,255,255,0.3)" />
+
+  <!-- Error row (red) -->
+  <rect x="56" y="232" width="400" height="44" rx="7" fill="rgba(239,68,68,0.25)" />
+  <rect x="72" y="245" width="80" height="18" rx="4" fill="rgba(255,255,255,0.3)" />
+  <rect x="200" y="245" width="6" height="18" rx="3" fill="rgba(239,68,68,0.8)" />
+
+  <rect x="72" y="301" width="90" height="18" rx="4" fill="rgba(255,255,255,0.3)" />
+  <rect x="200" y="301" width="80" height="18" rx="4" fill="rgba(255,255,255,0.3)" />
+  <rect x="332" y="301" width="60" height="18" rx="4" fill="rgba(255,255,255,0.3)" />
+
+  <!-- Checkmark / shield -->
+  <circle cx="400" cy="370" r="72" fill="rgba(255,255,255,0.15)" />
+  <circle cx="400" cy="370" r="56" fill="white" opacity="0.95" />
+  <!-- Checkmark -->
+  <path d="M375 372 L393 390 L427 352" stroke="#059669" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Label -->
+  <text x="200" y="455" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="rgba(255,255,255,0.85)" text-anchor="middle" letter-spacing="2">VALIDATE CSV</text>
+</svg>

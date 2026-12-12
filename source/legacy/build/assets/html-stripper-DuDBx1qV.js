@@ -1,0 +1,16 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./react-toastify.esm-DkPqw72L.js";import{t as i}from"./Textarea-D63d2z2u.js";import{t as a}from"./Checkbox-DdoanHl1.js";import{t as o}from"./Button-DIFakc1b.js";import{n as s,r as c,t as l}from"./Right-BAFGYpFE.js";import{t as u}from"./RenderTool-CqGg35qI.js";var d=e(t(),1),f=n();u(()=>{let[e,t]=(0,d.useState)(``),[n,u]=(0,d.useState)(``),[p,m]=(0,d.useState)({preserveLineBreaks:!1,removeMultipleSpaces:!0,decodeEntities:!0}),h=(e,t)=>{if(!e.trim())return``;try{let n=new DOMParser().parseFromString(e,`text/html`),r=n.body.textContent||n.body.innerText||``;if(t.decodeEntities){let e=document.createElement(`textarea`);e.innerHTML=r,r=e.value}return t.preserveLineBreaks&&(r=r.replace(/<br\s*\/?>/gi,`
+`),r=r.replace(/<\/p>/gi,`
+`),r=r.replace(/<\/div>/gi,`
+`)),t.removeMultipleSpaces&&(r=t.preserveLineBreaks?r.replace(/[ \t]+/g,` `):r.replace(/\s+/g,` `)),r=r.trim(),r}catch(e){throw Error(`Error parsing HTML: `+e.message)}};(0,d.useEffect)(()=>{let t=setTimeout(()=>{try{let t=h(e,p);u(t)}catch(e){r.error(e.message),u(``)}},300);return()=>clearTimeout(t)},[e,p]);let g=e=>{m(t=>({...t,[e]:!t[e]}))};return(0,f.jsxs)(c,{children:[(0,f.jsxs)(s,{children:[(0,f.jsx)(i,{label:`HTML Input`,value:e,onChange:e=>t(e.target.value),placeholder:`Enter HTML code here...`,rows:14,showFileUploadButton:!0,sample:`<html>
+<head>
+    <title>Example Page</title>
+</head>
+<body>
+    <h1>Welcome</h1>
+    <p>This is a <strong>sample</strong> paragraph with <em>formatting</em>.</p>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+</body>
+</html>`,language:`html`}),(0,f.jsxs)(`div`,{className:`mt-4 space-y-2`,children:[(0,f.jsx)(a,{label:`Preserve Line Breaks`,isChecked:p.preserveLineBreaks,onChange:()=>g(`preserveLineBreaks`)}),(0,f.jsx)(a,{label:`Remove Multiple Spaces`,isChecked:p.removeMultipleSpaces,onChange:()=>g(`removeMultipleSpaces`)}),(0,f.jsx)(a,{label:`Decode HTML Entities`,isChecked:p.decodeEntities,onChange:()=>g(`decodeEntities`)})]}),(0,f.jsx)(`div`,{className:`mt-4`,children:(0,f.jsx)(o,{onClick:()=>{t(``),u(``)},variant:`outline`,className:`w-full`,children:`Clear All`})})]}),(0,f.jsxs)(l,{children:[(0,f.jsx)(i,{label:`Plain Text Output`,value:n,readOnly:!0,rows:14,showCopyButton:!0,showDownloadButton:!0,downloadFileName:`plain-text.txt`,placeholder:`Plain text will appear here...`}),n&&(0,f.jsxs)(`div`,{className:`mt-4 p-4 bg-blue-50 border border-blue-200 rounded-lg`,children:[(0,f.jsx)(`h4`,{className:`font-semibold text-blue-900 mb-2 text-sm`,children:`Statistics:`}),(0,f.jsxs)(`div`,{className:`text-xs text-blue-800 space-y-1`,children:[(0,f.jsxs)(`div`,{children:[(0,f.jsx)(`strong`,{children:`Original length:`}),` `,e.length,` characters`]}),(0,f.jsxs)(`div`,{children:[(0,f.jsx)(`strong`,{children:`Text length:`}),` `,n.length,` `,`characters`]}),(0,f.jsxs)(`div`,{children:[(0,f.jsx)(`strong`,{children:`Reduction:`}),` `,((1-n.length/e.length)*100).toFixed(1),`%`]})]})]})]})]})});

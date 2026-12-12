@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#FEF3C7" />
+    <!-- Card shape -->
+    <rect x="6" y="12" width="36" height="24" rx="4" fill="#D97706" />
+    <rect x="6" y="17" width="36" height="5" fill="#92400E" />
+    <!-- Chip -->
+    <rect x="10" y="25" width="7" height="6" rx="1.5" fill="#FDE68A" />
+    <!-- Validation Check badge -->
+    <circle cx="36" cy="34" r="9" fill="#10B981" />
+    <path d="M32 34L35 37L40 31" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Digits dots -->
+    <circle cx="21" cy="28" r="1.5" fill="#FFFFFF" />
+    <circle cx="25" cy="28" r="1.5" fill="#FFFFFF" />
+    <circle cx="29" cy="28" r="1.5" fill="#FFFFFF" />
+</svg>

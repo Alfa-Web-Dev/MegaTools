@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="YAML to JavaScript logo">
+    <rect width="512" height="512" rx="64" fill="#fffbeb"/>
+    <rect x="56" y="96" width="180" height="320" rx="20" fill="#0ea5e9"/>
+    <rect x="84" y="136" width="120" height="20" rx="6" fill="#fff"/>
+    <rect x="84" y="176" width="84" height="20" rx="6" fill="#fff"/>
+    <rect x="84" y="216" width="132" height="20" rx="6" fill="#fff"/>
+    <rect x="84" y="256" width="68" height="20" rx="6" fill="#fff"/>
+    <rect x="84" y="296" width="108" height="20" rx="6" fill="#fff"/>
+    <rect x="84" y="336" width="88" height="20" rx="6" fill="#fff"/>
+    <path d="M248 256l32-32v22h36v20h-36v22z" fill="#0f766e"/>
+    <rect x="332" y="160" width="120" height="192" rx="14" fill="#f7df1e"/>
+    <text x="392" y="290" font-size="80" font-family="ui-monospace,monospace" font-weight="800" fill="#1e293b" text-anchor="middle">JS</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Circular background frame -->
+  <circle cx="50" cy="50" r="46" fill="#F0F4FF" stroke="#3B68FC" stroke-width="4"/>
+  
+  <!-- Stylized Greek Beta (β) symbol using paths -->
+  <path d="M 38 75 
+           L 38 25 
+           C 38 15, 58 15, 58 32 
+           C 58 42, 48 45, 38 45 
+           C 50 45, 62 50, 62 65 
+           C 62 76, 44 76, 38 75 Z" 
+        fill="none" 
+        stroke="#3B68FC" 
+        stroke-width="6" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+  
+  <!-- Decoupling indicator: stylized dotted lines showing leverage being stripped away -->
+  <line x1="26" y1="25" x2="26" y2="75" stroke="#94A3B8" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <line x1="74" y1="25" x2="74" y2="75" stroke="#94A3B8" stroke-width="3" stroke-dasharray="4 4" stroke-linecap="round"/>
+</svg>

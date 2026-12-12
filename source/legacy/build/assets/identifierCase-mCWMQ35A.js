@@ -1,0 +1,3 @@
+var e=e=>`${e??``}`.replace(/([a-z0-9])([A-Z])/g,`$1 $2`).replace(/([A-Z]+)([A-Z][a-z])/g,`$1 $2`).replace(/[/\\]+/g,` `).split(/[\s_.-]+/).map(e=>e.trim()).filter(Boolean),t=t=>{let n=t.trim();if(!n)return``;let r=e(n);return r.length===0?n:r.map(e=>e.charAt(0).toUpperCase()+e.slice(1).toLowerCase()).join(``)},n=t=>{let n=t.trim();if(!n)return``;let r=e(n);return r.length===0?n:r.map(e=>e.toLowerCase()).join(`/`)},r=(e,t)=>e.split(`
+`).map(e=>t(e)).join(`
+`);export{t as n,n as r,r as t};

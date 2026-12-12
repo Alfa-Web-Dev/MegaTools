@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2"/>
+  
+  <!-- List lines -->
+  <line x1="16" y1="20" x2="48" y2="20" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="16" y1="28" x2="48" y2="28" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="16" y1="36" x2="48" y2="36" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="16" y1="44" x2="48" y2="44" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Bullet points -->
+  <circle cx="12" cy="20" r="2" fill="white"/>
+  <circle cx="12" cy="28" r="2" fill="white"/>
+  <circle cx="12" cy="36" r="2" fill="white"/>
+  <circle cx="12" cy="44" r="2" fill="white"/>
+  
+  <!-- Plus icon for creation -->
+  <circle cx="50" cy="14" r="8" fill="#10B981" stroke="white" stroke-width="1"/>
+  <line x1="46" y1="14" x2="54" y2="14" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <line x1="50" y1="10" x2="50" y2="18" stroke="white" stroke-width="2" stroke-linecap="round"/>
+</svg>

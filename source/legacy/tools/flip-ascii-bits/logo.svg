@@ -1,0 +1,93 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Binary representation of "A" (01000001) -->
+    <g transform="translate(16, 20)">
+        <!-- 0 -->
+        <rect x="0" y="0" width="6" height="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1" />
+        <text x="3" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#374151">
+            0</text>
+
+        <!-- 1 -->
+        <rect x="8" y="0" width="6" height="6" fill="#1F2937" stroke="#6B7280" stroke-width="1" />
+        <text x="11" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#F9FAFB">
+            1</text>
+
+        <!-- 0 -->
+        <rect x="16" y="0" width="6" height="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1" />
+        <text x="19" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#374151">
+            0</text>
+
+        <!-- 0 -->
+        <rect x="24" y="0" width="6" height="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1" />
+        <text x="27" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#374151">
+            0</text>
+
+        <!-- 0 -->
+        <rect x="32" y="0" width="6" height="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1" />
+        <text x="35" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#374151">
+            0</text>
+
+        <!-- 0 -->
+        <rect x="40" y="0" width="6" height="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1" />
+        <text x="43" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#374151">
+            0</text>
+
+        <!-- 0 -->
+        <rect x="48" y="0" width="6" height="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1" />
+        <text x="51" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#374151">
+            0</text>
+
+        <!-- 1 -->
+        <rect x="56" y="0" width="6" height="6" fill="#1F2937" stroke="#6B7280" stroke-width="1" />
+        <text x="59" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#F9FAFB">
+            1</text>
+    </g>
+
+    <!-- Arrow pointing down -->
+    <path d="M32 28 L28 32 L30 32 L30 36 L34 36 L34 32 L36 32 Z" fill="#F59E0B" />
+
+    <!-- Flipped binary representation (10111110) -->
+    <g transform="translate(16, 40)">
+        <!-- 1 -->
+        <rect x="0" y="0" width="6" height="6" fill="#1F2937" stroke="#6B7280" stroke-width="1" />
+        <text x="3" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#F9FAFB">
+            1</text>
+
+        <!-- 0 -->
+        <rect x="8" y="0" width="6" height="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1" />
+        <text x="11" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#374151">
+            0</text>
+
+        <!-- 1 -->
+        <rect x="16" y="0" width="6" height="6" fill="#1F2937" stroke="#6B7280" stroke-width="1" />
+        <text x="19" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#F9FAFB">
+            1</text>
+
+        <!-- 1 -->
+        <rect x="24" y="0" width="6" height="6" fill="#1F2937" stroke="#6B7280" stroke-width="1" />
+        <text x="27" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#F9FAFB">
+            1</text>
+
+        <!-- 1 -->
+        <rect x="32" y="0" width="6" height="6" fill="#1F2937" stroke="#6B7280" stroke-width="1" />
+        <text x="35" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#F9FAFB">
+            1</text>
+
+        <!-- 1 -->
+        <rect x="40" y="0" width="6" height="6" fill="#1F2937" stroke="#6B7280" stroke-width="1" />
+        <text x="43" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#F9FAFB">
+            1</text>
+
+        <!-- 1 -->
+        <rect x="48" y="0" width="6" height="6" fill="#1F2937" stroke="#6B7280" stroke-width="1" />
+        <text x="51" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#F9FAFB">
+            1</text>
+
+        <!-- 0 -->
+        <rect x="56" y="0" width="6" height="6" fill="#F3F4F6" stroke="#6B7280" stroke-width="1" />
+        <text x="59" y="4" text-anchor="middle" font-family="monospace" font-size="4" fill="#374151">
+            0</text>
+    </g>
+</svg>

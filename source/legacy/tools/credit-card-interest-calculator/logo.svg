@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Credit Card Base -->
+  <rect x="15" y="25" width="70" height="46" rx="6" fill="#1e293b" />
+  
+  <!-- Credit Card Chip -->
+  <rect x="25" y="37" width="12" height="10" rx="1.5" fill="#e2e8f0" />
+  
+  <!-- Dollar Symbol on Card -->
+  <path d="M72 38 C69.5 38 68 39.5 68 41.5 C68 44 72 45 72 47.5 C72 49.5 70.5 51 68 51" stroke="#facc15" stroke-width="2" stroke-linecap="round" fill="none" />
+  <path d="M70 35 V54" stroke="#facc15" stroke-width="2" stroke-linecap="round" fill="none" />
+  
+  <!-- Card Stripes/Details -->
+  <rect x="25" y="55" width="25" height="4" rx="1" fill="#475569" />
+
+  <!-- Interest Arrow rising up from Card -->
+  <path d="M40 75 L60 55 H50 V47 H73 V70 H65 V60 Z" fill="#ef4444" />
+</svg>

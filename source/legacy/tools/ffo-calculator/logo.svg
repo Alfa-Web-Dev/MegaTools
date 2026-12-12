@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#2563EB"/>
+  <!-- Real Estate Building Icon -->
+  <path d="M16 52 L16 24 L32 12 L48 24 L48 52 Z" fill="#3B82F6"/>
+  <rect x="24" y="32" width="6" height="8" rx="1" fill="#FFFFFF"/>
+  <rect x="34" y="32" width="6" height="8" rx="1" fill="#FFFFFF"/>
+  <rect x="24" y="44" width="6" height="8" rx="1" fill="#FFFFFF"/>
+  <rect x="34" y="44" width="6" height="8" rx="1" fill="#FFFFFF"/>
+  <!-- Cash Flow Circle -->
+  <circle cx="48" cy="20" r="10" fill="#10B981"/>
+  <path d="M48 15 L48 25 M45 17.5 C45 16.5 51 16.5 51 17.5 C51 18.5 45 18.5 45 21.5 C45 22.5 51 22.5 51 21.5" stroke="#FFFFFF" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>

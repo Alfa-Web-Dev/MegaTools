@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="100%" height="100%">
+  <!-- List background -->
+  <rect x="8" y="8" width="48" height="48" rx="6" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="2" />
+  
+  <!-- List items: bullets and lines -->
+  <!-- Item 1 -->
+  <circle cx="18" cy="20" r="3" fill="#10B981" />
+  <rect x="26" y="18" width="22" height="4" rx="2" fill="#3B82F6" />
+  
+  <!-- Item 2 -->
+  <circle cx="18" cy="32" r="3" fill="#10B981" />
+  <rect x="26" y="30" width="22" height="4" rx="2" fill="#3B82F6" />
+  
+  <!-- Item 3 -->
+  <circle cx="18" cy="44" r="3" fill="#10B981" />
+  <rect x="26" y="42" width="22" height="4" rx="2" fill="#3B82F6" />
+
+  <!-- A broom or clean sparkle -->
+  <!-- Sparkle 1 -->
+  <path d="M 44 14 L 46 20 L 52 22 L 46 24 L 44 30 L 42 24 L 36 22 L 42 20 Z" fill="#FBBF24" />
+  <!-- Sparkle 2 -->
+  <path d="M 52 40 L 53 43 L 56 44 L 53 45 L 52 48 L 51 45 L 48 44 L 51 43 Z" fill="#FBBF24" opacity="0.8" />
+</svg>

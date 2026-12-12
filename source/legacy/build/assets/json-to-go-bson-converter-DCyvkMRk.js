@@ -1,0 +1,11 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{n as i,r as a,t as o}from"./Right-BAFGYpFE.js";import{t as s}from"./RenderTool-CqGg35qI.js";var c=e(t(),1),l=n(),u=`{
+  "user_id": "usr_204",
+  "email": "dev@example.com",
+  "roles": ["editor", "reviewer"],
+  "profile": {
+    "display_name": "Alex Morgan",
+    "active": true,
+    "login_count": 18
+  }
+}`;function d(e){let t=JSON.parse(e);return JSON.stringify(t,null,2).replace(/\{/gm,`bson.M{`).replace(/\[/gm,`bson.A{`).replace(/\]/gm,`}`).replace(/(\d|\w|")$/gm,`$1,`).replace(/(\}$)(\n)/gm,`$1,$2`)}function f(){let[e,t]=(0,c.useState)(u),[n,s]=(0,c.useState)(``),[f,p]=(0,c.useState)(0),[m,h]=(0,c.useState)(``);return(0,c.useEffect)(()=>{let t=setTimeout(()=>{if(!e.trim())s(``),p(0),h(``);else try{let t=d(e);s(t),p(t.split(`
+`).length),h(``)}catch(e){s(``),p(0),h(e instanceof Error?e.message:`Failed to convert JSON to Go BSON literals.`)}},300);return()=>{clearTimeout(t)}},[e]),(0,l.jsxs)(a,{children:[(0,l.jsx)(i,{children:(0,l.jsx)(r,{label:`JSON Input`,value:e,onChange:e=>t(e.target.value),language:`json`,rows:26,sample:u,showFileUploadButton:!0,fileUploadAccepts:`.json,.txt`,downloadFileName:`sample.json`,placeholder:`Paste JSON to generate bson.M and bson.A Go literals...`})}),(0,l.jsxs)(o,{children:[(0,l.jsxs)(`div`,{className:`mb-4 rounded-lg bg-blue-50 p-4 text-center`,children:[(0,l.jsx)(`p`,{className:`mb-1 text-sm text-gray-600`,children:`Output Lines`}),(0,l.jsx)(`p`,{className:`text-3xl font-bold text-primary-600`,children:m?`---`:f}),(0,l.jsx)(`p`,{className:`mt-1 text-xs text-gray-500`,children:`Go BSON literal map generated from your JSON`})]}),(0,l.jsx)(r,{name:`json-to-go-bson-output`,label:`Go BSON Output`,value:m?`Error: ${m}`:n,language:`go`,readOnly:!0,rows:22,showClearButton:!1,showCopyButton:!m,showDownloadButton:!m,downloadFileName:`document.go`,placeholder:`Generated bson.M and bson.A literals will appear here...`})]})]})}s(f);

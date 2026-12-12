@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#0EA5E9" fill-opacity="0.1"/>
+    <!-- Outer matrix frame -->
+    <path d="M10 10H6v28h4" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M38 10h4v28h-4" stroke="#0284C7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Lower triangular shaded shape -->
+    <path d="M12 36L12 14L34 36Z" fill="#BAE6FD" stroke="#0284C7" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Diagonal nodes -->
+    <circle cx="15" cy="17" r="2" fill="#0369A1"/>
+    <circle cx="23" cy="25" r="2" fill="#0369A1"/>
+    <circle cx="31" cy="33" r="2" fill="#0369A1"/>
+    <!-- Matrix separation multiplication dot -->
+    <circle cx="38" cy="24" r="1.5" fill="#0284C7"/>
+</svg>

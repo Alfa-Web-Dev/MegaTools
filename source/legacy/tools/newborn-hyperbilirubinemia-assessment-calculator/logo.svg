@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+    <!-- Newborn infant silhouette / head -->
+    <circle cx="24" cy="20" r="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+    <!-- Cute sleeping baby features -->
+    <path d="M19 20C20 22 22 22 23 20" stroke="#B45309" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M25 20C26 22 28 22 29 20" stroke="#B45309" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Blue light therapy ray indicator -->
+    <path d="M12 38L24 30L36 38" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="24" cy="38" r="3" fill="#3B82F6"/>
+</svg>

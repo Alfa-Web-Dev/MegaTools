@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background -->
+  <rect width="100" height="100" rx="20" fill="#0f172a" />
+  
+  <!-- Symmetric Right-Isosceles Triangle Subdivision Emblem -->
+  <!-- Top-Left (Indigo) -->
+  <polygon points="50,40 50,15 25,40" fill="#6366f1" opacity="0.9" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" />
+  
+  <!-- Top-Right (Cyan) -->
+  <polygon points="50,40 50,15 75,40" fill="#06b6d4" opacity="0.95" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" />
+  
+  <!-- Bottom-Left (Purple) -->
+  <polygon points="25,65 50,40 25,40" fill="#a855f7" opacity="0.9" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" />
+  
+  <!-- Bottom-Right (Pink) -->
+  <polygon points="50,40 75,65 75,40" fill="#ec4899" opacity="0.95" stroke="#0f172a" stroke-width="2" stroke-linejoin="round" />
+</svg>

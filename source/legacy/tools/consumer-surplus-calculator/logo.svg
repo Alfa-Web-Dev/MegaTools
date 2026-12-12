@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="6" y="6" width="52" height="52" rx="8" fill="#EEF2FF" stroke="#6366F1" stroke-width="2" />
+  <!-- Demand curve (line from top-left to bottom-right) -->
+  <line x1="14" y1="16" x2="50" y2="48" stroke="#4F46E5" stroke-width="3" stroke-linecap="round" />
+  <!-- Market price horizontal line -->
+  <line x1="14" y1="32" x2="50" y2="32" stroke="#10B981" stroke-width="2" stroke-dasharray="3,3" />
+  <!-- Consumer Surplus triangle (shaded area above market price, below demand) -->
+  <polygon points="14,16 32,32 14,32" fill="#818CF8" opacity="0.6" />
+  <!-- Producer Surplus triangle (shaded area below market price, above supply) -->
+  <polygon points="14,48 32,32 14,32" fill="#34D399" opacity="0.5" />
+</svg>

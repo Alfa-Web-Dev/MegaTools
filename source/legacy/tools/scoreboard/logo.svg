@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="12" fill="#1F2937" />
+
+    <!-- Scoreboard display -->
+    <rect x="8" y="16" width="48" height="32" rx="4" fill="#F9FAFB" stroke="#E5E7EB"
+        stroke-width="1" />
+
+    <!-- Team 1 score -->
+    <rect x="10" y="18" width="20" height="14" rx="2" fill="#3B82F6" opacity="0.1" />
+    <text x="20" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="14"
+        font-weight="bold" fill="#1E40AF">0</text>
+
+    <!-- Team 2 score -->
+    <rect x="34" y="18" width="20" height="14" rx="2" fill="#EF4444" opacity="0.1" />
+    <text x="44" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="14"
+        font-weight="bold" fill="#DC2626">0</text>
+
+    <!-- VS divider -->
+    <text x="32" y="28" text-anchor="middle" font-family="Arial, sans-serif" font-size="10"
+        font-weight="bold" fill="#6B7280">VS</text>
+
+    <!-- Timer -->
+    <rect x="10" y="34" width="44" height="12" rx="2" fill="#F3F4F6" />
+    <text x="32" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#374151">00:00</text>
+</svg>

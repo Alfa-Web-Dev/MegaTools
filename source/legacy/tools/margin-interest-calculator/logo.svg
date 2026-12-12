@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#2563eb"/>
+  <!-- Trending margin line -->
+  <path d="M14 42 L26 30 L36 36 L48 20" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <polygon points="48,20 40,20 48,28" fill="#ffffff"/>
+  <!-- Dollar symbol & Percent badge -->
+  <circle cx="20" cy="22" r="7" fill="#fbbf24"/>
+  <text x="20" y="26" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1e293b" text-anchor="middle">$</text>
+  <circle cx="44" cy="42" r="7" fill="#60a5fa"/>
+  <text x="44" y="46" font-family="sans-serif" font-size="9" font-weight="bold" fill="#ffffff" text-anchor="middle">%</text>
+</svg>

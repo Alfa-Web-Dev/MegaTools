@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+    <defs>
+        <linearGradient id="grad1" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#3B82F6" />
+            <stop offset="100%" stop-color="#60A5FA" />
+        </linearGradient>
+    </defs>
+    <!-- Background circle / soft base -->
+    <rect width="100" height="100" rx="20" fill="#EFF6FF"/>
+    
+    <!-- Isosceles Right Triangle -->
+    <polygon points="20,80 80,80 20,20" fill="url(#grad1)" stroke="#2563EB" stroke-width="3" stroke-linejoin="round"/>
+    
+    <!-- Right Angle Symbol -->
+    <polyline points="20,68 32,68 32,80" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+    
+    <!-- 45-degree angle tick marks / arcs -->
+    <path d="M 68,80 A 12 12 0 0 0 71.5,71.5" fill="none" stroke="#DBEAFE" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M 20,32 A 12 12 0 0 0 28.5,28.5" fill="none" stroke="#DBEAFE" stroke-width="2.5" stroke-linecap="round"/>
+    
+    <!-- Altitude line (dashed) -->
+    <line x1="20" y1="80" x2="50" y2="50" stroke="#F59E0B" stroke-width="2" stroke-dasharray="3,3"/>
+</svg>

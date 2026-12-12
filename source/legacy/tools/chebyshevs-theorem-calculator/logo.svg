@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#3B82F6" />
+  <!-- Bell curve outline -->
+  <path d="M10 48 Q 24 48, 32 16 Q 40 48, 54 48" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  <!-- Interval lines (k bounds) -->
+  <line x1="20" y1="28" x2="20" y2="48" stroke="#FBBF24" stroke-width="2" stroke-dasharray="3,3" />
+  <line x1="44" y1="28" x2="44" y2="48" stroke="#FBBF24" stroke-width="2" stroke-dasharray="3,3" />
+  <!-- Highlight region -->
+  <rect x="20" y="36" width="24" height="12" fill="#60A5FA" opacity="0.6" />
+</svg>

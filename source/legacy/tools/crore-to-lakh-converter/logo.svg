@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="8" width="48" height="20" rx="4" fill="#3B82F6"/>
+  <rect x="8" y="36" width="48" height="20" rx="4" fill="#10B981"/>
+  <text x="32" y="22" text-anchor="middle" fill="white" font-size="11" font-weight="bold" font-family="sans-serif">CRORE</text>
+  <text x="32" y="50" text-anchor="middle" fill="white" font-size="11" font-weight="bold" font-family="sans-serif">LAKH</text>
+  <path d="M28 28 L28 36 L24 33 M36 28 L36 36 L40 33" stroke="#F59E0B" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <circle cx="24" cy="24" r="22" fill="#FEF3C7" stroke="#D97706" stroke-width="2" />
+  
+  <!-- AA Triangle in Circle Medallion Emblem -->
+  <circle cx="24" cy="24" r="15" fill="#FFFFFF" stroke="#B45309" stroke-width="1.8" />
+  <polygon points="24,12 11,33 37,33" fill="none" stroke="#D97706" stroke-width="2" stroke-linejoin="round" />
+  
+  <!-- Central star / ray of hope -->
+  <circle cx="24" cy="25" r="3" fill="#D97706" />
+</svg>

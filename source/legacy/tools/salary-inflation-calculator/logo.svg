@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#4F46E5" />
+  <!-- Dollar note / card -->
+  <rect x="12" y="32" width="40" height="22" rx="4" fill="#6366F1" stroke="#EEF2FF" stroke-width="2" />
+  <circle cx="32" cy="43" r="4" fill="#EEF2FF" />
+  <!-- Upward inflation line -->
+  <path d="M12 28 L24 22 L36 25 L48 12" stroke="#FACC15" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Arrowhead -->
+  <path d="M40 12 L48 12 L48 20" stroke="#FACC15" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

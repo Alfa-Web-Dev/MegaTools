@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="45" stroke="#3B82F6" stroke-width="2" fill="#EFF6FF"/>
+  <path d="M30 70 Q45 45 60 65 Q75 85 90 55" stroke="#3B82F6" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path d="M30 80 Q45 55 60 75 Q75 95 90 65" stroke="#3B82F6" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <text x="60" y="38" text-anchor="middle" font-family="serif" font-style="italic" font-size="18" font-weight="bold" fill="#3B82F6">Pr</text>
+  <line x1="60" y1="42" x2="60" y2="50" stroke="#3B82F6" stroke-width="2"/>
+  <circle cx="60" cy="55" r="3" fill="#3B82F6"/>
+</svg>

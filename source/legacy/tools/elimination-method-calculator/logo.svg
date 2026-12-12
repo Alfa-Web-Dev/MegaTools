@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#F0FDF4"/>
+    <!-- Line 1: 2x + y = 7 (descending) -->
+    <line x1="8" y1="12" x2="38" y2="36" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Line 2: x - y = 2 (ascending) -->
+    <line x1="8" y1="36" x2="38" y2="12" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Intersection point (elimination solution) -->
+    <circle cx="23" cy="24" r="5" fill="#DC2626" fill-opacity="0.2"/>
+    <circle cx="23" cy="24" r="3" fill="#DC2626"/>
+    <!-- Small plus/minus operational badge -->
+    <rect x="30" y="30" width="12" height="12" rx="3" fill="#15803D"/>
+    <line x1="33" y1="36" x2="39" y2="36" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

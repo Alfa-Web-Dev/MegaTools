@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#EEF2FF"/>
+    <!-- Heptagon (7-gon) points on radius 16 around center (24, 24) -->
+    <!-- -90, -38.57, 12.86, 64.29, 115.71, 167.14, 218.57 deg -->
+    <polygon points="24,8 36.5,14 40,27.5 31.5,39 16.5,39 8,27.5 11.5,14" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Incircle (dashed) -->
+    <circle cx="24" cy="24" r="13" stroke="#818CF8" stroke-width="1.5" stroke-dasharray="2 2" fill="none"/>
+    <!-- Center vertex -->
+    <circle cx="24" cy="24" r="2.5" fill="#4338CA"/>
+    <!-- Top apex vertex marker -->
+    <circle cx="24" cy="8" r="2.5" fill="#EC4899"/>
+</svg>

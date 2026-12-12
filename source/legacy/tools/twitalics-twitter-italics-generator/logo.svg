@@ -1,0 +1,10 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#E1F5FE" stroke="#0288D1" stroke-width="2"/>
+    
+    <!-- Twitter bird icon (simplified) -->
+    <path d="M 32 20 Q 28 20 26 22 Q 24 20 20 20 Q 24 22 26 26 Q 20 26 20 30 Q 22 28 24 28 Q 20 32 20 36 Q 22 34 26 34 Q 24 38 20 40 Q 26 38 32 36 Q 38 38 44 40 Q 40 38 38 34 Q 42 34 44 36 Q 44 32 44 30 Q 44 26 38 26 Q 40 22 40 20 Q 36 20 34 22 Q 32 20 32 20 Z" fill="#0288D1"/>
+    
+    <!-- Italic text representation -->
+    <text x="32" y="50" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#0288D1" text-anchor="middle" font-style="italic">Italic</text>
+</svg>

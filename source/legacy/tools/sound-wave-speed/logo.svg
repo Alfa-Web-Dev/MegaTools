@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <path d="M4 32 Q8 20 12 32 Q16 44 20 32 Q24 20 28 32 Q32 44 36 32 Q40 20 44 32 Q48 44 52 32 Q56 20 60 32" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32 10v6" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="28,10 32,4 36,10" fill="#3B82F6"/>
+  <line x1="28" y1="38" x2="36" y2="38" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="30" y1="38" x2="30" y2="44" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="34" y1="38" x2="34" y2="44" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="32" y="57" text-anchor="middle" font-family="system-ui" font-weight="600" font-size="9" fill="#3B82F6">v</text>
+  <line x1="22" y1="57" x2="26" y2="57" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="38" y1="57" x2="42" y2="57" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

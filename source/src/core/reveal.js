@@ -1,0 +1,36 @@
+// Scroll animations. Elements fade/slide/blur in when they enter the screen.
+// To change the look, edit RULES below (selector -> animation) or the CSS under "Scroll animations" in site.css.
+// Animations: up | down | left | right | blur | blur-up | zoom | cycle (left, up, right, down in turn) | alt (left, right in turn)
+const RULES = [
+  ['.hero .sticker', 'zoom'], ['.hero h1', 'blur-up'], ['.hero .lead', 'up'], ['.hero .search', 'zoom'], ['.hero .actions', 'up'], ['.hero-art', 'right'],
+  ['.crumbs', 'down'], ['.page > h1', 'blur-up'], ['.page > .lead', 'up'], ['.head', 'down'], ['.page h2', 'left'], ['details', 'up'],
+  ['.m-tile', 'cycle'], ['.head2', 'down'], ['.row', 'alt'], ['.tile', 'blur'], ['.pcard', 'up'], ['.pager', 'up'],
+  ['.split-art', 'left'], ['.split > div:last-child', 'right'], ['.facts > div', 'up'], ['.feat', 'cycle'], ['.chip', 'zoom'], ['.strip-label', 'down'],
+  ['.cta', 'zoom'], ['.foot-top > div', 'up'], ['.foot-bottom', 'blur'],
+];
+const CYCLE = ['left', 'up', 'right', 'down'];
+const ALT = ['left', 'right'];
+const els = [];
+for (const [sel, kind] of RULES) {
+  document.querySelectorAll(sel).forEach((el) => {
+    if (el.dataset.r) return;
+    const sibs = el.parentElement ? [...el.parentElement.children].filter((c) => c.matches(sel)) : [el];
+    const i = Math.max(0, sibs.indexOf(el));
+    el.dataset.r = kind === 'cycle' ? CYCLE[i % 4] : kind === 'alt' ? ALT[i % 2] : kind;
+    el.style.setProperty('--d', (i % 6) * 70 + 'ms');
+    els.push(el);
+  });
+}
+window.__reveal = 1;
+if (!('IntersectionObserver' in window)) {
+  els.forEach((el) => el.classList.add('in'));
+} else {
+  const io = new IntersectionObserver((entries) => {
+    for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  els.forEach((el) => io.observe(el));
+  // At the very bottom of the page, show anything still waiting (e.g. the footer line).
+  addEventListener('scroll', () => {
+    if (innerHeight + scrollY >= document.documentElement.scrollHeight - 4) els.forEach((el) => { if (!el.classList.contains('in')) { el.classList.add('in'); io.unobserve(el); } });
+  }, { passive: true });
+}

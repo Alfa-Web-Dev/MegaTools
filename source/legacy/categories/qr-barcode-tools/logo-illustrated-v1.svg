@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="qr-title">
+  <title id="qr-title">QR code plaque, barcode tag and scanning beam</title>
+  <ellipse cx="48" cy="88" rx="41" ry="4" fill="#123C44" opacity=".12"/>
+  <rect x="14" y="12" width="63" height="63" rx="6" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <rect x="9" y="7" width="63" height="63" rx="6" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <g stroke="#123C44" stroke-width="3">
+    <path d="M18 16H34V32H18ZM47 16H63V32H47ZM18 45H34V61H18Z"/>
+  </g>
+  <g fill="#123C44">
+    <path d="M23 21H29V27H23ZM52 21H58V27H52ZM23 50H29V56H23Z"/>
+    <path d="M39 16H43V24H39ZM38 28H43V37H35V41H27V36H18V40H23V44H31V40H39ZM47 37H55V42H51V47H43V39H47ZM59 37H64V47H59ZM39 52H44V61H39ZM48 52H53V57H58V61H48ZM58 47H64V53H58Z"/>
+  </g>
+  <path d="M4 26V9C4 5 6 3 10 3H26M55 3H72C76 3 78 5 78 9V25" stroke="#0D9488" stroke-width="3"/>
+  <path d="M7 38H75" stroke="#F97066" stroke-width="2.5"/>
+  <g transform="rotate(-8 63 76)">
+    <path d="M35 65L46 57H89V87H46L35 79Z" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+    <circle cx="43" cy="72" r="2.5" fill="#FFF2D9" stroke="#B45309" stroke-width="1.5"/>
+    <path d="M52 64V80M56 64V80M62 64V80M66 64V80M72 64V80M79 64V80M83 64V80" stroke="#123C44" stroke-width="2"/>
+    <path d="M59 64V80M75 64V80" stroke="#123C44" stroke-width="3"/>
+  </g>
+  <path d="M40 72C26 67 22 78 31 87" stroke="#0F766E" stroke-width="2"/>
+</svg>

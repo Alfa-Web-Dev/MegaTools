@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#ECFDF5"/>
+  <rect x="8" y="10" width="48" height="44" rx="6" fill="#10B981" opacity="0.2"/>
+  <path d="M20 42 L28 22 L36 34 L44 18 L52 42 Z" fill="none" stroke="#059669" stroke-width="2.5" stroke-linejoin="round"/>
+  <text x="32" y="14" text-anchor="middle" font-size="7" font-family="ui-sans-serif" fill="#047857">APNG→64</text>
+</svg>

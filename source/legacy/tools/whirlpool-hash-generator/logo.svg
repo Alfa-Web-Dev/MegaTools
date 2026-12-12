@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <radialGradient id="grad-swirl" cx="50%" cy="50%" r="70%">
+            <stop offset="0%" stop-color="#facc15" />
+            <stop offset="100%" stop-color="#f97316" />
+        </radialGradient>
+    </defs>
+    <rect width="120" height="120" rx="18" fill="#0f172a" />
+    <circle cx="60" cy="60" r="40" fill="none" stroke="#22d3ee" stroke-width="6" stroke-dasharray="40 12" stroke-linecap="round" />
+    <circle cx="60" cy="60" r="24" fill="none" stroke="#38bdf8" stroke-width="5" stroke-dasharray="28 10" stroke-linecap="round" />
+    <path d="M60 82c-10 0-18-8-18-18 0-9 8-18 18-18" fill="none" stroke="#818cf8" stroke-width="4" stroke-linecap="round" />
+    <rect x="48" y="40" width="24" height="40" rx="12" fill="url(#grad-swirl)" />
+    <path d="M52 44v-6c0-4.418 3.582-8 8-8s8 3.582 8 8v6" fill="none" stroke="#fde68a" stroke-width="4" stroke-linecap="round" />
+    <circle cx="60" cy="66" r="10" fill="#0f172a" stroke="#fde68a" stroke-width="4" />
+    <path d="M62 66h-4" stroke="#fde68a" stroke-width="4" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,31 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+
+    <!-- Image frame -->
+    <rect x="8" y="8" width="48" height="48" rx="4" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="2" />
+
+    <!-- Transparent region (red) -->
+    <rect x="12" y="12" width="20" height="20" rx="2" fill="#FF0000" opacity="0.8" />
+
+    <!-- Semi-transparent region (yellow) -->
+    <rect x="32" y="12" width="20" height="20" rx="2" fill="#FFFF00" opacity="0.6" />
+
+    <!-- Opaque region (green) -->
+    <rect x="12" y="32" width="20" height="20" rx="2" fill="#00FF00" opacity="1" />
+
+    <!-- Mixed region (blue) -->
+    <rect x="32" y="32" width="20" height="20" rx="2" fill="#0000FF" opacity="0.4" />
+
+    <!-- Grid pattern to show transparency -->
+    <defs>
+        <pattern id="grid" width="4" height="4" patternUnits="userSpaceOnUse">
+            <path d="M 4 0 L 0 0 0 4" fill="none" stroke="#9CA3AF" stroke-width="0.5" opacity="0.3" />
+        </pattern>
+    </defs>
+
+    <!-- Apply grid to transparent areas -->
+    <rect x="12" y="12" width="20" height="20" rx="2" fill="url(#grid)" />
+    <rect x="32" y="12" width="20" height="20" rx="2" fill="url(#grid)" />
+    <rect x="32" y="32" width="20" height="20" rx="2" fill="url(#grid)" />
+</svg>

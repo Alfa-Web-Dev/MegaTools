@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="12" y="18" width="40" height="28" rx="5" stroke="#B45309" stroke-width="2" fill="#FFFBEB"/>
+  <text x="32" y="38" text-anchor="middle" font-family="monospace" font-size="11" fill="#92400E">BSB</text>
+  <path d="M16 48h32" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="48" cy="24" r="7" stroke="#059669" stroke-width="2" fill="#ECFDF5"/>
+  <path d="M45.5 24l1.5 1.5 3-3" stroke="#059669" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

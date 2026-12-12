@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGradNoi" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050b14" />
+      <stop offset="100%" stop-color="#0a192f" />
+    </linearGradient>
+    <!-- Building Gradient -->
+    <linearGradient id="buildGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <!-- Green Income/Growth Gradient -->
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+  <!-- Background Card -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGradNoi)" />
+  
+  <!-- Modern Building Silhouette -->
+  <rect x="110" y="180" width="120" height="220" rx="12" fill="url(#buildGrad)" opacity="0.85" />
+  <rect x="250" y="120" width="150" height="280" rx="16" fill="url(#buildGrad)" />
+  
+  <!-- Building Windows (Grid) -->
+  <rect x="135" y="210" width="20" height="25" rx="4" fill="#0f172a" />
+  <rect x="180" y="210" width="20" height="25" rx="4" fill="#0f172a" />
+  <rect x="135" y="260" width="20" height="25" rx="4" fill="#0f172a" />
+  <rect x="180" y="260" width="20" height="25" rx="4" fill="#0f172a" />
+  <rect x="135" y="310" width="20" height="25" rx="4" fill="#0f172a" />
+  <rect x="180" y="310" width="20" height="25" rx="4" fill="#0f172a" />
+
+  <rect x="280" y="160" width="30" height="35" rx="6" fill="#0f172a" />
+  <rect x="340" y="160" width="30" height="35" rx="6" fill="#0f172a" />
+  <rect x="280" y="220" width="30" height="35" rx="6" fill="#0f172a" />
+  <rect x="340" y="220" width="30" height="35" rx="6" fill="#0f172a" />
+  <rect x="280" y="280" width="30" height="35" rx="6" fill="#0f172a" />
+  <rect x="340" y="280" width="30" height="35" rx="6" fill="#0f172a" />
+  
+  <!-- Trend Line / Arrow (Operating Income Growth) -->
+  <path d="M60,420 L180,300 L300,340 L440,160" fill="none" stroke="url(#greenGrad)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Arrow Head -->
+  <path d="M390,160 L440,160 L440,210" fill="none" stroke="url(#greenGrad)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Dollar Sign Overlay in Bottom Right/Center -->
+  <circle cx="380" cy="340" r="60" fill="#10b981" />
+  <text x="380" y="362" font-family="Inter, system-ui, sans-serif" font-size="70" font-weight="900" fill="#ffffff" text-anchor="middle">$</text>
+</svg>

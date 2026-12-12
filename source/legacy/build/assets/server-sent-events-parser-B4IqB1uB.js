@@ -1,0 +1,12 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{n as i,r as a,t as o}from"./Right-BAFGYpFE.js";import{t as s}from"./RenderTool-CqGg35qI.js";import{t as c}from"./DataTable-aRVUwSku.js";var l=e(t(),1);function u(e){let t=e??``;if(!t.trim())return{events:[],error:`Paste an SSE stream or event block.`};let n=[],r=``,i=[],a=``,o=``,s=[],c=0,l=()=>{(i.length>0||r||a||o||s.length>0)&&(c+=1,n.push({index:c,event:r||`(default)`,data:i.join(`
+`),id:a,retry:o,comments:[...s]}),r=``,i=[],a=``,o=``,s=[])},u=t.split(/\r?\n/);for(let e of u){if(e===``){l();continue}if(e.startsWith(`:`)){s.push(e.slice(1).trim());continue}let t=e.indexOf(`:`);if(t===0)continue;let n=``,c=``;switch(t===-1?(n=e,c=``):(n=e.slice(0,t),c=e.slice(t+1),c.startsWith(` `)&&(c=c.slice(1))),n){case`event`:r=c;break;case`data`:i.push(c);break;case`id`:a=c;break;case`retry`:o=c}}return l(),{events:n,error:``}}var d=n(),f=`: connected
+event: ping
+data: hello
+
+id: 42
+event: message
+data: {"user":"ada"}
+data: {"action":"login"}
+retry: 5000
+
+: heartbeat`;function p(){let[e,t]=(0,l.useState)(f),[n,s]=(0,l.useState)({events:[],error:``});(0,l.useEffect)(()=>{let t=setTimeout(()=>{s(u(e))},120);return()=>clearTimeout(t)},[e]);let p=(0,l.useMemo)(()=>n.events.map(e=>({index:e.index,event:e.event,id:e.id||`-`,retry:e.retry||`-`,dataPreview:e.data.length>80?`${e.data.slice(0,80)}…`:e.data||`-`,comments:e.comments.join(`; `)||`-`})),[n.events]);return(0,d.jsxs)(a,{children:[(0,d.jsx)(i,{children:(0,d.jsx)(r,{name:`sse-stream-input`,label:`SSE stream text`,language:`text`,rows:14,value:e,onChange:e=>t(e.target.value),sample:f,showCopyButton:!0})}),(0,d.jsxs)(o,{children:[n.error?(0,d.jsx)(`p`,{className:`text-sm text-red-600 mb-3`,children:n.error}):(0,d.jsxs)(`div`,{className:`p-4 bg-primary-50 rounded-lg text-center mb-4`,children:[(0,d.jsx)(`p`,{className:`text-sm text-gray-600 mb-1`,children:`Parsed events`}),(0,d.jsx)(`p`,{className:`text-3xl font-bold text-primary-600`,children:n.events.length})]}),p.length>0&&(0,d.jsx)(c,{columns:[{header:`#`,accessorKey:`index`},{header:`Event`,accessorKey:`event`},{header:`ID`,accessorKey:`id`},{header:`Retry`,accessorKey:`retry`},{header:`Data`,accessorKey:`dataPreview`},{header:`Comments`,accessorKey:`comments`}],data:p}),n.events.length>0&&(0,d.jsx)(r,{name:`sse-json-output`,label:`Events JSON`,language:`json`,rows:10,className:`mt-4`,value:JSON.stringify(n.events,null,2),readOnly:!0,showCopyButton:!0})]})]})}s(p);

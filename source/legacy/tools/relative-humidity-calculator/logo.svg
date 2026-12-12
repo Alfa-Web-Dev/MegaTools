@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <rect width="120" height="120" rx="20" fill="#E0F2FE"/>
+  <path d="M60 25 C60 25 38 55 38 70 C38 82 48 92 60 92 C72 92 82 82 82 70 C82 55 60 25 60 25Z" fill="#3B82F6" opacity="0.2" stroke="#3B82F6" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M60 35 L45 62 C45 62 55 58 60 50 C65 58 75 62 75 62 L60 35Z" fill="#3B82F6" opacity="0.4"/>
+  <circle cx="60" cy="72" r="12" fill="white" opacity="0.8"/>
+  <text x="60" y="77" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" font-weight="800" fill="#3B82F6">%</text>
+  <text x="60" y="108" text-anchor="middle" font-family="system-ui,sans-serif" font-size="7" font-weight="700" fill="#3B82F6">HUMIDITY</text>
+</svg>

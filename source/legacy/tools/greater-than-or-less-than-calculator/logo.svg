@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#ECFDF5" />
+    <!-- Greater than symbol > -->
+    <path d="M12 14L28 24L12 34" stroke="#059669" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Equal bars = or points -->
+    <circle cx="36" cy="18" r="3.5" fill="#3B82F6" />
+    <circle cx="36" cy="30" r="3.5" fill="#EC4899" />
+</svg>

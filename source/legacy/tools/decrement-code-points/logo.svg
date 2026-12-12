@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#EF4444" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Arrow down -->
+    <path d="M32 16 L32 32 L28 36 M32 32 L36 36" stroke="#EF4444" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Character B -->
+    <text x="32" y="40" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">B</text>
+
+    <!-- Minus sign -->
+    <text x="32" y="52" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#EF4444" text-anchor="middle">-1</text>
+</svg>

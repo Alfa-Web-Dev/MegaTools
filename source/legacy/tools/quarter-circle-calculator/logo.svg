@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#EFF6FF"/>
+    <!-- Quarter circle filled slice -->
+    <path d="M 12 36 L 36 36 A 24 24 0 0 0 12 12 Z" fill="#3B82F6" fill-opacity="0.2" stroke="#2563EB" stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Right angle indicator -->
+    <path d="M 12 30 L 18 30 L 18 36" stroke="#1D4ED8" stroke-width="1.5" fill="none"/>
+    <!-- Chord dashed line -->
+    <line x1="12" y1="12" x2="36" y2="36" stroke="#60A5FA" stroke-width="1.75" stroke-dasharray="2 2"/>
+    <!-- Centroid dot (4r / 3pi ≈ 10.2 -> (12 + 10, 36 - 10) = (22, 26)) -->
+    <circle cx="22" cy="26" r="2.5" fill="#1D4ED8"/>
+    <!-- Arc endpoint dots -->
+    <circle cx="12" cy="12" r="2" fill="#2563EB"/>
+    <circle cx="36" cy="36" r="2" fill="#2563EB"/>
+</svg>

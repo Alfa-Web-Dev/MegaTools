@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 100 100" fill="none">
+  <circle cx="50" cy="50" r="42" stroke="#F59E0B" stroke-width="4"/>
+  <text x="50" y="42" text-anchor="middle" font-family="system-ui" font-size="28" font-weight="bold" fill="#F59E0B">$</text>
+  <g stroke="#F59E0B" stroke-width="3" stroke-linecap="round">
+    <line x1="28" y1="55" x2="72" y2="55"/>
+    <line x1="28" y1="65" x2="62" y2="65"/>
+    <line x1="28" y1="75" x2="50" y2="75"/>
+  </g>
+</svg>

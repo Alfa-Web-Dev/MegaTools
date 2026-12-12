@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+    <rect width="120" height="120" rx="24" fill="#10B981"/>
+    
+    <!-- Step function stairs background -->
+    <path d="M 20 95 L 45 95 L 45 70 L 70 70 L 70 45 L 95 45 L 95 20" fill="none" stroke="#A7F3D0" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Open circle on left, solid circle on right of step -->
+    <circle cx="70" cy="70" r="4" fill="#047857"/>
+    <circle cx="95" cy="45" r="4" fill="#FFFFFF"/>
+    
+    <!-- Left ceiling bracket ⌈ -->
+    <path d="M 46 36 L 34 36 L 34 84" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="miter"/>
+    
+    <!-- Right ceiling bracket ⌉ -->
+    <path d="M 74 36 L 86 36 L 86 84" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="miter"/>
+    
+    <!-- x variable in center -->
+    <path d="M 52 50 L 68 70 M 68 50 L 52 70" stroke="#FDE047" stroke-width="4" stroke-linecap="round"/>
+</svg>

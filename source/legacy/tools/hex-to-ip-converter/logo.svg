@@ -1,0 +1,8 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="56" fill="#0F172A"/>
+<rect x="40" y="56" width="176" height="56" rx="12" fill="#14532D"/>
+<text x="128" y="92" text-anchor="middle" fill="#BBF7D0" font-size="22" font-family="monospace">C0A80101</text>
+<path d="M128 118L148 142H108L128 118Z" fill="#4ADE80"/>
+<rect x="40" y="154" width="176" height="56" rx="12" fill="#166534"/>
+<text x="128" y="190" text-anchor="middle" fill="#DCFCE7" font-size="24" font-family="monospace">192.168.1.1</text>
+</svg>

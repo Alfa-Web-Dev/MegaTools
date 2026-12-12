@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#E3F2FD" stroke="#1976D2" stroke-width="2"/>
+    
+    <!-- Globe/Network icon -->
+    <circle cx="32" cy="28" r="10" stroke="#1976D2" stroke-width="2" fill="none"/>
+    <path d="M 22 28 Q 22 20 32 20 Q 42 20 42 28" stroke="#1976D2" stroke-width="2" fill="none"/>
+    <path d="M 22 28 Q 22 36 32 36 Q 42 36 42 28" stroke="#1976D2" stroke-width="2" fill="none"/>
+    <line x1="26" y1="24" x2="26" y2="32" stroke="#1976D2" stroke-width="1.5"/>
+    <line x1="38" y1="24" x2="38" y2="32" stroke="#1976D2" stroke-width="1.5"/>
+    
+    <!-- Network nodes representing DNS servers -->
+    <circle cx="20" cy="20" r="2" fill="#1976D2"/>
+    <circle cx="44" cy="20" r="2" fill="#1976D2"/>
+    <circle cx="20" cy="36" r="2" fill="#1976D2"/>
+    <circle cx="44" cy="36" r="2" fill="#1976D2"/>
+    
+    <!-- Connection lines -->
+    <line x1="20" y1="20" x2="32" y2="28" stroke="#1976D2" stroke-width="1" opacity="0.5"/>
+    <line x1="44" y1="20" x2="32" y2="28" stroke="#1976D2" stroke-width="1" opacity="0.5"/>
+    <line x1="20" y1="36" x2="32" y2="28" stroke="#1976D2" stroke-width="1" opacity="0.5"/>
+    <line x1="44" y1="36" x2="32" y2="28" stroke="#1976D2" stroke-width="1" opacity="0.5"/>
+    
+    <!-- Magnifying glass for "lookup" -->
+    <circle cx="48" cy="48" r="6" stroke="#1976D2" stroke-width="2" fill="none"/>
+    <line x1="52" y1="52" x2="58" y2="58" stroke="#1976D2" stroke-width="2" stroke-linecap="round"/>
+</svg>

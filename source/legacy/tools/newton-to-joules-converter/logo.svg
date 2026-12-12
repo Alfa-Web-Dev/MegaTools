@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#F0FDF4"/>
+  <rect x="12" y="28" width="40" height="10" rx="3" fill="#86EFAC" stroke="#16A34A" stroke-width="2"/>
+  <path d="M16 33h28" stroke="#15803D" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <path d="M48 33l6-4v8l-6-4z" fill="#22C55E" stroke="#15803D" stroke-width="1.5"/>
+  <circle cx="16" cy="33" r="4" fill="#4ADE80" stroke="#16A34A" stroke-width="2"/>
+  <text x="14" y="18" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#166534">N</text>
+  <text x="38" y="18" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#166534">J</text>
+  <path d="M22 14h16" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M30 10v8" stroke="#22C55E" stroke-width="2" stroke-linecap="round"/>
+  <text x="20" y="54" font-family="Arial,sans-serif" font-size="7" fill="#15803D">W = F × d</text>
+</svg>

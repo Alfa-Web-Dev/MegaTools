@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+    <!-- Hospital emergency building backdrop -->
+    <rect x="6" y="8" width="36" height="34" rx="4" fill="#EBF3FF" stroke="#3B82F6" stroke-width="2"/>
+    <!-- ED cross -->
+    <rect x="21" y="14" width="6" height="16" rx="1.5" fill="#EF4444"/>
+    <rect x="16" y="19" width="16" height="6" rx="1.5" fill="#EF4444"/>
+    <!-- Capacity level gauge bar at base -->
+    <rect x="10" y="34" width="28" height="4" rx="2" fill="#DBEAFE"/>
+    <rect x="10" y="34" width="20" height="4" rx="2" fill="#F59E0B"/>
+    <!-- Bed / occupancy indicators -->
+    <circle cx="12" cy="14" r="2" fill="#3B82F6"/>
+    <circle cx="36" cy="14" r="2" fill="#3B82F6"/>
+</svg>

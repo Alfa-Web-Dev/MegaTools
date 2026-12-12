@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+    <defs>
+        <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0d9488" />
+            <stop offset="100%" stop-color="#111827" />
+        </linearGradient>
+        <linearGradient id="braceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#2dd4bf" />
+            <stop offset="100%" stop-color="#0ea5e9" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Background grid/pattern representing data bytes -->
+    <rect x="0" y="0" width="128" height="128" rx="24" fill="#0f172a" />
+    
+    <!-- Abstract obfuscation lines -->
+    <path d="M20 30 H50 M20 45 H70 M20 60 H40" stroke="#334155" stroke-width="6" stroke-linecap="round" />
+    <path d="M78 83 H108 M88 98 H108" stroke="#334155" stroke-width="6" stroke-linecap="round" />
+
+    <!-- Shield shape representing security/masking -->
+    <path d="M64 16 C78 16 92 22 96 32 C96 68 64 96 64 96 C64 96 32 68 32 32 C36 22 50 16 64 16 Z" 
+          fill="url(#shieldGrad)" stroke="#1e293b" stroke-width="2" />
+
+    <!-- Left curly brace representing JSON -->
+    <path d="M52 44 C44 44 44 52 44 56 C44 60 40 60 40 64 C40 68 44 68 44 72 C44 76 44 84 52 84" 
+          fill="none" stroke="url(#braceGrad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Right curly brace representing JSON -->
+    <path d="M76 44 C84 44 84 52 84 56 C84 60 88 60 88 64 C88 68 84 68 84 72 C84 76 84 84 76 84" 
+          fill="none" stroke="url(#braceGrad)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Small central asterisk/star representing encoding/obfuscation -->
+    <path d="M64 54 V74 M54 64 H74 M57 57 L71 71 M71 57 L57 71" 
+          fill="none" stroke="#f43f5e" stroke-width="4" stroke-linecap="round" />
+</svg>

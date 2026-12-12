@@ -1,0 +1,13 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Input-Dr9wXVXA.js";import{n as a,r as o,t as s}from"./Right-BAFGYpFE.js";import{t as c}from"./RenderTool-CqGg35qI.js";import{n as l,t as u}from"./js-yaml-Du5uMZuU.js";var d=e(t(),1);u();var f=n(),p={setOptions:{enableBasicAutocompletion:!0,enableLiveAutocompletion:!0,enableSnippets:!0,useWorker:!1}},m=`name: Jane Doe
+active: true
+age: 32
+score: 9.5
+tags:
+  - alpha
+  - beta
+address:
+  city: Bengaluru
+  pin: 560001`;function h(e){return e.replace(/[^a-zA-Z0-9]+/g,` `).trim().split(/\s+/).filter(Boolean).map(e=>e.charAt(0).toUpperCase()+e.slice(1)).join(``)}function g(e){return e==null?`interface{}`:typeof e==`boolean`?`bool`:typeof e==`number`?Number.isInteger(e)?`int64`:`float64`:typeof e==`string`?/^(true|false)$/i.test(e)?`bool`:/^-?\d+$/.test(e)?`int64`:/^-?\d+\.\d+$/.test(e)?`float64`:`string`:e instanceof Date?`string`:`interface{}`}function _(){let[e,t]=(0,d.useState)(``),[n,c]=(0,d.useState)(`RootModel`),u=(0,d.useMemo)(()=>{if(!e.trim())return``;try{let t=l.loadAll(e).find(e=>e!=null);if(t==null)return`// No YAML document found`;if(typeof t!=`object`||t instanceof Date)return`// Root YAML must be a mapping or sequence (object or array)`;let r=Array.isArray(t)?{items:t}:t,i=h(n)||`RootModel`,a=new Map,o=[],s=e=>{a.has(e)||(a.set(e,[]),o.push(e))},c=(e,t,n)=>{if(Array.isArray(e)){if(e.length===0)return`[]interface{}`;let r=e.find(e=>e!=null);return r===void 0?`[]interface{}`:`[]${c(r,t,n)}`}if(e&&typeof e==`object`&&!(e instanceof Date)){let r=h(`${n}_${t}`)||`NestedObject`;return u(r,e),r}return g(e)},u=(e,t)=>{s(e);let n=a.get(e);Object.entries(t).forEach(([t,r])=>{let i=h(t)||`Field`,a=c(r,t,e);n.push({fieldName:i,goType:a})})};return u(i,r),`package main\n\n${o.slice().reverse().map(e=>{let t=a.get(e)||[];return`type ${e} struct {\n${t.length?t.map(e=>`\t${e.fieldName} ${e.goType}`).join(`
+`):`	// no fields`}\n}`}).join(`
+
+`)}\n`}catch(e){return`// Invalid YAML: ${e instanceof Error?e.message:String(e)}`}},[e,n]);return(0,f.jsxs)(o,{children:[(0,f.jsxs)(a,{children:[(0,f.jsx)(i,{type:`text`,label:`Root struct name`,value:n,onChange:e=>c(e.target.value)}),(0,f.jsx)(r,{label:`YAML input`,rows:18,language:`yaml`,value:e,onChange:e=>t(e.target.value),sample:m,showFileUploadButton:!0,fileUploadAccepts:`.yaml,.yml,text/yaml,application/x-yaml`,placeholder:`Paste YAML here...`,aceEditorOptions:p})]}),(0,f.jsx)(s,{children:(0,f.jsx)(r,{name:`yaml-go-pojo-output`,label:`Go output`,rows:18,language:`go`,value:u,readOnly:!0,showFileUploadButton:!1,downloadFileName:`models.go`,placeholder:`Generated Go structs appear here...`,aceEditorOptions:p})})]})}c(_);

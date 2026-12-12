@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Coral / Fuchsia / Purple Sunset Gradient Background -->
+  <rect width="100" height="100" rx="20" fill="url(#bg-gradient)" />
+  
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C1D95" />
+      <stop offset="50%" stop-color="#831843" />
+      <stop offset="100%" stop-color="#9D174D" />
+    </linearGradient>
+
+    <!-- Glowing metallic gradients -->
+    <linearGradient id="glow-orange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#F43F5E" />
+    </linearGradient>
+    
+    <linearGradient id="glow-teal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+  </defs>
+
+  <!-- Abstract Vector: 4 Binary blocks converging into 5 Text blocks representing the 4:5 compression ratio -->
+  
+  <!-- Left Side: 4 Bytes (Binary Blocks) -->
+  <g transform="translate(18, 48)">
+    <rect x="-8" y="-18" width="12" height="12" rx="2" fill="url(#glow-teal)" opacity="0.85" />
+    <text x="-2" y="-10" font-family="sans-serif" font-weight="bold" font-size="6" fill="#1E293B" text-anchor="middle">B1</text>
+
+    <rect x="6" y="-18" width="12" height="12" rx="2" fill="url(#glow-teal)" opacity="0.85" />
+    <text x="12" y="-10" font-family="sans-serif" font-weight="bold" font-size="6" fill="#1E293B" text-anchor="middle">B2</text>
+
+    <rect x="-8" y="-4" width="12" height="12" rx="2" fill="url(#glow-teal)" opacity="0.85" />
+    <text x="-2" y="4" font-family="sans-serif" font-weight="bold" font-size="6" fill="#1E293B" text-anchor="middle">B3</text>
+
+    <rect x="6" y="-4" width="12" height="12" rx="2" fill="url(#glow-teal)" opacity="0.85" />
+    <text x="12" y="4" font-family="sans-serif" font-weight="bold" font-size="6" fill="#1E293B" text-anchor="middle">B4</text>
+
+    <!-- Source Label -->
+    <text x="5" y="16" font-family="monospace" font-size="5" font-weight="bold" fill="#38BDF8" text-anchor="middle" letter-spacing="0.5">32-BIT BINARY</text>
+  </g>
+
+  <!-- Central Convergence Arrows / Gateway -->
+  <g stroke="#F43F5E" stroke-width="1.5" stroke-linecap="round" fill="none" opacity="0.7">
+    <path d="M 44 42 Q 50 42, 54 48" />
+    <path d="M 44 58 Q 50 58, 54 52" />
+    <path d="M 42 50 L 50 50" stroke="#FBBF24" stroke-width="2" />
+  </g>
+
+  <!-- Right Side: 5 Base85 characters -->
+  <g transform="translate(68, 50)">
+    <!-- 5 small character chips arranged in a premium cross/flower pattern -->
+    <!-- Top-left -->
+    <circle cx="-10" cy="-10" r="7.5" fill="url(#glow-orange)" />
+    <text x="-10" y="-7.5" font-family="monospace" font-weight="extrabold" font-size="7" fill="#1E293B" text-anchor="middle">&lt;</text>
+
+    <!-- Top-right -->
+    <circle cx="10" cy="-10" r="7.5" fill="url(#glow-orange)" />
+    <text x="10" y="-7.5" font-family="monospace" font-weight="extrabold" font-size="7" fill="#1E293B" text-anchor="middle">~</text>
+
+    <!-- Center -->
+    <circle cx="0" cy="0" r="8.5" fill="#F8FAFC" />
+    <text x="0" y="2.5" font-family="sans-serif" font-weight="extrabold" font-size="8" fill="#831843" text-anchor="middle">85</text>
+
+    <!-- Bottom-left -->
+    <circle cx="-10" cy="10" r="7.5" fill="url(#glow-orange)" />
+    <text x="-10" y="12.5" font-family="monospace" font-weight="extrabold" font-size="7" fill="#1E293B" text-anchor="middle">z</text>
+
+    <!-- Bottom-right -->
+    <circle cx="10" cy="10" r="7.5" fill="url(#glow-orange)" />
+    <text x="10" y="12.5" font-family="monospace" font-weight="extrabold" font-size="7" fill="#1E293B" text-anchor="middle">!</text>
+
+    <!-- Target Label -->
+    <text x="0" y="24" font-family="monospace" font-size="5" font-weight="bold" fill="#FBBF24" text-anchor="middle" letter-spacing="0.5">5-CHAR ASCII</text>
+  </g>
+
+  <!-- Bottom title -->
+  <text x="50" y="88" font-family="sans-serif" font-size="7" font-weight="extrabold" fill="#FDF2F8" text-anchor="middle" letter-spacing="1">ASCII85 / BASE85</text>
+</svg>

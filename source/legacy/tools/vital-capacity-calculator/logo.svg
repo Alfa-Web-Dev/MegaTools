@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="8" fill="#EFF6FF"/>
+    <!-- Trachea -->
+    <path d="M24 10v8M21 12h6M21 15h6" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+    <!-- Left lung -->
+    <path d="M22 18c-4-2-9 0-11 5s-1 12 4 15c4 2 7-1 7-4V18z" fill="#93C5FD" fill-opacity="0.3" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Right lung -->
+    <path d="M26 18c4-2 9 0 11 5s1 12-4 15c-4 2-7-1-7-4V18z" fill="#93C5FD" fill-opacity="0.3" stroke="#2563EB" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Air volume arrow indicator -->
+    <path d="M24 24v10M21 31l3 3 3-3" stroke="#1D4ED8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

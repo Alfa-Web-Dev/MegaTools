@@ -1,0 +1,59 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Soft pink/lavender background -->
+  <rect width="512" height="512" rx="128" fill="#FFF0F5" />
+  
+  <!-- Calendar White Card -->
+  <rect x="96" y="112" width="320" height="304" rx="32" fill="#FFFFFF" stroke="#F472B6" stroke-width="8" />
+  
+  <!-- Calendar Header (Pink) -->
+  <path d="M96 144C96 126.33 110.33 112 128 112H384C401.67 112 416 126.33 416 144V192H96V144Z" fill="#EC4899" />
+  
+  <!-- Binders/Rings -->
+  <rect x="152" y="80" width="24" height="64" rx="12" fill="#D1D5DB" stroke="#FFFFFF" stroke-width="4" />
+  <rect x="336" y="80" width="24" height="64" rx="12" fill="#D1D5DB" stroke="#FFFFFF" stroke-width="4" />
+  
+  <!-- Grid dots for calendar days -->
+  <circle cx="144" cy="232" r="10" fill="#E5E7EB" />
+  <circle cx="188" cy="232" r="10" fill="#E5E7EB" />
+  <circle cx="232" cy="232" r="10" fill="#E5E7EB" />
+  <circle cx="276" cy="232" r="10" fill="#E5E7EB" />
+  <circle cx="320" cy="232" r="10" fill="#E5E7EB" />
+  <circle cx="364" cy="232" r="10" fill="#E5E7EB" />
+  
+  <circle cx="144" cy="276" r="10" fill="#E5E7EB" />
+  <circle cx="364" cy="276" r="10" fill="#E5E7EB" />
+  
+  <circle cx="144" cy="320" r="10" fill="#E5E7EB" />
+  <circle cx="364" cy="320" r="10" fill="#E5E7EB" />
+  
+  <circle cx="144" cy="364" r="10" fill="#E5E7EB" />
+  <circle cx="188" cy="364" r="10" fill="#E5E7EB" />
+  <circle cx="232" cy="364" r="10" fill="#E5E7EB" />
+  <circle cx="276" cy="364" r="10" fill="#E5E7EB" />
+  <circle cx="320" cy="364" r="10" fill="#E5E7EB" />
+  <circle cx="364" cy="364" r="10" fill="#E5E7EB" />
+
+  <!-- A circular dotted cycle around the heart -->
+  <!-- Menstruation (Red) -->
+  <circle cx="216" cy="268" r="8" fill="#F43F5E" />
+  <circle cx="210" cy="290" r="8" fill="#F43F5E" />
+  <circle cx="216" cy="312" r="8" fill="#F43F5E" />
+  
+  <!-- Follicular (Teal) -->
+  <circle cx="232" cy="328" r="8" fill="#2DD4BF" />
+  <circle cx="256" cy="336" r="8" fill="#2DD4BF" />
+  <circle cx="280" cy="328" r="8" fill="#2DD4BF" />
+  
+  <!-- Ovulation / Fertile (Purple/Indigo) -->
+  <circle cx="296" cy="312" r="8" fill="#8B5CF6" />
+  <circle cx="302" cy="290" r="8" fill="#8B5CF6" />
+  <circle cx="296" cy="268" r="8" fill="#8B5CF6" />
+  
+  <!-- Luteal (Amber) -->
+  <circle cx="280" cy="248" r="8" fill="#F59E0B" />
+  <circle cx="256" cy="240" r="8" fill="#F59E0B" />
+  <circle cx="232" cy="248" r="8" fill="#F59E0B" />
+  
+  <!-- Heart shape in center -->
+  <path d="M 256,298 C 247,288 229,272 229,258 C 229,247 238,240 247,240 C 253,240 256,245 256,245 C 256,245 259,240 265,240 C 274,240 283,247 283,258 C 283,272 265,288 256,298 Z" fill="#F43F5E" />
+</svg>

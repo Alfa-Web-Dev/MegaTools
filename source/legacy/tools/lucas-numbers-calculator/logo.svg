@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#8B5CF6" />
+    <path d="M16 20h8v8h-8v-8z" fill="white" />
+    <path d="M28 20h8v8h-8v-8z" fill="white" />
+    <path d="M40 20h8v8h-8v-8z" fill="white" />
+    <path d="M16 32h8v8h-8v-8z" fill="white" />
+    <path d="M28 32h8v8h-8v-8z" fill="white" />
+    <path d="M40 32h8v8h-8v-8z" fill="white" />
+    <path d="M16 44h8v8h-8v-8z" fill="white" />
+    <path d="M28 44h8v8h-8v-8z" fill="white" />
+    <path d="M40 44h8v8h-8v-8z" fill="white" />
+    <text x="32" y="16" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">L</text>
+</svg>

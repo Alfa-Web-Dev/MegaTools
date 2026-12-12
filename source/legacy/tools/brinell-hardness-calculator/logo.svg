@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64">
+  <circle cx="32" cy="38" r="20" fill="#E0E7FF" stroke="#4F46E5" stroke-width="2"/>
+  <circle cx="32" cy="38" r="10" fill="#C7D2FE" stroke="#6366F1" stroke-width="2"/>
+  <circle cx="32" cy="38" r="4" fill="#4F46E5"/>
+  <line x1="32" y1="6" x2="32" y2="18" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="32" y1="18" x2="32" y2="24" stroke="#6366F1" stroke-width="2" stroke-linecap="round"/>
+  <path d="M24 14 L32 6 L40 14" fill="#4F46E5"/>
+  <text x="32" y="62" text-anchor="middle" font-size="8" fill="#6B7280" font-family="sans-serif">HB</text>
+</svg>

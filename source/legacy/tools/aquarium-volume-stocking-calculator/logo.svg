@@ -1,0 +1,18 @@
+<svg fill="none" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="12" width="48" height="44" rx="4" fill="#6366f1" opacity="0.1"/>
+  <rect x="8" y="12" width="48" height="44" rx="4" stroke="#6366f1" stroke-width="2.5"/>
+  <line x1="8" y1="28" x2="56" y2="28" stroke="#6366f1" stroke-width="1" stroke-dasharray="3 2" opacity="0.4"/>
+  <path d="M20 28 L20 16" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+  <path d="M44 28 L44 16" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+  <line x1="20" y1="28" x2="44" y2="28" stroke="#6366f1" stroke-width="2" stroke-linecap="round"/>
+  <path d="M20 28 Q32 40 44 28" stroke="#6366f1" stroke-width="2" fill="#6366f1" opacity="0.15"/>
+  <rect x="22" y="30" width="6" height="3" rx="1" fill="#10b981" opacity="0.8"/>
+  <rect x="34" y="34" width="6" height="3" rx="1" fill="#10b981" opacity="0.8"/>
+  <circle cx="30" cy="38" r="2" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="40" cy="40" r="2.5" fill="#f59e0b" opacity="0.6"/>
+  <circle cx="24" cy="42" r="1.5" fill="#f59e0b" opacity="0.7"/>
+  <rect x="22" y="44" width="20" height="2" rx="1" fill="#d97706" opacity="0.4"/>
+  <line x1="8" y1="49" x2="56" y2="49" stroke="#6366f1" stroke-width="1" stroke-dasharray="3 2" opacity="0.4"/>
+  <text x="32" y="60" text-anchor="middle" font-size="8" fill="#6366f1" opacity="0.6">VOL</text>
+  <path d="M48 20 L52 16 L56 20" stroke="#6366f1" stroke-width="1.5" fill="#6366f1" opacity="0.3"/>
+</svg>

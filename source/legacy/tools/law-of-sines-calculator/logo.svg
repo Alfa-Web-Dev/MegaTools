@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#EEF2FF"/>
+  <!-- Circumcircle dashed -->
+  <circle cx="32" cy="34" r="22" stroke="#CBD5E1" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <!-- Triangle inscribed -->
+  <polygon points="14,46 50,46 32,14" stroke="#4F46E5" stroke-width="2.5" stroke-linejoin="round" fill="#E0E7FF" fill-opacity="0.5"/>
+  <!-- Angle arcs -->
+  <path d="M 20 46 A 8 8 0 0 0 17 40" stroke="#EF4444" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <path d="M 44 46 A 8 8 0 0 1 47 40" stroke="#059669" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Opposite Side Highlight -->
+  <line x1="14" y1="46" x2="50" y2="46" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Vertices -->
+  <circle cx="14" cy="46" r="2.5" fill="#EF4444"/>
+  <circle cx="50" cy="46" r="2.5" fill="#059669"/>
+  <circle cx="32" cy="14" r="2.5" fill="#4F46E5"/>
+</svg>

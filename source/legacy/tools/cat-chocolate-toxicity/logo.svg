@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M32 8C30 8 22 14 20 22C18 28 22 34 24 36C26 38 28 42 28 44C28 46 24 46 24 48V50H40V48C40 46 36 46 36 44C36 42 38 38 40 36C42 34 46 28 44 22C42 14 34 8 32 8Z" fill="#6366f1"/>
+    <path d="M27 30C25 30 21 32 19 35C17 38 19 41 21 43L24 40C23 39 23 36 25 35L27 30Z" fill="#818cf8"/>
+    <path d="M37 30C39 30 43 32 45 35C47 38 45 41 43 43L40 40C41 39 41 36 39 35L37 30Z" fill="#818cf8"/>
+    <circle cx="30" cy="26" r="2" fill="white"/>
+    <circle cx="34" cy="26" r="2" fill="white"/>
+    <path d="M29 30C30 31 34 31 35 30" stroke="white" strokeWidth="1.5" strokeLinecap="round"/>
+    <rect x="18" y="46" width="28" height="12" rx="3" fill="#92400e"/>
+    <rect x="18" y="46" width="9" height="12" rx="3" fill="#b45309"/>
+    <rect x="27" y="46" width="1" height="12" fill="#78716c"/>
+    <rect x="37" y="46" width="9" height="12" rx="3" fill="#d97706"/>
+    <line x1="20" y1="44" x2="28" y2="40" stroke="#c4b5fd" strokeWidth="2" strokeLinecap="round"/>
+    <line x1="44" y1="44" x2="36" y2="40" stroke="#c4b5fd" strokeWidth="2" strokeLinecap="round"/>
+</svg>

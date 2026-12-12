@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#EEF2FF"/>
+    <!-- Radical symbol top -->
+    <path d="M8 20L11 19L14 26L19 12H28" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="23" cy="18" r="2.5" fill="#4F46E5"/>
+    <!-- Division line -->
+    <line x1="8" y1="28" x2="40" y2="28" stroke="#059669" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Radical symbol bottom -->
+    <path d="M12 40L15 39L18 45L23 33H32" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="27" cy="38" r="2.5" fill="#4F46E5"/>
+</svg>

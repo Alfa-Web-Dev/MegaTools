@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#2563EB"/>
+  <rect x="10" y="10" width="44" height="44" rx="8" fill="#1E40AF"/>
+  <!-- Document structure -->
+  <path d="M18 20h28v4H18zM18 28h18v4H18zM18 36h22v4H18z" fill="#93C5FD"/>
+  <!-- Markdown M arrow down icon -->
+  <path d="M42 26v12h4v-7l3 3 3-3v7h4V26h-4l-3 3-3-3z" fill="#FFFFFF"/>
+  <path d="M47 42l-4-4h8z" fill="#38BDF8"/>
+  <!-- Checkmark Badge -->
+  <circle cx="24" cy="44" r="7" fill="#10B981"/>
+  <path d="M21 44l2 2 4-4" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

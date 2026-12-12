@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Sleek dark background with rounded corners -->
+  <rect width="100" height="100" rx="20" fill="url(#bg-gradient)" />
+  
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="50%" stop-color="#312E81" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+    
+    <!-- Gold Glow for active contacts -->
+    <linearGradient id="gold-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+    
+    <!-- Rotor gear style -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Rotor 1 (Leftmost Gear) -->
+  <g transform="translate(30, 42)" filter="url(#shadow)">
+    <circle r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5" />
+    <path d="M 0,-18 L 0,-15 M 9,-15.6 L 7.5,-13 M 15.6,-9 L 13.5,-7.5 M 18,0 L 15,0 M 15.6,9 L 13.5,7.5 M 9,15.6 L 7.5,13 M 0,18 L 0,15 M -9,15.6 L -7.5,13 M -15.6,9 L -13.5,7.5 M -18,0 L -15,0 M -15.6,-9 L -13.5,-7.5 M -9,-15.6 L -7.5,-13" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" />
+    <text x="0" y="4" font-family="monospace" font-size="11" font-weight="bold" fill="#F8FAFC" text-anchor="middle">I</text>
+  </g>
+
+  <!-- Rotor 2 (Middle Gear) -->
+  <g transform="translate(50, 58)" filter="url(#shadow)">
+    <circle r="18" fill="#334155" stroke="#64748B" stroke-width="1.5" />
+    <path d="M 0,-18 L 0,-15 M 9,-15.6 L 7.5,-13 M 15.6,-9 L 13.5,-7.5 M 18,0 L 15,0 M 15.6,9 L 13.5,7.5 M 9,15.6 L 7.5,13 M 0,18 L 0,15 M -9,15.6 L -7.5,13 M -15.6,9 L -13.5,7.5 M -18,0 L -15,0 M -15.6,-9 L -13.5,-7.5 M -9,-15.6 L -7.5,-13" stroke="#CBD5E1" stroke-width="1.5" stroke-linecap="round" />
+    <text x="0" y="4" font-family="monospace" font-size="11" font-weight="bold" fill="#F8FAFC" text-anchor="middle">II</text>
+  </g>
+
+  <!-- Rotor 3 (Rightmost Gear) -->
+  <g transform="translate(70, 42)" filter="url(#shadow)">
+    <circle r="18" fill="#1E293B" stroke="#475569" stroke-width="1.5" />
+    <path d="M 0,-18 L 0,-15 M 9,-15.6 L 7.5,-13 M 15.6,-9 L 13.5,-7.5 M 18,0 L 15,0 M 15.6,9 L 13.5,7.5 M 9,15.6 L 7.5,13 M 0,18 L 0,15 M -9,15.6 L -7.5,13 M -15.6,9 L -13.5,7.5 M -18,0 L -15,0 M -15.6,-9 L -13.5,-7.5 M -9,-15.6 L -7.5,-13" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" />
+    <text x="0" y="4" font-family="monospace" font-size="11" font-weight="bold" fill="#F8FAFC" text-anchor="middle">III</text>
+  </g>
+
+  <!-- Electrical trace connecting them (with glowing gold path) -->
+  <path d="M 70 42 L 50 58 L 30 42" fill="none" stroke="url(#gold-glow)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)" />
+  
+  <!-- Glowing signal entry and exit dots -->
+  <circle cx="70" cy="42" r="3" fill="#FFFFFF" />
+  <circle cx="30" cy="42" r="3" fill="#FFFFFF" />
+  <circle cx="50" cy="58" r="3.5" fill="#FDE047" />
+
+  <!-- Plugboard Cable connection at bottom -->
+  <path d="M 25 80 C 40 92, 60 92, 75 80" fill="none" stroke="#6366F1" stroke-width="2.5" stroke-dasharray="3 3" />
+  <circle cx="25" cy="80" r="2.5" fill="#818CF8" />
+  <circle cx="75" cy="80" r="2.5" fill="#818CF8" />
+</svg>

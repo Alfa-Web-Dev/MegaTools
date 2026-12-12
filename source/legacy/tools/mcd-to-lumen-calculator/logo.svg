@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- LED bulb representation -->
+    <circle cx="32" cy="24" r="8" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5" />
+
+    <!-- Light rays -->
+    <path d="M20 20 L24 16 M44 20 L40 16 M20 28 L16 32 M44 28 L48 32" stroke="#FEF3C7"
+        stroke-width="2" stroke-linecap="round" />
+    <path d="M24 20 L20 12 M40 20 L44 12 M24 28 L16 40 M40 28 L48 40" stroke="#FEF3C7"
+        stroke-width="1.5" stroke-linecap="round" />
+
+    <!-- Base/connector -->
+    <rect x="28" y="32" width="8" height="12" fill="#6B7280" rx="1" />
+
+    <!-- Text labels -->
+    <text x="32" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="white">mcd</text>
+    <text x="32" y="58" text-anchor="middle" font-family="Arial, sans-serif" font-size="6"
+        fill="white">→ lm</text>
+</svg>

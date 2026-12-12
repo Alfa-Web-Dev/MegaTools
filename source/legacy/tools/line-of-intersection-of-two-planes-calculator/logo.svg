@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="currentColor">
+  <rect width="64" height="64" rx="12" fill="#0284C7" fill-opacity="0.08"/>
+  <!-- Plane 1 (Blue translucent parallelogram) -->
+  <polygon points="6,20 42,10 58,34 22,44" fill="#0284C7" fill-opacity="0.25" stroke="#0284C7" stroke-width="1.5"/>
+  <!-- Plane 2 (Indigo translucent parallelogram) -->
+  <polygon points="20,8 56,18 44,54 8,44" fill="#6366F1" fill-opacity="0.25" stroke="#6366F1" stroke-width="1.5"/>
+  <!-- Intersection line (Thick red / coral line) -->
+  <line x1="14" y1="28" x2="50" y2="38" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+  <!-- Common Point indicator -->
+  <circle cx="32" cy="33" r="3.5" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect x="20" y="55" width="60" height="8" rx="4" fill="#4B5563"/>
+  <rect x="25" y="63" width="8" height="20" rx="3" fill="#6B7280"/>
+  <rect x="45" y="63" width="8" height="20" rx="3" fill="#6B7280"/>
+  <rect x="65" y="63" width="8" height="20" rx="3" fill="#6B7280"/>
+  <rect x="15" y="25" width="70" height="30" rx="6" fill="#EF4444"/>
+  <rect x="15" y="25" width="70" height="6" rx="3" fill="#DC2626"/>
+  <line x1="30" y1="35" x2="30" y2="50" stroke="#B91C1C" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="42" y1="35" x2="42" y2="50" stroke="#B91C1C" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="54" y1="35" x2="54" y2="50" stroke="#B91C1C" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="66" y1="35" x2="66" y2="50" stroke="#B91C1C" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M30 55 Q35 48 40 55 Q45 48 50 55 Q55 48 60 55 Q65 48 70 55" stroke="#F97316" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

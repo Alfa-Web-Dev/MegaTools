@@ -1,0 +1,12 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="56" fill="#1F2937"/>
+  <rect x="36" y="58" width="80" height="140" rx="12" fill="#E11D48"/>
+  <text x="76" y="108" text-anchor="middle" fill="#FEE2E2" font-size="20" font-weight="700" font-family="monospace">&lt;/&gt;</text>
+  <text x="76" y="148" text-anchor="middle" fill="#FEE2E2" font-size="14" font-weight="700" font-family="monospace">TABLE</text>
+  <text x="76" y="178" text-anchor="middle" fill="#FEE2E2" font-size="20" font-weight="700" font-family="monospace">HTML</text>
+  <path d="M124 128L150 128L138 150Z" fill="#FBBF24" transform="rotate(-90 138 128)"/>
+  <rect x="148" y="58" width="80" height="140" rx="12" fill="#16A34A"/>
+  <text x="188" y="108" text-anchor="middle" fill="#DCFCE7" font-size="14" font-weight="700" font-family="monospace">a,b,c</text>
+  <text x="188" y="138" text-anchor="middle" fill="#DCFCE7" font-size="14" font-weight="700" font-family="monospace">1,2,3</text>
+  <text x="188" y="178" text-anchor="middle" fill="#DCFCE7" font-size="20" font-weight="700" font-family="monospace">CSV</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#0D9488"/>
+  <!-- Axis line -->
+  <line x1="12" y1="48" x2="52" y2="48" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="12" y1="48" x2="12" y2="16" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  <!-- Call Option Payoff Line (Green) -->
+  <path d="M12 40H28L48 16" stroke="#4ADE80" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Put Option Payoff Line (Orange) -->
+  <path d="M12 20L32 44H48" stroke="#FB923C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Strike Price Marker -->
+  <circle cx="28" cy="40" r="3" fill="#FFFFFF"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="polyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f472b6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#818cf8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="#07070e"/>
+  <g transform="translate(64,64)" fill="none" stroke="url(#polyGrad)" stroke-width="2" stroke-linejoin="round">
+    <!-- Hexagon base -->
+    <polygon points="0,-38 32.9,-19 32.9,19 0,38 -32.9,19 -32.9,-19" stroke-width="1.2" opacity="0.3"/>
+    <!-- Koch bumps on hexagon edges (simplified) -->
+    <path d="M0,-38 L11,-38 L16.5,-28 L22,-38 L32.9,-19 L27,-14 L32,-4 L22,-9 L32.9,19 L22,14 L16.5,24 L11,14 L0,38 L-11,14 L-16.5,24 L-22,14 L-32.9,19 L-22,-9 L-32,-4 L-27,-14 L-32.9,-19 L-22,-38 L-16.5,-28 L-11,-38 Z"
+          stroke-width="2" fill="none"/>
+  </g>
+  <circle cx="64" cy="26" r="2.5" fill="#f472b6" opacity="0.8"/>
+  <circle cx="96.9" cy="45" r="2.5" fill="#a78bfa" opacity="0.8"/>
+  <circle cx="96.9" cy="83" r="2.5" fill="#818cf8" opacity="0.8"/>
+</svg>

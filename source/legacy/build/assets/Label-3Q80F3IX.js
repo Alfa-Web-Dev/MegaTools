@@ -1,0 +1,1 @@
+import"./rolldown-runtime-BCiCTKAo.js";import{a as e,t}from"./jsx-runtime-B2ExMGYk.js";e();var n=t();function r({label:e,className:t,htmlFor:r,id:i}){return(0,n.jsx)(`label`,{id:i,htmlFor:r,className:`text-sm text-gray-800 line-clamp-1 font-semibold ${t}`,children:e})}export{r as t};

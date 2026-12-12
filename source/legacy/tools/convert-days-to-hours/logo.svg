@@ -1,0 +1,121 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Calendar base -->
+    <rect x="8" y="12" width="20" height="16" fill="#3B82F6" stroke="#1E40AF" stroke-width="2"
+        rx="2" />
+
+    <!-- Calendar header -->
+    <rect x="8" y="12" width="20" height="4" fill="#1E40AF" rx="2" />
+
+    <!-- Calendar rings -->
+    <circle cx="12" cy="14" r="0.5" fill="#FFFFFF" />
+    <circle cx="24" cy="14" r="0.5" fill="#FFFFFF" />
+
+    <!-- Calendar grid -->
+    <rect x="10" y="18" width="16" height="8" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"
+        rx="1" />
+
+    <!-- Calendar days -->
+    <text x="12" y="22" text-anchor="middle" fill="#374151" font-family="Arial" font-size="2"
+        font-weight="bold">1</text>
+    <text x="16" y="22" text-anchor="middle" fill="#374151" font-family="Arial" font-size="2"
+        font-weight="bold">2</text>
+    <text x="20" y="22" text-anchor="middle" fill="#374151" font-family="Arial" font-size="2"
+        font-weight="bold">3</text>
+    <text x="24" y="22" text-anchor="middle" fill="#374151" font-family="Arial" font-size="2"
+        font-weight="bold">4</text>
+
+    <!-- Conversion arrow -->
+    <path d="M32 20 L40 20 L40 16 L44 20 L40 24 L40 20 L32 20" fill="#10B981" stroke="#059669"
+        stroke-width="1" />
+
+    <!-- Clock base -->
+    <circle cx="48" cy="20" r="8" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Clock center -->
+    <circle cx="48" cy="20" r="1" fill="#1E40AF" />
+
+    <!-- Clock hands -->
+    <line x1="48" y1="20" x2="48" y2="16" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" />
+    <line x1="48" y1="20" x2="52" y2="20" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" />
+
+    <!-- Clock numbers -->
+    <text x="48" y="14" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="2"
+        font-weight="bold">12</text>
+    <text x="54" y="22" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="2"
+        font-weight="bold">3</text>
+    <text x="48" y="28" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="2"
+        font-weight="bold">6</text>
+    <text x="42" y="22" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="2"
+        font-weight="bold">9</text>
+
+    <!-- Conversion formula -->
+    <rect x="4" y="32" width="56" height="12" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"
+        rx="2" />
+
+    <!-- Formula text -->
+    <text x="8" y="38" text-anchor="start" fill="#374151" font-family="Arial" font-size="3"
+        font-weight="bold">1 Day = 24 Hours</text>
+    <text x="8" y="42" text-anchor="start" fill="#374151" font-family="Arial" font-size="2"
+        font-weight="bold">Days × 24 = Hours</text>
+
+    <!-- Conversion examples -->
+    <rect x="4" y="48" width="56" height="12" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"
+        rx="2" />
+
+    <!-- Examples -->
+    <text x="8" y="54" text-anchor="start" fill="#374151" font-family="Arial" font-size="2"
+        font-weight="bold">1 day = 24 hours</text>
+    <text x="8" y="58" text-anchor="start" fill="#374151" font-family="Arial" font-size="2"
+        font-weight="bold">7 days = 168 hours</text>
+
+    <!-- Conversion indicators -->
+    <circle cx="56" cy="54" r="1.5" fill="#10B981" stroke="#059669" stroke-width="1" />
+    <circle cx="60" cy="54" r="1.5" fill="#10B981" stroke="#059669" stroke-width="1" />
+
+    <!-- Status indicators -->
+    <text x="56" y="55" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="1"
+        font-weight="bold">✓</text>
+    <text x="60" y="55" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="1"
+        font-weight="bold">✓</text>
+
+    <!-- Time conversion lines -->
+    <line x1="8" y1="8" width="4" height="1" fill="#10B981" rx="0.5" />
+    <line x1="8" y1="10" width="8" height="1" fill="#10B981" rx="0.5" />
+    <line x1="8" y1="12" width="12" height="1" fill="#10B981" rx="0.5" />
+    <line x1="8" y1="14" width="16" height="1" fill="#10B981" rx="0.5" />
+
+    <!-- Conversion arrows -->
+    <path d="M8 4 L16 4 L16 2 L20 6 L16 10 L16 8 L8 8 L8 4" fill="#10B981" stroke="#059669"
+        stroke-width="1" />
+    <path d="M44 4 L52 4 L52 2 L56 6 L52 10 L52 8 L44 8 L44 4" fill="#10B981" stroke="#059669"
+        stroke-width="1" />
+
+    <!-- Conversion labels -->
+    <text x="8" y="2" text-anchor="middle" fill="#059669" font-family="Arial" font-size="2"
+        font-weight="bold">DAYS</text>
+    <text x="56" y="2" text-anchor="middle" fill="#059669" font-family="Arial" font-size="2"
+        font-weight="bold">HOURS</text>
+
+    <!-- Calendar month indicator -->
+    <text x="18" y="16" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="2"
+        font-weight="bold">JAN</text>
+
+    <!-- Calendar year indicator -->
+    <text x="18" y="18" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="1.5"
+        font-weight="bold">2024</text>
+
+    <!-- Conversion check -->
+    <circle cx="36" cy="20" r="2" fill="#10B981" stroke="#059669" stroke-width="1" />
+    <text x="36" y="21" text-anchor="middle" fill="#FFFFFF" font-family="Arial" font-size="1.5"
+        font-weight="bold">✓</text>
+
+    <!-- Time conversion display -->
+    <rect x="8" y="24" width="20" height="6" fill="#E5F3FF" stroke="#3B82F6" stroke-width="1" rx="1" />
+    <text x="18" y="28" text-anchor="middle" fill="#1E40AF" font-family="Arial" font-size="2"
+        font-weight="bold">1 Day</text>
+
+    <rect x="40" y="24" width="16" height="6" fill="#E5F3FF" stroke="#3B82F6" stroke-width="1"
+        rx="1" />
+    <text x="48" y="28" text-anchor="middle" fill="#1E40AF" font-family="Arial" font-size="2"
+        font-weight="bold">24 Hours</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Calendar background -->
+    <rect x="8" y="12" width="48" height="40" rx="2" fill="#1a1a1a" stroke="#ffffff"
+        stroke-width="2" />
+
+    <!-- Calendar grid -->
+    <line x1="8" y1="24" x2="56" y2="24" stroke="#ffffff" stroke-width="1" />
+    <line x1="8" y1="32" x2="56" y2="32" stroke="#ffffff" stroke-width="1" />
+    <line x1="8" y1="40" x2="56" y2="40" stroke="#ffffff" stroke-width="1" />
+    <line x1="8" y1="48" x2="56" y2="48" stroke="#ffffff" stroke-width="1" />
+
+    <line x1="20" y1="12" x2="20" y2="52" stroke="#ffffff" stroke-width="1" />
+    <line x1="32" y1="12" x2="32" y2="52" stroke="#ffffff" stroke-width="1" />
+    <line x1="44" y1="12" x2="44" y2="52" stroke="#ffffff" stroke-width="1" />
+
+    <!-- Skull symbol -->
+    <circle cx="32" cy="28" r="6" fill="#ffffff" />
+    <circle cx="30" cy="26" r="1" fill="#1a1a1a" />
+    <circle cx="34" cy="26" r="1" fill="#1a1a1a" />
+    <path d="M30 30 Q32 32 34 30" stroke="#1a1a1a" stroke-width="1" fill="none" />
+
+    <!-- Crossbones -->
+    <line x1="20" y1="36" x2="44" y2="44" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    <line x1="44" y1="36" x2="20" y2="44" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Memento mori text -->
+    <text x="32" y="8" text-anchor="middle" font-family="serif" font-size="6" font-weight="bold"
+        fill="#ffffff">MEMENTO</text>
+    <text x="32" y="60" text-anchor="middle" font-family="serif" font-size="6" font-weight="bold"
+        fill="#ffffff">MORI</text>
+</svg>

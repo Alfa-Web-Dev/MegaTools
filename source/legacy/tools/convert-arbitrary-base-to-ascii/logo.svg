@@ -1,0 +1,29 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Base number indicators -->
+    <circle cx="16" cy="20" r="6" fill="#F59E0B" stroke="#D97706" stroke-width="1" />
+    <text x="16" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="white">B</text>
+
+    <circle cx="48" cy="20" r="6" fill="#10B981" stroke="#059669" stroke-width="1" />
+    <text x="48" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="white">A</text>
+
+    <!-- Arrow pointing from base to ASCII -->
+    <path d="M24 20 L40 20" stroke="white" stroke-width="2" stroke-linecap="round" />
+    <path d="M36 16 L40 20 L36 24" stroke="white" stroke-width="2" stroke-linecap="round"
+        fill="none" />
+
+    <!-- ASCII character representation -->
+    <rect x="20" y="35" width="24" height="16" rx="2" fill="white" stroke="#1E40AF" stroke-width="1" />
+    <text x="32" y="45" text-anchor="middle" font-family="monospace" font-size="10"
+        font-weight="bold" fill="#1E40AF">ABC</text>
+
+    <!-- Base indicators -->
+    <text x="16" y="12" text-anchor="middle" font-family="Arial, sans-serif" font-size="6"
+        fill="white">Base</text>
+    <text x="48" y="12" text-anchor="middle" font-family="Arial, sans-serif" font-size="6"
+        fill="white">ASCII</text>
+</svg>

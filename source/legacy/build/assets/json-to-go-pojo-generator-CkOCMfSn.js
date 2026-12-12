@@ -1,0 +1,12 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Input-Dr9wXVXA.js";import{t as a}from"./RenderTool-CqGg35qI.js";var o=e(t(),1),s=n(),c=`{
+  "id": 42,
+  "title": "Example",
+  "tags": ["alpha", "beta"],
+  "meta": {
+    "version": 1,
+    "ok": true
+  }
+}`;function l(e){return e.replace(/[^a-zA-Z0-9]+/g,` `).trim().split(/\s+/).filter(Boolean).map(e=>e.charAt(0).toUpperCase()+e.slice(1)).join(``)}function u(e){return e==null?`interface{}`:typeof e==`boolean`?`bool`:typeof e==`number`?Number.isInteger(e)?`int64`:`float64`:typeof e==`string`?/^(true|false)$/i.test(e)?`bool`:/^-?\d+$/.test(e)?`int64`:/^-?\d+\.\d+$/.test(e)?`float64`:`string`:`interface{}`}function d(){let[e,t]=(0,o.useState)(``),[n,a]=(0,o.useState)(`RootModel`),d=(0,o.useMemo)(()=>{if(!e.trim())return``;try{let t=JSON.parse(e),r=Array.isArray(t)?{items:t}:t,i=l(n)||`RootModel`,a=new Map,o=[],s=e=>{a.has(e)||(a.set(e,[]),o.push(e))},c=(e,t,n)=>{if(Array.isArray(e)){if(e.length===0)return`[]interface{}`;let r=e.find(e=>e!=null);return r===void 0?`[]interface{}`:`[]${c(r,t,n)}`}if(e&&typeof e==`object`){let r=l(`${n}_${t}`)||`NestedObject`;return d(r,e),r}return u(e)},d=(e,t)=>{s(e);let n=a.get(e);Object.entries(t).forEach(([t,r])=>{let i=l(t)||`Field`,a=c(r,t,e);n.push({fieldName:i,goType:a})})};return d(i,r),`package main\n\n${o.slice().reverse().map(e=>{let t=a.get(e)||[];return`type ${e} struct {\n${t.length?t.map(e=>`\t${e.fieldName} ${e.goType}`).join(`
+`):`	// no fields`}\n}`}).join(`
+
+`)}\n`}catch(e){return`// Invalid JSON: ${e instanceof Error?e.message:String(e)}`}},[e,n]);return(0,s.jsxs)(`div`,{className:`mx-auto max-w-6xl space-y-6`,children:[(0,s.jsx)(i,{id:`json-go-root-struct-name`,type:`text`,label:`Root struct name`,value:n,onChange:e=>a(e.target.value)}),(0,s.jsxs)(`div`,{className:`grid grid-cols-1 gap-6 lg:grid-cols-2`,children:[(0,s.jsx)(r,{label:`JSON input`,rows:18,language:`json`,value:e,onChange:e=>t(e.target.value),sample:c,showFileUploadButton:!0,fileUploadAccepts:`.json,application/json`,placeholder:`Paste JSON here...`}),(0,s.jsx)(r,{name:`json-go-pojo-output`,label:`Go output`,rows:18,language:`go`,value:d,readOnly:!0,showFileUploadButton:!1,downloadFileName:`models.go`,placeholder:`Generated Go structs appear here...`})]})]})}a(d);

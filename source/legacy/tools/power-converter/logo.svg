@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Power Converter logo">
+    <rect width="512" height="512" rx="64" fill="#fef9c3"/>
+    <path d="M280 60 L150 290 H236 L196 452 L362 226 H276 Z" fill="#f59e0b" stroke="#b45309" stroke-width="14" stroke-linejoin="round"/>
+    <circle cx="120" cy="120" r="22" fill="#ef4444"/>
+    <circle cx="404" cy="404" r="28" fill="#0ea5e9"/>
+    <circle cx="100" cy="412" r="18" fill="#10b981"/>
+</svg>

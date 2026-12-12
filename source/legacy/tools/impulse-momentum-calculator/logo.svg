@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="24" stroke="#3B82F6" stroke-width="2" fill="#EFF6FF"/>
+  <line x1="16" y1="32" x2="48" y2="32" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="48,32 42,27 42,37" fill="#3B82F6"/>
+  <path d="M32 18 L36 24 L28 24 Z" fill="#10B981"/>
+  <path d="M32 46 L36 40 L28 40 Z" fill="#10B981"/>
+  <text x="32" y="54" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#6B7280" font-weight="bold">F\u0394t=m\u0394v</text>
+</svg>

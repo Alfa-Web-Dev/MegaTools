@@ -1,0 +1,51 @@
+<svg width="800px" height="800px" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+    <!-- Excel file background -->
+    <rect x="8" y="4" width="32" height="40" rx="3" fill="#217346" stroke="#1e5f3a" stroke-width="2" />
+
+    <!-- Excel file lines -->
+    <rect x="12" y="8" width="24" height="2" fill="white" rx="1" />
+    <rect x="12" y="12" width="20" height="2" fill="white" rx="1" />
+    <rect x="12" y="16" width="16" height="2" fill="white" rx="1" />
+
+    <!-- Excel icon -->
+    <rect x="16" y="24" width="16" height="12" fill="white" rx="2" />
+    <text x="24" y="32" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        fill="#217346" text-anchor="middle">X</text>
+
+    <!-- Arrow pointing to HTML table -->
+    <path d="M44 24 L52 24 L48 20 L52 24 L48 28" stroke="#666" stroke-width="2" fill="none"
+        marker-end="url(#arrowhead)" />
+
+    <!-- HTML table -->
+    <rect x="48" y="16" width="12" height="16" fill="#f8f9fa" stroke="#dee2e6" stroke-width="1" />
+
+    <!-- Table header row -->
+    <rect x="48" y="16" width="12" height="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+    <rect x="48" y="16" width="4" height="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+    <rect x="52" y="16" width="4" height="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+    <rect x="56" y="16" width="4" height="4" fill="#e9ecef" stroke="#dee2e6" stroke-width="1" />
+
+    <!-- Table data rows -->
+    <rect x="48" y="20" width="4" height="4" fill="white" stroke="#dee2e6" stroke-width="1" />
+    <rect x="52" y="20" width="4" height="4" fill="white" stroke="#dee2e6" stroke-width="1" />
+    <rect x="56" y="20" width="4" height="4" fill="white" stroke="#dee2e6" stroke-width="1" />
+
+    <rect x="48" y="24" width="4" height="4" fill="white" stroke="#dee2e6" stroke-width="1" />
+    <rect x="52" y="24" width="4" height="4" fill="white" stroke="#dee2e6" stroke-width="1" />
+    <rect x="56" y="24" width="4" height="4" fill="white" stroke="#dee2e6" stroke-width="1" />
+
+    <rect x="48" y="28" width="4" height="4" fill="white" stroke="#dee2e6" stroke-width="1" />
+    <rect x="52" y="28" width="4" height="4" fill="white" stroke="#dee2e6" stroke-width="1" />
+    <rect x="56" y="28" width="4" height="4" fill="white" stroke="#dee2e6" stroke-width="1" />
+
+    <!-- HTML tag indicators -->
+    <text x="54" y="14" font-family="monospace" font-size="6" fill="#666" text-anchor="middle">
+        &lt;/&gt;</text>
+
+    <!-- Arrow marker definition -->
+    <defs>
+        <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#666" />
+        </marker>
+    </defs>
+</svg>

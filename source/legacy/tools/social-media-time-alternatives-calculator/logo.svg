@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128px" height="128px">
+  <!-- Clock Face (Main Time representation) -->
+  <circle cx="58" cy="70" r="40" fill="none" stroke="#2563eb" stroke-width="8" />
+  <!-- Clock Hands -->
+  <line x1="58" y1="70" x2="58" y2="46" stroke="#2563eb" stroke-width="8" stroke-linecap="round" />
+  <line x1="58" y1="70" x2="78" y2="70" stroke="#2563eb" stroke-width="8" stroke-linecap="round" />
+  
+  <!-- Social Media Chat Bubble overlay (representing social distraction) -->
+  <rect x="74" y="20" width="38" height="28" rx="6" fill="#ef4444" />
+  <!-- Chat bubble tail -->
+  <path d="M80 48 L80 56 L88 48 Z" fill="#ef4444" />
+  <!-- Dots inside chat bubble -->
+  <circle cx="86" cy="34" r="3" fill="#ffffff" />
+  <circle cx="93" cy="34" r="3" fill="#ffffff" />
+  <circle cx="100" cy="34" r="3" fill="#ffffff" />
+</svg>

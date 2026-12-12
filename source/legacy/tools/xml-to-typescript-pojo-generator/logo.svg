@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="XML to TypeScript logo">
+    <rect width="512" height="512" rx="64" fill="#eff6ff"/>
+    <path d="M120 376V136l136 120-136 120zm176-240h176v64H296zm0 136h176v64H296z" fill="#1d4ed8"/>
+    <rect x="296" y="304" width="176" height="96" rx="12" fill="#3178c6"/>
+    <text x="384" y="372" font-size="64" font-family="ui-monospace,monospace" font-weight="800" fill="#ffffff" text-anchor="middle">TS</text>
+</svg>

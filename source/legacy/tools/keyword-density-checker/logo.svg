@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <path d="M14 8h24l14 14v34H14V8z" stroke="#3B82F6" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M38 8v14h14" stroke="#3B82F6" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="22" y1="30" x2="48" y2="30" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+  <line x1="22" y1="38" x2="44" y2="38" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+  <line x1="22" y1="46" x2="48" y2="46" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" opacity="0.3"/>
+  <rect x="28" y="26" width="8" height="24" rx="2" fill="#EF4444" opacity="0.25"/>
+  <rect x="38" y="30" width="8" height="20" rx="2" fill="#EF4444" opacity="0.5"/>
+  <circle cx="52" cy="12" r="6" stroke="#EF4444" stroke-width="2" fill="none"/>
+  <line x1="56.5" y1="16.5" x2="62" y2="22" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="16" y="58" font-size="5" font-family="system-ui" font-weight="700" fill="#3B82F6">KW</text>
+</svg>

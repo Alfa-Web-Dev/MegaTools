@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- Stylized Kidney Left -->
+  <path d="M45 25 C25 25 20 45 20 55 C20 70 35 75 45 75 C48 75 48 68 45 65 C38 60 38 40 45 35 C48 32 48 25 45 25 Z" fill="#ff7675" />
+  
+  <!-- Stylized Kidney Right -->
+  <path d="M55 25 C75 25 80 45 80 55 C80 70 65 75 55 75 C52 75 52 68 55 65 C62 60 62 40 55 35 C52 32 52 25 55 25 Z" fill="#d63031" />
+
+  <!-- Shield overlay check -->
+  <circle cx="50" cy="50" r="18" fill="#00b894" />
+  <path d="M44 50 L48 54 L57 45" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

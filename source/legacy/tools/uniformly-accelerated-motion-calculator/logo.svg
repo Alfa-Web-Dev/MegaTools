@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#059669"/>
+  <circle cx="32" cy="20" r="6" stroke="white" stroke-width="2" fill="none"/>
+  <path d="M32 26 L32 40" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="32,44 28,36 36,36" fill="white"/>
+  <text x="32" y="56" text-anchor="middle" fill="white" font-size="6" font-weight="bold" font-family="sans-serif">a=const</text>
+</svg>

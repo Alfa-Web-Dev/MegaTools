@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#7C3AED"/>
+  <circle cx="32" cy="28" r="12" stroke="white" stroke-width="2.5" fill="none"/>
+  <path d="M32 20 L32 36" stroke="white" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="32,16 35,20 29,20" fill="white"/>
+  <polygon points="32,40 35,36 29,36" fill="white"/>
+  <text x="32" y="54" text-anchor="middle" fill="white" font-size="7" font-weight="bold" font-family="sans-serif">p=mv</text>
+</svg>

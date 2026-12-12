@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="time-date-title">
+  <title id="time-date-title">Analog clock, monthly calendar and hourglass</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <circle cx="36" cy="35" r="29" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <circle cx="36" cy="35" r="23" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M36 15V19M36 51V55M16 35H20M52 35H56M22 21L25 24M47 46L50 49M22 49L25 46M47 24L50 21" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M36 22V35L46 41" stroke="#123C44" stroke-width="3"/>
+  <path d="M36 35L28 43" stroke="#F97066" stroke-width="2"/>
+  <circle cx="36" cy="35" r="3" fill="#FCD34D" stroke="#B45309" stroke-width="1.5"/>
+  <rect x="34" y="49" width="48" height="38" rx="4" fill="#E9D4B0" stroke="#B78B4F" stroke-width="2"/>
+  <rect x="30" y="45" width="48" height="38" rx="4" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M30 57H78V49C78 46 76 45 73 45H35C32 45 30 46 30 49Z" fill="#F97066" stroke="#9A3412" stroke-width="2"/>
+  <path d="M40 41V49M67 41V49" stroke="#123C44" stroke-width="3"/>
+  <g fill="#0D9488"><rect x="38" y="63" width="5" height="4" rx="1"/><rect x="49" y="63" width="5" height="4" rx="1"/><rect x="60" y="63" width="5" height="4" rx="1"/><rect x="38" y="73" width="5" height="4" rx="1"/><rect x="49" y="73" width="5" height="4" rx="1"/></g>
+  <rect x="58" y="70" width="10" height="9" rx="2" fill="#FCD34D" stroke="#B45309" stroke-width="1.5"/>
+  <path d="M75 13H91V20C91 28 76 30 76 38V44H91V38C91 30 76 28 76 20V13Z" fill="#BAE6FD" stroke="#075985" stroke-width="2"/>
+  <path d="M78 19H88L83 26ZM78 41L83 34L88 41Z" fill="#FCD34D"/>
+  <path d="M73 11H93M73 46H93" stroke="#B45309" stroke-width="4"/>
+</svg>

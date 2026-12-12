@@ -1,0 +1,16 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Input-Dr9wXVXA.js";import{n as a,r as o,t as s}from"./Right-BAFGYpFE.js";import{t as c}from"./RenderTool-CqGg35qI.js";import{t as l}from"./XMLParser-CAcsqrRq.js";var u=e(t(),1),d=n(),f=`<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+  <book id="bk101">
+    <title>XML Developer's Guide</title>
+    <author>Gambardella, Matthew</author>
+    <price>44.95</price>
+    <available>true</available>
+  </book>
+  <book id="bk102">
+    <title>Midnight Rain</title>
+    <author>Ralls, Kim</author>
+    <price>5.95</price>
+    <available>false</available>
+  </book>
+</bookstore>`,p=e=>{let t=String(e).trim().replace(/[@#.\s_-]+/g,` `);return t?t.split(/\s+/).filter(Boolean).map(e=>e.charAt(0).toUpperCase()+e.slice(1)).join(``):`Member`};function m(e){let t=new l({ignoreAttributes:!1,attributeNamePrefix:`@_`,textNodeName:`#text`,parseAttributeValue:!0,parseTagValue:!0,trimValues:!0,arrayMode:!1}).parse(e.trim());t&&typeof t==`object`&&`?xml`in t&&delete t[`?xml`];let n=Object.keys(t||{});return n.length===1?t[n[0]]:t}var h=e=>e.startsWith(`@_`)?e.slice(2):e,g=e=>typeof e==`object`&&!!e&&!Array.isArray(e),_=e=>e==null?`object`:typeof e==`boolean`?`bool`:typeof e==`number`?Number.isInteger(e)?`int`:`double`:`string`;function v(e,t){let n=new Set(t.map(e=>e.name)),r=e||`Model`,i=1;for(;n.has(r);)r=`${e||`Model`}${i}`,i+=1;return r}function y(e,t,n){if(e==null)return{csType:`object`};if(Array.isArray(e))return e.length===0?{csType:`List<object>`}:{csType:`List<${y(e[0],`${t}Item`,n).csType}>`};if(g(e)){let r=v(p(t||`Model`),n),i=Object.entries(e).map(([e,t])=>{let i=y(t,`${r}_${e}`,n),a=h(e);return{name:a===`#text`?`Text`:p(a),jsonKey:a,csType:i.csType}});return n.push({name:r,properties:i}),{csType:r}}return{csType:_(e)}}function b(e){let t=[`using System;`,`using System.Collections.Generic;`,`using Newtonsoft.Json;`,``];for(let n of e){t.push(`public class ${n.name}`),t.push(`{`);for(let e of n.properties)t.push(`    [JsonProperty("${x(e.jsonKey)}")]`),t.push(`    public ${e.csType} ${e.name} { get; set; }`),t.push(``);t.push(`}`),t.push(``)}return t.join(`
+`).trimEnd()}var x=e=>String(e).replaceAll(`\\`,`\\\\`).replaceAll(`"`,`\\"`);function S(){let[e,t]=(0,u.useState)(f),[n,c]=(0,u.useState)(`Bookstore`),l=(0,u.useMemo)(()=>{try{let t=m(e.trim());if(!t||typeof t==`object`&&Object.keys(t).length===0)return`// Parsed XML is empty or invalid.`;let r=[],i=p(n)||`RootModel`;return g(t)?y(t,i,r):y({value:t},i,r),b(r)}catch(e){return`// Error: ${e instanceof Error?e.message:`Invalid XML.`}`}},[e,n]);return(0,d.jsxs)(o,{children:[(0,d.jsxs)(a,{children:[(0,d.jsx)(i,{id:`xml-csharp-root-name`,label:`Root class name`,value:n,onChange:e=>c(e.target.value),placeholder:`Bookstore`}),(0,d.jsx)(r,{label:`XML input`,value:e,onChange:e=>t(e.target.value),language:`xml`,rows:18,sample:f,showFileUploadButton:!0,fileUploadAccepts:`.xml,.txt,application/xml,text/xml`,downloadFileName:`input.xml`})]}),(0,d.jsx)(s,{children:(0,d.jsx)(r,{name:`xml-csharp-pojo-output`,label:`C# output`,value:l,language:`csharp`,readOnly:!0,rows:22,showClearButton:!1,showDownloadButton:!l.startsWith(`// Error`),downloadFileName:`Model.cs`})})]})}c(S);

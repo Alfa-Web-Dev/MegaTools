@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+    <rect width="120" height="120" rx="24" fill="#F0FDF4"/>
+    <!-- Grid lines -->
+    <line x1="20" y1="100" x2="100" y2="100" stroke="#CBD5E1" stroke-width="2"/>
+    <line x1="20" y1="20" x2="20" y2="100" stroke="#CBD5E1" stroke-width="2"/>
+    <!-- Segment line -->
+    <line x1="30" y1="90" x2="95" y2="30" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+    <!-- Point A -->
+    <circle cx="30" cy="90" r="7" fill="#10B981" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Midpoint M -->
+    <circle cx="62.5" cy="60" r="6" fill="#F59E0B" stroke="#FFFFFF" stroke-width="2"/>
+    <!-- Point B -->
+    <circle cx="95" cy="30" r="7" fill="#EF4444" stroke="#FFFFFF" stroke-width="2"/>
+</svg>

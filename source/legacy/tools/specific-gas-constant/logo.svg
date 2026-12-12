@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <text x="32" y="42" text-anchor="middle" font-family="serif" font-style="italic" font-weight="700" font-size="32" fill="#3B82F6">R</text>
+  <circle cx="32" cy="14" r="6" stroke="#EF4444" stroke-width="2" fill="none"/>
+  <circle cx="32" cy="14" r="1.5" fill="#EF4444"/>
+  <path d="M26 14 L22 14" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M38 14 L42 14" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M28 10 L26 6" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M36 10 L38 6" stroke="#EF4444" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="32" y="60" text-anchor="middle" font-family="system-ui" font-weight="600" font-size="8" fill="#60A5FA">J/mol·K</text>
+</svg>

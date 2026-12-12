@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+    <!-- Background -->
+    <rect width="100" height="100" rx="20" fill="#F8FAFC"/>
+    
+    <!-- Horns -->
+    <path d="M 32,25 C 32,15 38,18 38,18" stroke="#D1D5DB" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M 68,25 C 68,15 62,18 62,18" stroke="#D1D5DB" stroke-width="4" stroke-linecap="round" fill="none"/>
+    
+    <!-- Ears -->
+    <path d="M 30,32 C 20,32 20,40 30,42 Z" fill="#9CA3AF"/>
+    <path d="M 70,32 C 80,32 80,40 70,42 Z" fill="#9CA3AF"/>
+    
+    <!-- Head/Face -->
+    <path d="M 32,30 L 68,30 L 65,60 C 65,65 35,65 35,60 Z" fill="#E5E7EB"/>
+    <!-- Black Spots on Face -->
+    <path d="M 32,30 C 38,35 40,42 35,46 L 32,46 Z" fill="#374151"/>
+    <path d="M 68,30 C 62,35 60,42 65,46 L 68,46 Z" fill="#374151"/>
+    
+    <!-- Eyes -->
+    <circle cx="42" cy="40" r="3" fill="#111827"/>
+    <circle cx="58" cy="40" r="3" fill="#111827"/>
+    
+    <!-- Muzzle -->
+    <ellipse cx="50" cy="58" rx="16" ry="10" fill="#FCA5A5"/>
+    <!-- Nostrils -->
+    <circle cx="45" cy="58" r="2.5" fill="#EF4444"/>
+    <circle cx="55" cy="58" r="2.5" fill="#EF4444"/>
+    
+    <!-- Pregnancy Heart Icon (Bottom Right overlay) -->
+    <circle cx="75" cy="75" r="16" fill="#F3F4F6"/>
+    <path d="M 75,69 C 72,66 66,66 66,72 C 66,78 75,83 75,83 C 75,83 84,78 84,72 C 84,66 78,66 75,69 Z" fill="#EF4444"/>
+</svg>

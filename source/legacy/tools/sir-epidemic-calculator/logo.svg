@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="8" fill="#F0FDF4"/>
+    <!-- Coordinate axes -->
+    <path d="M8 38h32M10 10v28" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+    <!-- Susceptible curve (blue downward) -->
+    <path d="M10 14c8 2 14 18 28 22" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    <!-- Infected curve (bell curve orange) -->
+    <path d="M10 36c6 0 10-22 16-22s10 22 14 22" stroke="#F97316" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Recovered curve (green upward) -->
+    <path d="M10 38c8 0 14-4 28-20" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <!-- Virus point dot -->
+    <circle cx="26" cy="14" r="3" fill="#EA580C"/>
+</svg>

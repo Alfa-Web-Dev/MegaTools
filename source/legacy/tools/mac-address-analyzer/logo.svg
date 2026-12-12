@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Rounded container background -->
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="#f8fafc" stroke="#e2e8f0" stroke-width="12" />
+  
+  <!-- Network / Ethernet Card Icon -->
+  <rect x="96" y="160" width="320" height="200" rx="24" fill="none" stroke="#64748b" stroke-width="20" />
+  <rect x="128" y="192" width="80" height="80" rx="12" fill="#3b82f6" />
+  <line x1="240" y1="210" x2="368" y2="210" stroke="#cbd5e1" stroke-width="16" stroke-linecap="round" />
+  <line x1="240" y1="250" x2="368" y2="250" stroke="#cbd5e1" stroke-width="16" stroke-linecap="round" />
+  
+  <!-- PCI Connector pins at the bottom -->
+  <line x1="128" y1="360" x2="128" y2="390" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+  <line x1="160" y1="360" x2="160" y2="390" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+  <line x1="192" y1="360" x2="192" y2="390" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+  <line x1="224" y1="360" x2="224" y2="390" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+  <line x1="256" y1="360" x2="256" y2="390" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+  <line x1="288" y1="360" x2="288" y2="390" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+  <line x1="320" y1="360" x2="320" y2="390" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+  <line x1="352" y1="360" x2="352" y2="390" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+  <line x1="384" y1="360" x2="384" y2="390" stroke="#f59e0b" stroke-width="12" stroke-linecap="round" />
+
+  <!-- Magnifying Glass (Search/Lookup indicator) -->
+  <circle cx="340" cy="270" r="64" fill="#f8fafc" stroke="#10b981" stroke-width="20" />
+  <line x1="385" y1="315" x2="435" y2="365" stroke="#10b981" stroke-width="20" stroke-linecap="round" />
+</svg>

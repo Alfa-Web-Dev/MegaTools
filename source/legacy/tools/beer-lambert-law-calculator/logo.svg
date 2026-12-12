@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect x="10" y="30" width="80" height="45" rx="4" fill="#EEF2FF" stroke="#6366F1" stroke-width="2.5"/>
+  <rect x="15" y="35" width="70" height="35" rx="2" fill="#C7D2FE"/>
+  <path d="M15 52 L35 38 L50 50 L65 42 L85 58" stroke="#6366F1" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <line x1="0" y1="52" x2="15" y2="52" stroke="#6366F1" stroke-width="2" stroke-dasharray="3,2"/>
+  <line x1="85" y1="58" x2="100" y2="58" stroke="#6366F1" stroke-width="2" stroke-dasharray="3,2"/>
+  <text x="10" y="22" font-size="8" fill="#6366F1" font-weight="bold">I₀</text>
+  <text x="78" y="26" font-size="8" fill="#6366F1" font-weight="bold">I</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <path d="M32 10l4 14h14l-11 8 4 14-11-8-11 8 4-14-11-8h14z" stroke="#EAB308" stroke-width="2" fill="#FEFCE8"/>
+  <path d="M44 40h12M48 36l8 4-8 4" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="10" y="56" font-size="7" fill="#854D0E" font-family="sans-serif">Bq/Ci</text>
+</svg>

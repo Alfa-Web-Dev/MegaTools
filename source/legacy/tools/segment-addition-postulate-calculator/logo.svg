@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="secondaryGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="bracketGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-opacity="0.15" flood-color="#1E3A8A"/>
+    </filter>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="512" height="512" rx="96" fill="url(#bgGrad)"/>
+  <rect x="24" y="24" width="464" height="464" rx="72" fill="#FFFFFF" opacity="0.75"/>
+
+  <!-- Lower Total Bracket (AC) -->
+  <path d="M 80 300 L 80 330 L 256 330 L 256 350 L 256 330 L 432 330 L 432 300" 
+        fill="none" stroke="url(#bracketGrad)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Upper Bracket AB -->
+  <path d="M 80 200 L 80 170 L 160 170 L 160 150 L 160 170 L 240 170 L 240 200" 
+        fill="none" stroke="url(#primaryGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Plus Symbol -->
+  <g transform="translate(240, 160)">
+    <circle cx="0" cy="0" r="16" fill="#EEF2FF"/>
+    <line x1="-8" y1="0" x2="8" y2="0" stroke="#4F46E5" stroke-width="4" stroke-linecap="round"/>
+    <line x1="0" y1="-8" x2="0" y2="8" stroke="#4F46E5" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Upper Bracket BC -->
+  <path d="M 240 200 L 240 170 L 336 170 L 336 150 L 336 170 L 432 170 L 432 200" 
+        fill="none" stroke="url(#secondaryGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Main Segment Base Track -->
+  <line x1="80" y1="250" x2="432" y2="250" stroke="#E2E8F0" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Active Segment AB -->
+  <line x1="80" y1="250" x2="240" y2="250" stroke="url(#primaryGrad)" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Active Segment BC -->
+  <line x1="240" y1="250" x2="432" y2="250" stroke="url(#secondaryGrad)" stroke-width="12" stroke-linecap="round"/>
+
+  <!-- Point A -->
+  <circle cx="80" cy="250" r="18" fill="#FFFFFF" stroke="#2563EB" stroke-width="7" filter="url(#shadow)"/>
+  <circle cx="80" cy="250" r="7" fill="#1D4ED8"/>
+
+  <!-- Point B (Collinear Intermediate) -->
+  <circle cx="240" cy="250" r="18" fill="#FFFFFF" stroke="#4F46E5" stroke-width="7" filter="url(#shadow)"/>
+  <circle cx="240" cy="250" r="7" fill="#4338CA"/>
+
+  <!-- Point C -->
+  <circle cx="432" cy="250" r="18" fill="#FFFFFF" stroke="#059669" stroke-width="7" filter="url(#shadow)"/>
+  <circle cx="432" cy="250" r="7" fill="#047857"/>
+
+  <!-- Equals Sign Indicator Below -->
+  <g transform="translate(256, 390)">
+    <rect x="-24" y="-12" width="48" height="24" rx="12" fill="#E0E7FF"/>
+    <line x1="-12" y1="-3" x2="12" y2="-3" stroke="#4338CA" stroke-width="3" stroke-linecap="round"/>
+    <line x1="-12" y1="3" x2="12" y2="3" stroke="#4338CA" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

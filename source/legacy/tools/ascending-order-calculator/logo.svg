@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="2"/>
+  <!-- Ascending Bars -->
+  <rect x="12" y="44" width="8" height="12" rx="2" fill="#86EFAC"/>
+  <rect x="24" y="34" width="8" height="22" rx="2" fill="#4ADE80"/>
+  <rect x="36" y="24" width="8" height="32" rx="2" fill="#22C55E"/>
+  <rect x="48" y="14" width="8" height="42" rx="2" fill="#16A34A"/>
+  <!-- Upward Trend Arrow -->
+  <path d="M12 28L32 14l12 8 8-10" fill="none" stroke="#15803D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44 12h8v8" fill="none" stroke="#15803D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

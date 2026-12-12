@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#3B82F6"/>
+    <!-- Coordinate grid lines -->
+    <line x1="8" y1="24" x2="40" y2="24" stroke="#93C5FD" stroke-width="1.5" stroke-dasharray="2 2" stroke-linecap="round"/>
+    <line x1="12" y1="8" x2="12" y2="40" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <line x1="8" y1="36" x2="40" y2="36" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    
+    <!-- Minus sign badge -->
+    <rect x="28" y="10" width="12" height="12" rx="3" fill="#1D4ED8"/>
+    <line x1="31" y1="16" x2="37" y2="16" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Negative Log curve: high on left near y-axis, decreases through (1,0) below axis -->
+    <path d="M 15 10 C 16 22, 22 30, 38 34" stroke="#FDE047" stroke-width="3" stroke-linecap="round" fill="none"/>
+    
+    <!-- Key points on curve -->
+    <circle cx="16" cy="14" r="2.5" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
+    <circle cx="24" cy="27" r="2.5" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
+    <circle cx="34" cy="33" r="2.5" fill="#FFFFFF" stroke="#1E40AF" stroke-width="1"/>
+</svg>

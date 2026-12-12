@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="fractal-title">
+  <title id="fractal-title">Sierpinski triangle, recursive branches and golden spiral</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <rect x="10" y="11" width="78" height="69" rx="6" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <rect x="6" y="7" width="78" height="69" rx="6" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <rect x="12" y="14" width="66" height="55" rx="3" fill="#123C44"/>
+  <path d="M45 19L17 65H73Z" fill="#5EEAD4" stroke="#0D9488" stroke-width="1.5"/>
+  <path d="M31 42H59L45 65ZM38 30.5H52L45 42ZM24 53.5H38L31 65ZM52 53.5H66L59 65Z" fill="#123C44"/>
+  <path d="M41.5 24.75H48.5L45 30.5ZM34.5 36.25H41.5L38 42ZM48.5 36.25H55.5L52 42ZM27.5 47.75H34.5L31 53.5ZM20.5 59.25H27.5L24 65ZM34.5 59.25H41.5L38 65ZM55.5 47.75H62.5L59 53.5ZM48.5 59.25H55.5L52 65ZM62.5 59.25H69.5L66 65Z" fill="#123C44"/>
+  <path d="M61 35V29L57 25M61 29L66 25M57 25V21M57 25H53M66 25V21M66 25H70" stroke="#FCD34D" stroke-width="2"/>
+  <path d="M19 80V85H54M27 76V84" stroke="#B78B4F" stroke-width="2"/>
+  <circle cx="74" cy="74" r="18" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M87 77C87 59 61 59 61 75C61 88 81 88 81 76C81 67 67 67 67 76C67 82 76 82 76 76C76 73 72 73 72 76" stroke="#B45309" stroke-width="2.5"/>
+  <path d="M18 24L20 19M18 30V32" stroke="#F0FDFA" stroke-width="2" opacity=".7"/>
+</svg>

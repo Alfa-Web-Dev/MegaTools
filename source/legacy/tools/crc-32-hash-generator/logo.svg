@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#f1f5f9"/>
+  <rect x="10" y="10" width="44" height="44" rx="10" fill="#0f172a"/>
+  <path d="M18 24h10M18 32h14M18 40h8" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+  <rect x="34" y="20" width="18" height="24" rx="3" fill="#1e293b" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="43" y="34" text-anchor="middle" font-size="10" font-family="ui-monospace, monospace" font-weight="700" fill="#22d3ee">32</text>
+  <text x="43" y="44" text-anchor="middle" font-size="5" font-family="ui-monospace, monospace" fill="#94a3b8">CRC</text>
+</svg>

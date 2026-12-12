@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <rect width="48" height="48" rx="10" fill="#3B82F6" fill-opacity="0.1"/>
+  <!-- Outer Multiplier Box -->
+  <rect x="6" y="18" width="10" height="12" rx="3" fill="#2563EB"/>
+  <!-- Distribution Arrows -->
+  <path d="M16 21 Q25 10 33 16" fill="none" stroke="#EF4444" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="33,16 29,13 30,18" fill="#EF4444"/>
+  <path d="M16 27 Q25 38 33 32" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+  <polygon points="33,32 30,30 29,35" fill="#F59E0B"/>
+  <!-- Parentheses and Inner Terms -->
+  <path d="M25 12 C21 18 21 30 25 36" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+  <rect x="29" y="14" width="6" height="8" rx="2" fill="#10B981"/>
+  <rect x="29" y="26" width="6" height="8" rx="2" fill="#8B5CF6"/>
+  <path d="M39 12 C43 18 43 30 39 36" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round"/>
+</svg>

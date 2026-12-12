@@ -1,0 +1,31 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circles for visual balance -->
+    <circle cx="20" cy="20" r="6" fill="#FF6B35" />
+    <circle cx="44" cy="44" r="6" fill="#4ECDC4" />
+
+    <!-- BMP representation (left side) -->
+    <g transform="translate(16, 16)">
+        <!-- BMP grid pattern -->
+        <rect x="0" y="0" width="8" height="8" fill="#6B7280" />
+        <rect x="8" y="0" width="8" height="8" fill="#9CA3AF" />
+        <rect x="0" y="8" width="8" height="8" fill="#9CA3AF" />
+        <rect x="8" y="8" width="8" height="8" fill="#6B7280" />
+    </g>
+
+    <!-- Arrow indicating conversion -->
+    <g transform="translate(32, 32)">
+        <path d="M-8 0 L8 0 M4 -4 L8 0 L4 4" stroke="#6B7280" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- PNG representation (right side) -->
+    <g transform="translate(40, 16)">
+        <!-- PNG with transparency (checkerboard pattern) -->
+        <rect x="0" y="0" width="8" height="8" fill="#4ECDC4" />
+        <rect x="8" y="0" width="8" height="8" fill="#6B7280" />
+        <rect x="0" y="8" width="8" height="8" fill="#6B7280" />
+        <rect x="8" y="8" width="8" height="8" fill="#4ECDC4" />
+        <!-- Alpha channel indicator -->
+        <circle cx="12" cy="4" r="2" fill="#E5E7EB" opacity="0.7" />
+    </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="gradSound" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#6366F1" />
+    </linearGradient>
+    <linearGradient id="gradSound2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#D946EF" />
+    </linearGradient>
+  </defs>
+
+  <!-- Left part of soundwave -->
+  <rect x="15" y="40" width="6" height="20" rx="3" fill="url(#gradSound)" />
+  <rect x="25" y="30" width="6" height="40" rx="3" fill="url(#gradSound)" />
+  <rect x="35" y="20" width="6" height="60" rx="3" fill="url(#gradSound)" />
+
+  <!-- Slicing scissor lines -->
+  <line x1="50" y1="15" x2="50" y2="85" stroke="#F59E0B" stroke-width="4" stroke-dasharray="6 4" stroke-linecap="round" />
+
+  <!-- Right part of soundwave -->
+  <rect x="59" y="20" width="6" height="60" rx="3" fill="url(#gradSound2)" />
+  <rect x="69" y="30" width="6" height="40" rx="3" fill="url(#gradSound2)" />
+  <rect x="79" y="40" width="6" height="20" rx="3" fill="url(#gradSound2)" />
+
+  <!-- Scissors icon overlay -->
+  <circle cx="43" cy="23" r="5" fill="none" stroke="#F59E0B" stroke-width="3" />
+  <circle cx="57" cy="23" r="5" fill="none" stroke="#F59E0B" stroke-width="3" />
+  <line x1="46" y1="27" x2="50" y2="35" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" />
+  <line x1="54" y1="27" x2="50" y2="35" stroke="#F59E0B" stroke-width="3" stroke-linecap="round" />
+</svg>

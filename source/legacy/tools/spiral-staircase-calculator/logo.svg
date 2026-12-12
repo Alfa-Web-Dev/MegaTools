@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <circle cx="100" cy="100" r="85" stroke="#2563eb" stroke-width="3" fill="none"/>
+  <circle cx="100" cy="100" r="20" stroke="#2563eb" stroke-width="3" fill="#dbeafe"/>
+  <circle cx="100" cy="100" r="5" fill="#2563eb"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(30 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(60 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(90 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(120 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(150 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(180 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(210 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(240 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(270 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(300 100 100)"/>
+  <path d="M100 15 L100 42" stroke="#2563eb" stroke-width="4" stroke-linecap="round" transform="rotate(330 100 100)"/>
+  <path d="M80 100 A20 20 0 0 1 120 100" stroke="#2563eb" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+  <text x="100" y="192" text-anchor="middle" fill="#6b7280" font-size="12" font-family="sans-serif">Spiral Staircase</text>
+</svg>

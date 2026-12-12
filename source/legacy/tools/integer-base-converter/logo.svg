@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="24" fill="#6366F1"/>
+  <text x="64" y="52" font-family="monospace" font-size="28" font-weight="bold" fill="white" text-anchor="middle">1010</text>
+  <text x="64" y="82" font-family="monospace" font-size="28" font-weight="bold" fill="#C7D2FE" text-anchor="middle">= A</text>
+  <path d="M8 64 L120 64" stroke="white" stroke-width="2" stroke-dasharray="4 4" opacity="0.4"/>
+  <path d="M110 56 L120 64 L110 72" stroke="#A5B4FC" stroke-width="3" fill="none"/>
+  <path d="M18 56 L8 64 L18 72" stroke="#A5B4FC" stroke-width="3" fill="none"/>
+</svg>

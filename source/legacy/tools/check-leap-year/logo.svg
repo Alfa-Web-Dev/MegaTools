@@ -1,0 +1,50 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Calendar background -->
+    <rect x="8" y="8" width="48" height="48" rx="4" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" />
+
+    <!-- Calendar header -->
+    <rect x="8" y="8" width="48" height="12" rx="4" fill="#3b82f6" />
+    <text x="32" y="17" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">2024</text>
+
+    <!-- Calendar grid lines -->
+    <line x1="20" y1="20" x2="44" y2="20" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="20" y1="24" x2="44" y2="24" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="20" y1="28" x2="44" y2="28" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="20" y1="32" x2="44" y2="32" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="20" y1="36" x2="44" y2="36" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="20" y1="40" x2="44" y2="40" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="20" y1="44" x2="44" y2="44" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="20" y1="48" x2="44" y2="48" stroke="#e5e7eb" stroke-width="1" />
+
+    <!-- Vertical grid lines -->
+    <line x1="24" y1="20" x2="24" y2="52" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="28" y1="20" x2="28" y2="52" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="32" y1="20" x2="32" y2="52" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="36" y1="20" x2="36" y2="52" stroke="#e5e7eb" stroke-width="1" />
+    <line x1="40" y1="20" x2="40" y2="52" stroke="#e5e7eb" stroke-width="1" />
+
+    <!-- February 29th highlight (leap year indicator) -->
+    <rect x="20" y="22" width="4" height="4" fill="#10b981" rx="1" />
+    <text x="22" y="25" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="4" font-weight="bold">29</text>
+
+    <!-- Regular February days -->
+    <text x="26" y="25" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif"
+        font-size="4">28</text>
+    <text x="30" y="25" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif"
+        font-size="4">27</text>
+    <text x="34" y="25" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif"
+        font-size="4">26</text>
+    <text x="38" y="25" text-anchor="middle" fill="#374151" font-family="Arial, sans-serif"
+        font-size="4">25</text>
+
+    <!-- Check mark icon -->
+    <circle cx="48" cy="16" r="6" fill="#10b981" />
+    <path d="M45 16 L47 18 L51 14" stroke="white" stroke-width="2" stroke-linecap="round"
+        stroke-linejoin="round" fill="none" />
+
+    <!-- Leap year indicator -->
+    <text x="32" y="42" text-anchor="middle" fill="#10b981" font-family="Arial, sans-serif"
+        font-size="6" font-weight="bold">LEAP YEAR</text>
+</svg>

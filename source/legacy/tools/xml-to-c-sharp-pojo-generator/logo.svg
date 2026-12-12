@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="XML to C Sharp logo">
+    <rect width="512" height="512" rx="64" fill="#fdf4ff"/>
+    <path d="M120 376V136l136 120-136 120zm176-240h176v64H296zm0 136h176v64H296z" fill="#4f46e5"/>
+    <text x="256" y="420" font-size="112" font-family="ui-monospace,monospace" font-weight="700" fill="#0f766e" text-anchor="middle">C#</text>
+</svg>

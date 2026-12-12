@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+    <!-- Grid/Axes -->
+    <line x1="12" y1="52" x2="54" y2="52" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" />
+    <line x1="12" y1="10" x2="12" y2="52" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" />
+    
+    <!-- Systematic Risk (Beta) indicator line -->
+    <line x1="12" y1="52" x2="48" y2="16" stroke="#2563eb" stroke-width="4" stroke-linecap="round" />
+    
+    <!-- Return Point (rp) -->
+    <circle cx="48" cy="16" r="6" fill="#10b981" />
+    
+    <!-- Volatility Waves (Systematic Risk) -->
+    <path d="M 12 52 Q 20 40, 28 48 T 44 26" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="4,4" />
+</svg>

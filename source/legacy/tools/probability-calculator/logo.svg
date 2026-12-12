@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <circle cx="38" cy="45" r="25" fill="#4F46E5" opacity="0.25"/>
+  <circle cx="62" cy="45" r="25" fill="#7C3AED" opacity="0.25"/>
+  <text x="38" y="50" text-anchor="middle" fill="#4F46E5" font-size="10" font-family="Arial" font-weight="bold">A</text>
+  <text x="62" y="50" text-anchor="middle" fill="#7C3AED" font-size="10" font-family="Arial" font-weight="bold">B</text>
+  <text x="50" y="50" text-anchor="middle" fill="#EC4899" font-size="8" font-family="Arial" font-weight="bold">&#x2229;</text>
+  <text x="50" y="85" text-anchor="middle" fill="#6B7280" font-size="9" font-family="Arial">P(A&#x222A;B)</text>
+</svg>

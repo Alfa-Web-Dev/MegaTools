@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" color="#ec4899">
+  <!-- 2D Cantor Dust Corners Subdivision -->
+  <!-- Top-Left Corners -->
+  <rect x="12" y="12" width="8" height="8" fill="#ec4899" />
+  <rect x="26" y="12" width="8" height="8" fill="#ec4899" />
+  <rect x="12" y="26" width="8" height="8" fill="#ec4899" />
+  <rect x="26" y="26" width="8" height="8" fill="#ec4899" />
+  
+  <!-- Top-Right Corners -->
+  <rect x="66" y="12" width="8" height="8" fill="#ec4899" />
+  <rect x="80" y="12" width="8" height="8" fill="#ec4899" />
+  <rect x="66" y="26" width="8" height="8" fill="#ec4899" />
+  <rect x="80" y="26" width="8" height="8" fill="#ec4899" />
+  
+  <!-- Bottom-Left Corners -->
+  <rect x="12" y="66" width="8" height="8" fill="#ec4899" />
+  <rect x="26" y="66" width="8" height="8" fill="#ec4899" />
+  <rect x="12" y="80" width="8" height="8" fill="#ec4899" />
+  <rect x="26" y="80" width="8" height="8" fill="#ec4899" />
+  
+  <!-- Bottom-Right Corners -->
+  <rect x="66" y="66" width="8" height="8" fill="#ec4899" />
+  <rect x="80" y="66" width="8" height="8" fill="#ec4899" />
+  <rect x="66" y="80" width="8" height="8" fill="#ec4899" />
+  <rect x="80" y="80" width="8" height="8" fill="#ec4899" />
+</svg>

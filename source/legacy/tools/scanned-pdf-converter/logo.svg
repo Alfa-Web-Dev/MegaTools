@@ -1,0 +1,10 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="32" cy="32" r="32" fill="#f3f4f6" />
+    <rect x="12" y="10" width="40" height="44" rx="3" fill="#f59e0b" stroke="#d97706" stroke-width="1.5" />
+    <path d="M14 16 C14 14 15 13 17 13 L47 13 C49 13 50 14 50 16 L50 52 C50 54 49 55 47 55 L17 55 C15 55 14 54 14 52 Z" fill="none" stroke="#d97706" stroke-width="1.5" />
+    <line x1="20" y1="22" x2="44" y2="22" stroke="#d97706" stroke-width="1" opacity="0.5" />
+    <line x1="20" y1="26" x2="38" y2="26" stroke="#d97706" stroke-width="1" opacity="0.5" />
+    <line x1="20" y1="30" x2="42" y2="30" stroke="#d97706" stroke-width="1" opacity="0.5" />
+    <rect x="20" y="37" width="24" height="12" rx="1" fill="#fef3c7" stroke="#d97706" stroke-width="1" />
+    <text x="32" y="45" font-family="Arial, sans-serif" font-size="5" font-weight="bold" fill="#d97706" text-anchor="middle">SCAN</text>
+</svg>

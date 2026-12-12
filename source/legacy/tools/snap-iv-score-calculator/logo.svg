@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <circle cx="24" cy="24" r="22" fill="#EEF2FF" stroke="#6366F1" stroke-width="2" />
+  
+  <!-- Clipboard base -->
+  <rect x="13" y="11" width="22" height="28" rx="3" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5" />
+  <rect x="19" y="8" width="10" height="5" rx="1.5" fill="#C7D2FE" stroke="#4F46E5" stroke-width="1.2" />
+  
+  <!-- Checklist items with checkmarks and attention dots -->
+  <circle cx="18" cy="19" r="2" fill="#10B981" />
+  <line x1="23" y1="19" x2="31" y2="19" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round" />
+  
+  <circle cx="18" cy="25" r="2" fill="#F59E0B" />
+  <line x1="23" y1="25" x2="31" y2="25" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round" />
+  
+  <circle cx="18" cy="31" r="2" fill="#6366F1" />
+  <line x1="23" y1="31" x2="29" y2="31" stroke="#9CA3AF" stroke-width="1.5" stroke-linecap="round" />
+</svg>

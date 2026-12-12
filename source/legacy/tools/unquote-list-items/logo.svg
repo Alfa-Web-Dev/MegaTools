@@ -1,0 +1,12 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <line x1="26" y1="18" x2="50" y2="18" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="26" y1="32" x2="52" y2="32" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="26" y1="46" x2="48" y2="46" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M11 18 C11 13, 14 12, 15 14 L15 20" stroke="#EF4444" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3"/>
+  <path d="M17 18 C17 13, 20 12, 21 14 L21 20" stroke="#EF4444" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3"/>
+  <path d="M11 32 C11 27, 14 26, 15 28 L15 34" stroke="#EF4444" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3"/>
+  <path d="M17 32 C17 27, 20 26, 21 28 L21 34" stroke="#EF4444" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3"/>
+  <path d="M11 46 C11 41, 14 40, 15 42 L15 48" stroke="#EF4444" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3"/>
+  <path d="M17 46 C17 41, 20 40, 21 42 L21 48" stroke="#EF4444" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.3"/>
+  <line x1="6" y1="8" x2="24" y2="56" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

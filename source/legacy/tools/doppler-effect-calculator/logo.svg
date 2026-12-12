@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="16" cy="32" r="4" fill="#4F46E5"/>
+  <circle cx="48" cy="32" r="4" fill="#EF4444"/>
+  <path d="M20 32 Q28 20 36 28 Q44 36 48 32" stroke="#4F46E5" stroke-width="2" fill="none" stroke-dasharray="3,2"/>
+  <path d="M20 32 Q28 44 36 36 Q44 28 48 32" stroke="#EF4444" stroke-width="2" fill="none" stroke-dasharray="3,2"/>
+  <path d="M24 16 L16 20 L24 24" stroke="#4F46E5" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 40 L48 36 L40 32" stroke="#EF4444" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="16" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="6" fill="#4F46E5">Source</text>
+  <text x="48" y="48" text-anchor="middle" font-family="Arial,sans-serif" font-size="6" fill="#EF4444">Observer</text>
+</svg>

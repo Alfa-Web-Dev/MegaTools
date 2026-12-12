@@ -1,0 +1,29 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#1a1a2e" stroke="#16213e" stroke-width="2" />
+
+    <!-- Horns -->
+    <path d="M20 20 L24 12 L28 20" stroke="#8b5cf6" stroke-width="3" fill="none"
+        stroke-linecap="round" />
+    <path d="M44 20 L40 12 L36 20" stroke="#8b5cf6" stroke-width="3" fill="none"
+        stroke-linecap="round" />
+
+    <!-- Face outline -->
+    <circle cx="32" cy="32" r="12" fill="#2d1b69" stroke="#8b5cf6" stroke-width="2" />
+
+    <!-- Eyes -->
+    <circle cx="28" cy="28" r="2" fill="#ff6b6b" />
+    <circle cx="36" cy="28" r="2" fill="#ff6b6b" />
+
+    <!-- Nose -->
+    <path d="M32 30 L30 34 L34 34 Z" fill="#8b5cf6" />
+
+    <!-- Mouth -->
+    <path d="M28 36 Q32 40 36 36" stroke="#8b5cf6" stroke-width="2" fill="none"
+        stroke-linecap="round" />
+
+    <!-- Decorative elements -->
+    <circle cx="16" cy="48" r="3" fill="#8b5cf6" opacity="0.6" />
+    <circle cx="48" cy="48" r="3" fill="#8b5cf6" opacity="0.6" />
+    <circle cx="32" cy="52" r="2" fill="#8b5cf6" opacity="0.4" />
+</svg>

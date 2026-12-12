@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" fill="none">
+  <!-- Circle container -->
+  <circle cx="60" cy="60" r="50" stroke="#0284C7" stroke-width="3" fill="#F0F9FF"/>
+  
+  <!-- Snowflake structure -->
+  <g stroke="#0284C7" stroke-width="3" stroke-linecap="round">
+    <!-- Vertical line -->
+    <line x1="60" y1="25" x2="60" y2="75"/>
+    <path d="M54 35 L60 29 L66 35"/>
+    <path d="M54 65 L60 71 L66 65"/>
+    
+    <!-- Diagonal 1 -->
+    <line x1="38" y1="38" x2="82" y2="82"/>
+    <path d="M42 50 L42 42 L50 42"/>
+    <path d="M78 70 L78 78 L70 78"/>
+    
+    <!-- Diagonal 2 -->
+    <line x1="38" y1="82" x2="82" y2="38"/>
+    <path d="M42 70 L42 78 L50 78"/>
+    <path d="M78 50 L78 42 L70 42"/>
+  </g>
+  
+  <!-- Water droplets at the bottom to represent melting -->
+  <path d="M52 95 C52 91.5 54 87 60 81 C66 87 68 91.5 68 95 C68 98.3 64.5 101 60 101 C55.5 101 52 98.3 52 95 Z" fill="#0284C7"/>
+  <path d="M38 90 C38 87.5 39.5 84 44 80 C48.5 84 50 87.5 50 90 C50 92.2 47.3 94 44 94 C40.7 94 38 92.2 38 90 Z" fill="#0284C7" opacity="0.6"/>
+  <path d="M70 90 C70 87.5 71.5 84 76 80 C80.5 84 82 87.5 82 90 C82 92.2 79.3 94 76 94 C72.7 94 70 92.2 70 90 Z" fill="#0284C7" opacity="0.6"/>
+</svg>

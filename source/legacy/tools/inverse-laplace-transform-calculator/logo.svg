@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="16" fill="#4F46E5"/>
+  <text x="50" y="38" text-anchor="middle" font-family="serif" font-size="28" fill="white" font-style="italic">L</text>
+  <text x="52" y="50" font-family="sans-serif" font-size="10" fill="#C7D2FE">-1</text>
+  <text x="50" y="72" text-anchor="middle" font-family="serif" font-size="16" fill="#E0E7FF">{F(s)}</text>
+  <path d="M20 85 Q35 75, 50 85 Q65 95, 80 85" stroke="#A5B4FC" stroke-width="2" fill="none"/>
+  <path d="M30 90 L35 80 M70 90 L65 80" stroke="#A5B4FC" stroke-width="1.5"/>
+</svg>

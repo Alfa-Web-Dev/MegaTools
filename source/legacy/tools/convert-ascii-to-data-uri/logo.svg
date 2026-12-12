@@ -1,0 +1,21 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background document -->
+    <rect x="8" y="4" width="48" height="56" rx="2" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" />
+    
+    <!-- ASCII text lines -->
+    <line x1="16" y1="12" x2="48" y2="12" stroke="#374151" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="16" x2="48" y2="16" stroke="#374151" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="20" x2="48" y2="20" stroke="#374151" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="24" x2="48" y2="24" stroke="#374151" stroke-width="1.5" stroke-linecap="round" />
+    
+    <!-- Data URI arrow/transformation -->
+    <path d="M32 32 L40 32 L40 28 L44 32 L40 36 L40 32 Z" fill="#3b82f6" />
+    
+    <!-- Data URI format indicator -->
+    <rect x="12" y="40" width="40" height="16" rx="2" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1" />
+    <text x="16" y="50" font-family="monospace" font-size="8" fill="#6b7280">data:</text>
+    <text x="16" y="52" font-family="monospace" font-size="6" fill="#9ca3af">text/plain,</text>
+    
+    <!-- ASCII character codes -->
+    <text x="16" y="8" font-family="monospace" font-size="6" fill="#9ca3af">ASCII</text>
+</svg>

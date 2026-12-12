@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <rect width="48" height="48" rx="12" fill="#FFFBEB"/>
+  <!-- Shield outline -->
+  <path d="M24 7 L36 12 C36 24, 30 35, 24 39 C18 35, 12 24, 12 12 Z" fill="#FDE68A" opacity="0.4" stroke="#D97706" stroke-width="2"/>
+  <!-- Cardiac waveform -->
+  <path d="M16 23 L20 23 L22 18 L24 28 L26 21 L28 25 L32 25" fill="none" stroke="#D97706" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Assessment / warning tick marks -->
+  <circle cx="24" cy="33" r="2" fill="#D97706"/>
+</svg>

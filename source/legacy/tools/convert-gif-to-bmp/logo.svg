@@ -1,0 +1,45 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circles for visual balance -->
+    <circle cx="20" cy="20" r="6" fill="#FF6B6B" />
+    <circle cx="44" cy="44" r="6" fill="#00D4AA" />
+
+    <!-- GIF representation (left side) -->
+    <g transform="translate(16, 16)">
+        <!-- GIF logo-like shape -->
+        <rect x="0" y="0" width="16" height="16" rx="3" fill="#FF6B6B" />
+        <rect x="2" y="2" width="12" height="12" rx="2" fill="white" />
+        <!-- GIF text representation -->
+        <text x="8" y="6" font-family="Arial, sans-serif" font-size="6" font-weight="bold"
+            text-anchor="middle" fill="#FF6B6B">GIF</text>
+        <!-- Color palette representation -->
+        <rect x="4" y="8" width="2" height="2" fill="#FF6B6B" />
+        <rect x="7" y="8" width="2" height="2" fill="#4ECDC4" />
+        <rect x="10" y="8" width="2" height="2" fill="#45B7D1" />
+        <rect x="4" y="11" width="2" height="2" fill="#96CEB4" />
+        <rect x="7" y="11" width="2" height="2" fill="#FFEAA7" />
+        <rect x="10" y="11" width="2" height="2" fill="#DDA0DD" />
+    </g>
+
+    <!-- Arrow indicating conversion -->
+    <g transform="translate(32, 32)">
+        <path d="M-8 0 L8 0 M4 -4 L8 0 L4 4" stroke="#6B7280" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- BMP representation (right side) -->
+    <g transform="translate(40, 16)">
+        <!-- BMP logo-like shape -->
+        <rect x="0" y="0" width="16" height="16" rx="3" fill="#00D4AA" />
+        <rect x="2" y="2" width="12" height="12" rx="2" fill="white" />
+        <!-- BMP grid pattern -->
+        <rect x="4" y="4" width="2" height="2" fill="#00D4AA" />
+        <rect x="7" y="4" width="2" height="2" fill="#00D4AA" />
+        <rect x="10" y="4" width="2" height="2" fill="#00D4AA" />
+        <rect x="4" y="7" width="2" height="2" fill="#00D4AA" />
+        <rect x="7" y="7" width="2" height="2" fill="#00D4AA" />
+        <rect x="10" y="7" width="2" height="2" fill="#00D4AA" />
+        <rect x="4" y="10" width="2" height="2" fill="#00D4AA" />
+        <rect x="7" y="10" width="2" height="2" fill="#00D4AA" />
+        <rect x="10" y="10" width="2" height="2" fill="#00D4AA" />
+    </g>
+</svg>

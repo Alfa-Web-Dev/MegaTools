@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect x="6" y="10" width="88" height="80" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-width="2"/>
+  <line x1="6" y1="30" x2="94" y2="30" stroke="#4F46E5" stroke-width="1.5"/>
+  <line x1="50" y1="10" x2="50" y2="90" stroke="#C7D2FE" stroke-width="1"/>
+  <line x1="6" y1="48" x2="94" y2="48" stroke="#E5E7EB" stroke-width="1"/>
+  <line x1="6" y1="66" x2="94" y2="66" stroke="#E5E7EB" stroke-width="1"/>
+  <text x="28" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#4F46E5">12 mo</text>
+  <text x="72" y="24" text-anchor="middle" font-family="Arial, sans-serif" font-size="8" font-weight="bold" fill="#4F46E5">24 mo</text>
+  <text x="28" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#6B7280">$430</text>
+  <text x="72" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#6B7280">$221</text>
+  <text x="28" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#6B7280">$859</text>
+  <text x="72" y="61" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" fill="#6B7280">$443</text>
+  <text x="15" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#9CA3AF">$10k</text>
+  <text x="40" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#9CA3AF">$15k</text>
+  <text x="65" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#9CA3AF">$20k</text>
+  <text x="87" y="80" text-anchor="middle" font-family="Arial, sans-serif" font-size="6" fill="#9CA3AF">$25k</text>
+</svg>

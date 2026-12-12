@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="XML to Dart logo">
+    <rect width="512" height="512" rx="64" fill="#f0f9ff"/>
+    <text x="156" y="288" font-size="100" font-family="ui-monospace,monospace" font-weight="700" fill="#0d3b66" text-anchor="middle">&lt;/&gt;</text>
+    <path d="M236 232 L284 232 L284 216 L336 256 L284 296 L284 280 L236 280 Z" fill="#1e293b"/>
+    <text x="408" y="298" font-size="96" font-family="ui-monospace,monospace" font-weight="700" fill="#0ea5e9" text-anchor="middle">{ }</text>
+    <rect x="80" y="360" width="352" height="56" rx="14" fill="#0ea5e9"/>
+    <text x="256" y="400" font-size="36" font-family="ui-monospace,monospace" font-weight="700" fill="#ffffff" text-anchor="middle">DART</text>
+</svg>

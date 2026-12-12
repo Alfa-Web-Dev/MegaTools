@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="64" height="64" fill="none">
+  <!-- People Profiles (Workforce) -->
+  <circle cx="8" cy="9" r="3" fill="#0284C7"/>
+  <path d="M3 17a5 5 0 0 1 10 0" fill="#E0F2FE" stroke="#0284C7" stroke-width="2" stroke-linecap="round"/>
+  
+  <circle cx="17" cy="11" r="2.5" fill="#10B981"/>
+  <path d="M13 18a4 4 0 0 1 8 0" fill="#D1FAE5" stroke="#10B981" stroke-width="1.5" stroke-linecap="round"/>
+  
+  <!-- Turnover Arrow -->
+  <path d="M14 4a6 6 0 1 1-8 5.7" stroke="#EF4444" stroke-width="2" stroke-linecap="round"/>
+  <path d="M11 2l3 2-3 2" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="fourZeroOneKGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <!-- Background rect -->
+  <rect width="100" height="100" rx="20" fill="url(#fourZeroOneKGrad)" />
+  <!-- Nested circle representing protection/nurturing -->
+  <circle cx="50" cy="50" r="34" fill="#ffffff" opacity="0.15" />
+  <!-- Coin Stack Graphic -->
+  <ellipse cx="40" cy="68" rx="14" ry="5" fill="#ffffff" />
+  <path d="M26,68 L26,74 C26,76.5 32,79 40,79 C48,79 54,76.5 54,74 L54,68 Z" fill="#ffffff" opacity="0.8" />
+  <path d="M26,60 L26,66 C26,68.5 32,71 40,71 C48,71 54,68.5 54,66 L54,60 Z" fill="#ffffff" opacity="0.6" />
+  <!-- Growing plant/growth line graphic -->
+  <path d="M50,75 L62,50 L70,54 L82,34" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <polygon points="82,34 76,34 82,40" fill="#ffffff" />
+  <!-- The text "401k" centered inside the circle -->
+  <text x="50" y="52" font-family="Arial, Helvetica, sans-serif" font-weight="extrabold" font-size="18" fill="#ffffff" text-anchor="middle">401k</text>
+</svg>

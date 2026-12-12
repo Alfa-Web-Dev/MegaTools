@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- CSS text on the left -->
+    <text x="8" y="32" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#1572B6">CSS</text>
+    
+    <!-- Arrow pointing right -->
+    <path d="M28 32 L36 32" stroke="#6B7280" stroke-width="2" stroke-linecap="round" />
+    <path d="M34 28 L36 32 L34 36" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    
+    <!-- SASS brackets on the right -->
+    <text x="40" y="32" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#CF649A">SASS</text>
+</svg>

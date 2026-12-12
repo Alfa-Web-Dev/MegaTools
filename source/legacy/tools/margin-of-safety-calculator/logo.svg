@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#10b981"/>
+  <!-- Shield icon for Safety -->
+  <path d="M32 14 L46 20 V34 C46 44 32 50 32 50 C32 50 18 44 18 34 V20 Z" fill="#ffffff" opacity="0.9"/>
+  <!-- Checkmark inside shield -->
+  <path d="M26 32 L30 36 L38 28" stroke="#10b981" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

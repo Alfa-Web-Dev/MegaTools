@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="rayGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#F8FAFC"/>
+  <rect x="6" y="6" width="116" height="116" rx="22" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+  
+  <!-- Right Angle Corner Frame -->
+  <line x1="28" y1="100" x2="100" y2="100" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  <line x1="28" y1="100" x2="28" y2="28" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+  
+  <!-- Right angle square marker -->
+  <polyline points="28,84 44,84 44,100" fill="none" stroke="#94A3B8" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Dividing Ray (Complementary Ray) -->
+  <line x1="28" y1="100" x2="88" y2="40" stroke="url(#rayGrad)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="88" cy="40" r="4" fill="#3B82F6"/>
+  <circle cx="28" cy="100" r="5" fill="#4F46E5"/>
+
+  <!-- Lower Angle Alpha Arc -->
+  <path d="M 68,100 A 40 40 0 0 0 56,72" fill="none" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round"/>
+  
+  <!-- Upper Angle Beta Arc -->
+  <path d="M 56,72 A 40 40 0 0 0 28,60" fill="none" stroke="#10B981" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#F0FDF4" />
+  <!-- Coin Stack 1 -->
+  <ellipse cx="24" cy="24" rx="12" ry="5" fill="#2563EB" />
+  <path d="M12 24V32C12 34.8 17.4 37 24 37C30.6 37 36 34.8 36 32V24" fill="#3B82F6" />
+  <ellipse cx="24" cy="32" rx="12" ry="5" fill="#60A5FA" opacity="0.6" />
+  <path d="M12 32V40C12 42.8 17.4 45 24 45C30.6 45 36 42.8 36 40V32" fill="#2563EB" />
+  <ellipse cx="24" cy="40" rx="12" ry="5" fill="#93C5FD" />
+  <!-- Larger Money Supply Coin 2 -->
+  <ellipse cx="40" cy="34" rx="12" ry="5" fill="#16A34A" />
+  <path d="M28 34V44C28 46.8 33.4 49 40 49C46.6 49 52 46.8 52 44V34" fill="#22C55E" />
+  <ellipse cx="40" cy="44" rx="12" ry="5" fill="#4ADE80" />
+</svg>

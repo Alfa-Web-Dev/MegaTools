@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- Scroll/Book representation -->
+    <rect x="12" y="8" width="40" height="48" rx="2" fill="#F7E7CE" stroke="#D4A574" stroke-width="2"/>
+    
+    <!-- Text lines on scroll -->
+    <line x1="18" y1="18" x2="46" y2="18" stroke="#8B7355" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="18" y1="26" x2="42" y2="26" stroke="#8B7355" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="18" y1="34" x2="44" y2="34" stroke="#8B7355" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="18" y1="42" x2="40" y2="42" stroke="#8B7355" stroke-width="1.5" stroke-linecap="round"/>
+    
+    <!-- Wisdom symbol (lightbulb or star) -->
+    <path d="M32 48 L30 52 L28 50 L26 54 L32 50 L38 54 L36 50 L34 52 Z" fill="#FFD700" stroke="#FFA500" stroke-width="1"/>
+    
+    <!-- Quote marks -->
+    <text x="16" y="16" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#8B7355">"</text>
+    <text x="48" y="48" font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="#8B7355">"</text>
+</svg>

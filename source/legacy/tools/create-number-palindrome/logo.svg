@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#8B5CF6" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Palindrome example: 121 -->
+    <text x="16" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#8B5CF6">121</text>
+
+    <!-- Arrow pointing to palindrome -->
+    <path d="M32 20 L40 20 L40 16 L44 20 L40 24 L40 20 Z" fill="#8B5CF6" />
+
+    <!-- Palindrome representation -->
+    <text x="48" y="20" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#8B5CF6">121</text>
+
+    <!-- Mirror effect -->
+    <path d="M32 28 L40 28" stroke="#8B5CF6" stroke-width="2" />
+    <circle cx="36" cy="28" r="2" fill="#8B5CF6" />
+
+    <!-- More examples -->
+    <text x="16" y="40" font-family="Arial, sans-serif" font-size="8" fill="#8B5CF6">1331</text>
+    <text x="32" y="40" font-family="Arial, sans-serif" font-size="8" fill="#8B5CF6">→</text>
+    <text x="48" y="40" font-family="Arial, sans-serif" font-size="8" fill="#8B5CF6">1331</text>
+
+    <!-- Base indicator -->
+    <text x="16" y="52" font-family="Arial, sans-serif" font-size="6" fill="#8B5CF6">Palindrome</text>
+</svg>

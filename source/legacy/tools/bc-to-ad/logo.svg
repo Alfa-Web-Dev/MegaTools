@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="20" fill="#FEF3C7"/>
+  <g transform="translate(14, 20)">
+    <!-- Timeline line -->
+    <line x1="0" y1="48" x2="100" y2="48" stroke="#D97706" stroke-width="3" stroke-dasharray="4,4"/>
+    <!-- BC pill -->
+    <rect x="0" y="10" width="48" height="36" rx="6" fill="#F59E0B"/>
+    <text x="24" y="34" font-family="serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">BC</text>
+    <!-- AD pill -->
+    <rect x="52" y="10" width="48" height="36" rx="6" fill="#10B981"/>
+    <text x="76" y="34" font-family="serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">AD</text>
+    <!-- Arrow between -->
+    <path d="M8 60 L50 70 L92 60" stroke="#D97706" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+    <defs>
+      <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+        <polygon points="0 0, 10 3.5, 0 7" fill="#D97706"/>
+      </marker>
+    </defs>
+    <text x="50" y="88" font-family="sans-serif" font-size="14" fill="#92400E" text-anchor="middle">Years Apart</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="food-title">
+  <title id="food-title">Cooking pot, chef hat, wooden spoon and fresh herbs</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <path d="M22 35V24C6 22 10 5 23 10C28 1 42 4 44 13C56 7 64 24 49 28V36Z" fill="#FFFBEB" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M24 24L26 33M35 20V33M46 26L44 33" stroke="#E9D4B0" stroke-width="2"/>
+  <rect x="21" y="32" width="29" height="8" rx="2" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <g transform="rotate(24 73 49)">
+    <path d="M70 29H76V72C76 77 70 77 70 72Z" fill="#D6A450" stroke="#92400E" stroke-width="2"/>
+    <ellipse cx="73" cy="21" rx="8" ry="13" fill="#E9B66D" stroke="#92400E" stroke-width="2"/>
+    <path d="M71 14C67 18 68 24 70 27" stroke="#FFF2D9" stroke-width="2"/>
+  </g>
+  <path d="M14 53H10C3 53 3 66 13 66H17M70 53H76C86 53 86 66 73 66H70" stroke="#123C44" stroke-width="5"/>
+  <path d="M14 48H72V72C72 82 64 87 43 87C23 87 14 82 14 72Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M19 57V72C19 78 27 81 35 81" stroke="#5EEAD4" stroke-width="2.5"/>
+  <path d="M10 48C10 42 76 42 76 48C76 54 10 54 10 48Z" fill="#D1FAE5" stroke="#115E59" stroke-width="2"/>
+  <path d="M34 44V40C34 36 52 36 52 40V44" fill="#334E68" stroke="#123C44" stroke-width="2"/>
+  <path d="M57 32C52 26 61 23 57 17" stroke="#94A3B8" stroke-width="2"/>
+  <path d="M70 85C64 76 65 68 71 63C78 69 78 77 70 85Z" fill="#4ADE80" stroke="#0F766E" stroke-width="2"/>
+  <path d="M71 85C73 71 84 67 91 69C90 81 82 87 71 85Z" fill="#A7F3D0" stroke="#0F766E" stroke-width="2"/>
+  <path d="M69 89L71 73M73 84L84 75" stroke="#0F766E" stroke-width="2"/>
+</svg>

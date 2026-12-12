@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="sustainability-title">
+  <title id="sustainability-title">Green planet, solar panel and renewable energy</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <circle cx="42" cy="37" r="30" fill="#38BDF8" stroke="#075985" stroke-width="2"/>
+  <path d="M28 11L32 20L24 26L27 35L16 39L13 31M48 8L43 20L49 27L61 25L69 33M35 36L49 31L58 39L54 51L46 55L41 65L33 58L35 47L28 43Z" fill="#A7F3D0" stroke="#0F766E" stroke-width="2"/>
+  <path d="M20 18C14 28 15 36 17 40" stroke="#E0F2FE" stroke-width="2"/>
+  <path d="M72 19V65M59 65H85M71 20L59 9C54 4 53 9 57 14L68 23M73 20L87 12C93 8 93 14 87 17L75 23M72 23L70 38C70 45 65 44 66 37L69 23" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <circle cx="72" cy="22" r="3" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M28 83V73M58 83V73M23 86H33M53 86H63" stroke="#123C44" stroke-width="3"/>
+  <path d="M21 56H63L69 77H14Z" fill="#334E68" stroke="#123C44" stroke-width="2"/>
+  <path d="M24 60H59L63 72H20Z" fill="#38BDF8" stroke="#BAE6FD" stroke-width="1.5"/>
+  <path d="M27 61L25 71M37 61V71M47 61L49 71M22 66H61" stroke="#BAE6FD" stroke-width="1.5"/>
+  <path d="M75 84C62 81 62 67 64 61C79 62 86 72 75 84Z" fill="#34D399" stroke="#0F766E" stroke-width="2"/>
+  <path d="M76 84C88 84 92 75 91 67C80 67 74 74 76 84Z" fill="#A3E635" stroke="#3F6212" stroke-width="2"/>
+  <path d="M78 89L71 72M78 84L85 75" stroke="#0F766E" stroke-width="2"/>
+</svg>

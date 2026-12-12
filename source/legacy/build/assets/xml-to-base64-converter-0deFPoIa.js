@@ -1,0 +1,7 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./react-toastify.esm-DkPqw72L.js";import{t as i}from"./Textarea-D63d2z2u.js";import{n as a,r as o,t as s}from"./Right-BAFGYpFE.js";import{t as c}from"./RenderTool-CqGg35qI.js";var l=e(t(),1),u=n();function d(e){let t=``,n=32768;for(let r=0;r<e.length;r+=n){let i=e.subarray(r,r+n);t+=String.fromCharCode(...i)}return btoa(t)}function f(){let[e,t]=(0,l.useState)(``),[n,c]=(0,l.useState)(``),[f,p]=(0,l.useState)(``);return(0,l.useEffect)(()=>{if(!e.trim())c(``),p(``);else try{let t=d(new TextEncoder().encode(e));c(t),p(``)}catch(e){console.error(e),c(``),p(`Failed to encode input as Base64.`),r.error(`Base64 encoding failed`)}},[e]),(0,u.jsxs)(o,{children:[(0,u.jsx)(a,{children:(0,u.jsx)(i,{label:`XML Input`,value:e,onChange:e=>t(e.target.value),rows:18,placeholder:`<note><to>User</to><from>Tool</from><body>Hello</body></note>`,showClearButton:!0,showFileUploadButton:!0,language:`text`,downloadFileName:`input.xml`,sample:`<?xml version="1.0" encoding="UTF-8"?>
+<note>
+  <to>User</to>
+  <from>onlineminitools.com</from>
+  <body>Hello XML</body>
+</note>
+`})}),(0,u.jsxs)(s,{children:[(0,u.jsx)(i,{label:`Base64 Output`,value:n,readOnly:!0,rows:18,showCopyButton:!0,showDownloadButton:!0,showClearButton:!0,placeholder:`Base64 will appear here...`}),f?(0,u.jsx)(`div`,{className:`mt-4 rounded-md border border-red-200 bg-red-50 p-3 text-sm text-red-800`,children:f}):null]})]})}c(f);

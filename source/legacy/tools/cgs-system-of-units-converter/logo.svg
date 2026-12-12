@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="24" fill="#E3F2FD"/>
+  <circle cx="64" cy="50" r="22" fill="#42A5F5" fill-opacity="0.12" stroke="#42A5F5" stroke-width="2.5"/>
+  <text x="64" y="56" text-anchor="middle" font-size="12" fill="#42A5F5" font-family="Arial" font-weight="bold">CGS</text>
+  <text x="42" y="82" text-anchor="middle" font-size="9" fill="#666" font-family="Arial">cm</text>
+  <text x="64" y="90" text-anchor="middle" font-size="9" fill="#666" font-family="Arial">g</text>
+  <text x="86" y="82" text-anchor="middle" font-size="9" fill="#666" font-family="Arial">s</text>
+  <line x1="28" y1="102" x2="100" y2="102" stroke="#90CAF9" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="64" y="116" text-anchor="middle" font-size="8" fill="#90CAF9" font-family="Arial">SI ↔ CGS</text>
+</svg>

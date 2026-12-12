@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#E8F4F8" stroke="#4A90E2" stroke-width="2"/>
+    
+    <!-- Network nodes -->
+    <circle cx="20" cy="20" r="4" fill="#4A90E2"/>
+    <circle cx="44" cy="20" r="4" fill="#4A90E2"/>
+    <circle cx="20" cy="44" r="4" fill="#4A90E2"/>
+    <circle cx="44" cy="44" r="4" fill="#4A90E2"/>
+    <circle cx="32" cy="32" r="5" fill="#FF6B35"/>
+    
+    <!-- Network connections -->
+    <line x1="20" y1="20" x2="32" y2="32" stroke="#4A90E2" stroke-width="2"/>
+    <line x1="44" y1="20" x2="32" y2="32" stroke="#4A90E2" stroke-width="2"/>
+    <line x1="20" y1="44" x2="32" y2="32" stroke="#4A90E2" stroke-width="2"/>
+    <line x1="44" y1="44" x2="32" y2="32" stroke="#4A90E2" stroke-width="2"/>
+    
+    <!-- CIDR text -->
+    <text x="32" y="58" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="#4CAF50" text-anchor="middle">CIDR</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="6" y="6" width="52" height="52" rx="6" stroke="#3B82F6" stroke-width="2" fill="none"/>
+  <rect x="12" y="14" width="16" height="8" rx="2" fill="#22C55E" opacity="0.2"/>
+  <rect x="36" y="14" width="16" height="8" rx="2" fill="#EF4444" opacity="0.2"/>
+  <text x="20" y="20" font-size="6" fill="#22C55E" font-weight="bold" text-anchor="middle">BID</text>
+  <text x="44" y="20" font-size="6" fill="#EF4444" font-weight="bold" text-anchor="middle">ASK</text>
+  <line x1="28" y1="18" x2="36" y2="18" stroke="#3B82F6" stroke-width="1.5"/>
+  <line x1="32" y1="18" x2="32" y2="38" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <rect x="20" y="36" width="24" height="8" rx="2" fill="#3B82F6" opacity="0.15"/>
+  <text x="32" y="42" font-size="6" fill="#3B82F6" font-weight="bold" text-anchor="middle">MID</text>
+  <polyline points="16,34 24,34 24,30 32,30 32,26 40,26 40,22" stroke="#F59E0B" stroke-width="1.2" fill="none"/>
+  <polyline points="48,22 40,22 40,26 32,26 32,30 24,30 24,34" stroke="#F59E0B" stroke-width="1.2" fill="none" opacity="0.4"/>
+</svg>

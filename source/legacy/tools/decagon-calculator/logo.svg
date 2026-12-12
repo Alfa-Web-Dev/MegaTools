@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect x="5" y="5" width="90" height="90" rx="18" fill="#FFFBEB" stroke="#F59E0B" stroke-width="3"/>
+  
+  <!-- 10-gon Regular Decagon Polygon -->
+  <polygon points="50,14 71.16,20.88 84.24,38.88 84.24,61.12 71.16,79.12 50,86 28.84,79.12 15.76,61.12 15.76,38.88 28.84,20.88"
+           fill="#FEF3C7" stroke="#D97706" stroke-width="2.5" stroke-linejoin="round"/>
+  
+  <!-- Central Inscribed Star / Diagonals -->
+  <line x1="50" y1="14" x2="50" y2="86" stroke="#B45309" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <line x1="84.24" y1="38.88" x2="15.76" y2="61.12" stroke="#FBBF24" stroke-width="1.5"/>
+  <line x1="15.76" y1="38.88" x2="84.24" y2="61.12" stroke="#FBBF24" stroke-width="1.5"/>
+  
+  <!-- Center Point -->
+  <circle cx="50" cy="50" r="3.5" fill="#D97706"/>
+  
+  <!-- Decagon Vertices -->
+  <circle cx="50" cy="14" r="3" fill="#B45309"/>
+  <circle cx="71.16" cy="20.88" r="3" fill="#B45309"/>
+  <circle cx="84.24" cy="38.88" r="3" fill="#B45309"/>
+  <circle cx="84.24" cy="61.12" r="3" fill="#B45309"/>
+  <circle cx="71.16" cy="79.12" r="3" fill="#B45309"/>
+  <circle cx="50" cy="86" r="3" fill="#B45309"/>
+  <circle cx="28.84" cy="79.12" r="3" fill="#B45309"/>
+  <circle cx="15.76" cy="61.12" r="3" fill="#B45309"/>
+  <circle cx="15.76" cy="38.88" r="3" fill="#B45309"/>
+  <circle cx="28.84" cy="20.88" r="3" fill="#B45309"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="16" fill="#F3E8FF"/>
+  <circle cx="50" cy="35" r="20" fill="#E9D5FF" stroke="#9333EA" stroke-width="2"/>
+  <text x="50" y="42" text-anchor="middle" font-size="24" font-weight="bold" fill="#9333EA" font-family="serif">7</text>
+  <line x1="30" y1="70" x2="70" y2="70" stroke="#C084FC" stroke-width="1.5"/>
+  <line x1="50" y1="55" x2="50" y2="70" stroke="#C084FC" stroke-width="1.5"/>
+  <text x="50" y="85" text-anchor="middle" font-size="9" fill="#9333EA" font-family="serif">DESTINY</text>
+</svg>

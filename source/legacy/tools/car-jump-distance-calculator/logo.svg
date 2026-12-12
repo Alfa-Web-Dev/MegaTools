@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <path d="M8 48 L20 48 L24 40 L40 40 L44 48 L52 48" stroke="#2563EB" stroke-width="2" fill="#DBEAFE"/>
+  <circle cx="18" cy="48" r="4" fill="#2563EB"/>
+  <circle cx="46" cy="48" r="4" fill="#2563EB"/>
+  <path d="M12 40 Q32 8 52 40" stroke="#2563EB" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+  <path d="M8 52 L56 52" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="32" y="22" text-anchor="middle" font-size="5.5" fill="#2563EB" font-family="system-ui" font-weight="600">R=v²sin2θ/g</text>
+</svg>

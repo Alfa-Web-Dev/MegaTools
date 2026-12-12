@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <rect width="512" height="512" rx="128" fill="#f0fdf4"/>
+  <!-- House shape -->
+  <path d="M 256 80 L 380 200 L 340 200 L 340 380 L 172 380 L 172 200 L 132 200 Z" fill="#ffffff" stroke="#10b981" stroke-width="16" stroke-linejoin="round"/>
+  <!-- Roof accents -->
+  <path d="M 256 80 L 396 216" stroke="#10b981" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 256 80 L 116 216" stroke="#10b981" stroke-width="16" stroke-linecap="round"/>
+  <!-- Door representing percentage/money -->
+  <rect x="226" y="270" width="60" height="110" rx="6" fill="#10b981"/>
+  <!-- Window as a calculator screen/percentage -->
+  <rect x="220" y="180" width="72" height="50" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="6"/>
+  <!-- Dollar symbol next to the house -->
+  <circle cx="380" cy="360" r="40" fill="#f59e0b"/>
+  <text x="366" y="376" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#ffffff">$</text>
+</svg>

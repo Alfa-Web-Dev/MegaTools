@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Arcsin symbol (arcsin) -->
+    <text x="32" y="20" text-anchor="middle" fill="white" font-family="Arial, sans-serif"
+        font-size="8" font-weight="bold">arcsin</text>
+
+    <!-- Sine wave representation -->
+    <path d="M12 40 Q20 30 28 40 T44 40" stroke="white" stroke-width="2" fill="none" />
+
+    <!-- Arrow indicating inverse -->
+    <path d="M48 32 L56 32 M52 28 L56 32 L52 36" stroke="white" stroke-width="2" fill="none" />
+
+    <!-- Angle representation -->
+    <path d="M12 40 L20 32 L28 40" stroke="white" stroke-width="1.5" fill="none" />
+
+    <!-- Small angle arc -->
+    <path d="M18 38 Q20 36 22 38" stroke="white" stroke-width="1" fill="none" />
+</svg>

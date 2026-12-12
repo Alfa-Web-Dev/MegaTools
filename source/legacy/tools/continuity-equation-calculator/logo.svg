@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="4" y="24" width="56" height="16" rx="4" fill="#E0F2FE" stroke="#0284C7" stroke-width="2.5"/>
+  <path d="M4 28 Q32 18 60 28" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.5"/>
+  <path d="M4 36 Q32 46 60 36" fill="#BAE6FD" stroke="#0284C7" stroke-width="1.5"/>
+  <path d="M20 32 L28 26 L28 30 L40 30 L40 34 L28 34 L28 38 Z" fill="#0284C7"/>
+  <line x1="8" y1="20" x2="8" y2="44" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <line x1="56" y1="20" x2="56" y2="44" stroke="#0284C7" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <text x="32" y="54" text-anchor="middle" font-size="7" fill="#0284C7" font-family="sans-serif" font-weight="bold">Q = A x v</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg fill="none" width="800px" height="800px" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100" height="100" rx="20" fill="#F0F5FF"/>
+  <!-- DNA Helix (vertical) -->
+  <path d="M35,15 C35,30 65,25 65,40 C65,55 35,50 35,65 C35,80 65,75 65,90" stroke="#3B68FC" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M65,15 C65,30 35,25 35,40 C35,55 65,50 65,65 C65,80 35,75 35,90" stroke="#BE05C1" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <!-- Connecting Rungs -->
+  <line x1="39" y1="23" x2="61" y2="23" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="48" y1="33" x2="52" y2="33" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="39" y1="47" x2="61" y2="47" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="48" y1="58" x2="52" y2="58" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="39" y1="72" x2="61" y2="72" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <line x1="48" y1="83" x2="52" y2="83" stroke="#94A3B8" stroke-width="4" stroke-linecap="round"/>
+  <!-- Amplification/Copies indication (overlapping circles in bottom right) -->
+  <circle cx="75" cy="75" r="14" fill="#10B981" opacity="0.25"/>
+  <circle cx="78" cy="78" r="10" fill="#10B981" opacity="0.5"/>
+  <circle cx="81" cy="81" r="6" fill="#10B981"/>
+</svg>

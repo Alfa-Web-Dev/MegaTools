@@ -1,0 +1,16 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background grid/carpet -->
+    <rect x="6" y="6" width="52" height="52" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2" />
+    <path d="M6 19H58M6 32H58M6 45H58M19 6V58M32 6V58M45 6V58" stroke="#DBEAFE" stroke-width="1" stroke-dasharray="2 2" />
+    
+    <!-- Outer/Builtup Boundary (thick green) -->
+    <rect x="12" y="12" width="40" height="40" rx="4" fill="none" stroke="#10B981" stroke-width="3" />
+    
+    <!-- Inner/Carpet Boundary (shaded blue/teal area) -->
+    <rect x="16" y="16" width="32" height="32" rx="2" fill="#3B82F6" fill-opacity="0.2" stroke="#2563EB" stroke-width="2" stroke-dasharray="4 2" />
+    
+    <!-- Measurement lines -->
+    <path d="M16 40H48" stroke="#1D4ED8" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M16 37V43M48 37V43" stroke="#1D4ED8" stroke-width="1.5" />
+    <text x="32" y="34" text-anchor="middle" fill="#1D4ED8" font-family="system-ui, sans-serif" font-size="8" font-weight="bold">CARPET</text>
+</svg>

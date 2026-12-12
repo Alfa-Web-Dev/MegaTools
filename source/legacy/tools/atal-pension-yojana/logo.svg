@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background Card -->
+  <rect x="80" y="80" width="352" height="352" rx="32" fill="#F3F4F6" stroke="#4B5563" stroke-width="20" />
+  
+  <!-- Protective Shield -->
+  <path d="M256 140 C320 140, 360 160, 360 160 V260 C360 320, 256 370, 256 370 C256 370, 152 320, 152 260 V160 C152 160, 192 140, 256 140 Z" fill="#10B981" stroke="#059669" stroke-width="12" stroke-linejoin="round" />
+  
+  <!-- Growing Tree / Plant inside Shield -->
+  <!-- Stem -->
+  <line x1="256" y1="310" x2="256" y2="210" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" />
+  <!-- Leaves -->
+  <path d="M256 250 Q216 230 216 210 Q216 250 256 250 Z" fill="#FFFFFF" />
+  <path d="M256 230 Q296 210 296 190 Q296 230 256 230 Z" fill="#FFFFFF" />
+  <path d="M256 210 C256 180, 276 170, 256 170 C236 170, 256 180, 256 210 Z" fill="#FFFFFF" />
+</svg>

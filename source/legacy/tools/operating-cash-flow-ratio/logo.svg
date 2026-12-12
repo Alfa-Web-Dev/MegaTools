@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="96" y="96" width="320" height="320" rx="16" fill="#059669" />
+  <rect x="128" y="128" width="256" height="256" rx="8" fill="#047857" />
+  <line x1="128" y1="232" x2="384" y2="232" stroke="#34D399" stroke-width="4" />
+  <rect x="160" y="160" width="80" height="56" rx="6" fill="#6EE7B7" />
+  <rect x="272" y="160" width="80" height="56" rx="6" fill="#34D399" />
+  <text x="200" y="195" text-anchor="middle" fill="#047857" font-size="20" font-family="Arial" font-weight="bold">OCF</text>
+  <text x="312" y="195" text-anchor="middle" fill="#047857" font-size="20" font-family="Arial" font-weight="bold">CL</text>
+  <rect x="160" y="264" width="192" height="56" rx="6" fill="#6EE7B7" />
+  <text x="256" y="299" text-anchor="middle" fill="#047857" font-size="20" font-family="Arial" font-weight="bold">RATIO</text>
+  <line x1="200" y1="248" x2="200" y2="264" stroke="#34D399" stroke-width="3" />
+  <line x1="312" y1="248" x2="312" y2="264" stroke="#34D399" stroke-width="3" />
+  <rect x="180" y="340" width="30" height="30" rx="4" fill="#34D399" opacity="0.6" />
+  <rect x="220" y="340" width="30" height="30" rx="4" fill="#34D399" opacity="0.8" />
+  <rect x="260" y="340" width="30" height="30" rx="4" fill="#6EE7B7" />
+  <rect x="300" y="340" width="30" height="30" rx="4" fill="#6EE7B7" />
+</svg>

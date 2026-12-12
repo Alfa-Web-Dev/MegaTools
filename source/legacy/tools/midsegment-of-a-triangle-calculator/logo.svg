@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+    <rect width="48" height="48" rx="10" fill="#EFF6FF"/>
+    <!-- Outer Triangle -->
+    <polygon points="24,8 8,40 40,40" stroke="#2563EB" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    <!-- Midsegment connecting midpoints of sides (16,24) and (32,24) -->
+    <line x1="16" y1="24" x2="32" y2="24" stroke="#DC2626" stroke-width="2" stroke-linecap="round"/>
+    <!-- Medial inverted triangle inner lines -->
+    <polygon points="16,24 32,24 24,40" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="2 1" fill="#DBEAFE" opacity="0.6"/>
+    <!-- Midpoint dots -->
+    <circle cx="16" cy="24" r="2.5" fill="#DC2626"/>
+    <circle cx="32" cy="24" r="2.5" fill="#DC2626"/>
+    <circle cx="24" cy="40" r="2.5" fill="#2563EB"/>
+</svg>

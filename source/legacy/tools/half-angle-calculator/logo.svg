@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#EEF2FF"/>
+    <!-- Vertex base -->
+    <path d="M10 38 L38 38" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+    <!-- Full angle ray -->
+    <path d="M10 38 L30 14" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+    <!-- Bisecting half-angle ray (dashed) -->
+    <path d="M10 38 L36 26" stroke="#EC4899" stroke-width="2.5" stroke-dasharray="3 2" stroke-linecap="round"/>
+    <!-- Full angle arc -->
+    <path d="M 22 38 A 12 12 0 0 0 19 27" stroke="#6366F1" stroke-width="1.5" fill="none"/>
+    <!-- Half angle arc -->
+    <path d="M 27 38 A 17 17 0 0 0 24.5 32" stroke="#EC4899" stroke-width="2" fill="none"/>
+    <!-- Center vertex dot -->
+    <circle cx="10" cy="38" r="3.5" fill="#4338CA"/>
+</svg>

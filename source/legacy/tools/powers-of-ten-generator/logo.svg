@@ -1,0 +1,22 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#F59E0B" stroke="#D97706" stroke-width="2"/>
+  
+  <!-- Power of ten symbol -->
+  <text x="32" y="28" text-anchor="middle" fill="#F59E0B" font-family="Arial, sans-serif" font-size="12" font-weight="bold">10</text>
+  
+  <!-- Exponent -->
+  <text x="32" y="40" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="8">n</text>
+  
+  <!-- Scientific notation elements -->
+  <circle cx="12" cy="12" r="1.5" fill="white" opacity="0.6"/>
+  <circle cx="52" cy="12" r="1.5" fill="white" opacity="0.6"/>
+  <circle cx="12" cy="52" r="1.5" fill="white" opacity="0.6"/>
+  <circle cx="52" cy="52" r="1.5" fill="white" opacity="0.6"/>
+  
+  <!-- Decimal point representation -->
+  <circle cx="20" cy="20" r="0.5" fill="white" opacity="0.8"/>
+  <circle cx="44" cy="20" r="0.5" fill="white" opacity="0.8"/>
+  <circle cx="20" cy="44" r="0.5" fill="white" opacity="0.8"/>
+  <circle cx="44" cy="44" r="0.5" fill="white" opacity="0.8"/>
+</svg>

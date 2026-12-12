@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="electrical-title">
+  <title id="electrical-title">Digital multimeter, circuit board and test leads</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <rect x="47" y="16" width="39" height="52" rx="5" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M53 27H60V37H73V24H80M54 57H63V47H80M75 58V51M53 45H59" stroke="#5EEAD4" stroke-width="2"/>
+  <rect x="64" y="32" width="14" height="15" rx="2" fill="#123C44" stroke="#99F6E4" stroke-width="2"/>
+  <path d="M67 28V32M73 28V32M67 47V51M73 47V51M60 36H64M60 42H64M78 36H82M78 42H82" stroke="#FCD34D" stroke-width="2"/>
+  <rect x="10" y="7" width="42" height="73" rx="8" fill="#D97706" stroke="#92400E" stroke-width="2"/>
+  <rect x="7" y="7" width="41" height="68" rx="7" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <rect x="13" y="16" width="29" height="20" rx="3" fill="#123C44" stroke="#B45309" stroke-width="2"/>
+  <path d="M18 22L22 30L26 22M31 22H36V30H31ZM39 30H39.1" stroke="#A7F3D0" stroke-width="2"/>
+  <circle cx="28" cy="51" r="11" fill="#334E68" stroke="#123C44" stroke-width="2"/>
+  <path d="M28 51L34 45" stroke="#F0FDFA" stroke-width="4"/>
+  <circle cx="18" cy="67" r="3" fill="#123C44"/>
+  <circle cx="35" cy="67" r="3" fill="#F97066" stroke="#9A3412" stroke-width="1.5"/>
+  <path d="M18 69V80C18 92 57 94 57 78V68M35 70V78C35 88 76 87 76 75V61" stroke="#123C44" stroke-width="4"/>
+  <path d="M35 70V78C35 88 76 87 76 75V61" stroke="#F97066" stroke-width="2.5"/>
+  <path d="M57 68V56M76 61V52" stroke="#94A3B8" stroke-width="3"/>
+  <path d="M53 68H61V80H53Z" fill="#334E68" stroke="#123C44" stroke-width="2"/>
+  <path d="M72 61H80V74H72Z" fill="#F97066" stroke="#9A3412" stroke-width="2"/>
+</svg>

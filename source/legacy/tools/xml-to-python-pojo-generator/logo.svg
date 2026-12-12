@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#f3f4f6"/>
+  <path d="M10 14h20v8H10z" fill="#f97316"/>
+  <path d="M10 26h14v4H10zm0 10h18v4H10zm0 10h12v4H10z" fill="#ea580c"/>
+  <text x="20" y="22" font-family="monospace" font-size="7" font-weight="700" text-anchor="middle" fill="#fff">XML</text>
+  <rect x="34" y="14" width="20" height="36" rx="6" fill="#15803d"/>
+  <text x="44" y="38" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#fff">Py</text>
+</svg>

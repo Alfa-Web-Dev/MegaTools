@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="14" width="48" height="36" rx="4" fill="#2563eb" opacity="0.1" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="14" y="18" width="16" height="12" rx="2" fill="#2563eb" opacity="0.2"/>
+  <rect x="34" y="18" width="16" height="12" rx="2" fill="#2563eb" opacity="0.2"/>
+  <path d="M20 30v12" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40 30v12" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+  <rect x="8" y="42" width="48" height="8" rx="2" fill="#1d4ed8"/>
+  <text x="32" y="49" text-anchor="middle" fill="white" font-size="7" font-weight="bold" font-family="sans-serif">UK</text>
+  <path d="M26 24l2-2 4 4" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <circle cx="46" cy="24" r="1.5" fill="#2563eb"/>
+  <circle cx="50" cy="24" r="1.5" fill="#2563eb"/>
+</svg>

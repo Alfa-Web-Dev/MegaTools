@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" color="#ec4899">
+  <!-- Regular outer octagon representing multiple sides -->
+  <polygon points="88,50 76.9,76.9 50,88 23.1,76.9 12,50 23.1,23.1 50,12 76.9,23.1" />
+  <!-- Nested smaller inner octagon illustrating fractal scaling -->
+  <polygon points="68,50 62.7,62.7 50,68 37.3,62.7 32,50 37.3,37.3 50,32 62.7,37.3" stroke-width="4" />
+  <!-- Connecting radial lines outlining the recursive structure -->
+  <path d="M88 50H68M76.9 76.9L62.7 62.7M50 88V68M23.1 76.9L37.3 62.7M12 50H32M23.1 23.1L37.3 37.3M50 12V32M76.9 23.1L62.7 37.3" stroke-width="3" />
+</svg>

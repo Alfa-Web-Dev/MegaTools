@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#F0FDF4"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#059669"/>
+  <rect x="14" y="34" width="12" height="16" rx="2" fill="#A7F3D0"/>
+  <rect x="28" y="26" width="12" height="24" rx="2" fill="#6EE7B7"/>
+  <rect x="42" y="18" width="12" height="32" rx="2" fill="#34D399"/>
+  <line x1="14" y1="52" x2="54" y2="52" stroke="#065F46" stroke-width="1.5"/>
+  <line x1="12" y1="32" x2="56" y2="32" stroke="#FDE68A" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <text x="32" y="13" text-anchor="middle" fill="white" font-size="7" font-weight="bold" font-family="sans-serif">ACID TEST</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15803D" />
+      <stop offset="100%" stop-color="#166534" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="512" height="512" rx="90" ry="90" fill="url(#bgGrad)" />
+
+  <!-- JSON side (left) -->
+  <rect x="30" y="90" width="185" height="270" rx="14" fill="rgba(255,255,255,0.1)" />
+  <text x="123" y="126" font-family="monospace" font-size="14" fill="rgba(252,211,77,0.95)" text-anchor="middle">{</text>
+  <text x="46" y="150" font-family="monospace" font-size="11" fill="rgba(147,197,253,0.85)">"name": "Alice"</text>
+  <text x="46" y="173" font-family="monospace" font-size="11" fill="rgba(147,197,253,0.85)">"age": 30</text>
+  <text x="46" y="196" font-family="monospace" font-size="11" fill="rgba(134,239,172,0.85)">"tags": [...]</text>
+  <text x="46" y="219" font-family="monospace" font-size="11" fill="rgba(147,197,253,0.85)">"active": true</text>
+  <text x="123" y="245" font-family="monospace" font-size="14" fill="rgba(252,211,77,0.95)" text-anchor="middle">}</text>
+  <text x="123" y="340" font-family="Arial" font-size="16" font-weight="700" fill="rgba(255,255,255,0.7)" text-anchor="middle">JSON</text>
+
+  <!-- Arrow -->
+  <path d="M228 232 L280 232" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <polygon points="278,220 296,232 278,244" fill="white"/>
+
+  <!-- BSON side (right) - binary/hex representation -->
+  <rect x="295" y="90" width="185" height="270" rx="14" fill="rgba(255,255,255,0.1)" />
+  <text x="388" y="120" font-family="Arial" font-size="13" font-weight="700" fill="rgba(255,255,255,0.6)" text-anchor="middle">BSON Hex</text>
+  <text x="305" y="148" font-family="monospace" font-size="10.5" fill="rgba(134,239,172,0.9)">45 00 00 00</text>
+  <text x="305" y="168" font-family="monospace" font-size="10.5" fill="rgba(147,197,253,0.85)">02 6E 61 6D</text>
+  <text x="305" y="188" font-family="monospace" font-size="10.5" fill="rgba(147,197,253,0.85)">65 00 06 00</text>
+  <text x="305" y="208" font-family="monospace" font-size="10.5" fill="rgba(134,239,172,0.9)">00 00 41 6C</text>
+  <text x="305" y="228" font-family="monospace" font-size="10.5" fill="rgba(147,197,253,0.85)">69 63 65 00</text>
+  <text x="305" y="248" font-family="monospace" font-size="10.5" fill="rgba(134,239,172,0.9)">10 61 67 65</text>
+  <text x="305" y="268" font-family="monospace" font-size="10.5" fill="rgba(147,197,253,0.85)">00 1E 00 00</text>
+  <text x="305" y="288" font-family="monospace" font-size="10.5" fill="rgba(134,239,172,0.9)">00 00 ...</text>
+  <text x="388" y="340" font-family="Arial" font-size="16" font-weight="700" fill="rgba(255,255,255,0.7)" text-anchor="middle">BSON</text>
+
+  <!-- MongoDB leaf mark -->
+  <text x="256" y="420" font-family="Arial" font-size="14" fill="rgba(255,255,255,0.5)" text-anchor="middle">Binary JSON · MongoDB Format</text>
+  <!-- Bottom label -->
+  <text x="256" y="460" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="rgba(255,255,255,0.9)" text-anchor="middle">JSON → BSON</text>
+</svg>

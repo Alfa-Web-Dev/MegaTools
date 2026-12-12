@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="10" y="14" width="44" height="36" rx="4" fill="#FFF7ED" stroke="#EA580C" stroke-width="2"/>
+  <path d="M18 42V28l8 6 8-10 8 8 8-6v16" stroke="#C2410C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="40" y="26" font-size="10" font-family="monospace" fill="#9A3412">Σ</text>
+</svg>

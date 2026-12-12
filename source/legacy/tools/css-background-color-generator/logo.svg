@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#0ea5e9"/>
+  <rect x="10" y="14" width="44" height="36" rx="6" fill="#fff" opacity="0.9"/>
+  <text x="32" y="36" text-anchor="middle" font-size="14" font-family="system-ui,sans-serif" fill="#0369a1" font-weight="800">BG</text>
+  <circle cx="14" cy="14" r="4" fill="#facc15"/>
+  <circle cx="22" cy="14" r="4" fill="#ef4444"/>
+  <circle cx="30" cy="14" r="4" fill="#22c55e"/>
+</svg>

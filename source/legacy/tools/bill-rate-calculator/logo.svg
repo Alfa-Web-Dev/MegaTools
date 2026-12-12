@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background Card -->
+  <rect x="80" y="80" width="352" height="352" rx="32" fill="#F3F4F6" stroke="#4B5563" stroke-width="20" />
+
+  <!-- Invoice Sheet -->
+  <rect x="150" y="130" width="170" height="230" rx="12" fill="#FFFFFF" stroke="#374151" stroke-width="12" />
+  
+  <!-- Invoice Lines -->
+  <line x1="180" y1="180" x2="290" y2="180" stroke="#9CA3AF" stroke-width="10" stroke-linecap="round" />
+  <line x1="180" y1="220" x2="290" y2="220" stroke="#D1D5DB" stroke-width="10" stroke-linecap="round" />
+  <line x1="180" y1="260" x2="260" y2="260" stroke="#D1D5DB" stroke-width="10" stroke-linecap="round" />
+  <line x1="180" y1="300" x2="230" y2="300" stroke="#D1D5DB" stroke-width="10" stroke-linecap="round" />
+
+  <!-- Badge containing Rate / Price tag -->
+  <circle cx="330" cy="310" r="50" fill="#10B981" stroke="#059669" stroke-width="6" />
+  <path d="M330 282 V338 M314 296 C314 296 342 292 332 310 C322 328 346 324 346 324" fill="none" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

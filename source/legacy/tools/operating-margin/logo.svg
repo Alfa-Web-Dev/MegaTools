@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="96" y="120" width="320" height="280" rx="12" fill="#7C3AED" />
+  <rect x="128" y="152" width="256" height="48" rx="6" fill="#A78BFA" />
+  <rect x="128" y="220" width="200" height="48" rx="6" fill="#8B5CF6" />
+  <rect x="344" y="220" width="40" height="48" rx="6" fill="#C4B5FD" />
+  <rect x="128" y="288" width="160" height="48" rx="6" fill="#8B5CF6" />
+  <rect x="304" y="288" width="80" height="48" rx="6" fill="#C4B5FD" />
+  <rect x="128" y="356" width="256" height="12" rx="6" fill="#A78BFA" opacity="0.5" />
+  <text x="256" y="186" text-anchor="middle" fill="white" font-size="18" font-family="Arial" font-weight="bold">MARGIN</text>
+  <line x1="240" y1="232" x2="240" y2="268" stroke="white" stroke-width="2" />
+  <text x="284" y="250" text-anchor="middle" fill="white" font-size="14" font-family="Arial" font-weight="bold">=</text>
+  <text x="220" y="250" text-anchor="middle" fill="white" font-size="12" font-family="Arial">$</text>
+</svg>

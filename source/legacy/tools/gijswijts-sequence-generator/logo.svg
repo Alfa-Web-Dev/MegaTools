@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="curlGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#be123c" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+    <linearGradient id="strokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="100" height="100" rx="20" fill="url(#curlGrad)" />
+  <!-- Wave arches representing repeating curling suffixes -->
+  <path d="M 15 70 
+           A 15 15 0 0 1 45 70
+           A 15 15 0 0 1 75 70" 
+        fill="none" 
+        stroke="url(#strokeGrad)" 
+        stroke-width="5" 
+        stroke-linecap="round" />
+  <path d="M 30 70 
+           A 10 10 0 0 1 50 70
+           A 10 10 0 0 1 70 70" 
+        fill="none" 
+        stroke="url(#strokeGrad)" 
+        stroke-width="3.5" 
+        stroke-linecap="round" 
+        stroke-opacity="0.8" />
+  <!-- A central target point / math cursor -->
+  <circle cx="50" cy="70" r="4.5" fill="#f43f5e" />
+  <circle cx="50" cy="70" r="2" fill="#ffffff" />
+  <line x1="50" y1="50" x2="50" y2="40" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="50" cy="35" r="2.5" fill="#ffffff" />
+</svg>

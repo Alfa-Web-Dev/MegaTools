@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Definitions for gradients and drop shadows -->
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a1e" /> <!-- Dark Christmas Green -->
+      <stop offset="100%" stop-color="#0a1c0a" />
+    </linearGradient>
+    
+    <!-- Red Accent Gradient -->
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff4d4d" />
+      <stop offset="100%" stop-color="#b30000" />
+    </linearGradient>
+
+    <!-- Gold Star Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe066" />
+      <stop offset="100%" stop-color="#f5b041" />
+    </linearGradient>
+
+    <!-- Calendar Ring Gradient -->
+    <linearGradient id="metalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d5dbdb" />
+      <stop offset="50%" stop-color="#ebf5fb" />
+      <stop offset="100%" stop-color="#a6acaf" />
+    </linearGradient>
+    
+    <filter id="dropShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="4" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+
+  <!-- Calendar Page Base with Shadow -->
+  <rect x="96" y="112" width="320" height="320" rx="36" fill="#ffffff" filter="url(#dropShadow)" />
+  
+  <!-- Calendar Header (Red/Christmas themed) -->
+  <path d="M 96,148 A 36,36 0 0 1 132,112 L 380,112 A 36,36 0 0 1 416,148 L 416,192 L 96,192 Z" fill="url(#redGrad)" />
+  
+  <!-- Calendar Rings / Hangers -->
+  <rect x="144" y="80" width="32" height="64" rx="16" fill="url(#metalGrad)" filter="url(#dropShadow)" />
+  <rect x="336" y="80" width="32" height="64" rx="16" fill="url(#metalGrad)" filter="url(#dropShadow)" />
+
+  <!-- Month text "DEC" -->
+  <text x="256" y="165" font-family="'Inter', 'Outfit', 'Segoe UI', sans-serif" font-size="38" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="4">DEC</text>
+
+  <!-- Date text "25" -->
+  <text x="256" y="340" font-family="'Inter', 'Outfit', 'Segoe UI', sans-serif" font-size="130" font-weight="900" fill="#2c3e50" text-anchor="middle">25</text>
+
+  <!-- Stylized Christmas Tree in bottom right corner of calendar -->
+  <g transform="translate(325, 335) scale(0.6)">
+    <!-- Tree Leaves -->
+    <polygon points="50,0 20,45 80,45" fill="#27ae60" />
+    <polygon points="50,25 10,75 90,75" fill="#1e8449" />
+    <polygon points="50,50 0,105 100,105" fill="#145a32" />
+    <!-- Tree Trunk -->
+    <rect x="42" y="105" width="16" height="20" rx="4" fill="#784212" />
+    <!-- Gold Star on Tree -->
+    <path d="M 50,-10 L 53,-2 L 61,0 L 53,2 L 50,10 L 47,2 L 39,0 L 47,-2 Z" fill="url(#goldGrad)" />
+  </g>
+  
+  <!-- Decorative Snowflakes floating in background -->
+  <circle cx="80" cy="80" r="6" fill="#ffffff" opacity="0.8" />
+  <circle cx="430" cy="90" r="4" fill="#ffffff" opacity="0.6" />
+  <circle cx="70" cy="420" r="5" fill="#ffffff" opacity="0.7" />
+  <circle cx="440" cy="380" r="7" fill="#ffffff" opacity="0.5" />
+  <circle cx="256" cy="40" r="3" fill="#ffffff" opacity="0.9" />
+</svg>

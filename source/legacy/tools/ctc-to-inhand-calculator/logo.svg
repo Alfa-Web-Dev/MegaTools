@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="10" y="14" width="44" height="36" rx="4" fill="#3B82F6" opacity="0.12"/>
+  <rect x="10" y="14" width="44" height="36" rx="4" stroke="#3B82F6" stroke-width="2"/>
+  <text x="32" y="20" text-anchor="middle" font-size="5" fill="#3B82F6" font-weight="600">CTC</text>
+  <line x1="14" y1="22" x2="50" y2="22" stroke="#3B82F6" stroke-width="1" opacity="0.3"/>
+  <text x="32" y="30" text-anchor="middle" font-size="6" fill="#10B981" font-weight="bold">TAKE</text>
+  <text x="32" y="38" text-anchor="middle" font-size="6" fill="#10B981" font-weight="bold">HOME</text>
+  <path d="M24 44l8-4 8 4" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M32 46V40" stroke="#3B82F6" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

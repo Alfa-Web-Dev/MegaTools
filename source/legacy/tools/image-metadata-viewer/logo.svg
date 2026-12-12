@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#FDF4FF"/>
+  <rect x="14" y="16" width="36" height="28" rx="3" fill="#E9D5FF" stroke="#9333EA" stroke-width="2"/>
+  <circle cx="26" cy="28" r="4" fill="#A855F7"/>
+  <path d="M18 40 L26 32 L34 38 L46 26 L46 42 L18 42 Z" fill="#C084FC" opacity="0.8"/>
+  <text x="32" y="56" text-anchor="middle" font-size="6" font-family="ui-sans-serif" fill="#6B21A8">EXIF</text>
+</svg>

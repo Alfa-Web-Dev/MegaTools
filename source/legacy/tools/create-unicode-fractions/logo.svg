@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#8B5CF6" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Fraction 1/2 in regular format -->
+    <text x="16" y="24" font-family="Arial, sans-serif" font-size="12" font-weight="bold"
+        fill="#8B5CF6">1/2</text>
+
+    <!-- Arrow pointing to unicode format -->
+    <path d="M32 20 L40 20 L40 16 L44 20 L40 24 L40 20 Z" fill="#8B5CF6" />
+
+    <!-- Unicode fraction ¹⁄₂ -->
+    <text x="48" y="18" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#8B5CF6">¹</text>
+    <text x="48" y="26" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        fill="#8B5CF6">⁄</text>
+    <text x="48" y="34" font-family="Arial, sans-serif" font-size="10" font-weight="bold"
+        fill="#8B5CF6">₂</text>
+
+    <!-- Unicode indicator -->
+    <circle cx="52" cy="16" r="8" fill="#10B981" opacity="0.2" />
+    <text x="48" y="20" font-family="Arial, sans-serif" font-size="6" font-weight="bold"
+        fill="#10B981">U</text>
+
+    <!-- More examples -->
+    <text x="16" y="40" font-family="Arial, sans-serif" font-size="8" fill="#8B5CF6">3/4</text>
+    <text x="32" y="40" font-family="Arial, sans-serif" font-size="8" fill="#8B5CF6">→</text>
+    <text x="48" y="40" font-family="Arial, sans-serif" font-size="8" fill="#8B5CF6">³⁄₄</text>
+
+    <!-- Base indicator -->
+    <text x="16" y="52" font-family="Arial, sans-serif" font-size="6" fill="#8B5CF6">Unicode
+        Fractions</text>
+</svg>

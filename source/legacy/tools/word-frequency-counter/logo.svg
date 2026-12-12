@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="wordFreqGradient" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0ea5e9"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#f8fafc"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="none" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="14" y="17" width="20" height="5" rx="2.5" fill="url(#wordFreqGradient)"/>
+  <rect x="14" y="28" width="30" height="5" rx="2.5" fill="url(#wordFreqGradient)" opacity="0.9"/>
+  <rect x="14" y="39" width="14" height="5" rx="2.5" fill="url(#wordFreqGradient)" opacity="0.8"/>
+  <rect x="49" y="16" width="4" height="30" rx="2" fill="#0f172a" opacity="0.15"/>
+  <rect x="49" y="22" width="4" height="24" rx="2" fill="#0ea5e9"/>
+  <circle cx="51" cy="48.5" r="3.5" fill="#14b8a6"/>
+</svg>

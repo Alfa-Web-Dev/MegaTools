@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="grad-red" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f87171" />
+      <stop offset="100%" stop-color="#b91c1c" />
+    </linearGradient>
+  </defs>
+
+  <!-- Flow Tube Channel -->
+  <rect x="16" y="32" width="96" height="64" rx="8" fill="none" stroke="url(#grad-blue)" stroke-width="6" />
+
+  <!-- Advection Streamlines (Bulk flow arrows) -->
+  <path d="M 24 50 L 80 50" fill="none" stroke="url(#grad-blue)" stroke-width="4" stroke-dasharray="8 4" stroke-linecap="round" />
+  <path d="M 74 46 L 80 50 L 74 54" fill="none" stroke="url(#grad-blue)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <path d="M 24 78 L 60 78" fill="none" stroke="url(#grad-blue)" stroke-width="4" stroke-dasharray="8 4" stroke-linecap="round" />
+  <path d="M 54 74 L 60 78 L 54 82" fill="none" stroke="url(#grad-blue)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Diffusion Particles (Spreading dots) -->
+  <circle cx="84" cy="64" r="8" fill="url(#grad-red)" opacity="0.9" />
+  <circle cx="102" cy="54" r="5" fill="url(#grad-red)" opacity="0.75" />
+  <circle cx="98" cy="74" r="6" fill="url(#grad-red)" opacity="0.8" />
+  <circle cx="70" cy="60" r="4" fill="url(#grad-red)" opacity="0.6" />
+  <circle cx="80" cy="78" r="3" fill="url(#grad-red)" opacity="0.5" />
+</svg>

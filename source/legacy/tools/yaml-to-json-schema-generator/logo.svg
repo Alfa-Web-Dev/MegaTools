@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="YAML to JSON Schema logo">
+    <rect width="512" height="512" rx="64" fill="#fef3c7"/>
+    <text x="120" y="232" font-size="92" font-family="ui-monospace,monospace" font-weight="800" fill="#b45309">YAML</text>
+    <path d="M210 280h92l-46 80z" fill="#0f766e"/>
+    <rect x="96" y="320" width="320" height="120" rx="20" fill="#0f766e"/>
+    <text x="256" y="400" font-size="62" font-family="ui-monospace,monospace" font-weight="800" fill="#ffffff" text-anchor="middle">{ schema }</text>
+</svg>

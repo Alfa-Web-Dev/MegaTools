@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="12" width="48" height="40" rx="6" fill="#FCE4EC" stroke="#E91E63" stroke-width="2.5"/>
+  <circle cx="22" cy="28" r="3" fill="#E91E63"/>
+  <circle cx="32" cy="28" r="3" fill="#E91E63"/>
+  <circle cx="42" cy="28" r="3" fill="#E91E63"/>
+  <rect x="20" y="25" width="24" height="1.5" rx="0.75" fill="#C2185B"/>
+  <rect x="10" y="7" width="44" height="8" rx="4" fill="#E91E63"/>
+  <text x="32" y="13" text-anchor="middle" fill="#fff" font-size="6" font-weight="bold">HAPPY BIRTHDAY</text>
+  <path d="M28 42 L32 38 L36 42" stroke="#E91E63" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+</svg>

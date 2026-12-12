@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="16" y="8" width="32" height="48" rx="4" fill="#2563EB" opacity="0.1"/>
+  <rect x="20" y="14" width="24" height="6" rx="1" fill="#2563EB" opacity="0.3"/>
+  <rect x="20" y="24" width="24" height="2" rx="1" fill="#2563EB" opacity="0.2"/>
+  <rect x="20" y="30" width="24" height="2" rx="1" fill="#2563EB" opacity="0.2"/>
+  <rect x="20" y="36" width="24" height="2" rx="1" fill="#2563EB" opacity="0.2"/>
+  <circle cx="32" cy="46" r="8" fill="#2563EB" opacity="0.15"/>
+  <text x="32" y="49" text-anchor="middle" fill="#2563EB" style="font-size:9px;font-weight:bold">NI</text>
+</svg>

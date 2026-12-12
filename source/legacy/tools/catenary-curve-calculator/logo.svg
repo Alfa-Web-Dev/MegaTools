@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+    <rect width="120" height="120" rx="24" fill="#6366F1"/>
+    
+    <!-- Support Tower Left -->
+    <rect x="20" y="30" width="10" height="65" rx="3" fill="#FFFFFF"/>
+    <circle cx="25" cy="30" r="5" fill="#FBBF24"/>
+    
+    <!-- Support Tower Right -->
+    <rect x="90" y="30" width="10" height="65" rx="3" fill="#FFFFFF"/>
+    <circle cx="95" cy="30" r="5" fill="#FBBF24"/>
+    
+    <!-- Catenary Hanging Curve -->
+    <path d="M 25 30 Q 60 90 95 30" fill="none" stroke="#FDE047" stroke-width="4" stroke-linecap="round"/>
+    
+    <!-- Sag indicator line -->
+    <line x1="60" y1="30" x2="60" y2="75" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="3,3"/>
+    
+    <!-- Ground line -->
+    <line x1="14" y1="95" x2="106" y2="95" stroke="#A5B4FC" stroke-width="3" stroke-linecap="round"/>
+</svg>

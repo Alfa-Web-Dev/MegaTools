@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+
+  <!-- Funnel / merge shape: three bars merging into one -->
+  <!-- Left bar - loan 1 (thin) -->
+  <rect x="8" y="14" width="8" height="20" rx="2" fill="#93C5FD"/>
+  <!-- Middle bar - loan 2 (thick) -->
+  <rect x="20" y="10" width="8" height="24" rx="2" fill="#3B82F6"/>
+  <!-- Right bar - loan 3 (medium) -->
+  <rect x="32" y="16" width="8" height="18" rx="2" fill="#60A5FA"/>
+
+  <!-- Arrow / blend indicator -->
+  <path d="M12 36 Q12 46 26 46" stroke="#3B82F6" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M24 36 Q24 46 26 46" stroke="#3B82F6" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M36 36 Q36 46 26 46" stroke="#3B82F6" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Output result bar -->
+  <rect x="22" y="46" width="12" height="6" rx="2" fill="#1D4ED8"/>
+
+  <!-- Percentage symbol -->
+  <circle cx="47" cy="22" r="3" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="54" cy="31" r="3" stroke="#F59E0B" stroke-width="2"/>
+  <line x1="45" y1="33" x2="56" y2="20" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+</svg>

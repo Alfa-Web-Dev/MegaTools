@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#4F46E5" />
+    <!-- Prostate gland outline (bilobed shape) -->
+    <path d="M24 14c-4.5-4-12-3-14 3-2.5 7.5 4 17 14 20 10-3 16.5-12.5 14-20-2-6-9.5-7-14-3z" fill="#818CF8" stroke="#FFFFFF" stroke-width="2" />
+    <!-- Urethral passage -->
+    <path d="M24 16v14" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+    <!-- Density Target Rings -->
+    <circle cx="33" cy="22" r="7" fill="#312E81" stroke="#FDE047" stroke-width="2" />
+    <circle cx="33" cy="22" r="3" fill="#FDE047" />
+    <line x1="33" y1="13" x2="33" y2="16" stroke="#FDE047" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="33" y1="28" x2="33" y2="31" stroke="#FDE047" stroke-width="1.5" stroke-linecap="round" />
+</svg>

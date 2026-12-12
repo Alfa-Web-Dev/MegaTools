@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="20" fill="#FFF3E0"/>
+  <ellipse cx="64" cy="70" rx="32" ry="25" fill="#FF9800"/>
+  <circle cx="64" cy="68" r="22" fill="#FFB74D"/>
+  <polygon points="42,40 48,52 36,48" fill="#FF9800"/>
+  <polygon points="86,40 80,52 92,48" fill="#FF9800"/>
+  <circle cx="56" cy="65" r="3" fill="#3E2723"/>
+  <circle cx="72" cy="65" r="3" fill="#3E2723"/>
+  <ellipse cx="64" cy="73" rx="4" ry="2.5" fill="#E65100"/>
+  <line x1="64" y1="75" x2="64" y2="83" stroke="#E65100" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M60 82 Q58 88 55 90" stroke="#E65100" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M68 82 Q70 88 73 90" stroke="#E65100" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <line x1="42" y1="58" x2="38" y2="52" stroke="#3E2723" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="38" y1="52" x2="34" y2="54" stroke="#3E2723" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="86" y1="58" x2="90" y2="52" stroke="#3E2723" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="90" y1="52" x2="94" y2="54" stroke="#3E2723" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M44 55 Q48 58 52 55" stroke="#3E2723" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <path d="M76 55 Q80 58 84 55" stroke="#3E2723" stroke-width="1" fill="none" stroke-linecap="round"/>
+  <path d="M52 44 Q58 40 64 42 Q70 40 76 44" stroke="#3E2723" stroke-width="1" fill="none" stroke-linecap="round"/>
+</svg>

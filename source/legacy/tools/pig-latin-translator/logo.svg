@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="32" r="28" fill="#FCE4EC" stroke="#E91E63" stroke-width="2.5"/>
+  <ellipse cx="32" cy="36" rx="12" ry="8" fill="#F48FB1"/>
+  <circle cx="25" cy="33" r="2" fill="#fff"/>
+  <circle cx="39" cy="33" r="2" fill="#fff"/>
+  <circle cx="25" cy="33" r="1" fill="#333"/>
+  <circle cx="39" cy="33" r="1" fill="#333"/>
+  <ellipse cx="32" cy="39" rx="3" ry="2" fill="#E91E63"/>
+  <path d="M44 26 Q48 22 50 26" stroke="#E91E63" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <path d="M20 26 Q16 22 14 26" stroke="#E91E63" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <text x="32" y="54" text-anchor="middle" fill="#E91E63" font-size="7" font-family="monospace" font-weight="bold">IGPAY ATINLAY</text>
+</svg>

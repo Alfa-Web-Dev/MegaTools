@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#F0FDF4" />
+  <!-- Calendar Body -->
+  <rect x="14" y="14" width="36" height="36" rx="6" stroke="#2563EB" stroke-width="3" fill="#FFFFFF" />
+  <path d="M14 24H50" stroke="#2563EB" stroke-width="3" />
+  <circle cx="24" cy="11" r="2" fill="#2563EB" />
+  <circle cx="40" cy="11" r="2" fill="#2563EB" />
+  <!-- Dollar Symbol inside Calendar -->
+  <circle cx="32" cy="37" r="9" fill="#16A34A" />
+  <path d="M32 31V43M29.5 34C29.5 33.2 30.3 32.7 32 32.7C33.7 32.7 34.5 33.3 34.5 34.2C34.5 35.8 29.5 35.4 29.5 37C29.5 38 30.3 38.6 32 38.6C33.7 38.6 34.5 38.2 34.5 37.4" stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" />
+</svg>

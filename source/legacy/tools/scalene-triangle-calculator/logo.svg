@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0284C7"/>
+  <!-- Scalene Triangle Polygon -->
+  <polygon points="12,50 54,50 42,14" fill="#E0F2FE" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Altitude / dashed line -->
+  <line x1="42" y1="14" x2="42" y2="50" stroke="#0284C7" stroke-width="2" stroke-dasharray="3,2"/>
+  <!-- Right angle mark at base of altitude -->
+  <rect x="38" y="46" width="4" height="4" fill="none" stroke="#0284C7" stroke-width="1.5"/>
+  <!-- Vertices dots -->
+  <circle cx="12" cy="50" r="3.5" fill="#FFFFFF"/>
+  <circle cx="54" cy="50" r="3.5" fill="#FFFFFF"/>
+  <circle cx="42" cy="14" r="3.5" fill="#FFFFFF"/>
+</svg>

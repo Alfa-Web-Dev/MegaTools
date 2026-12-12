@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+    <path d="M8 32 C14 20, 20 44, 26 32 S38 20, 44 32 S50 44, 56 32" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    <path d="M8 32 H56" stroke="#93C5FD" stroke-width="1" stroke-dasharray="4 4"/>
+    <path d="M8 20 V44" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+    <path d="M26 20 V44" stroke="#F59E0B" stroke-width="2" stroke-linecap="round"/>
+    <text x="14" y="18" font-size="8" fill="#6B7280">λ</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- ASCII 'A' character -->
+    <text x="32" y="24" font-family="monospace" font-size="16" font-weight="bold" fill="white"
+        text-anchor="middle">A</text>
+
+    <!-- Arrow pointing down -->
+    <path d="M32 28 L28 32 L30 32 L30 40 L34 40 L34 32 L36 32 Z" fill="white" />
+
+    <!-- Binary representation (01000001) -->
+    <text x="32" y="48" font-family="monospace" font-size="8" fill="white" text-anchor="middle">
+        01000001</text>
+</svg>

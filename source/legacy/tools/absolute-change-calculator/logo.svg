@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+    <rect width="48" height="48" rx="10" fill="#F0FDF4" />
+    <!-- Delta Δ Symbol -->
+    <path d="M 24,10 L 37,34 L 11,34 Z" fill="none" stroke="#10B981" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+    <!-- Upward arrow inside or change line -->
+    <line x1="24" y1="28" x2="24" y2="18" stroke="#059669" stroke-width="2" stroke-linecap="round" />
+    <polyline points="21,21 24,18 27,21" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Plus / Minus indicator dots -->
+    <circle cx="11" cy="34" r="2" fill="#10B981" />
+    <circle cx="37" cy="34" r="2" fill="#10B981" />
+</svg>

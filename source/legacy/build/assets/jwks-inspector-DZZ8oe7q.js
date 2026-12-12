@@ -1,0 +1,12 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{n as i,r as a,t as o}from"./Right-BAFGYpFE.js";import{t as s}from"./RenderTool-CqGg35qI.js";import{t as c}from"./DataTable-aRVUwSku.js";import{i as l,r as u,t as d}from"./jwkUtils-D_7rnYyV.js";var f=e(t(),1),p=n(),m=`{
+  "keys": [
+    {
+      "kty": "RSA",
+      "kid": "sig-2025",
+      "use": "sig",
+      "alg": "RS256",
+      "n": "0vx7agoebGcQSuuPiLJXZptN9nndrTlXb1hWy1F7WBkLZuKXKxxHdJFko3dMBk22TmqRvWUD7dW8tgcb2VWUAFLK3e72mzCpe1xHaoFkMkq3SyZnwyimvAIiZHISQe9-JwTChJ-_bdik3_pubHZ1BBss9_P702U8VQM3eGdtXc5t1pkc8Su1uw6uVHOxoL9nU-vJ3DjxHknjyjkKNf4KtP0pWmFLGO6xnYe1pg2DhFVHZC35JG3XOCnVaocQH/RIhGUcIZyRYh6kC6RixSdf1CRweGsHS-RijY7HH-lcLKGJss80fnv-2q87WvmJowzbwUEXk_vHu4J4iF8bRrB6hTSLYVQWLWGtT9FlYbHF45L9sDztnPHt0lndk7vbVQrJ5dTZHXg8Ayamh29K0mBjT9Iot1_6nRPq-1hpVwwanwk8lHW6L5_a_27Zhz7c9OX4cPDg_63ucs4M_ftEvJbu7CjnK8FqY2h8K4QjR2dEIQLb2P4pWwrIn6h3KEbe8YacorN69Zf8dYIYYAR3WXTOpEF41Qcp5fDef42",
+      "e": "AQAB"
+    }
+  ]
+}`;function h(){let[e,t]=(0,f.useState)(m),[n,s]=(0,f.useState)([]),[h,g]=(0,f.useState)(``),[_,v]=(0,f.useState)(``);return(0,f.useEffect)(()=>{let t=setTimeout(async()=>{if(!e.trim())s([]),g(``),v(``);else try{let t=l(e),n=await Promise.all(t.map(async(e,t)=>{let n=await d(e),r=``;try{r=await u(e)}catch{r=``}return{index:t,kid:String(e.kid??`(no kid)`),kty:String(e.kty??``),alg:String(e.alg??``),use:String(e.use??``),thumbprint:n,pem:r}}));s(n),g(n[0]?.pem??``),v(``)}catch(e){s([]),g(``),v(e instanceof Error?e.message:`Unable to inspect JWKS input.`)}},250);return()=>clearTimeout(t)},[e]),(0,p.jsxs)(a,{children:[(0,p.jsx)(i,{children:(0,p.jsx)(r,{name:`jwks-inspector-input`,label:`JWKS JSON`,language:`json`,value:e,onChange:e=>t(e.target.value),sample:m,rows:14})}),(0,p.jsxs)(o,{children:[_?(0,p.jsx)(`p`,{className:`text-sm text-red-600`,children:_}):(0,p.jsxs)(`div`,{className:`p-4 mb-4 text-center rounded-lg bg-primary-50`,children:[(0,p.jsx)(`p`,{className:`text-sm text-gray-600 mb-1`,children:`Keys`}),(0,p.jsx)(`p`,{className:`text-3xl font-bold text-primary-600`,children:n.length})]}),(0,p.jsx)(c,{columns:[{header:`kid`,accessorKey:`kid`},{header:`kty`,accessorKey:`kty`},{header:`alg`,accessorKey:`alg`},{header:`use`,accessorKey:`use`},{header:`thumbprint`,accessorKey:`thumbprint`}],data:n}),(0,p.jsx)(r,{name:`jwks-inspector-pem`,label:`PEM for first key`,language:`text`,value:h,readOnly:!0,rows:10,showCopyButton:!0})]})]})}s(h);

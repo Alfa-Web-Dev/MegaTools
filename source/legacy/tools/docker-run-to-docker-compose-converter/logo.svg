@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <rect width="512" height="512" rx="128" fill="#e0f7ff" />
+  <!-- Main Docker container block (top) -->
+  <rect x="206" y="112" width="100" height="70" rx="8" fill="#0db7ed" stroke="#0f80c0" stroke-width="8" />
+  <!-- Middle row (two containers) -->
+  <rect x="150" y="196" width="100" height="70" rx="8" fill="#0db7ed" stroke="#0f80c0" stroke-width="8" />
+  <rect x="262" y="196" width="100" height="70" rx="8" fill="#0db7ed" stroke="#0f80c0" stroke-width="8" />
+  <!-- Bottom row (three containers) -->
+  <rect x="94" y="280" width="100" height="70" rx="8" fill="#0db7ed" stroke="#0f80c0" stroke-width="8" />
+  <rect x="206" y="280" width="100" height="70" rx="8" fill="#0db7ed" stroke="#0f80c0" stroke-width="8" />
+  <rect x="318" y="280" width="100" height="70" rx="8" fill="#0db7ed" stroke="#0f80c0" stroke-width="8" />
+  <!-- Console arrow on the left representing conversion input -->
+  <path d="M 64 256 L 110 256" stroke="#0f80c0" stroke-width="12" stroke-linecap="round" />
+  <path d="M 96 238 L 114 256 L 96 274" fill="none" stroke="#0f80c0" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Output page symbol on the right representing YAML compose file -->
+  <path d="M 370 200 L 440 200 L 440 380 L 370 380 Z" fill="#ffffff" stroke="#0f80c0" stroke-width="8" stroke-linejoin="round" />
+  <line x1="390" y1="240" x2="420" y2="240" stroke="#0f80c0" stroke-width="6" stroke-linecap="round" />
+  <line x1="390" y1="280" x2="420" y2="280" stroke="#0f80c0" stroke-width="6" stroke-linecap="round" />
+  <line x1="390" y1="320" x2="410" y2="320" stroke="#0f80c0" stroke-width="6" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#8b5cf6"/>
+  <!-- Tag / Receipt shape -->
+  <path d="M18 16 H36 L46 26 V48 H18 Z" fill="#ffffff" opacity="0.9"/>
+  <!-- Percentage tag -->
+  <circle cx="28" cy="28" r="4" fill="#8b5cf6"/>
+  <circle cx="36" cy="38" r="4" fill="#8b5cf6"/>
+  <line x1="38" y1="26" x2="26" y2="40" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round"/>
+</svg>

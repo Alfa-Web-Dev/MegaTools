@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+    <defs>
+        <linearGradient id="prismFront" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0284C7" />
+            <stop offset="100%" stop-color="#0369A1" />
+        </linearGradient>
+        <linearGradient id="prismTop" x1="0%" y1="100%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#38BDF8" />
+            <stop offset="100%" stop-color="#7DD3FC" />
+        </linearGradient>
+        <linearGradient id="prismSide" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0EA5E9" />
+            <stop offset="100%" stop-color="#0284C7" />
+        </linearGradient>
+    </defs>
+    <!-- Background rounded square -->
+    <rect width="100" height="100" rx="20" fill="#F0F9FF"/>
+    
+    <!-- 3D Trapezoidal Prism Faces -->
+    <!-- Top Face (Lateral) -->
+    <polygon points="25,40 55,40 75,25 45,25" fill="url(#prismTop)" stroke="#0284C7" stroke-width="1.5" stroke-linejoin="round"/>
+    
+    <!-- Right Slanted Face (Lateral) -->
+    <polygon points="55,40 70,75 90,60 75,25" fill="url(#prismSide)" stroke="#0284C7" stroke-width="1.5" stroke-linejoin="round"/>
+    
+    <!-- Front Face (Trapezoid Base) -->
+    <polygon points="10,75 70,75 55,40 25,40" fill="url(#prismFront)" stroke="#0369A1" stroke-width="2" stroke-linejoin="round"/>
+    
+    <!-- Left dashed hidden line -->
+    <line x1="10" y1="75" x2="30" y2="60" stroke="#BAE6FD" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <line x1="30" y1="60" x2="90" y2="60" stroke="#BAE6FD" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <line x1="30" y1="60" x2="45" y2="25" stroke="#BAE6FD" stroke-width="1.5" stroke-dasharray="3,2"/>
+</svg>

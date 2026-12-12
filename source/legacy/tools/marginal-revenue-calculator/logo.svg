@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#eff6ff" stroke="#3b82f6" stroke-width="2"/>
+  <!-- Revenue bars -->
+  <rect x="12" y="36" width="9" height="16" rx="2" fill="#93c5fd"/>
+  <rect x="25" y="28" width="9" height="24" rx="2" fill="#60a5fa"/>
+  <rect x="38" y="18" width="9" height="34" rx="2" fill="#2563eb"/>
+  <!-- Dollar Growth Star / Arrow -->
+  <circle cx="50" cy="18" r="9" fill="#1d4ed8"/>
+  <text x="50" y="22" font-family="system-ui, sans-serif" font-weight="800" font-size="11" fill="#ffffff" text-anchor="middle">$</text>
+  <text x="21" y="16" font-family="system-ui, sans-serif" font-weight="800" font-size="10" fill="#1e40af" text-anchor="middle">MR</text>
+</svg>

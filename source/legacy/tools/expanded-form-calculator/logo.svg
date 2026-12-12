@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 64 64" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <text x="4" y="18" font-size="10" font-family="Arial" fill="#F59E0B" stroke="none">2 3 9 5 8</text>
+  <line x1="4" y1="22" x2="60" y2="22" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="2,2"/>
+  <text x="4" y="36" font-size="7" font-family="Arial" fill="#3B82F6" stroke="none">20000+3000+900</text>
+  <text x="4" y="48" font-size="7" font-family="Arial" fill="#3B82F6" stroke="none">+50+8</text>
+  <path d="M52 44 L58 34 L58 52 Z" stroke="#10B981" stroke-width="1.5" fill="#10B981" fill-opacity="0.2"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <polygon points="10,48 10,20 44,48" fill="#CBD5E1" stroke="#64748B" stroke-width="2"/>
+  <line x1="10" y1="20" x2="10" y2="48" stroke="#64748B" stroke-width="2"/>
+  <line x1="10" y1="20" x2="44" y2="48" stroke="#64748B" stroke-width="2"/>
+  <line x1="10" y1="48" x2="54" y2="48" stroke="#475569" stroke-width="2"/>
+  <rect x="38" y="34" width="16" height="14" fill="#94A3B8" stroke="#64748B" stroke-width="1.5"/>
+  <line x1="10" y1="28" x2="26" y2="28" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <line x1="26" y1="28" x2="26" y2="48" stroke="#3B82F6" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <text x="14" y="26" font-size="6" fill="#3B82F6" font-family="sans-serif">rise</text>
+  <text x="24" y="46" font-size="6" fill="#3B82F6" font-family="sans-serif">run</text>
+  <text x="24" y="38" font-size="6" fill="#EF4444" font-family="sans-serif">rafter</text>
+</svg>

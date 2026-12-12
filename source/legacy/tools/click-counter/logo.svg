@@ -1,0 +1,29 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Counter display background -->
+    <rect x="8" y="8" width="48" height="32" rx="4" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Counter display screen -->
+    <rect x="12" y="12" width="40" height="24" rx="2" fill="#1E40AF" />
+
+    <!-- Counter number display -->
+    <rect x="14" y="16" width="36" height="16" rx="1" fill="#FFFFFF" />
+
+    <!-- Counter digits (123) -->
+    <rect x="16" y="18" width="2" height="12" fill="#1E40AF" />
+    <rect x="20" y="18" width="2" height="12" fill="#1E40AF" />
+    <rect x="24" y="18" width="2" height="12" fill="#1E40AF" />
+
+    <!-- Click button -->
+    <circle cx="32" cy="48" r="8" fill="#10B981" stroke="#059669" stroke-width="2" />
+    <circle cx="32" cy="48" r="6" fill="#34D399" />
+
+    <!-- Button highlight -->
+    <circle cx="30" cy="46" r="2" fill="#FFFFFF" opacity="0.6" />
+
+    <!-- Click indicator lines -->
+    <path d="M24 40 L28 36 M40 40 L36 36" stroke="#1E40AF" stroke-width="2" stroke-linecap="round" />
+    <path d="M26 38 L30 34 M38 38 L34 34" stroke="#1E40AF" stroke-width="1" stroke-linecap="round" />
+
+    <!-- Plus sign on button -->
+    <path d="M32 44 L32 52 M28 48 L36 48" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+</svg>

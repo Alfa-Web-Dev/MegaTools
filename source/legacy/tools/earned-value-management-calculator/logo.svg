@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#2563EB"/>
+  <path d="M12 48h40" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16 48v-32" stroke="#93C5FD" stroke-width="2" stroke-linecap="round"/>
+  <!-- Planned Value Line (dashed blue) -->
+  <path d="M16 44 Q 30 40, 48 18" stroke="#93C5FD" stroke-width="2.5" stroke-dasharray="3,3" fill="none"/>
+  <!-- Earned Value Line (solid green) -->
+  <path d="M16 44 Q 32 38, 48 24" stroke="#4ADE80" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- Actual Cost Line (solid amber) -->
+  <path d="M16 44 Q 28 32, 48 14" stroke="#FBBF24" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Points -->
+  <circle cx="48" cy="24" r="3.5" fill="#4ADE80"/>
+  <circle cx="48" cy="14" r="3" fill="#FBBF24"/>
+</svg>

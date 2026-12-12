@@ -1,0 +1,20 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blobGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Main blob shape -->
+  <path d="M32 8C42 8 50 16 50 26C50 36 42 44 32 44C22 44 14 36 14 26C14 16 22 8 32 8Z" fill="url(#blobGradient)" opacity="0.8"/>
+  
+  <!-- Secondary blob shape -->
+  <path d="M48 20C52 20 56 24 56 28C56 32 52 36 48 36C44 36 40 32 40 28C40 24 44 20 48 20Z" fill="#10B981" opacity="0.6"/>
+  
+  <!-- Tertiary blob shape -->
+  <path d="M16 40C20 40 24 44 24 48C24 52 20 56 16 56C12 56 8 52 8 48C8 44 12 40 16 40Z" fill="#F59E0B" opacity="0.7"/>
+  
+  <!-- Small accent blob -->
+  <path d="M52 48C54 48 56 50 56 52C56 54 54 56 52 56C50 56 48 54 48 52C48 50 50 48 52 48Z" fill="#EF4444" opacity="0.8"/>
+</svg>

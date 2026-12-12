@@ -1,0 +1,6 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="4" y="4" width="56" height="56" rx="8" fill="#FFF3E0" stroke="#E65100" stroke-width="2"/>
+    <path d="M14 34h36" stroke="#BF360C" stroke-width="3" stroke-linecap="round"/>
+    <text x="32" y="30" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#E65100" text-anchor="middle">S</text>
+    <text x="32" y="52" font-family="Arial,sans-serif" font-size="9" fill="#BF360C" text-anchor="middle">HTML</text>
+</svg>

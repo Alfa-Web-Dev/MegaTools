@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="12" width="48" height="44" rx="6" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <rect x="8" y="12" width="48" height="12" rx="6" fill="#f59e0b"/>
+  <rect x="8" y="18" width="48" height="6" fill="#f59e0b"/>
+  <text x="32" y="32" text-anchor="middle" font-size="7" font-family="sans-serif" fill="#92400e" font-weight="bold">HEAT</text>
+  <text x="32" y="40" text-anchor="middle" font-size="6" font-family="sans-serif" fill="#92400e">CYCLE</text>
+  <circle cx="48" cy="18" r="4" fill="#fef3c7"/>
+  <path d="M16 46 Q16 42 20 42 Q24 42 24 46 Q24 50 20 54 Q16 50 16 46Z" fill="#f59e0b" stroke="#d97706" stroke-width="1"/>
+  <path d="M28 48 Q28 44 32 44 Q36 44 36 48 Q36 52 32 56 Q28 52 28 48Z" fill="#f59e0b" stroke="#d97706" stroke-width="1"/>
+  <path d="M40 46 Q40 42 44 42 Q48 42 48 46 Q48 50 44 54 Q40 50 40 46Z" fill="#f59e0b" stroke="#d97706" stroke-width="1"/>
+</svg>

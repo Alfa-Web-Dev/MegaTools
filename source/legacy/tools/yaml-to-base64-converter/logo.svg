@@ -1,0 +1,43 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#10B981" stroke="#059669" stroke-width="2" />
+
+    <!-- YAML Document -->
+    <rect x="12" y="14" width="20" height="26" rx="2" fill="#FFFFFF" stroke="#059669"
+        stroke-width="1" />
+
+    <!-- YAML content lines -->
+    <rect x="15" y="18" width="14" height="1" fill="#059669" opacity="0.8" />
+    <rect x="17" y="21" width="10" height="1" fill="#059669" opacity="0.6" />
+    <rect x="17" y="24" width="8" height="1" fill="#059669" opacity="0.6" />
+    <rect x="15" y="27" width="12" height="1" fill="#059669" opacity="0.8" />
+    <rect x="17" y="30" width="9" height="1" fill="#059669" opacity="0.6" />
+    <rect x="15" y="33" width="11" height="1" fill="#059669" opacity="0.8" />
+    <rect x="17" y="36" width="7" height="1" fill="#059669" opacity="0.6" />
+
+    <!-- Arrow -->
+    <path d="M34 28 L38 32 L34 36" stroke="#FFFFFF" stroke-width="2" fill="none"
+        stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="32" y1="32" x2="38" y2="32" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Base64 Document -->
+    <rect x="42" y="14" width="20" height="26" rx="2" fill="#1E40AF" stroke="#1E3A8A"
+        stroke-width="1" />
+
+    <!-- Base64 content (encoded text) -->
+    <rect x="45" y="18" width="14" height="1" fill="#FFFFFF" opacity="0.9" />
+    <rect x="45" y="21" width="12" height="1" fill="#FFFFFF" opacity="0.9" />
+    <rect x="45" y="24" width="16" height="1" fill="#FFFFFF" opacity="0.9" />
+    <rect x="45" y="27" width="10" height="1" fill="#FFFFFF" opacity="0.9" />
+    <rect x="45" y="30" width="14" height="1" fill="#FFFFFF" opacity="0.9" />
+    <rect x="45" y="33" width="11" height="1" fill="#FFFFFF" opacity="0.9" />
+    <rect x="45" y="36" width="13" height="1" fill="#FFFFFF" opacity="0.9" />
+
+    <!-- YAML label -->
+    <text x="22" y="48" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        fill="#059669" text-anchor="middle">YAML</text>
+
+    <!-- Base64 label -->
+    <text x="52" y="48" font-family="Arial, sans-serif" font-size="7" font-weight="bold"
+        fill="#1E40AF" text-anchor="middle">Base64</text>
+</svg>

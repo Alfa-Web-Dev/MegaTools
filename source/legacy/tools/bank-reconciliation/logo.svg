@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background Card -->
+  <rect x="80" y="80" width="352" height="352" rx="32" fill="#F3F4F6" stroke="#4B5563" stroke-width="20" />
+  
+  <!-- Bank Icon (Left Side) -->
+  <g transform="translate(105, 170)">
+    <!-- Base -->
+    <rect x="0" y="100" width="110" height="15" fill="#374151" rx="2" />
+    <!-- Pillars -->
+    <rect x="15" y="40" width="12" height="60" fill="#4B5563" />
+    <rect x="49" y="40" width="12" height="60" fill="#4B5563" />
+    <rect x="83" y="40" width="12" height="60" fill="#4B5563" />
+    <!-- Header/Architrave -->
+    <rect x="5" y="25" width="100" height="15" fill="#374151" />
+    <!-- Pediment (Triangle Roof) -->
+    <polygon points="5,25 55,0 105,25" fill="#1F2937" />
+  </g>
+
+  <!-- Cash Ledger Book (Right Side) -->
+  <g transform="translate(295, 170)">
+    <!-- Book Cover -->
+    <rect x="0" y="0" width="110" height="115" rx="10" fill="#3B82F6" stroke="#1D4ED8" stroke-width="6" />
+    <!-- Page edge details -->
+    <rect x="94" y="8" width="10" height="99" fill="#F3F4F6" />
+    <!-- Grid/Lines on book cover -->
+    <line x1="20" y1="30" x2="80" y2="30" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" />
+    <line x1="20" y1="50" x2="80" y2="50" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+    <line x1="20" y1="70" x2="60" y2="70" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+    <line x1="20" y1="90" x2="80" y2="90" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" />
+  </g>
+
+  <!-- Green Checkmark (Center Reconciliation Indicator) -->
+  <path d="M225 240 L250 265 L285 210" fill="none" stroke="#10B981" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

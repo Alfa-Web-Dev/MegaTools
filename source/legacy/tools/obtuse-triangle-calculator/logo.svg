@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect width="100" height="100" rx="20" fill="#EEF2FF"/>
+  <!-- Obtuse triangle -->
+  <polygon points="18,30 38,78 88,78" fill="#3B82F6" fill-opacity="0.2" stroke="#2563EB" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Obtuse angle arc at vertex (38, 78) -->
+  <path d="M 30,78 A 12,12 0 0,1 32,63" fill="none" stroke="#EF4444" stroke-width="3" stroke-linecap="round"/>
+  <!-- Vertex markers -->
+  <circle cx="18" cy="30" r="3.5" fill="#1D4ED8"/>
+  <circle cx="38" cy="78" r="4.5" fill="#EF4444"/>
+  <circle cx="88" cy="78" r="3.5" fill="#1D4ED8"/>
+  <!-- Angle marker dot inside obtuse angle -->
+  <circle cx="35" cy="71" r="1.5" fill="#EF4444"/>
+</svg>

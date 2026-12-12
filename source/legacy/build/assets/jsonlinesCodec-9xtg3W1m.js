@@ -1,0 +1,3 @@
+function e(e,t={}){let{skipBlankLines:n=!0,prettyPrint:r=!0}=t,i=e.split(/\r?\n/),a=[],o=[];if(i.forEach((e,t)=>{let r=e.trim();if(r===``)n||o.push(`Line ${t+1}: empty line is not valid JSON`);else try{a.push(JSON.parse(r))}catch(e){o.push(`Line ${t+1}: ${e instanceof Error?e.message:`Invalid JSON`}`)}}),o.length>0)throw Error(o.join(`
+`));return{json:JSON.stringify(a,null,r?2:void 0),lineCount:i.filter(e=>e.trim()!==``).length,recordCount:a.length}}function t(e,t={}){let{compact:n=!0}=t,r=e.trim();if(!r)return{jsonl:``,recordCount:0};let i;try{i=JSON.parse(r)}catch(e){throw Error(e instanceof Error?e.message:`Invalid JSON input`)}let a=Array.isArray(i)?i:[i];return{jsonl:a.map(e=>JSON.stringify(e,null,n?void 0:2)).join(`
+`),recordCount:a.length}}export{e as n,t};

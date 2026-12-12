@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+    <!-- Background -->
+    <rect width="100" height="100" rx="20" fill="#F8FAFC"/>
+    <!-- Yellow Corn Ear (Kernels) -->
+    <rect x="42" y="20" width="16" height="45" rx="8" fill="#FBBF24"/>
+    <!-- Individual Kernel lines/dots to make it look like corn -->
+    <circle cx="46" cy="26" r="2" fill="#F59E0B"/>
+    <circle cx="54" cy="26" r="2" fill="#F59E0B"/>
+    <circle cx="46" cy="33" r="2" fill="#F59E0B"/>
+    <circle cx="54" cy="33" r="2" fill="#F59E0B"/>
+    <circle cx="46" cy="40" r="2" fill="#F59E0B"/>
+    <circle cx="54" cy="40" r="2" fill="#F59E0B"/>
+    <circle cx="46" cy="47" r="2" fill="#F59E0B"/>
+    <circle cx="54" cy="47" r="2" fill="#F59E0B"/>
+    <circle cx="46" cy="54" r="2" fill="#F59E0B"/>
+    <circle cx="54" cy="54" r="2" fill="#F59E0B"/>
+    <circle cx="50" cy="30" r="2" fill="#F59E0B"/>
+    <circle cx="50" cy="37" r="2" fill="#F59E0B"/>
+    <circle cx="50" cy="44" r="2" fill="#F59E0B"/>
+    <circle cx="50" cy="51" r="2" fill="#F59E0B"/>
+    <circle cx="50" cy="58" r="2" fill="#F59E0B"/>
+    <!-- Green Husks/Leaves -->
+    <!-- Left Leaf -->
+    <path d="M 42,65 C 28,55 35,35 42,28 C 38,40 38,55 42,65 Z" fill="#10B981"/>
+    <!-- Right Leaf -->
+    <path d="M 58,65 C 72,55 65,35 58,28 C 62,40 62,55 58,65 Z" fill="#10B981"/>
+    <!-- Stem/Bottom -->
+    <path d="M 47,65 C 47,72 53,72 53,65 Z" fill="#047857"/>
+    <!-- Sparkles/Growth line -->
+    <path d="M 25,75 L 75,75" stroke="#10B981" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 35,75 L 45,75" stroke="#FBBF24" stroke-width="4" stroke-linecap="round"/>
+</svg>

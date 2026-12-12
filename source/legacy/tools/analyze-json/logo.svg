@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+    <defs>
+        <linearGradient id="analyzeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#0ea5e9" />
+            <stop offset="100%" stop-color="#2dd4bf" />
+        </linearGradient>
+        <linearGradient id="glassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#38bdf8" opacity="0.6" />
+            <stop offset="100%" stop-color="#0369a1" opacity="0.2" />
+        </linearGradient>
+    </defs>
+    
+    <!-- Background rounded square -->
+    <rect x="0" y="0" width="128" height="128" rx="24" fill="#0f172a" />
+    
+    <!-- Bracket backdrop -->
+    <text x="16" y="50" fill="#475569" font-family="monospace" font-size="32" font-weight="bold">{</text>
+    <text x="16" y="98" fill="#475569" font-family="monospace" font-size="32" font-weight="bold">}</text>
+
+    <!-- Structured tree lines -->
+    <path d="M42 42 H70 M50 60 H85 M50 78 H65 M42 90 H80" stroke="#334155" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Bar chart representations representing data counts -->
+    <rect x="94" y="80" width="8" height="24" rx="2" fill="#f43f5e" />
+    <rect x="106" y="68" width="8" height="36" rx="2" fill="#10b981" />
+
+    <!-- Magnifying Glass for Analysis -->
+    <g transform="translate(10, 10)">
+        <!-- Handle -->
+        <path d="M72 72 L94 94" stroke="url(#analyzeGrad)" stroke-width="10" stroke-linecap="round" />
+        <path d="M76 76 L90 90" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.6" />
+        
+        <!-- Glass rim -->
+        <circle cx="48" cy="48" r="32" fill="url(#glassGrad)" stroke="url(#analyzeGrad)" stroke-width="8" />
+        
+        <!-- Highlight reflection -->
+        <path d="M26 34 C30 24 40 20 48 20" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.7" />
+    </g>
+
+    <!-- Success checkmark node on the glass view -->
+    <circle cx="58" cy="58" r="10" fill="#10b981" />
+    <path d="M54 58 L57 61 L62 55" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

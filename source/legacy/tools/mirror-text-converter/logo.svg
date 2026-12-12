@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+    <rect x="30" y="12" width="2" height="40" fill="#93C5FD"/>
+    <text x="16" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#3B82F6">AB</text>
+    <text x="38" y="38" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#10B981" transform="scale(-1,1) translate(-90,0)">AB</text>
+</svg>

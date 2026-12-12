@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="4" y="4" width="56" height="56" rx="12" fill="#F0FDFA" stroke="#14B8A6" stroke-width="2" />
+    <!-- Heart rate line (EKG pulse representing metabolic rate) -->
+    <path d="M8 32H20L24 16L30 48L36 26L40 36L44 32H56" stroke="#0D9488" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Little energy spark/pulse in center -->
+    <circle cx="30" cy="48" r="3" fill="#F59E0B" />
+</svg>

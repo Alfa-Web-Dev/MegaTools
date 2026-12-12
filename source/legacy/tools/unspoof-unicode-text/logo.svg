@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Arrow pointing left (reverse direction) -->
+    <path d="M20 32L30 22L30 28L44 28L44 36L30 36L30 42L20 32Z" fill="white" />
+
+    <!-- Unicode symbols being converted -->
+    <text x="48" y="24" font-family="Arial, sans-serif" font-size="12" fill="white"
+        font-weight="bold">а</text>
+    <text x="48" y="40" font-family="Arial, sans-serif" font-size="12" fill="white"
+        font-weight="bold">α</text>
+    <text x="48" y="56" font-family="Arial, sans-serif" font-size="12" fill="white"
+        font-weight="bold">①</text>
+
+    <!-- ASCII equivalents -->
+    <text x="16" y="24" font-family="Arial, sans-serif" font-size="12" fill="white"
+        font-weight="bold">a</text>
+    <text x="16" y="40" font-family="Arial, sans-serif" font-size="12" fill="white"
+        font-weight="bold">a</text>
+    <text x="16" y="56" font-family="Arial, sans-serif" font-size="12" fill="white"
+        font-weight="bold">1</text>
+</svg>

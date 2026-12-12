@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect x="10" y="8" width="80" height="20" rx="3" fill="#4F46E5" opacity="0.2"/>
+  <text x="50" y="22" text-anchor="middle" fill="#4F46E5" font-size="9" font-family="Arial">10 2 38 23 38 23 21</text>
+  <circle cx="22" cy="50" r="8" fill="#7C3AED" opacity="0.8"/>
+  <text x="22" y="54" text-anchor="middle" fill="white" font-size="9" font-family="Arial" font-weight="bold">x</text>
+  <text x="30" y="54" fill="#7C3AED" font-size="8" font-family="Arial">=22.14</text>
+  <rect x="10" y="68" width="35" height="3" rx="1.5" fill="#EC4899" opacity="0.7"/>
+  <rect x="55" y="65" width="30" height="3" rx="1.5" fill="#EC4899" opacity="0.7"/>
+  <rect x="10" y="75" width="20" height="3" rx="1.5" fill="#EC4899" opacity="0.7"/>
+  <rect x="40" y="75" width="25" height="3" rx="1.5" fill="#EC4899" opacity="0.7"/>
+  <rect x="75" y="68" width="15" height="3" rx="1.5" fill="#EC4899" opacity="0.4"/>
+  <rect x="75" y="75" width="15" height="3" rx="1.5" fill="#EC4899" opacity="0.4"/>
+  <text x="10" y="92" fill="#EC4899" font-size="8" font-family="Arial">Range: 36</text>
+</svg>

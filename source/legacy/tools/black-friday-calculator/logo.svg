@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Shopping bag body -->
+  <path d="M20 40 L15 88 L85 88 L80 40 Z" fill="#1a1a2e" rx="4"/>
+  <rect x="15" y="88" width="70" height="5" rx="2" fill="#0f0f1f"/>
+  <!-- Bag top handle outline -->
+  <rect x="20" y="38" width="60" height="6" rx="3" fill="#2d2d4e"/>
+  <!-- Handle arcs -->
+  <path d="M36 38 Q36 18 50 18 Q64 18 64 38" fill="none" stroke="#f0a000" stroke-width="4" stroke-linecap="round"/>
+  <!-- Sale tag shape -->
+  <rect x="26" y="52" width="48" height="26" rx="5" fill="#f0a000"/>
+  <!-- % symbol -->
+  <circle cx="39" cy="60" r="4" fill="none" stroke="#1a1a2e" stroke-width="2.5"/>
+  <circle cx="61" cy="72" r="4" fill="none" stroke="#1a1a2e" stroke-width="2.5"/>
+  <line x1="62" y1="57" x2="38" y2="75" stroke="#1a1a2e" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Stars/sparkles -->
+  <line x1="78" y1="20" x2="78" y2="28" stroke="#f0a000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="74" y1="24" x2="82" y2="24" stroke="#f0a000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="18" y1="18" x2="18" y2="24" stroke="#f0a000" stroke-width="2" stroke-linecap="round"/>
+  <line x1="15" y1="21" x2="21" y2="21" stroke="#f0a000" stroke-width="2" stroke-linecap="round"/>
+</svg>

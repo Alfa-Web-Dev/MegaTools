@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+    <rect width="64" height="64" rx="14" fill="#FEF2F2"/>
+    <!-- Large biconcave erythrocyte (RBC) -->
+    <ellipse cx="28" cy="32" rx="18" ry="14" fill="#EF4444" stroke="#DC2626" stroke-width="2.5"/>
+    <ellipse cx="28" cy="32" rx="9" ry="7" fill="#FCA5A5"/>
+    <!-- Small overlapping erythrocyte -->
+    <ellipse cx="44" cy="22" rx="11" ry="8" fill="#F87171" stroke="#DC2626" stroke-width="2"/>
+    <ellipse cx="44" cy="22" rx="5" ry="3.5" fill="#FECACA"/>
+    <!-- Measurement caliper marks / indices symbol -->
+    <path d="M10 50h36M10 46v8M28 47v6M46 46v8" stroke="#2563EB" stroke-width="2" stroke-linecap="round"/>
+</svg>

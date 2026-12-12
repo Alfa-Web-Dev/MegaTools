@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="16" fill="#DC2626"/>
+  <text x="30" y="35" text-anchor="middle" fill="#FCA5A5" font-size="12" font-family="Arial">Item</text>
+  <text x="60" y="38" text-anchor="middle" fill="#FEF2F2" font-size="14" font-family="Arial">S</text>
+  <line x1="18" y1="45" x2="82" y2="45" stroke="#F87171" stroke-width="1.5" opacity="0.5"/>
+  <text x="30" y="65" text-anchor="middle" fill="#FECACA" font-size="12" font-family="Arial">Item</text>
+  <text x="60" y="68" text-anchor="middle" fill="#FEE2E2" font-size="14" font-family="Arial">S</text>
+  <line x1="18" y1="75" x2="82" y2="75" stroke="#F87171" stroke-width="1.5" opacity="0.5"/>
+</svg>

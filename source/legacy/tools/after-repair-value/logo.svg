@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background Card -->
+  <rect x="80" y="80" width="352" height="352" rx="32" fill="#F3F4F6" stroke="#4B5563" stroke-width="20" />
+  
+  <!-- House base -->
+  <path d="M160 360 V260 H352 V360 Z" fill="#3B82F6" stroke="#2563EB" stroke-width="12" stroke-linejoin="round" />
+  <!-- House roof -->
+  <polygon points="130,260 256,150 382,260" fill="#1D4ED8" stroke="#1E40AF" stroke-width="12" stroke-linejoin="round" />
+  <!-- House door -->
+  <rect x="230" y="300" width="52" height="60" rx="4" fill="#F3F4F6" stroke="#2563EB" stroke-width="8" />
+
+  <!-- Appreciation arrow pointing up-right -->
+  <path d="M200 320 L320 200" fill="none" stroke="#10B981" stroke-width="24" stroke-linecap="round" />
+  <polygon points="320,180 340,220 300,220" fill="#10B981" transform="rotate(45, 320, 200)" />
+</svg>

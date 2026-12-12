@@ -1,0 +1,15 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{n as i,r as a,t as o}from"./Right-BAFGYpFE.js";import{t as s}from"./RenderTool-CqGg35qI.js";import{t as c}from"./DataTable-aRVUwSku.js";var l=e(t(),1);function u(e){let t=e.split(/\r?\n/),n=[],r=[],i=[],a=null,o=null,s=null,c=0;for(let e of t){let t=e.trim().replace(/\/\/.*$/,``).trim();if(!t)continue;t.includes(`{`)&&(c+=(t.match(/{/g)||[]).length),t.includes(`}`)&&(c-=(t.match(/}/g)||[]).length,c<=0&&(a=null,o=null,s=null,c=0));let l=t.match(/^message\s+(\w+)/);if(l){a={name:l[1],fields:[]},n.push(a);continue}let u=t.match(/^service\s+(\w+)/);if(u){o={name:u[1],rpcs:[]},r.push(o);continue}let d=t.match(/^enum\s+(\w+)/);if(d){s={name:d[1],values:[]},i.push(s);continue}let f=t.match(/^rpc\s+(\w+)\s*\(\s*(\w+)\s*\)\s*returns\s*\(\s*(\w+)\s*\)/);if(f&&o){o.rpcs.push({name:f[1],request:f[2],response:f[3]});continue}let p=t.match(/^(?:optional|required|repeated)?\s*([\w.<>,]+)\s+(\w+)\s*=\s*(\d+)/);if(p&&a){a.fields.push({type:p[1],name:p[2],number:Number(p[3])});continue}let m=t.match(/^(\w+)\s*=\s*(\d+)/);m&&s&&s.values.push({name:m[1],number:Number(m[2])})}return!n.length&&!r.length&&!i.length?{messages:n,services:r,enums:i,error:e.trim()?`No message, service, or enum definitions detected.`:`Paste a .proto file.`}:{messages:n,services:r,enums:i,error:``}}var d=n(),f=`syntax = "proto3";
+
+package demo.v1;
+
+message HelloRequest {
+  string name = 1;
+}
+
+message HelloReply {
+  string message = 1;
+}
+
+service Greeter {
+  rpc SayHello (HelloRequest) returns (HelloReply);
+}`;function p(){let[e,t]=(0,l.useState)(f),n=(0,l.useMemo)(()=>u(e),[e]),s=n.services.flatMap(e=>e.rpcs.map(t=>({service:e.name,rpc:t.name,request:t.request,response:t.response}))),p=n.messages.flatMap(e=>e.fields.map(t=>({message:e.name,field:t.name,type:t.type,number:t.number})));return(0,d.jsxs)(a,{children:[(0,d.jsx)(i,{children:(0,d.jsx)(r,{name:`grpc-proto-source`,label:`Protocol Buffer schema`,language:`text`,value:e,onChange:e=>t(e.target.value),rows:16,sample:f})}),(0,d.jsxs)(o,{children:[(0,d.jsxs)(`div`,{className:`p-4 bg-primary-50 rounded-lg text-center mb-4`,children:[(0,d.jsx)(`p`,{className:`text-sm text-gray-600 mb-1`,children:`Definitions`}),(0,d.jsx)(`p`,{className:`text-3xl font-bold text-primary-600`,children:n.messages.length+n.services.length+n.enums.length}),(0,d.jsxs)(`p`,{className:`text-xs text-gray-500 mt-1`,children:[n.messages.length,` messages · `,n.services.length,` services`]})]}),n.error&&(0,d.jsx)(`p`,{className:`mb-4 text-sm text-red-600`,children:n.error}),s.length>0&&(0,d.jsx)(c,{columns:[{header:`Service`,accessorKey:`service`},{header:`RPC`,accessorKey:`rpc`},{header:`Request`,accessorKey:`request`},{header:`Response`,accessorKey:`response`}],data:s}),p.length>0&&(0,d.jsx)(c,{columns:[{header:`Message`,accessorKey:`message`},{header:`Field`,accessorKey:`field`},{header:`Type`,accessorKey:`type`},{header:`#`,accessorKey:`number`}],data:p})]})]})}s(p);

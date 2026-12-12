@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="unicode-title">
+  <title id="unicode-title">Multilingual Unicode character tiles and code point brackets</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <g transform="translate(4 0) rotate(-12 29 30)">
+    <rect x="9" y="9" width="39" height="43" rx="5" fill="#E9D4B0" stroke="#B78B4F" stroke-width="2"/>
+    <rect x="5" y="5" width="39" height="43" rx="5" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+    <path d="M14 36L22 15H27L35 36M18 29H31" stroke="#123C44" stroke-width="3.5"/>
+    <path d="M12 11H18" stroke="#D6A450" stroke-width="2"/>
+  </g>
+  <g transform="rotate(9 66 41)">
+    <rect x="43" y="16" width="44" height="46" rx="5" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+    <path d="M52 50H61V45C43 29 79 21 79 36C79 41 76 44 71 46V50H80" stroke="#F0FDFA" stroke-width="3"/>
+    <path d="M49 22H55" stroke="#5EEAD4" stroke-width="2"/>
+  </g>
+  <g transform="rotate(-7 30 72)">
+    <rect x="10" y="54" width="36" height="34" rx="5" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+    <path d="M18 62H38V75H18ZM28 58V83" stroke="#123C44" stroke-width="2.5"/>
+  </g>
+  <rect x="50" y="66" width="40" height="21" rx="4" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M59 72L55 77L59 82M81 72L85 77L81 82M65 72V78C65 83 73 83 73 78V72M76 75H80M78 73V77" stroke="#0F766E" stroke-width="2"/>
+  <path d="M84 7L86 12L91 14L86 16L84 21L82 16L77 14L82 12Z" fill="#C4B5FD" stroke="#6D28D9" stroke-width="1.5"/>
+</svg>

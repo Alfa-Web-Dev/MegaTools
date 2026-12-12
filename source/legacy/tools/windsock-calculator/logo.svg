@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="100%" height="100%">
+    <!-- Pole -->
+    <line x1="6" y1="2" x2="6" y2="30" stroke="#4b5563" stroke-width="2" stroke-linecap="round" />
+    <circle cx="6" cy="2" r="1.5" fill="#1f2937" />
+
+    <!-- Windsock Swivel Ring & Bracket -->
+    <path d="M 6 6 L 10 7 M 6 6 L 10 15" stroke="#4b5563" stroke-width="1" />
+    <ellipse cx="10" cy="11" rx="1" ry="4" fill="#374151" />
+
+    <!-- Windsock Body - 5 Tapered Segments -->
+    <!-- Segment 1: Red -->
+    <polygon points="10,7 14,8 14,14 10,15" fill="#ef4444" />
+    <!-- Segment 2: White -->
+    <polygon points="14,8 18,9 18,13 14,14" fill="#ffffff" stroke="#d1d5db" stroke-width="0.5" />
+    <!-- Segment 3: Red -->
+    <polygon points="18,9 22,10 22,12 18,13" fill="#ef4444" />
+    <!-- Segment 4: White -->
+    <polygon points="22,10 26,11 26,11.5 22,12" fill="#ffffff" stroke="#d1d5db" stroke-width="0.5" />
+    <!-- Segment 5: Red -->
+    <polygon points="26,11 30,11.2 30,11.3 26,11.5" fill="#ef4444" />
+</svg>

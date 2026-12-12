@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="EM to PX Converter logo">
+    <rect width="512" height="512" rx="64" fill="#e0f2fe"/>
+    <text x="128" y="304" font-size="160" font-family="ui-monospace,monospace" font-weight="700" fill="#0f766e" text-anchor="middle">em</text>
+    <path d="M232 200 L272 200 L272 184 L320 232 L272 280 L272 264 L232 264 Z" fill="#1e293b"/>
+    <text x="400" y="304" font-size="160" font-family="ui-monospace,monospace" font-weight="700" fill="#dc2626" text-anchor="middle">px</text>
+</svg>

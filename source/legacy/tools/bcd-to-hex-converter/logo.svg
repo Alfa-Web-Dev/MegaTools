@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+    <defs>
+        <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3B82F6" />
+            <stop offset="100%" stop-color="#EC4899" />
+        </linearGradient>
+    </defs>
+    <!-- Background Circle -->
+    <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+    
+    <!-- Graphic Elements -->
+    <g stroke="#ffffff" stroke-width="12" stroke-linecap="round" fill="none">
+        <!-- Connecting grid -->
+        <path d="M 120 200 L 392 200" />
+        <path d="M 120 300 L 392 300" />
+        
+        <!-- BCD binary bits representation -->
+        <circle cx="120" cy="200" r="22" fill="#10B981" stroke="#ffffff" stroke-width="6" />
+        <circle cx="190" cy="200" r="22" fill="#EF4444" stroke="#ffffff" stroke-width="6" />
+        <circle cx="120" cy="300" r="22" fill="#10B981" stroke="#ffffff" stroke-width="6" />
+        <circle cx="190" cy="300" r="22" fill="#EF4444" stroke="#ffffff" stroke-width="6" />
+
+        <!-- Arrow indicator -->
+        <path d="M 230 250 L 290 250 M 275 235 L 290 250 L 275 265" stroke="#ffffff" stroke-width="12" />
+
+        <!-- Hex representation box -->
+        <rect x="310" y="190" width="100" height="120" rx="16" fill="#1E293B" stroke="#ffffff" stroke-width="8" />
+    </g>
+    
+    <!-- Text -->
+    <text x="360" y="275" font-family="'Courier New', Courier, monospace" font-size="64" font-weight="900" fill="#F59E0B" text-anchor="middle">A</text>
+    <text x="256" y="420" font-family="'Courier New', Courier, monospace" font-size="70" font-weight="900" fill="#ffffff" text-anchor="middle" letter-spacing="4">BCD ➔ HEX</text>
+</svg>

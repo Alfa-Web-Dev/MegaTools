@@ -1,0 +1,7 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#059669"/>
+    <path d="M20 24h24v16H20z" stroke="white" stroke-width="2" fill="none" rx="2"/>
+    <text x="32" y="36" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">W</text>
+    <path d="M14 32h4M46 32h4" stroke="#6EE7B7" stroke-width="3"/>
+    <path d="M28 14l4 6-4 6M36 14l4 6-4 6" stroke="#6EE7B7" stroke-width="2" fill="none"/>
+</svg>

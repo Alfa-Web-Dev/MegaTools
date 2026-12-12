@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <circle cx="32" cy="32" r="30" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
+  <!-- Megaphone / Speaker body -->
+  <path d="M16 26 L26 26 L38 16 L38 48 L26 38 L16 38 Z" fill="#D97706"/>
+  
+  <!-- Sound waves -->
+  <path d="M44 24 A12 12 0 0 1 44 40" stroke="#DC2626" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M50 18 A20 20 0 0 1 50 46" stroke="#DC2626" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Clock face background -->
+    <circle cx="32" cy="32" r="28" fill="#6366F1" stroke="#4338CA" stroke-width="2" />
+
+    <!-- Clock hands at 10:10 position -->
+    <line x1="32" y1="32" x2="24" y2="18" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+    <line x1="32" y1="32" x2="42" y2="24" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Center dot -->
+    <circle cx="32" cy="32" r="3" fill="#FFFFFF" />
+
+    <!-- Clock tick marks -->
+    <line x1="32" y1="6" x2="32" y2="10" stroke="#C7D2FE" stroke-width="2" stroke-linecap="round" />
+    <line x1="56" y1="32" x2="52" y2="32" stroke="#C7D2FE" stroke-width="2" stroke-linecap="round" />
+    <line x1="32" y1="58" x2="32" y2="54" stroke="#C7D2FE" stroke-width="2" stroke-linecap="round" />
+    <line x1="8" y1="32" x2="12" y2="32" stroke="#C7D2FE" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Analysis bars/chart at bottom to represent "analysis" -->
+    <rect x="10" y="48" width="4" height="10" rx="1" fill="#F59E0B" />
+    <rect x="17" y="44" width="4" height="14" rx="1" fill="#10B981" />
+    <rect x="24" y="46" width="4" height="12" rx="1" fill="#F59E0B" />
+    <rect x="36" y="42" width="4" height="16" rx="1" fill="#10B981" />
+    <rect x="43" y="45" width="4" height="13" rx="1" fill="#F59E0B" />
+    <rect x="50" y="47" width="4" height="11" rx="1" fill="#10B981" />
+</svg>

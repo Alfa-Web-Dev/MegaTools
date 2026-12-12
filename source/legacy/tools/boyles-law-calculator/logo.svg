@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+    <rect x="14" y="18" width="16" height="32" rx="2" stroke="#3B82F6" stroke-width="2"/>
+    <rect x="34" y="26" width="16" height="24" rx="2" stroke="#3B82F6" stroke-width="2"/>
+    <path d="M22 26 V42" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    <path d="M42 34 V42" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+    <text x="22" y="14" text-anchor="middle" fill="#3B82F6" font-family="Arial, sans-serif" font-size="7" font-weight="bold">P1V1</text>
+    <text x="42" y="58" text-anchor="middle" fill="#3B82F6" font-family="Arial, sans-serif" font-size="7" font-weight="bold">P2V2</text>
+</svg>

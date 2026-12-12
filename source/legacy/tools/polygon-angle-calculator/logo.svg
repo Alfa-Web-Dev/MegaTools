@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="polyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <!-- Polygon background -->
+  <polygon points="50,12 85,32 85,72 50,92 15,72 15,32" fill="#EFF6FF" stroke="url(#polyGrad)" stroke-width="4" stroke-linejoin="round" />
+  
+  <!-- Dashed extended edge for exterior angle -->
+  <line x1="15" y1="72" x2="50" y2="92" stroke="#93C5FD" stroke-width="3" />
+  <line x1="50" y1="92" x2="75" y2="106" stroke="#EF4444" stroke-width="3" stroke-dasharray="4,3" />
+
+  <!-- Exterior angle arc at vertex (50, 92) -->
+  <path d="M 68,82 A 20 20 0 0 1 60,98" fill="none" stroke="#EF4444" stroke-width="3.5" stroke-linecap="round" />
+
+  <!-- Interior angle arc at top vertex (50, 12) -->
+  <path d="M 40,24 A 18 18 0 0 0 60,24" fill="none" stroke="#F59E0B" stroke-width="3.5" stroke-linecap="round" />
+  
+  <!-- Diagonal lines -->
+  <line x1="50" y1="12" x2="85" y2="72" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="3,3" />
+  <line x1="50" y1="12" x2="15" y2="72" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="3,3" />
+
+  <!-- Vertices -->
+  <circle cx="50" cy="12" r="4.5" fill="#F59E0B" stroke="#FFFFFF" stroke-width="1.5" />
+  <circle cx="85" cy="32" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5" />
+  <circle cx="85" cy="72" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5" />
+  <circle cx="50" cy="92" r="4.5" fill="#EF4444" stroke="#FFFFFF" stroke-width="1.5" />
+  <circle cx="15" cy="72" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5" />
+  <circle cx="15" cy="32" r="3.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5" />
+</svg>

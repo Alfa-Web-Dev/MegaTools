@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="20" fill="#4F46E5"/>
+  <text x="50" y="38" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#C7D2FE">nPr</text>
+  <text x="50" y="62" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#C7D2FE">nCr</text>
+  <line x1="25" y1="72" x2="75" y2="72" stroke="#A5B4FC" stroke-width="2"/>
+  <circle cx="50" cy="78" r="4" fill="#A5B4FC"/>
+  <text x="50" y="90" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#E0E7FF">combinatorics</text>
+</svg>

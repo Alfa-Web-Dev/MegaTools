@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#D97706"/>
+  <polygon points="16,48 48,48 32,18" fill="#FDE68A" stroke="white" stroke-width="2"/>
+  <path d="M22 48 A8 8 0 0 0 26 42" stroke="white" stroke-width="1.5" fill="none"/>
+  <text x="28" y="47" fill="white" font-family="system-ui, sans-serif" font-size="7" font-weight="600">θ</text>
+  <circle cx="30" cy="40" r="1.5" fill="#92400E"/>
+  <circle cx="34" cy="36" r="1.5" fill="#92400E"/>
+  <circle cx="28" cy="34" r="1.5" fill="#92400E"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect x="10" y="8" width="44" height="48" rx="4" fill="#F8FAFC" stroke="#334155" stroke-width="2"/>
+  <path d="M16 20h32M16 28h28M16 36h24" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+  <text x="12" y="52" font-family="Arial,sans-serif" font-size="9" fill="#64748B" opacity="0.55" transform="rotate(-24 32 32)">WATERMARK</text>
+</svg>

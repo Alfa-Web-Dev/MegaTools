@@ -1,0 +1,6 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="56" fill="#450A0A"/>
+<path d="M128 48L196 196H60L128 48Z" stroke="#F87171" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M128 84L168 176H88L128 84Z" fill="#991B1B"/>
+<text x="128" y="148" text-anchor="middle" fill="#FECACA" font-size="36" font-weight="bold" font-family="system-ui,sans-serif">A</text>
+</svg>

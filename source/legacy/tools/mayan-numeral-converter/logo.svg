@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+    <rect width="48" height="48" rx="10" fill="#FFFBEB"/>
+    <!-- Mayan Shell Zero top -->
+    <ellipse cx="24" cy="14" rx="12" ry="6" fill="#FDE68A" stroke="#B45309" stroke-width="1.5"/>
+    <line x1="20" y1="10" x2="22" y2="18" stroke="#B45309" stroke-width="1.2"/>
+    <line x1="24" y1="8" x2="24" y2="20" stroke="#B45309" stroke-width="1.5"/>
+    <line x1="28" y1="10" x2="26" y2="18" stroke="#B45309" stroke-width="1.2"/>
+    <!-- Mayan Dots (red) -->
+    <circle cx="16" cy="27" r="2.8" fill="#DC2626"/>
+    <circle cx="24" cy="27" r="2.8" fill="#DC2626"/>
+    <circle cx="32" cy="27" r="2.8" fill="#DC2626"/>
+    <!-- Mayan Bar (blue) -->
+    <rect x="12" y="34" width="24" height="4.5" rx="2.2" fill="#1D4ED8"/>
+</svg>

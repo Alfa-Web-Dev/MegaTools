@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+    <rect width="48" height="48" rx="10" fill="#ECFDF5" />
+    <!-- Acute Triangle outline -->
+    <polygon points="10,38 38,38 26,10" fill="none" stroke="#059669" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+    <!-- 3 Angle Arcs (all acute) -->
+    <path d="M 16,38 A 6,6 0 0,0 13,32" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" />
+    <path d="M 32,38 A 6,6 0 0,1 35,32" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" />
+    <path d="M 23,16 A 7,7 0 0,0 29,16" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" />
+    <!-- Vertex dots -->
+    <circle cx="10" cy="38" r="2.5" fill="#059669" />
+    <circle cx="38" cy="38" r="2.5" fill="#059669" />
+    <circle cx="26" cy="10" r="2.5" fill="#059669" />
+</svg>

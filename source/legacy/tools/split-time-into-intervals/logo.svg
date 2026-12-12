@@ -1,0 +1,33 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Clock face background -->
+    <circle cx="32" cy="32" r="28" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" />
+
+    <!-- Clock numbers -->
+    <text x="32" y="12" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#374151">12</text>
+    <text x="52" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#374151">3</text>
+    <text x="32" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#374151">6</text>
+    <text x="12" y="36" text-anchor="middle" font-family="Arial, sans-serif" font-size="8"
+        font-weight="bold" fill="#374151">9</text>
+
+    <!-- Clock hands -->
+    <line x1="32" y1="32" x2="32" y2="20" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" />
+    <line x1="32" y1="32" x2="40" y2="32" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" />
+    <circle cx="32" cy="32" r="3" fill="#3b82f6" />
+
+    <!-- Interval markers -->
+    <line x1="32" y1="4" x2="32" y2="8" stroke="#10b981" stroke-width="1" />
+    <line x1="60" y1="32" x2="56" y2="32" stroke="#10b981" stroke-width="1" />
+    <line x1="32" y1="60" x2="32" y2="56" stroke="#10b981" stroke-width="1" />
+    <line x1="4" y1="32" x2="8" y2="32" stroke="#10b981" stroke-width="1" />
+
+    <!-- Split lines -->
+    <line x1="20" y1="20" x2="44" y2="44" stroke="#ef4444" stroke-width="1" stroke-dasharray="2,2" />
+    <line x1="44" y1="20" x2="20" y2="44" stroke="#ef4444" stroke-width="1" stroke-dasharray="2,2" />
+
+    <!-- Plus symbol for splitting -->
+    <text x="32" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="12"
+        font-weight="bold" fill="#6b7280">+</text>
+</svg>

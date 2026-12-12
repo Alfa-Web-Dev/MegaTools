@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect width="100" height="100" rx="20" fill="#faf5ff"/>
+  
+  <!-- Left Fraction Box (P(x)/Q(x)) -->
+  <rect x="12" y="24" width="24" height="18" rx="4" fill="#9333ea"/>
+  <line x1="10" y1="50" x2="38" y2="50" stroke="#7e22ce" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="12" y="58" width="24" height="18" rx="4" fill="#a855f7"/>
+  
+  <!-- Equals / Arrow symbol -->
+  <line x1="42" y1="46" x2="48" y2="46" stroke="#6b21a8" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="42" y1="54" x2="48" y2="54" stroke="#6b21a8" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Fraction 1: A / (x-r1) -->
+  <circle cx="61" cy="33" r="8" fill="#2563eb"/>
+  <line x1="52" y1="50" x2="70" y2="50" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+  <rect x="53" y="58" width="16" height="18" rx="3" fill="#60a5fa"/>
+  
+  <!-- Plus Sign -->
+  <line x1="74" y1="50" x2="80" y2="50" stroke="#6b21a8" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="77" y1="47" x2="77" y2="53" stroke="#6b21a8" stroke-width="2.5" stroke-linecap="round"/>
+  
+  <!-- Fraction 2: B / (x-r2) -->
+  <circle cx="89" cy="33" r="8" fill="#16a34a"/>
+  <line x1="81" y1="50" x2="97" y2="50" stroke="#15803d" stroke-width="3" stroke-linecap="round"/>
+  <rect x="82" y="58" width="15" height="18" rx="3" fill="#4ade80"/>
+</svg>

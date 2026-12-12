@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="kochGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6366f1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="20" fill="#07070e"/>
+  <!-- Koch triangle outline - simplified representation -->
+  <g transform="translate(64,68)" fill="none" stroke="url(#kochGrad)" stroke-width="2" stroke-linejoin="round">
+    <!-- Main equilateral triangle with Koch bumps on each side -->
+    <polygon points="0,-40 34.64,20 -34.64,20" stroke-width="1.5" opacity="0.3"/>
+    <!-- Top side Koch bump -->
+    <polyline points="0,-40 11.55,-40 17.32,-30 23.09,-40 34.64,-40" stroke-width="0" opacity="0"/>
+    <!-- Koch triangle iteration 2 approximation -->
+    <path d="M0,-40 L11.55,-40 L17.32,-30 L23.09,-40 L34.64,20 L28.87,20 L23.09,10 L17.32,20 L-17.32,20 L-23.09,10 L-28.87,20 L-34.64,20 L-23.09,-40 L-17.32,-30 L-11.55,-40 Z"
+          stroke-width="2.5" fill="none"/>
+  </g>
+  <!-- Decorative dots at vertices -->
+  <circle cx="64" cy="28" r="3" fill="#10b981" opacity="0.8"/>
+  <circle cx="98.64" cy="88" r="3" fill="#8b5cf6" opacity="0.8"/>
+  <circle cx="29.36" cy="88" r="3" fill="#6366f1" opacity="0.8"/>
+</svg>

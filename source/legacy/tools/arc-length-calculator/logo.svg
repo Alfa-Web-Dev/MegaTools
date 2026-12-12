@@ -1,0 +1,14 @@
+<svg fill="none" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="32" cy="34" r="22" stroke="#e5e7eb" stroke-width="1.5" fill="none"/>
+  <path d="M32 34 L50 24" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M32 34 L12 22" stroke="#6366f1" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M50 24 A22 22 0 0 0 12 22" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <circle cx="32" cy="34" r="3" fill="#6366f1"/>
+  <path d="M32 34 L36 21" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="2 2"/>
+  <path d="M34 30 A4 4 0 0 1 36 28" stroke="#6366f1" stroke-width="1" fill="none"/>
+  <circle cx="50" cy="24" r="1.5" fill="#f59e0b"/>
+  <circle cx="12" cy="22" r="1.5" fill="#f59e0b"/>
+  <text x="40" y="18" font-size="5" fill="#f59e0b" font-weight="bold">s</text>
+  <text x="22" y="28" font-size="4" fill="#6366f1">r</text>
+  <text x="34" y="27" font-size="4" fill="#6366f1">θ</text>
+</svg>

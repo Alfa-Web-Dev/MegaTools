@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Definitions for Gradients -->
+  <defs>
+    <!-- Spring: Emerald to Mint -->
+    <linearGradient id="springGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <!-- Summer: Amber to Golden Orange -->
+    <linearGradient id="summerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#F97316" />
+    </linearGradient>
+    <!-- Autumn: Rust Orange to Deep Red -->
+    <linearGradient id="autumnGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#EF4444" />
+    </linearGradient>
+    <!-- Winter: Cyan to Indigo Blue -->
+    <linearGradient id="winterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+
+    <!-- Drop Shadows -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.12" />
+    </filter>
+  </defs>
+
+  <!-- Background Base -->
+  <rect width="512" height="512" rx="128" fill="#F8FAFC" />
+
+  <!-- Main Ring & Quarters Container -->
+  <g filter="url(#shadow)">
+    <!-- Quadrant 1: Spring (Top-Left) -->
+    <path d="M 256,256 L 256,64 A 192,192 0 0,0 64,256 Z" fill="url(#springGrad)" opacity="0.9" />
+    
+    <!-- Quadrant 2: Summer (Top-Right) -->
+    <path d="M 256,256 L 448,256 A 192,192 0 0,0 256,64 Z" fill="url(#summerGrad)" opacity="0.9" />
+    
+    <!-- Quadrant 3: Autumn (Bottom-Right) -->
+    <path d="M 256,256 L 256,448 A 192,192 0 0,0 448,256 Z" fill="url(#autumnGrad)" opacity="0.9" />
+    
+    <!-- Quadrant 4: Winter (Bottom-Left) -->
+    <path d="M 256,256 L 64,256 A 192,192 0 0,0 256,448 Z" fill="url(#winterGrad)" opacity="0.9" />
+  </g>
+
+  <!-- Central Stylish Spacer -->
+  <circle cx="256" cy="256" r="48" fill="#F8FAFC" />
+
+  <!-- Icons for each Quadrant -->
+  
+  <!-- 1. Spring Flower (Top-Left quadrant: center around x=170, y=170) -->
+  <g transform="translate(160, 160)" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M-15,0 A15,15 0 0,1 15,0 A15,15 0 0,1 -15,0" fill="#FFFFFF" fill-opacity="0.2" />
+    <path d="M0,-15 A15,15 0 0,1 0,15 A15,15 0 0,1 0,-15" fill="#FFFFFF" fill-opacity="0.2" />
+    <circle cx="0" cy="0" r="6" fill="#FFFFFF" />
+  </g>
+
+  <!-- 2. Summer Sun (Top-Right quadrant: center around x=342, y=170) -->
+  <g transform="translate(352, 160)" fill="#FFFFFF">
+    <circle cx="0" cy="0" r="16" />
+    <!-- Sun rays -->
+    <path d="M 0,-26 L 0,-20 M 0,20 L 0,26 M -26,0 L -20,0 M 20,0 L 26,0 M -18,-18 L -14,-14 M 14,14 L 18,18 M -18,18 L -14,14 M 14,-14 L 18,-18" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" />
+  </g>
+
+  <!-- 3. Autumn Leaf (Bottom-Right quadrant: center around x=342, y=342) -->
+  <g transform="translate(352, 352)" fill="#FFFFFF" opacity="0.95">
+    <path d="M-15,15 C-5,5 -2,-10 18,-18 C10,-2 5,5 -15,15 Z" />
+    <path d="M-18,18 L-8,8" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- 4. Winter Snowflake (Bottom-Left quadrant: center around x=170, y=342) -->
+  <g transform="translate(160, 352)" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round">
+    <!-- 6 main branches -->
+    <line x1="0" y1="-22" x2="0" y2="22" />
+    <line x1="-19" y1="-11" x2="19" y2="11" />
+    <line x1="-19" y1="11" x2="19" y2="-11" />
+    <!-- V-shapes on branches -->
+    <path d="M-5,-16 L0,-12 L5,-16" fill="none" />
+    <path d="M-5,16 L0,12 L5,16" fill="none" />
+    <path d="M-16,-6 L-12,0 L-16,6" fill="none" />
+    <path d="M 16,-6 L 12,0 L 16,6" fill="none" />
+  </g>
+
+  <!-- Outer Ring Accent -->
+  <circle cx="256" cy="256" r="192" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.4" />
+</svg>

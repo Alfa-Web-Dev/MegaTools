@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f46e5" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="bar-grad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+  </defs>
+  <!-- Background Shield or Rounded Square -->
+  <rect width="512" height="512" rx="128" fill="url(#bg-grad)" />
+  
+  <!-- Declining Bars (representing debt reduction) -->
+  <rect x="110" y="160" width="50" height="220" rx="10" fill="url(#bar-grad)" />
+  <rect x="190" y="220" width="50" height="160" rx="10" fill="url(#bar-grad)" />
+  <rect x="270" y="270" width="50" height="110" rx="10" fill="url(#bar-grad)" />
+  <rect x="350" y="320" width="50" height="60" rx="10" fill="url(#bar-grad)" />
+
+  <!-- Diagonal arrow pointing downwards (payoff direction) -->
+  <path d="M 120 120 L 400 300 M 400 300 L 320 300 M 400 300 L 400 220" 
+        stroke="#10b981" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  
+  <!-- Checkmark at the end -->
+  <circle cx="400" cy="380" r="35" fill="#10b981" />
+  <path d="M 385 380 L 395 390 L 415 370" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

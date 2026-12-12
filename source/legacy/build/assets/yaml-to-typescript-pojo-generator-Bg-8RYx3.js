@@ -1,0 +1,11 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./ArrowPathIcon-CsrNgr2b.js";import{t as i}from"./Textarea-D63d2z2u.js";import{t as a}from"./Button-DIFakc1b.js";import{t as o}from"./Input-Dr9wXVXA.js";import{n as s,r as c,t as l}from"./Right-BAFGYpFE.js";import{t as u}from"./RenderTool-CqGg35qI.js";import{n as d}from"./useUrlSyncedState-DLqj5Qnw.js";import{n as f,t as p}from"./js-yaml-Du5uMZuU.js";import{t as m}from"./src-DxuGmGXl.js";var h=e(t(),1);p();var g=e(m(),1),_=n(),v=`id: 7
+name: Config Service
+active: true
+regions:
+  - us-east-1
+  - eu-west-1
+settings:
+  timeoutMs: 5000
+  retries: 3`,y=e=>{let t=e.trim().replace(/[^a-zA-Z0-9_]/g,``);return t?/^[A-Za-z_]/.test(t)?t:`Type${t}`:`RootObject`},b=e=>typeof e==`object`&&!!e&&!Array.isArray(e)&&!(e instanceof Date),x=e=>e==null?{value:e}:Array.isArray(e)||b(e)?e:{value:e},S={rootName:{default:`RootObject`,type:`string`}};function C(){let{state:e,setField:t,reset:n}=d(S),{rootName:u}=e,[p,m]=(0,h.useState)(v),b=(0,h.useMemo)(()=>{try{let e=f.load(p),t=y(u),n=x(e);return{error:``,typescript:(0,g.default)(n,{rootName:t}).join(`
+
+`)}}catch(e){return{error:e instanceof Error?e.message:`Invalid YAML input.`,typescript:``}}},[p,u]);return(0,_.jsxs)(c,{children:[(0,_.jsxs)(s,{children:[(0,_.jsx)(o,{label:`Root interface name`,value:u,onChange:e=>t(`rootName`,e.target.value),placeholder:`RootObject`}),(0,_.jsx)(i,{label:`YAML input`,value:p,onChange:e=>m(e.target.value),language:`yaml`,rows:18,sample:v,showFileUploadButton:!0,fileUploadAccepts:`.yaml,.yml,.txt`,downloadFileName:`input.yaml`,name:`yaml-input`}),(0,_.jsx)(a,{type:`button`,variant:`outline`,icon:r,onClick:n,fullWidth:!0,children:`Reset`})]}),(0,_.jsx)(l,{children:(0,_.jsx)(i,{name:`yaml-ts-pojo-output`,label:`TypeScript output`,value:b.error?`Error: ${b.error}`:b.typescript,language:`typescript`,readOnly:!0,rows:22,showClearButton:!1,showDownloadButton:!b.error,downloadFileName:`types.ts`})})]})}u(C);

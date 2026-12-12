@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+    <rect width="64" height="64" rx="14" fill="#FEF2F2"/>
+    <!-- ECG Grid subtle lines -->
+    <path d="M8 20h48M8 32h48M8 44h48M20 8v48M32 8v48M44 8v48" stroke="#FCA5A5" stroke-width="0.75" stroke-dasharray="2 2" opacity="0.6"/>
+    <!-- ECG waveform with prominent Q, R, S, T complex -->
+    <path d="M8 34h8l3-3 3 3 3-18 4 28 3-10h4c2-6 6-6 8 0h9" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- QT Interval bracket below -->
+    <path d="M22 47v3h27v-3" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="22" cy="47" r="1.5" fill="#2563EB"/>
+    <circle cx="49" cy="47" r="1.5" fill="#2563EB"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="HTML to Base64 logo">
+    <rect width="512" height="512" rx="64" fill="#fff7ed"/>
+    <path d="M96 96h160v320H96z" fill="#ea580c"/>
+    <text x="176" y="290" font-size="80" font-family="ui-monospace,monospace" font-weight="800" fill="#ffffff" text-anchor="middle">HTML</text>
+    <path d="M266 240h60l-30 32z" fill="#1e293b"/>
+    <rect x="266" y="96" width="160" height="320" rx="16" fill="#1e293b"/>
+    <text x="346" y="262" font-size="64" font-family="ui-monospace,monospace" font-weight="800" fill="#22d3ee" text-anchor="middle">B64</text>
+    <text x="346" y="338" font-size="40" font-family="ui-monospace,monospace" fill="#cbd5e1" text-anchor="middle">01010</text>
+</svg>

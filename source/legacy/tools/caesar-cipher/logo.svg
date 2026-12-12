@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    <!-- Outer Wheel Gradient (Teal-Cyan) -->
+    <linearGradient id="outerWheel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#0891b2" />
+    </linearGradient>
+
+    <!-- Inner Wheel Gradient (Emerald-Teal) -->
+    <linearGradient id="innerWheel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#047857" />
+    </linearGradient>
+
+    <!-- Accent Gold Gradient -->
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#d97706" />
+    </linearGradient>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="128" height="128" rx="28" fill="url(#bgGrad)" />
+
+  <!-- Outer Ring (Static Alphabet Representation) -->
+  <circle cx="64" cy="64" r="44" fill="none" stroke="url(#outerWheel)" stroke-width="6" stroke-dasharray="14 6" />
+
+  <!-- Inner Ring (Shifted Alphabet Representation) -->
+  <circle cx="64" cy="64" r="28" fill="none" stroke="url(#innerWheel)" stroke-width="5" stroke-dasharray="8 4" />
+
+  <!-- Center Pivot / Key -->
+  <circle cx="64" cy="64" r="10" fill="url(#goldAccent)" />
+  <circle cx="64" cy="64" r="4" fill="#0f172a" />
+
+  <!-- Rotation/Shift Indicators -->
+  <path d="M 64,10 A 54,54 0 0,1 118,64" fill="none" stroke="#f8fafc" stroke-width="1.5" stroke-dasharray="4 4" />
+  
+  <!-- Outer Wheel Labels / Marks (Classical look) -->
+  <g stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.9">
+    <line x1="64" y1="12" x2="64" y2="18" />
+    <line x1="64" y1="110" x2="64" y2="116" />
+    <line x1="12" y1="64" x2="18" y2="64" />
+    <line x1="110" y1="64" x2="116" y2="64" />
+  </g>
+
+  <!-- Decorative Key Icon overlapping bottom right -->
+  <path d="M 92,92 L 102,102 M 102,102 L 110,98 M 102,102 L 98,110 M 96,96 A 6,6 0 1,1 88,88 A 6,6 0 0,1 96,96 Z" 
+        fill="none" stroke="url(#goldAccent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

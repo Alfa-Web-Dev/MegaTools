@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="8" y="14" width="48" height="8" rx="3" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="8" y="22" width="48" height="8" rx="3" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="8" y="30" width="48" height="8" rx="3" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.5"/>
+  <rect x="8" y="38" width="48" height="8" rx="3" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>
+  <path d="M28 14 L28 46" stroke="#0369a1" stroke-width="1.5" opacity="0.5"/>
+  <path d="M34 14 L34 46" stroke="#0369a1" stroke-width="1.5" opacity="0.5"/>
+  <text x="13" y="20" fill="#0369a1" font-size="5">C</text>
+  <text x="19" y="20" fill="#0369a1" font-size="5">=</text>
+  <text x="23" y="20" fill="#0369a1" font-size="5">1</text>
+  <text x="37" y="20" fill="#0369a1" font-size="5">5</text>
+  <text x="43" y="20" fill="#0369a1" font-size="5">0</text>
+  <text x="12" y="41" fill="#fff" font-size="4">Q = 0.285 C D^2.63 S^0.54</text>
+</svg>

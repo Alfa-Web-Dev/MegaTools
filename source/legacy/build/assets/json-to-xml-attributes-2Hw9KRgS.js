@@ -1,0 +1,15 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Checkbox-DdoanHl1.js";import{t as a}from"./Input-Dr9wXVXA.js";import{n as o,r as s,t as c}from"./Right-BAFGYpFE.js";import{t as l}from"./RenderTool-CqGg35qI.js";var u=e(t(),1),d=`@`,f=`#text`;function p(e){return String(e).replace(/&/g,`&amp;`).replace(/</g,`&lt;`).replace(/>/g,`&gt;`).replace(/"/g,`&quot;`).replace(/'/g,`&apos;`)}function m(e){let t={},n={},r=null;for(let[i,a]of Object.entries(e))i.startsWith(d)?t[i.slice(1)]=a:i===f?r=a==null?``:String(a):n[i]=a;return{attributes:t,children:n,text:r}}function h(e,t,n){let r=n.prettyPrint?n.indent:``,i=r.repeat(n.depth);if(e==null)return`${i}<${t}/>`;if(typeof e==`string`||typeof e==`number`||typeof e==`boolean`)return`${i}<${t}>${p(String(e))}</${t}>`;if(Array.isArray(e)){let t=n.arrayItemName||`item`;return e.map(e=>h(e,t,{...n,depth:n.depth})).join(n.prettyPrint?`
+`:``)}if(typeof e==`object`){let{attributes:a,children:o,text:s}=m(e),c=Object.entries(a).map(([e,t])=>` ${e}="${p(String(t))}"`).join(``),l=Object.entries(o),u=l.length>0,d=s!==null&&s!==``;if(!u&&!d)return`${i}<${t}${c}/>`;if(!u&&d)return`${i}<${t}${c}>${p(s)}</${t}>`;let f=l.map(([e,t])=>h(t,e,{...n,depth:n.depth+1})).join(n.prettyPrint?`
+`:``),g=d&&n.prettyPrint?`\n${r.repeat(n.depth+1)}${p(s)}`:d?p(s):``;return n.prettyPrint?`${i}<${t}${c}>${g}\n${f}\n${i}</${t}>`:`<${t}${c}>${g}${f}</${t}>`}return`${i}<${t}>${p(String(e))}</${t}>`}function g(e,t){let n=String(e??``).trim();if(!n)return{xml:``,error:``};try{return{xml:`<?xml version="1.0" encoding="UTF-8"?>
+${h(JSON.parse(n),t.rootElement?.trim()||`root`,{arrayItemName:t.arrayItemName||`item`,prettyPrint:t.prettyPrint??!0,indent:`  `,depth:0})}`,error:``}}catch(e){return{xml:``,error:e instanceof Error?e.message:`Unable to convert JSON to XML.`}}}var _=n(),v=`{
+  "@id": "ord-551",
+  "@status": "paid",
+  "customer": {
+    "@tier": "gold",
+    "#text": "Northwind LLC"
+  },
+  "items": [
+    { "@sku": "A1", "name": "Filter" },
+    { "@sku": "B2", "name": "Gasket" }
+  ]
+}`;function y(){let[e,t]=(0,u.useState)(v),[n,l]=(0,u.useState)(`order`),[d,f]=(0,u.useState)(`item`),[p,m]=(0,u.useState)(!0),{xml:h,error:y}=(0,u.useMemo)(()=>g(e,{rootElement:n,arrayItemName:d,prettyPrint:p}),[e,n,d,p]);return(0,_.jsxs)(s,{children:[(0,_.jsxs)(o,{children:[(0,_.jsx)(a,{id:`json-xml-attr-root`,label:`Root element name`,value:n,onChange:e=>l(e.target.value)}),(0,_.jsx)(a,{id:`json-xml-attr-array-item`,label:`Array item tag name`,value:d,onChange:e=>f(e.target.value)}),(0,_.jsx)(i,{id:`json-xml-attr-pretty`,label:`Pretty-print XML`,checked:p,onChange:e=>m(e)}),(0,_.jsx)(r,{name:`json-xml-attr-input`,label:`JSON with @attributes`,language:`json`,value:e,onChange:e=>t(e.target.value),sample:v,rows:14})]}),(0,_.jsxs)(c,{children:[y?(0,_.jsx)(`p`,{className:`text-sm text-red-600`,children:y}):null,(0,_.jsx)(r,{name:`json-xml-attr-output`,label:`XML output`,language:`xml`,value:h,readOnly:!0,rows:18,showCopyButton:!0,downloadFileName:`document.xml`})]})]})}l(y);

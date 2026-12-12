@@ -1,0 +1,28 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2"/>
+  
+  <!-- JSON brackets -->
+  <path d="M16 20 L12 20 L12 44 L16 44" stroke="white" stroke-width="2" fill="none"/>
+  <path d="M48 20 L52 20 L52 44 L48 44" stroke="white" stroke-width="2" fill="none"/>
+  
+  <!-- Nested objects (before flattening) -->
+  <rect x="20" y="24" width="8" height="6" rx="1" fill="white" opacity="0.8"/>
+  <rect x="30" y="24" width="8" height="6" rx="1" fill="white" opacity="0.8"/>
+  <rect x="20" y="32" width="8" height="6" rx="1" fill="white" opacity="0.8"/>
+  <rect x="30" y="32" width="8" height="6" rx="1" fill="white" opacity="0.8"/>
+  
+  <!-- Flattened structure (after flattening) -->
+  <rect x="20" y="42" width="28" height="4" rx="1" fill="#10B981"/>
+  
+  <!-- Arrow indicating flattening -->
+  <path d="M32 38 L32 42" stroke="#10B981" stroke-width="2" fill="none" marker-end="url(#arrowhead)"/>
+  <path d="M28 40 L32 38 L36 40" stroke="#10B981" stroke-width="2" fill="none"/>
+  
+  <!-- Arrow marker definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#10B981"/>
+    </marker>
+  </defs>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background with soft warm amber color -->
+  <rect width="512" height="512" rx="128" fill="#fffbeb"/>
+  
+  <!-- Outer border ring -->
+  <circle cx="256" cy="256" r="220" fill="none" stroke="#f59e0b" stroke-width="12"/>
+
+  <!-- Energy / Flame / Calorie waves rising from the bowl -->
+  <!-- Back Flame (Red) -->
+  <path d="M226,170 C226,120 256,90 256,90 C256,90 286,120 286,170 C286,200 256,230 256,230 C256,230 226,200 226,170 Z" fill="#ef4444"/>
+  <!-- Middle Flame (Orange) -->
+  <path d="M236,190 C236,150 256,125 256,125 C256,125 276,150 276,190 C276,215 256,235 256,235 C256,235 236,215 236,190 Z" fill="#f97316"/>
+  <!-- Front Flame (Yellow) -->
+  <path d="M244,205 C244,175 256,155 256,155 C256,155 268,175 268,205 C268,220 256,235 256,235 C256,235 244,220 244,205 Z" fill="#facc15"/>
+
+  <!-- Dog Food Bowl Base -->
+  <path d="M136,360 L166,270 L346,270 L376,360 Z" fill="#d97706"/>
+  <!-- Bowl Lip -->
+  <rect x="150" y="260" width="212" height="16" rx="8" fill="#f59e0b"/>
+  <!-- Decorative dog bone silhouette on the bowl -->
+  <path d="M230,315 C230,311 234,307 238,307 C242,307 245,310 247,313 L265,313 C267,310 270,307 274,307 C278,307 282,311 282,315 C282,319 278,323 274,323 C270,323 267,320 265,317 L247,317 C245,320 242,323 238,323 C234,323 230,319 230,315 Z" fill="#fffbeb"/>
+
+  <!-- Small kibble food details falling/resting on the bowl rim -->
+  <circle cx="210" cy="254" r="8" fill="#78350f"/>
+  <circle cx="256" cy="250" r="10" fill="#78350f"/>
+  <circle cx="300" cy="253" r="8" fill="#78350f"/>
+</svg>

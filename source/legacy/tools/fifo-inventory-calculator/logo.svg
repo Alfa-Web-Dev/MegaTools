@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#6366F1"/>
+  <!-- Stack of Inventory Boxes -->
+  <rect x="18" y="40" width="28" height="10" rx="2" fill="#E0E7FF"/>
+  <rect x="18" y="28" width="28" height="10" rx="2" fill="#A5B4FC"/>
+  <rect x="18" y="16" width="28" height="10" rx="2" fill="#4F46E5"/>
+  <!-- Outgoing Arrow (First Out) -->
+  <path d="M48 21 L58 21 M54 17 L58 21 L54 25" stroke="#10B981" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

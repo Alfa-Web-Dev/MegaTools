@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect width="100%" height="100%" rx="20" fill="#05070c"/>
+  <!-- Stylized T-Square layout -->
+  <!-- Center Square -->
+  <rect x="35" y="35" width="30" height="30" rx="3" fill="#3b82f6" opacity="0.9"/>
+  <!-- Corner Squares -->
+  <rect x="20" y="20" width="15" height="15" rx="2" fill="#10b981" opacity="0.8"/>
+  <rect x="65" y="20" width="15" height="15" rx="2" fill="#10b981" opacity="0.8"/>
+  <rect x="20" y="65" width="15" height="15" rx="2" fill="#10b981" opacity="0.8"/>
+  <rect x="65" y="65" width="15" height="15" rx="2" fill="#10b981" opacity="0.8"/>
+  <!-- Glowing neon borders -->
+  <rect x="35" y="35" width="30" height="30" rx="3" fill="none" stroke="#60a5fa" stroke-width="2"/>
+  <rect x="20" y="20" width="15" height="15" rx="2" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  <rect x="65" y="20" width="15" height="15" rx="2" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  <rect x="20" y="65" width="15" height="15" rx="2" fill="none" stroke="#34d399" stroke-width="1.5"/>
+  <rect x="65" y="65" width="15" height="15" rx="2" fill="none" stroke="#34d399" stroke-width="1.5"/>
+</svg>

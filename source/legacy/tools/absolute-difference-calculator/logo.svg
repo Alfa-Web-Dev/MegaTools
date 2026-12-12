@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Number line -->
+  <line x1="10" y1="55" x2="90" y2="55" stroke="#CBD5E1" stroke-width="2"/>
+  <polygon points="90,55 84,51 84,59" fill="#CBD5E1"/>
+  <!-- Tick marks -->
+  <line x1="20" y1="55" x2="20" y2="50" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="50" y1="55" x2="50" y2="50" stroke="#CBD5E1" stroke-width="1.5"/>
+  <line x1="80" y1="55" x2="80" y2="50" stroke="#CBD5E1" stroke-width="1.5"/>
+  <!-- Labels -->
+  <text x="16" y="47" font-size="8" fill="#94A3B8">a</text>
+  <text x="47" y="47" font-size="8" fill="#94A3B8">b</text>
+  <!-- Points -->
+  <circle cx="20" cy="55" r="4" fill="#3B82F6"/>
+  <circle cx="80" cy="55" r="4" fill="#EF4444"/>
+  <!-- Distance bracket -->
+  <path d="M20,65 Q50,75 80,65" stroke="#8B5CF6" stroke-width="2" fill="none"/>
+  <text x="50" y="75" text-anchor="middle" font-size="9" fill="#8B5CF6" font-weight="bold">|x - y|</text>
+  <!-- Absolute value bars -->
+  <text x="2" y="22" font-size="16" fill="#6366F1" font-weight="bold">|</text>
+  <text x="92" y="22" font-size="16" fill="#6366F1" font-weight="bold">|</text>
+</svg>

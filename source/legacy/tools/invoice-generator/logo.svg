@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" rx="20" fill="#2563eb"/>
+  <rect x="28" y="26" width="64" height="72" rx="5" fill="white"/>
+  <path d="M68 26v18h18" fill="#e2e8f0"/>
+  <circle cx="60" cy="48" r="12" fill="#2563eb"/>
+  <text x="60" y="54" text-anchor="middle" font-size="16" font-weight="bold" fill="white" font-family="Arial,sans-serif">₹</text>
+  <rect x="36" y="66" width="48" height="3" rx="1.5" fill="#e2e8f0"/>
+  <rect x="36" y="74" width="36" height="3" rx="1.5" fill="#e2e8f0"/>
+  <rect x="36" y="82" width="42" height="3" rx="1.5" fill="#e2e8f0"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#4f46e5"/>
+  <path stroke="#c7d2fe" stroke-width="3" stroke-linecap="round" d="M20 22h-4v20h4M44 22h4v20h-4"/>
+  <path fill="#fde68a" d="M28 28h8v8h-8v-8z"/>
+  <text x="32" y="54" text-anchor="middle" fill="#e0e7ff" font-family="system-ui,sans-serif" font-size="9" font-weight="700">JSON→PHP</text>
+</svg>

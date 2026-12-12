@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <rect width="128" height="128" rx="24" fill="#059669"/>
+  <!-- RV Body -->
+  <path d="M 20 76 L 20 48 C 20 44 24 40 28 40 L 88 40 C 94 40 102 48 106 56 L 108 76 Z" fill="#ECFDF5" stroke="#10B981" stroke-width="4"/>
+  <rect x="32" y="48" width="20" height="14" rx="2" fill="#A7F3D0"/>
+  <rect x="60" y="48" width="20" height="14" rx="2" fill="#A7F3D0"/>
+  <!-- RV Wheels -->
+  <circle cx="36" cy="80" r="12" fill="#1F2937"/>
+  <circle cx="36" cy="80" r="5" fill="#F3F4F6"/>
+  <circle cx="84" cy="80" r="12" fill="#1F2937"/>
+  <circle cx="84" cy="80" r="5" fill="#F3F4F6"/>
+  <!-- Dollar Icon -->
+  <circle cx="98" cy="34" r="16" fill="#F59E0B"/>
+  <path d="M 98 24 L 98 44 M 94 28 C 94 28 102 26 102 31 C 102 36 94 36 94 40 C 94 44 102 44 102 44" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>

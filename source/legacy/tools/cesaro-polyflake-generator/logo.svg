@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" color="#8b5cf6">
+  <!-- Outer level symmetric Cesaro hexagonal polyflake star -->
+  <polygon points="50,14 58,30 76,20 68,38 86,35 73,50 86,65 68,62 76,80 58,70 50,86 42,70 24,80 32,62 14,65 27,50 14,35 32,38 24,20 42,30" />
+  <!-- Nested smaller inner symmetric polyflake star -->
+  <polygon points="50,30 54,39 65,33 60,43 71,41 63,50 71,59 60,57 65,67 54,61 50,70 46,61 35,67 40,57 29,59 37,50 29,41 40,43 35,33 46,39" stroke-width="3" />
+</svg>

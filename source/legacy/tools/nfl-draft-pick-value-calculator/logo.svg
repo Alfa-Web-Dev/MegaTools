@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <rect x="6" y="6" width="68" height="68" rx="8" fill="#6366F1"/>
+  <path d="M22 20h36v8H22zM18 32h44v6H18zM18 42h44v6H18zM18 52h44v6H18z" fill="white" opacity="0.9"/>
+  <text x="40" y="26" font-family="Arial,sans-serif" font-size="7" font-weight="bold" fill="#6366F1" text-anchor="middle">DRAFT</text>
+  <text x="40" y="37" font-family="Arial,sans-serif" font-size="5" fill="#374151" text-anchor="middle">R1 Pick 5</text>
+  <text x="40" y="48" font-family="Arial,sans-serif" font-size="5" fill="#374151" text-anchor="middle">R2 Pick 38</text>
+  <text x="40" y="59" font-family="Arial,sans-serif" font-size="5" fill="#374151" text-anchor="middle">R3 Pick 70</text>
+  <rect x="24" y="28" width="32" height="36" rx="3" fill="none" stroke="#6366F1" stroke-width="1"/>
+</svg>

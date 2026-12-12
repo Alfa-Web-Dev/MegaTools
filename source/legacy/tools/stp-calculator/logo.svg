@@ -1,0 +1,8 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="4" y="14" width="20" height="36" rx="3" stroke="#3B82F6" stroke-width="2.5"/>
+  <rect x="40" y="14" width="20" height="36" rx="3" stroke="#10B981" stroke-width="2.5"/>
+  <path d="M24 32 L40 32" stroke="#F59E0B" stroke-width="2.5" stroke-dasharray="4 3"/>
+  <path d="M36 26 L42 32 L36 38" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="10" y="58" font-family="system-ui" font-size="8" font-weight="600" fill="#3B82F6">Source</text>
+  <text x="42" y="58" font-family="system-ui" font-size="8" font-weight="600" fill="#10B981">Target</text>
+</svg>

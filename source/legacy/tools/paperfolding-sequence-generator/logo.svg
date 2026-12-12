@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="foldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ffedd5" />
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="100" height="100" rx="20" fill="url(#foldGrad)" />
+  <!-- Fold crease path tracing 90-degree paper folds (Heighway Dragon base step) -->
+  <path d="M 25 75 
+           L 25 50 
+           L 50 50 
+           L 50 25 
+           L 75 25 
+           L 75 50" 
+        fill="none" 
+        stroke="url(#lineGrad)" 
+        stroke-width="6" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+  <!-- Accent dots on joints -->
+  <circle cx="25" cy="50" r="4.5" fill="#ffffff" />
+  <circle cx="50" cy="50" r="4.5" fill="#f59e0b" />
+  <circle cx="50" cy="25" r="4.5" fill="#ffffff" />
+  <circle cx="75" cy="25" r="4.5" fill="#f59e0b" />
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="100%" height="100%">
+  <rect width="48" height="48" rx="10" fill="#f0f9ff" />
+  <!-- Axes -->
+  <line x1="6" y1="24" x2="42" y2="24" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" />
+  <line x1="24" y1="6" x2="24" y2="42" stroke="#94a3b8" stroke-width="1.5" stroke-linecap="round" />
+  <!-- Circle on complex plane -->
+  <circle cx="24" cy="24" r="14" fill="none" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="3 3" opacity="0.6" />
+  <!-- Polygon connecting 3 roots -->
+  <polygon points="36.12,17 11.88,17 24,38" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5" stroke-linejoin="round" />
+  <!-- Root points -->
+  <circle cx="36.12" cy="17" r="3" fill="#0284c7" />
+  <circle cx="11.88" cy="17" r="3" fill="#0284c7" />
+  <circle cx="24" cy="38" r="3" fill="#2563eb" />
+  <!-- Center point -->
+  <circle cx="24" cy="24" r="2" fill="#64748b" />
+</svg>

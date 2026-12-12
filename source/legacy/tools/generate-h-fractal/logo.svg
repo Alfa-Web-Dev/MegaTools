@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" color="#8b5cf6">
+  <!-- H-Tree Fractal orthogonal branches -->
+  <!-- Level 0 horizontal -->
+  <line x1="25" y1="50" x2="75" y2="50" />
+  <!-- Level 1 vertical -->
+  <line x1="25" y1="25" x2="25" y2="75" />
+  <line x1="75" y1="25" x2="75" y2="75" />
+  <!-- Level 2 horizontal -->
+  <line x1="12" y1="25" x2="38" y2="25" stroke-width="2.5" />
+  <line x1="12" y1="75" x2="38" y2="75" stroke-width="2.5" />
+  <line x1="62" y1="25" x2="88" y2="25" stroke-width="2.5" />
+  <line x1="62" y1="75" x2="88" y2="75" stroke-width="2.5" />
+</svg>

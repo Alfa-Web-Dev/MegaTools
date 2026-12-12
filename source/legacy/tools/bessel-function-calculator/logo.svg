@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+    <rect width="64" height="64" rx="14" fill="#F5F3FF" />
+    <!-- Grid axes -->
+    <line x1="10" y1="36" x2="54" y2="36" stroke="#DDD6FE" stroke-width="1.5" />
+    <line x1="16" y1="12" x2="16" y2="52" stroke="#DDD6FE" stroke-width="1.5" />
+    <!-- Bessel J0 Oscillating decaying curve -->
+    <path d="M16 16 C22 16, 26 48, 32 48 C38 48, 42 28, 46 28 C50 28, 52 38, 56 36" fill="none" stroke="#7C3AED" stroke-width="3.5" stroke-linecap="round" />
+    <!-- Circular ripple waves representing cylinder solutions -->
+    <circle cx="48" cy="18" r="3" fill="#8B5CF6" fill-opacity="0.3" />
+    <circle cx="48" cy="18" r="6" stroke="#8B5CF6" stroke-width="1" stroke-dasharray="2 2" />
+    <circle cx="48" cy="18" r="10" stroke="#8B5CF6" stroke-width="1" stroke-dasharray="2 2" />
+</svg>

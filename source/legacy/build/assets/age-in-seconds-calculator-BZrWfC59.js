@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-B2ExMGYk.js";import{t}from"./RenderTool-CqGg35qI.js";import{t as n}from"./AgeUnitTool-Bypfm9WC.js";var r=e();function i(){return(0,r.jsx)(n,{unit:`seconds`,title:`Age In Seconds Calculator`,liveSeconds:!0})}t(i);

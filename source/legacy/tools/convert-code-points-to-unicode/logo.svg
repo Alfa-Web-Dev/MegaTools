@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect width="64" height="64" rx="12" fill="#10B981" />
+    <rect x="8" y="8" width="48" height="48" rx="8" fill="white" />
+
+    <!-- Code point examples -->
+    <text x="12" y="24" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        fill="#10B981">U+0041</text>
+    <text x="28" y="24" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        fill="#10B981">U+20AC</text>
+    <text x="44" y="24" font-family="Arial, sans-serif" font-size="8" font-weight="bold"
+        fill="#10B981">U+4E2D</text>
+
+    <!-- Arrow pointing to characters -->
+    <path d="M32 30 L24 30 L24 26 L20 30 L24 34 L24 30 Z" fill="#10B981" />
+
+    <!-- Unicode character examples -->
+    <text x="16" y="42" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+        fill="#10B981">A</text>
+    <text x="28" y="42" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+        fill="#10B981">€</text>
+    <text x="40" y="42" font-family="Arial, sans-serif" font-size="16" font-weight="bold"
+        fill="#10B981">中</text>
+
+    <!-- Base indicator -->
+    <text x="12" y="52" font-family="Arial, sans-serif" font-size="6" fill="#10B981">Code Points →
+        Unicode</text>
+</svg>

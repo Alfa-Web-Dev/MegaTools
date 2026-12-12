@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+    <rect width="48" height="48" rx="10" fill="#F0FDF4"/>
+    <!-- Pill / Capsule -->
+    <g transform="rotate(45 24 24)">
+        <rect x="16" y="14" width="16" height="20" rx="8" fill="#10B981"/>
+        <path d="M16 24 L32 24 L32 26 C32 30.4 28.4 34 24 34 C19.6 34 16 30.4 16 26 Z" fill="#059669"/>
+        <line x1="16" y1="24" x2="32" y2="24" stroke="#FFFFFF" stroke-width="1.5"/>
+    </g>
+    <!-- Dosage scale / clock marker -->
+    <circle cx="36" cy="12" r="6" fill="#3B82F6"/>
+    <polyline points="36,9 36,12 38,13" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+    <rect width="120" height="120" rx="24" fill="#0EA5E9"/>
+    
+    <!-- 2x2 Grid Background Outer Box -->
+    <rect x="22" y="22" width="76" height="76" rx="10" fill="#FFFFFF"/>
+    
+    <!-- Quadrant 1 Top-Left (ax^2) -->
+    <rect x="26" y="26" width="32" height="32" rx="4" fill="#E0F2FE"/>
+    <circle cx="42" cy="42" r="8" fill="#0284C7"/>
+    
+    <!-- Quadrant 2 Top-Right (px) -->
+    <rect x="62" y="26" width="32" height="32" rx="4" fill="#FEF3C7"/>
+    <rect x="72" y="34" width="12" height="16" rx="2" fill="#D97706"/>
+    
+    <!-- Quadrant 3 Bottom-Left (qx) -->
+    <rect x="26" y="62" width="32" height="32" rx="4" fill="#FEF3C7"/>
+    <rect x="36" y="70" width="12" height="16" rx="2" fill="#D97706"/>
+    
+    <!-- Quadrant 4 Bottom-Right (c) -->
+    <rect x="62" y="62" width="32" height="32" rx="4" fill="#E0F2FE"/>
+    <polygon points="78,68 88,86 68,86" fill="#0284C7"/>
+</svg>

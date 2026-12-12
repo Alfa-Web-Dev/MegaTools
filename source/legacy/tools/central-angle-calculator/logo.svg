@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="100%" height="100%">
+    <rect width="48" height="48" rx="8" fill="#EFF6FF"/>
+    <!-- Circle outline light -->
+    <circle cx="24" cy="24" r="18" fill="none" stroke="#DBEAFE" stroke-width="2"/>
+    <!-- Sector pie slice -->
+    <path d="M 24 24 L 42 24 A 18 18 0 0 0 33 8.4 Z" fill="#BFDBFE" stroke="#3B82F6" stroke-width="2" stroke-linejoin="round"/>
+    <!-- Arc angle indicator -->
+    <path d="M 31 24 A 7 7 0 0 0 27.5 17.9" fill="none" stroke="#EF4444" stroke-width="2"/>
+    <!-- Center vertex -->
+    <circle cx="24" cy="24" r="3" fill="#2563EB"/>
+</svg>

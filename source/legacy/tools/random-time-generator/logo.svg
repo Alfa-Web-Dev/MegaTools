@@ -1,0 +1,23 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#8B5CF6" stroke="#7C3AED" stroke-width="2"/>
+  
+  <!-- Clock face -->
+  <circle cx="32" cy="32" r="20" fill="white" stroke="#7C3AED" stroke-width="2"/>
+  
+  <!-- Clock center -->
+  <circle cx="32" cy="32" r="2" fill="#7C3AED"/>
+  
+  <!-- Hour markers -->
+  <line x1="32" y1="14" x2="32" y2="18" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="50" y1="32" x2="46" y2="32" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="32" y1="50" x2="32" y2="46" stroke="#7C3AED" stroke-width="2"/>
+  <line x1="14" y1="32" x2="18" y2="32" stroke="#7C3AED" stroke-width="2"/>
+  
+  <!-- Random clock hands -->
+  <line x1="32" y1="32" x2="32" y2="20" stroke="#7C3AED" stroke-width="3" stroke-linecap="round"/>
+  <line x1="32" y1="32" x2="40" y2="32" stroke="#7C3AED" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- Random symbol -->
+  <text x="32" y="52" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="bold">?</text>
+</svg>

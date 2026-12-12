@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Central support pillar of scale -->
+  <rect x="246" y="180" width="20" height="240" fill="#6B7280" rx="10"/>
+  <path d="M216 420 h80 v20 h-80 z" fill="#4B5563"/>
+  <circle cx="256" cy="180" r="16" fill="#4B5563"/>
+  
+  <!-- Balance beam -->
+  <line x1="80" y1="180" x2="432" y2="180" stroke="#4B5563" stroke-width="12" stroke-linecap="round"/>
+  
+  <!-- Left Side: Loan A (Blue House) -->
+  <line x1="140" y1="180" x2="140" y2="240" stroke="#6B7280" stroke-width="6"/>
+  <path d="M140 230 L80 275 L80 370 L200 370 L200 275 Z" fill="#3B82F6"/>
+  <path d="M70 275 L140 220 L210 275" fill="none" stroke="#2563EB" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="120" y="310" width="40" height="60" fill="#DBEAFE" rx="4"/>
+  <circle cx="140" cy="340" r="4" fill="#2563EB"/>
+  
+  <!-- Right Side: Loan B (Green House) -->
+  <line x1="372" y1="180" x2="372" y2="240" stroke="#6B7280" stroke-width="6"/>
+  <path d="M372 230 L312 275 L312 370 L432 370 L432 275 Z" fill="#10B981"/>
+  <path d="M302 275 L372 220 L442 275" fill="none" stroke="#059669" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="352" y="310" width="40" height="60" fill="#D1FAE5" rx="4"/>
+  <circle cx="372" cy="340" r="4" fill="#059669"/>
+</svg>

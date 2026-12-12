@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" color="#22c55e">
+  <!-- Central starting square -->
+  <rect x="30" y="30" width="40" height="40" rx="4" />
+  <!-- Symmetric orthogonal outer corner protrusions indicating side-based L-system growth -->
+  <path d="M15 15h15v15M85 15H70v15M15 85h15V70M85 85H70V70" />
+</svg>

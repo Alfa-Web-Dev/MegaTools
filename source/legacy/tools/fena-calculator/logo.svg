@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#DC2626"/>
+  <path d="M32 12 C18 12 12 20 12 32 C12 44 18 52 32 52 C46 52 52 44 52 32 C52 20 46 12 32 12Z" fill="#FCA5A5" opacity="0.3"/>
+  <path d="M32 18 L32 32 L42 38" stroke="#FEE2E2" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="14" stroke="#FCA5A5" stroke-width="2" fill="none"/>
+  <text x="32" y="54" text-anchor="middle" font-size="6" fill="#FEE2E2">FENa</text>
+  <line x1="20" y1="10" x2="22" y2="14" stroke="#FCA5A5" stroke-width="1.5"/>
+  <line x1="44" y1="10" x2="42" y2="14" stroke="#FCA5A5" stroke-width="1.5"/>
+  <line x1="18" y1="32" x2="14" y2="30" stroke="#FCA5A5" stroke-width="1.5"/>
+  <line x1="50" y1="32" x2="46" y2="30" stroke="#FCA5A5" stroke-width="1.5"/>
+</svg>

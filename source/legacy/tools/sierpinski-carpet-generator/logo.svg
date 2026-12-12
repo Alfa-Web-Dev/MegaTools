@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="12" fill="#0f172a" />
+  <!-- Symmetric 3x3 Sierpinski Carpet blocks with a hollow center -->
+  <rect x="8" y="8" width="14" height="14" rx="2" fill="#10b981" />
+  <rect x="25" y="8" width="14" height="14" rx="2" fill="#10b981" />
+  <rect x="42" y="8" width="14" height="14" rx="2" fill="#10b981" />
+  <rect x="8" y="25" width="14" height="14" rx="2" fill="#10b981" />
+  <!-- Hollow center -->
+  <rect x="25" y="25" width="14" height="14" rx="2" fill="none" stroke="#06b6d4" stroke-width="2" />
+  <rect x="42" y="25" width="14" height="14" rx="2" fill="#10b981" />
+  <rect x="8" y="42" width="14" height="14" rx="2" fill="#10b981" />
+  <rect x="25" y="42" width="14" height="14" rx="2" fill="#10b981" />
+  <rect x="42" y="42" width="14" height="14" rx="2" fill="#10b981" />
+</svg>

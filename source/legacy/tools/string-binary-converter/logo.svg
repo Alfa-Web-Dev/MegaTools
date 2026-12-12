@@ -1,0 +1,15 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background -->
+    <rect width="64" height="64" rx="8" fill="#F3F4F6" />
+    
+    <!-- Text representation (ABC) -->
+    <text x="32" y="24" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#4A90E2" text-anchor="middle">ABC</text>
+    
+    <!-- Arrow -->
+    <path d="M32 28 L32 36" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+    <path d="M28 32 L32 36 L36 32" stroke="#10B981" stroke-width="2" stroke-linecap="round" fill="none"/>
+    
+    <!-- Binary representation (0s and 1s) -->
+    <text x="32" y="48" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#10B981" text-anchor="middle">01000001</text>
+    <text x="32" y="58" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#10B981" text-anchor="middle">01000010</text>
+</svg>

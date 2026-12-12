@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="20" fill="#E3F2FD"/>
+  <path d="M30 30 L60 30 L60 50 L70 50 L70 30 L100 30" stroke="#1565C0" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M45 30 L45 90" stroke="#1565C0" stroke-width="2" stroke-dasharray="4,3"/>
+  <path d="M85 30 L85 90" stroke="#1565C0" stroke-width="2" stroke-dasharray="4,3"/>
+  <circle cx="45" cy="50" r="6" fill="#42A5F5"/>
+  <circle cx="85" cy="50" r="6" fill="#EF5350"/>
+  <path d="M51 50 L79 50" stroke="#1565C0" stroke-width="2" stroke-linecap="round"/>
+  <path d="M64 44 L64 56" stroke="#1565C0" stroke-width="2" stroke-linecap="round"/>
+  <rect x="35" y="78" width="20" height="10" rx="3" fill="#90CAF9"/>
+  <rect x="75" y="78" width="20" height="10" rx="3" fill="#EF9A9A"/>
+  <text x="35" y="102" font-size="8" fill="#1565C0" font-weight="bold">Insert</text>
+  <text x="72" y="102" font-size="8" fill="#1565C0" font-weight="bold">Vector</text>
+  <path d="M20 64 L24 60 L28 64" stroke="#1565C0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <line x1="24" y1="60" x2="24" y2="75" stroke="#1565C0" stroke-width="1.5"/>
+  <path d="M100 64 L104 60 L108 64" stroke="#1565C0" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <line x1="104" y1="60" x2="104" y2="75" stroke="#1565C0" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Background radial gradient -->
+  <defs>
+    <radialGradient id="bg-grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f766e" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="wall-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#64748b" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+  </defs>
+
+  <circle cx="50%" cy="50%" r="48%" fill="url(#bg-grad)" />
+
+  <!-- Flow Streamlines -->
+  <!-- Top line -->
+  <path d="M 10 30 Q 35 30, 45 42 T 55 58 Q 65 70, 90 70" fill="none" stroke="#38bdf8" stroke-width="2.5" opacity="0.6" stroke-linecap="round" />
+  
+  <!-- Middle line (vena contracta effect) -->
+  <path d="M 10 50 Q 40 50, 48 48 T 52 52 Q 60 50, 90 50" fill="none" stroke="#0ea5e9" stroke-width="4" stroke-linecap="round" />
+  
+  <!-- Bottom line -->
+  <path d="M 10 70 Q 35 70, 45 58 T 55 42 Q 65 30, 90 30" fill="none" stroke="#38bdf8" stroke-width="2.5" opacity="0.6" stroke-linecap="round" />
+
+  <!-- Orifice Plate / Walls -->
+  <!-- Top Plate -->
+  <path d="M 46 10 L 54 10 L 54 38 L 46 38 Z" fill="url(#wall-grad)" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+  
+  <!-- Bottom Plate -->
+  <path d="M 46 62 L 54 62 L 54 90 L 46 90 Z" fill="url(#wall-grad)" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Direction indicator / Flow arrow -->
+  <path d="M 72 50 L 80 50" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round" />
+  <polygon points="82,50 76,46 76,54" fill="#0ea5e9" />
+</svg>

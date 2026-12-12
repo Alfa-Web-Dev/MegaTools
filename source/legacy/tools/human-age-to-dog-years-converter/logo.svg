@@ -1,0 +1,43 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Human figure -->
+    <circle cx="16" cy="26" r="4" fill="#3b82f6" />
+    <rect x="12" y="30" width="8" height="12" rx="2" fill="#1d4ed8" />
+    <rect x="10" y="34" width="4" height="8" rx="1" fill="#1e40af" />
+    <rect x="18" y="34" width="4" height="8" rx="1" fill="#1e40af" />
+    <rect x="14" y="42" width="4" height="8" rx="1" fill="#1e40af" />
+
+    <!-- Arrow pointing right -->
+    <path d="M24 32 L32 32 M28 28 L32 32 L28 36" stroke="#6b7280" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Dog silhouette -->
+    <path d="M44 40c-2 0-4 1-4 3v8c0 2 2 3 4 3h4c2 0 4-1 4-3v-8c0-2-2-3-4-3h-4z" fill="#8b5cf6" />
+
+    <!-- Dog head -->
+    <ellipse cx="46" cy="32" rx="6" ry="8" fill="#a855f7" />
+
+    <!-- Dog ears -->
+    <ellipse cx="42" cy="26" rx="2" ry="4" fill="#7c3aed" />
+    <ellipse cx="50" cy="26" rx="2" ry="4" fill="#7c3aed" />
+
+    <!-- Dog nose -->
+    <circle cx="46" cy="30" r="1" fill="#374151" />
+
+    <!-- Dog eyes -->
+    <circle cx="44" cy="28" r="1" fill="#374151" />
+    <circle cx="48" cy="28" r="1" fill="#374151" />
+
+    <!-- Calendar/age indicators -->
+    <rect x="4" y="8" width="16" height="12" rx="2" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" />
+    <text x="12" y="16" font-family="Arial" font-size="8" text-anchor="middle" fill="#374151">HUMAN</text>
+
+    <rect x="44" y="8" width="16" height="12" rx="2" fill="#ffffff" stroke="#e5e7eb"
+        stroke-width="1" />
+    <text x="52" y="16" font-family="Arial" font-size="8" text-anchor="middle" fill="#374151">DOG</text>
+
+    <!-- Age numbers -->
+    <text x="12" y="58" font-family="Arial" font-size="10" font-weight="bold" text-anchor="middle"
+        fill="#3b82f6">30</text>
+    <text x="52" y="58" font-family="Arial" font-size="10" font-weight="bold" text-anchor="middle"
+        fill="#8b5cf6">4.3</text>
+</svg>

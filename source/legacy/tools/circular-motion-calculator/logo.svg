@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#F0FDF4"/>
+  <circle cx="32" cy="30" r="14" fill="none" stroke="#16A34A" stroke-width="2.5"/>
+  <circle cx="44.9" cy="20.1" r="4" fill="#22C55E"/>
+  <line x1="32" y1="30" x2="44.9" y2="20.1" stroke="#15803D" stroke-width="1.5" stroke-dasharray="3 2"/>
+  <path d="M40.5 15.5l5.5-3.5-2 5.8" stroke="#22C55E" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24.5 44a14 14 0 0022-10" stroke="#16A34A" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <path d="M32.5 6l-2 3h4z" fill="#16A34A"/>
+  <text x="32" y="57" text-anchor="middle" font-size="7" fill="#15803D" font-family="sans-serif">Circular Motion</text>
+</svg>

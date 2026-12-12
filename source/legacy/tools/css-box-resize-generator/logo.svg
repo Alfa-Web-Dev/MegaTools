@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="10" y="12" width="38" height="36" rx="3" fill="#E3F2FD" stroke="#1565C0" stroke-width="2"/>
+    <path d="M44 44l10 10M44 48h6v6" stroke="#0D47A1" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="29" y="34" font-family="Arial,sans-serif" font-size="10" font-weight="bold" fill="#1565C0" text-anchor="middle">resize</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <rect x="5" y="5" width="90" height="90" rx="18" fill="#F8FAFC" stroke="#6366F1" stroke-width="3"/>
+  
+  <!-- Four Grid Quadrants -->
+  <!-- Plus (+) Top Left -->
+  <line x1="28" y1="22" x2="28" y2="38" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="20" y1="30" x2="36" y2="30" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Minus (-) Top Right -->
+  <line x1="64" y1="30" x2="80" y2="30" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Multiply (x) Bottom Left -->
+  <line x1="22" y1="64" x2="34" y2="76" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="34" y1="64" x2="22" y2="76" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Divide (/) Bottom Right -->
+  <line x1="64" y1="70" x2="80" y2="70" stroke="#4F46E5" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="72" cy="62" r="2.5" fill="#4F46E5"/>
+  <circle cx="72" cy="78" r="2.5" fill="#4F46E5"/>
+  
+  <!-- Prominent Central Decimal Point Marker -->
+  <circle cx="50" cy="50" r="8" fill="#EC4899" stroke="#FFFFFF" stroke-width="2.5"/>
+</svg>

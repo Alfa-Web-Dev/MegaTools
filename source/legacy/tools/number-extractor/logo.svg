@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Background glow / soft circular shape -->
+  <circle cx="256" cy="256" r="230" fill="#EFF6FF" />
+  
+  <!-- Document / Data Source Page -->
+  <rect x="110" y="80" width="292" height="352" rx="24" fill="#FFFFFF" stroke="#3B82F6" stroke-width="14" />
+  
+  <!-- Content Lines (representing text) -->
+  <line x1="160" y1="150" x2="280" y2="150" stroke="#93C5FD" stroke-width="12" stroke-linecap="round" />
+  <line x1="160" y1="210" x2="240" y2="210" stroke="#93C5FD" stroke-width="12" stroke-linecap="round" />
+  <line x1="160" y1="270" x2="300" y2="270" stroke="#93C5FD" stroke-width="12" stroke-linecap="round" />
+  
+  <!-- Funnel / Extractor shape in vibrant indigo/orange -->
+  <path d="M260,190 L390,190 L330,300 L320,360 L290,360 L290,300 Z" fill="#4F46E5" opacity="0.9" />
+  
+  <!-- Highlight / Accent Extraction Beam -->
+  <polygon points="150,130 350,130 390,190 260,190" fill="#60A5FA" opacity="0.3" />
+  
+  <!-- Extracted numbers represented as geometric digit-like shapes -->
+  <!-- "1" -->
+  <path d="M200,340 L215,340 M215,340 L215,390 M205,350 L215,340" stroke="#10B981" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <!-- "2" -->
+  <path d="M350,340 C365,340 365,360 350,370 L350,380 L370,380" stroke="#F59E0B" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+</svg>

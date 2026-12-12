@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="construction-title">
+  <title id="construction-title">House, hard hat, blueprint and key</title>
+  <ellipse cx="49" cy="89" rx="41" ry="4" fill="#123C44" opacity=".12"/>
+  <rect x="64" y="12" width="10" height="19" rx="1" fill="#EA8B51" stroke="#9A3412" stroke-width="2"/>
+  <path d="M63 12H75" stroke="#9A3412" stroke-width="3"/>
+  <path d="M68 32L83 40V76H68Z" fill="#E9D4B0" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M20 32L44 13L68 32V76H20Z" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M11 32L44 7L77 32L70 38L44 18L17 38Z" fill="#F97316" stroke="#9A3412" stroke-width="2"/>
+  <path d="M44 7L59 12L89 36L77 32Z" fill="#FDBA74" stroke="#9A3412" stroke-width="2"/>
+  <path d="M26 26L31 31M35 19L40 24M53 23L58 18M62 30L67 25" stroke="#FDBA74" stroke-width="2"/>
+  <rect x="27" y="38" width="14" height="17" rx="2" fill="#BAE6FD" stroke="#075985" stroke-width="2"/>
+  <path d="M34 39V54M28 46H40" stroke="#FFFDF5" stroke-width="2"/>
+  <rect x="49" y="48" width="13" height="27" rx="2" fill="#123C44" stroke="#0F766E" stroke-width="2"/>
+  <rect x="52" y="51" width="7" height="9" rx="1" fill="#5EEAD4"/>
+  <circle cx="58" cy="65" r="1.5" fill="#FBBF24"/>
+  <path d="M24 60H34M29 65H39M72 50H78M75 56H81" stroke="#D6A450" stroke-width="2"/>
+  <path d="M45 75H66L70 80H42Z" fill="#D6A450" stroke="#B78B4F" stroke-width="2"/>
+  <path d="M44 73H81C87 73 91 77 91 82V88H44Z" fill="#DBEAFE" stroke="#075985" stroke-width="2"/>
+  <path d="M49 77H76V84H49ZM59 77V84M66 77V81H76" stroke="#38BDF8" stroke-width="1.5"/>
+  <ellipse cx="86" cy="83" rx="5" ry="5" fill="#BAE6FD" stroke="#075985" stroke-width="2"/>
+  <path d="M10 80V77C10 68 15 62 23 62C31 62 37 68 37 77V80Z" fill="#FBBF24" stroke="#B45309" stroke-width="2"/>
+  <path d="M21 64V77M14 73V78M33 73V78" stroke="#FFFBEB" stroke-width="2"/>
+  <rect x="5" y="79" width="37" height="7" rx="3" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M51 83H73V87H69V91H65V87H51Z" fill="#FBBF24" stroke="#B45309" stroke-width="2"/>
+  <circle cx="47" cy="85" r="6" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <circle cx="47" cy="85" r="2" fill="#FFF2D9"/>
+</svg>

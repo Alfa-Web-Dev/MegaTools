@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad-prism-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="grad-prism-side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+
+  <!-- Transparent side face fills to give solid 3D feel -->
+  <polygon points="37,35 91,35 91,75 37,75" fill="url(#grad-prism-side)" opacity="0.15" />
+  <polygon points="37,35 48,67 48,107 37,75" fill="url(#grad-prism-side)" opacity="0.25" />
+  <polygon points="91,35 80,67 80,107 91,75" fill="url(#grad-prism-side)" opacity="0.25" />
+  <polygon points="48,67 80,67 80,107 48,107" fill="url(#grad-prism-side)" opacity="0.35" />
+
+  <!-- Hidden/Back Edges (Dashed) -->
+  <line x1="64" y1="16" x2="64" y2="56" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 3" />
+  <line x1="64" y1="56" x2="91" y2="75" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 3" />
+  <line x1="64" y1="56" x2="37" y2="75" stroke="#94a3b8" stroke-width="2" stroke-dasharray="3 3" />
+
+  <!-- Top Base (Solid, semi-transparent fill) -->
+  <polygon points="64,16 91,35 80,67 48,67 37,35" fill="url(#grad-prism-top)" fill-opacity="0.8" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" />
+
+  <!-- Front/Visible Vertical Edges -->
+  <line x1="91" y1="35" x2="91" y2="75" stroke="#0891b2" stroke-width="3" stroke-linecap="round" />
+  <line x1="80" y1="67" x2="80" y2="107" stroke="#0891b2" stroke-width="3.5" stroke-linecap="round" />
+  <line x1="48" y1="67" x2="48" y2="107" stroke="#0891b2" stroke-width="3.5" stroke-linecap="round" />
+  <line x1="37" y1="35" x2="37" y2="75" stroke="#0891b2" stroke-width="3" stroke-linecap="round" />
+
+  <!-- Bottom Base Visible Edges -->
+  <path d="M 37 75 L 48 107 L 80 107 L 91 75" fill="none" stroke="#0891b2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

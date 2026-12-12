@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect x="8" y="8" width="48" height="48" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="3"/>
+  <path d="M18 22h14M18 30h28M18 38h20M18 46h24" stroke="#1d4ed8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M41 18l5 5-5 5" fill="none" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

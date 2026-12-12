@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0891b2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Background Circle -->
+  <rect width="100" height="100" rx="20" fill="url(#grad)" />
+  <!-- Symmetric Loop / Mirror Line -->
+  <line x1="50" y1="15" x2="50" y2="85" stroke="#ffffff" stroke-width="4" stroke-dasharray="4,4" opacity="0.6" />
+  <!-- Symmetric digit reflection shape (e.g. 1 0 1 or mirrored shape) -->
+  <text x="25" y="58" font-family="monospace, Courier" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+  <text x="75" y="58" font-family="monospace, Courier" font-size="32" font-weight="bold" fill="#ffffff" text-anchor="middle" transform="scale(-1, 1) translate(-150, 0)">A</text>
+</svg>

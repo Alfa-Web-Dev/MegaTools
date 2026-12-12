@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" /> <!-- Indigo 600 -->
+      <stop offset="100%" stop-color="#7C3AED" /> <!-- Violet 600 -->
+    </linearGradient>
+
+    <!-- Glowing Drop Shadow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.25" />
+    </filter>
+
+    <!-- Dice Glow -->
+    <filter id="dice-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000000" flood-opacity="0.15" />
+    </filter>
+  </defs>
+
+  <!-- Background Rect -->
+  <rect width="100" height="100" rx="22" fill="url(#bg-grad)" />
+
+  <!-- Glassmorphic Card (List Container) -->
+  <rect x="16" y="16" width="68" height="68" rx="12" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="1.2" />
+
+  <!-- List Item 1 (Muted) -->
+  <g opacity="0.6">
+    <rect x="22" y="24" width="56" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.15" />
+    <circle cx="29" cy="29" r="2.5" fill="#FFFFFF" fill-opacity="0.6" />
+    <rect x="36" y="27" width="28" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.4" />
+  </g>
+
+  <!-- List Item 2 (The Selected/Picked Item - Glowing White Capsule) -->
+  <g filter="url(#glow)">
+    <rect x="20" y="38" width="60" height="14" rx="7" fill="#FFFFFF" />
+    <!-- Small Emerald Checkmark -->
+    <path d="M26 45 L29 48 L35 42" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <!-- Selected Item Placeholder text -->
+    <rect x="40" y="43" width="28" height="4" rx="2" fill="#1E293B" />
+  </g>
+
+  <!-- List Item 3 (Muted) -->
+  <g opacity="0.6">
+    <rect x="22" y="56" width="56" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.15" />
+    <circle cx="29" cy="61" r="2.5" fill="#FFFFFF" fill-opacity="0.6" />
+    <rect x="36" y="59" width="20" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.4" />
+  </g>
+
+  <!-- List Item 4 (Muted) -->
+  <g opacity="0.6">
+    <rect x="22" y="70" width="56" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.15" />
+    <circle cx="29" cy="75" r="2.5" fill="#FFFFFF" fill-opacity="0.6" />
+    <rect x="36" y="73" width="34" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.4" />
+  </g>
+
+  <!-- Golden Sparkles/Stars indicating "lucky pick" / "random choice" -->
+  <!-- Sparkle 1 (Left) -->
+  <path d="M12 47 Q15 47 15 44 Q15 47 18 47 Q15 47 15 50 Q15 47 12 47" fill="#FBBF24" />
+  <!-- Sparkle 2 (Right) -->
+  <path d="M82 43 Q85 43 85 40 Q85 43 88 43 Q85 43 85 46 Q85 43 82 43" fill="#FBBF24" />
+
+  <!-- Tiny Dice floating at the top-right corner to indicate "Random" -->
+  <g transform="translate(70, 6) rotate(15)" filter="url(#dice-glow)">
+    <rect x="0" y="0" width="18" height="18" rx="4" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.5" />
+    <!-- 5 dots face -->
+    <circle cx="4.5" cy="4.5" r="1.5" fill="#1E293B" />
+    <circle cx="13.5" cy="4.5" r="1.5" fill="#1E293B" />
+    <circle cx="9" cy="9" r="1.8" fill="#EF4444" /> <!-- Red center dot -->
+    <circle cx="4.5" cy="13.5" r="1.5" fill="#1E293B" />
+    <circle cx="13.5" cy="13.5" r="1.5" fill="#1E293B" />
+  </g>
+</svg>

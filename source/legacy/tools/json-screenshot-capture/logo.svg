@@ -1,0 +1,24 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#3B82F6" stroke="#1E40AF" stroke-width="2" />
+
+    <!-- Camera icon -->
+    <rect x="18" y="20" width="28" height="20" rx="3" fill="white" stroke="#1E40AF"
+        stroke-width="1.5" />
+    <circle cx="32" cy="30" r="6" fill="#1E40AF" />
+    <circle cx="32" cy="30" r="4" fill="white" />
+
+    <!-- JSON brackets -->
+    <path d="M12 12 L8 12 L8 52 L12 52" stroke="white" stroke-width="2" stroke-linecap="round" />
+    <path d="M56 12 L52 12 L52 52 L56 52" stroke="white" stroke-width="2" stroke-linecap="round" />
+
+    <!-- JSON braces -->
+    <path d="M8 16 Q4 16 4 20 L4 24 Q4 28 8 28" stroke="white" stroke-width="2"
+        stroke-linecap="round" fill="none" />
+    <path d="M56 16 Q60 16 60 20 L60 24 Q60 28 56 28" stroke="white" stroke-width="2"
+        stroke-linecap="round" fill="none" />
+
+    <!-- Screenshot frame -->
+    <rect x="20" y="22" width="24" height="16" rx="1" fill="none" stroke="white" stroke-width="1.5"
+        stroke-dasharray="2,2" />
+</svg>

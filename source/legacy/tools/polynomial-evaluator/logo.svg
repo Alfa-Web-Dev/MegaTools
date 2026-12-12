@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <path d="M10 48 L54 48" stroke="#6366F1" stroke-width="2"/>
+  <path d="M14 44 Q32 8 50 36" stroke="#4F46E5" stroke-width="3" fill="none"/>
+  <text x="12" y="28" font-size="10" font-family="monospace" fill="#4338CA">P(x)</text>
+</svg>

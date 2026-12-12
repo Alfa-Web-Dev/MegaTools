@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" color="#a855f7">
+  <!-- Z-Order Morton Space-Filling Curve 4x4 Grid Path -->
+  <path d="M20,20 L40,20 L20,40 L40,40 L60,20 L80,20 L60,40 L80,40 L20,60 L40,60 L20,80 L40,80 L60,60 L80,60 L60,80 L80,80" />
+</svg>

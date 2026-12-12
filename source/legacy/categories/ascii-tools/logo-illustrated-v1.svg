@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="ascii-title">
+  <title id="ascii-title">ASCII character terminal</title>
+  <ellipse cx="48" cy="88" rx="40" ry="4" fill="#123C44" opacity=".12"/>
+  <path d="M17 22C8 23 4 30 7 38L13 55C15 61 13 66 8 69L18 74C26 68 28 61 24 51L18 35C16 30 18 27 22 26Z" fill="#FFF0C7" stroke="#D6A450" stroke-width="2"/>
+  <g fill="#D6A450">
+    <circle cx="12" cy="31" r="1.6"/>
+    <circle cx="13" cy="39" r="1.6"/>
+    <circle cx="16" cy="47" r="1.6"/>
+    <circle cx="19" cy="55" r="1.6"/>
+    <circle cx="18" cy="63" r="1.6"/>
+  </g>
+  <path d="M70 8H77L85 14V55C85 60 82 63 77 63H69Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <rect x="19" y="7" width="59" height="55" rx="8" fill="#FFF2D9" stroke="#B78B4F" stroke-width="2"/>
+  <rect x="25" y="14" width="47" height="35" rx="5" fill="#123C44" stroke="#0D9488" stroke-width="2"/>
+  <path d="M30 20H44" stroke="#5EEAD4" stroke-width="2" opacity=".35"/>
+  <path d="M35 43L43 23H47L55 43M38 36H52" stroke="#F0FDFA" stroke-width="4.5"/>
+  <path d="M59 42H65" stroke="#FBBF24" stroke-width="3"/>
+  <path d="M27 55H38M43 55H48" stroke="#B78B4F" stroke-width="2"/>
+  <circle cx="68" cy="55" r="2" fill="#10B981"/>
+  <path d="M39 62H59L63 68H34Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <path d="M16 66H67L83 79H4Z" fill="#C6F6E8" stroke="#115E59" stroke-width="2"/>
+  <path d="M4 79H83V83C83 86 81 87 78 87H9C6 87 4 86 4 83Z" fill="#0D9488" stroke="#115E59" stroke-width="2"/>
+  <g fill="#0D9488">
+    <rect x="20" y="69" width="7" height="3" rx="1"/>
+    <rect x="31" y="69" width="7" height="3" rx="1"/>
+    <rect x="42" y="69" width="7" height="3" rx="1"/>
+    <rect x="53" y="69" width="7" height="3" rx="1"/>
+    <rect x="13" y="75" width="9" height="3" rx="1"/>
+    <rect x="26" y="75" width="28" height="3" rx="1"/>
+  </g>
+  <path d="M62 64C62 61 64 59 68 59H85C89 59 91 61 91 65V81C91 85 88 88 84 88H69C65 88 62 85 62 81Z" fill="#D97706" stroke="#92400E" stroke-width="2"/>
+  <rect x="62" y="57" width="29" height="26" rx="6" fill="#FCD34D" stroke="#B45309" stroke-width="2"/>
+  <path d="M68 62H84" stroke="#FFFBEB" stroke-width="2" opacity=".8"/>
+  <ellipse cx="71" cy="71" rx="3" ry="5" stroke="#123C44" stroke-width="2.5"/>
+  <path d="M78 68L80 66V76M78 76H83" stroke="#123C44" stroke-width="2.5"/>
+</svg>

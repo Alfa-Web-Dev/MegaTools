@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <rect width="512" height="512" rx="128" fill="#ecfeff"/>
+  <!-- Balance scale representing comparison -->
+  <path d="M 120 360 L 392 360" stroke="#0891b2" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 256 120 L 256 360" stroke="#0891b2" stroke-width="16" stroke-linecap="round"/>
+  <path d="M 216 120 L 296 120" stroke="#0891b2" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 256 360 L 220 420 L 292 420 Z" fill="#0891b2"/>
+  
+  <!-- Scale pans -->
+  <!-- Left Pan: Rent (Dollar sign and Keys) -->
+  <path d="M 120 360 L 90 280 H 150 Z" fill="#ffffff" stroke="#0284c7" stroke-width="8" stroke-linejoin="round"/>
+  <text x="108" y="250" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#0284c7">$</text>
+  
+  <!-- Right Pan: Buy (House) -->
+  <path d="M 392 360 L 362 280 H 422 Z" fill="#ffffff" stroke="#10b981" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M 392 180 L 420 210 V 250 H 364 V 210 Z" fill="#10b981"/>
+  <path d="M 392 180 L 356 210 H 428 Z" fill="#047857"/>
+</svg>

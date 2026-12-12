@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+    <rect width="48" height="48" rx="10" fill="#FAF5FF"/>
+    <!-- Complex plane axes: Re and Im -->
+    <path d="M8 24H40" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+    <path d="M24 8V40" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+    <!-- Unit circle on complex plane -->
+    <circle cx="24" cy="24" r="14" stroke="#9333EA" stroke-width="2" stroke-dasharray="3 3"/>
+    <!-- 4 Cardinal points: 1, i, -1, -i -->
+    <circle cx="38" cy="24" r="3" fill="#A855F7"/> <!-- 1 -->
+    <circle cx="24" cy="10" r="4" fill="#7E22CE"/> <!-- i (highlighted) -->
+    <circle cx="10" cy="24" r="3" fill="#A855F7"/> <!-- -1 -->
+    <circle cx="24" cy="38" r="3" fill="#A855F7"/> <!-- -i -->
+    <!-- Rotation arrow from 1 to i -->
+    <path d="M36 20 C 35 15, 29 11, 25 10.5" stroke="#9333EA" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M27 9L24 10.5L27 13" stroke="#9333EA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

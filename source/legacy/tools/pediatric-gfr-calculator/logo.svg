@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+    <rect width="48" height="48" rx="10" fill="#F0FDF4"/>
+    <!-- Kidney Shape -->
+    <path d="M22 10 C14 10 10 16 10 24 C10 32 14 38 22 38 C28 38 34 34 34 26 C34 22 30 20 28 20 C30 20 34 18 34 14 C34 11 30 10 22 10 Z" fill="#10B981"/>
+    <!-- Filtration Wave / Flow Lines -->
+    <path d="M16 20 C18 18 20 22 22 20" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <path d="M16 24 C18 22 20 26 22 24" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <path d="M16 28 C18 26 20 30 22 28" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" fill="none"/>
+    <!-- Child silhouette / badge -->
+    <circle cx="36" cy="14" r="5" fill="#059669"/>
+    <path d="M32 24 C32 21.8 33.8 20 36 20 C38.2 20 40 21.8 40 24" stroke="#059669" stroke-width="2" stroke-linecap="round" fill="none"/>
+</svg>

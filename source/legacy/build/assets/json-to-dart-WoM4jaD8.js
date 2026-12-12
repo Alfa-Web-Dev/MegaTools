@@ -1,0 +1,10 @@
+import{o as e}from"./rolldown-runtime-BCiCTKAo.js";import{a as t,t as n}from"./jsx-runtime-B2ExMGYk.js";import{t as r}from"./Textarea-D63d2z2u.js";import{t as i}from"./Input-Dr9wXVXA.js";import{n as a,r as o,t as s}from"./Right-BAFGYpFE.js";import{t as c}from"./RenderTool-CqGg35qI.js";import{a as l,i as u,r as d}from"./esm-w3mcfr0h.js";var f=e(t(),1);async function p(e,t){let n=l(`dart`);await n.addSource({name:t,samples:[e]});let r=new u;r.addInput(n);let{lines:i}=await d({inputData:r,lang:`dart`});return i.join(`
+`).trim()}var m=n(),h=`{
+  "product_id": "sku-4421",
+  "title": "Canvas Tote",
+  "price": 24.5,
+  "in_stock": true,
+  "tags": ["eco", "bags"],
+  "dimensions": { "width_cm": 38, "height_cm": 42 }
+}`;function g(e){let t=e.trim().replace(/[^a-zA-Z0-9_]/g,``);return t?/^[A-Za-z_]/.test(t)?t:`Type${t}`:`Root`}function _(e){return e.split(`
+`).filter(e=>e.startsWith(`class `)).length}function v(){let[e,t]=(0,f.useState)(h),[n,c]=(0,f.useState)(`Product`),[l,u]=(0,f.useState)(``),[d,v]=(0,f.useState)(0),[y,b]=(0,f.useState)(``);return(0,f.useEffect)(()=>{let t=setTimeout(()=>{e.trim()?p(e,g(n)).then(e=>{u(e),v(_(e)),b(``)}).catch(e=>{u(``),v(0),b(e instanceof Error?e.message:`Unable to convert JSON to Dart.`)}):(u(``),v(0),b(``))},250);return()=>clearTimeout(t)},[e,n]),(0,m.jsxs)(o,{children:[(0,m.jsxs)(a,{children:[(0,m.jsx)(i,{id:`json-dart-class-name`,label:`Root class name`,value:n,onChange:e=>c(e.target.value),placeholder:`Product`}),(0,m.jsx)(r,{name:`json-dart-input`,label:`JSON sample`,language:`json`,rows:16,value:e,onChange:e=>t(e.target.value),sample:h,showFileUploadButton:!0,fileUploadAccepts:`.json,.txt`})]}),(0,m.jsxs)(s,{children:[d>0&&!y&&(0,m.jsxs)(`div`,{className:`mb-4 rounded-lg bg-primary-50 p-4 text-center`,children:[(0,m.jsx)(`p`,{className:`mb-1 text-sm text-gray-600`,children:`Dart classes`}),(0,m.jsx)(`p`,{className:`text-3xl font-bold text-primary-600`,children:d})]}),(0,m.jsx)(r,{name:`json-dart-output`,label:`Dart output`,language:`dart`,rows:20,value:y?`Error: ${y}`:l,readOnly:!0,showCopyButton:!!l&&!y,downloadFileName:`model.dart`})]})]})}c(v);

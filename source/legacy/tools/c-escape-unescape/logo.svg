@@ -1,0 +1,27 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background circle -->
+    <circle cx="32" cy="32" r="30" fill="#68217A" stroke="#512A5F" stroke-width="2" />
+
+    <!-- Code block background -->
+    <rect x="12" y="16" width="40" height="32" rx="2" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" />
+
+    <!-- C# text -->
+    <text x="32" y="28" font-family="monospace" font-size="8" font-weight="bold" fill="#68217A" text-anchor="middle">C#</text>
+
+    <!-- Escaped string example -->
+    <text x="18" y="40" font-family="monospace" font-size="5" fill="#1E293B">"Hello\nWorld"</text>
+
+    <!-- Escape arrows -->
+    <path d="M 20 48 L 28 48" stroke="#3B82F6" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)" />
+    <path d="M 44 48 L 36 48" stroke="#10B981" stroke-width="1.5" fill="none" marker-end="url(#arrowhead)" />
+
+    <!-- Unescaped text -->
+    <text x="32" y="56" font-family="monospace" font-size="5" fill="#1E293B" text-anchor="middle">Hello World</text>
+
+    <!-- Arrow marker definition -->
+    <defs>
+        <marker id="arrowhead" markerWidth="4" markerHeight="4" refX="3" refY="2" orient="auto">
+            <polygon points="0 0, 4 2, 0 4" fill="#3B82F6" />
+        </marker>
+    </defs>
+</svg>

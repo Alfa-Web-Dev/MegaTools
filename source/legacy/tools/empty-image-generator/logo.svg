@@ -1,0 +1,19 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background rectangle -->
+  <rect x="8" y="8" width="48" height="36" rx="4" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="2"/>
+  
+  <!-- Inner rectangle representing empty space -->
+  <rect x="16" y="16" width="32" height="20" rx="2" fill="#F3F4F6" stroke="#D1D5DB" stroke-width="1"/>
+  
+  <!-- Plus icon in center -->
+  <g transform="translate(32, 26)">
+    <rect x="-2" y="-8" width="4" height="16" fill="#9CA3AF"/>
+    <rect x="-8" y="-2" width="16" height="4" fill="#9CA3AF"/>
+  </g>
+  
+  <!-- Corner indicators -->
+  <circle cx="12" cy="12" r="2" fill="#6B7280"/>
+  <circle cx="52" cy="12" r="2" fill="#6B7280"/>
+  <circle cx="12" cy="40" r="2" fill="#6B7280"/>
+  <circle cx="52" cy="40" r="2" fill="#6B7280"/>
+</svg>

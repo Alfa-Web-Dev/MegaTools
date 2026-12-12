@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+    <path d="M16 48 L48 20" stroke="#3B82F6" stroke-width="2" fill="#DBEAFE"/>
+    <path d="M16 48 L48 48" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <path d="M48 20 L48 48" stroke="#9CA3AF" stroke-width="1.5" stroke-dasharray="3 2"/>
+    <text x="38" y="40" font-size="9" fill="#1D4ED8" font-family="sans-serif">φ</text>
+</svg>

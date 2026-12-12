@@ -1,0 +1,26 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Document background -->
+    <rect x="8" y="4" width="48" height="56" rx="2" fill="#ffffff" stroke="#e5e7eb" stroke-width="2" />
+    
+    <!-- Markdown header (#) -->
+    <line x1="16" y1="12" x2="20" y2="12" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" />
+    <line x1="16" y1="16" x2="48" y2="16" stroke="#374151" stroke-width="1.5" stroke-linecap="round" />
+    
+    <!-- Markdown text lines -->
+    <line x1="16" y1="24" x2="48" y2="24" stroke="#374151" stroke-width="1.5" stroke-linecap="round" />
+    <line x1="16" y1="28" x2="40" y2="28" stroke="#374151" stroke-width="1.5" stroke-linecap="round" />
+    
+    <!-- JSX component representation (<div>) -->
+    <path d="M16 36 L20 40 L16 44" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <line x1="20" y1="40" x2="28" y2="40" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M28 36 L32 40 L28 44" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    
+    <!-- JSX closing tag (</div>) -->
+    <path d="M16 48 L20 52 L16 56" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    <line x1="20" y1="52" x2="24" y2="52" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" />
+    <path d="M24 48 L28 52 L24 56" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+    
+    <!-- Formatting indicator (sparkle/star) -->
+    <circle cx="44" cy="20" r="3" fill="#f59e0b" opacity="0.8" />
+    <path d="M44 17 L44 23 M41 20 L47 20" stroke="#f59e0b" stroke-width="1.5" stroke-linecap="round" />
+</svg>

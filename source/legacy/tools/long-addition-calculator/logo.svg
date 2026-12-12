@@ -1,0 +1,9 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="8" width="44" height="2" rx="1" fill="#F59E0B"/>
+  <text x="32" y="14" text-anchor="middle" fill="#F59E0B" font-family="Arial, sans-serif" font-size="8" font-weight="bold">carry 1</text>
+  <text x="32" y="30" text-anchor="middle" fill="#3B82F6" font-family="Arial, sans-serif" font-size="14" font-weight="bold">123</text>
+  <text x="28" y="42" text-anchor="middle" fill="#EF4444" font-family="Arial, sans-serif" font-size="12" font-weight="bold">+</text>
+  <text x="32" y="42" text-anchor="middle" fill="#3B82F6" font-family="Arial, sans-serif" font-size="14" font-weight="bold"> 456</text>
+  <rect x="10" y="46" width="44" height="2" rx="1" fill="#EF4444"/>
+  <text x="32" y="60" text-anchor="middle" fill="#10B981" font-family="Arial, sans-serif" font-size="14" font-weight="bold">579</text>
+</svg>

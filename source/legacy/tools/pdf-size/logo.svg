@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="100%" height="100%">
+  <!-- Definitions for Gradients -->
+  <defs>
+    <linearGradient id="bg-grad-pdf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Shield -->
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="url(#bg-grad-pdf)" />
+
+  <!-- White Document Base -->
+  <rect x="34" y="24" width="60" height="80" rx="6" fill="#ffffff" />
+  
+  <!-- PDF Top Ribbon -->
+  <path d="M34,30 C34,26.68 36.68,24 40,24 L88,24 C91.32,24 94,26.68 94,30 L94,36 L34,36 Z" fill="#dc2626" />
+  
+  <!-- PDF Text on Ribbon -->
+  <text x="64" y="32" font-family="sans-serif" font-size="8" font-weight="extrabold" fill="#ffffff" text-anchor="middle">PDF SIZE</text>
+
+  <!-- Folded Page Corner (Visual Accent) -->
+  <path d="M82,24 L94,36 L82,36 Z" fill="#991b1b" />
+
+  <!-- Measuring Line Width (Bottom) -->
+  <line x1="34" y1="109" x2="94" y2="109" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="1 1" />
+  <path d="M34,109 L40,105 L40,113 Z" fill="#ffffff" />
+  <path d="M94,109 L88,105 L88,113 Z" fill="#ffffff" />
+
+  <!-- Measuring Line Height (Right) -->
+  <line x1="109" y1="24" x2="109" y2="104" stroke="#ffffff" stroke-width="2.5" stroke-dasharray="1 1" />
+  <path d="M109,24 L105,30 L113,30 Z" fill="#ffffff" />
+  <path d="M109,104 L105,98 L113,98 Z" fill="#ffffff" />
+
+  <!-- A4 Dimension Labels inside the doc -->
+  <text x="64" y="62" font-family="sans-serif" font-size="12" font-weight="black" fill="#1e293b" text-anchor="middle">A4</text>
+  <text x="64" y="76" font-family="sans-serif" font-size="7" font-weight="bold" fill="#64748b" text-anchor="middle">210 x 297 mm</text>
+  <text x="64" y="86" font-family="sans-serif" font-size="6" font-weight="semibold" fill="#94a3b8" text-anchor="middle">595 x 842 pt</text>
+</svg>

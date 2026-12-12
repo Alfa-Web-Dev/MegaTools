@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#fffbeb"/>
+  <path d="M32 12c-8 10-12 18-12 26a12 12 0 0 0 24 0c0-8-4-16-12-26z" fill="#f59e0b"/>
+  <path d="M32 22c-4 6-6 11-6 16a6 6 0 0 0 12 0c0-5-2-10-6-16z" fill="#fde68a"/>
+  <path d="M22 50h20" stroke="#d97706" stroke-width="3" stroke-linecap="round"/>
+  <text x="32" y="58" text-anchor="middle" font-size="8" fill="#92400e" font-family="sans-serif">kcal</text>
+</svg>

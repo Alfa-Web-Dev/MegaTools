@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffbeb" />
+      <stop offset="100%" stop-color="#fef3c7" />
+    </linearGradient>
+    <linearGradient id="featherOrange" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#c2410c" />
+    </linearGradient>
+    <linearGradient id="featherRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#b91c1c" />
+    </linearGradient>
+    <linearGradient id="featherYellow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eab308" />
+      <stop offset="100%" stop-color="#a16207" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="512" height="512" rx="128" fill="url(#bgGrad)" />
+
+  <!-- Tail Feathers Fan -->
+  <!-- Left Yellow -->
+  <path d="M160 300 C 100 240, 120 140, 190 160 C 230 170, 240 230, 240 300 Z" fill="url(#featherYellow)" />
+  <!-- Right Yellow -->
+  <path d="M352 300 C 412 240, 392 140, 322 160 C 282 170, 272 230, 272 300 Z" fill="url(#featherYellow)" />
+  
+  <!-- Left Orange -->
+  <path d="M190 320 C 130 220, 170 120, 230 150 C 260 165, 260 240, 260 320 Z" fill="url(#featherOrange)" />
+  <!-- Right Orange -->
+  <path d="M322 320 C 382 220, 342 120, 282 150 C 252 165, 252 240, 252 320 Z" fill="url(#featherOrange)" />
+  
+  <!-- Center Red -->
+  <path d="M256 120 C 220 120, 200 200, 210 330 C 220 330, 292 330, 302 330 C 312 200, 292 120, 256 120 Z" fill="url(#featherRed)" />
+
+  <!-- Turkey Body -->
+  <circle cx="256" cy="330" r="75" fill="#78350f" />
+  
+  <!-- Turkey Head and Neck -->
+  <path d="M236 310 C 236 210, 276 210, 276 310 Z" fill="#78350f" />
+  <circle cx="256" cy="220" r="30" fill="#78350f" />
+  
+  <!-- Eyes -->
+  <circle cx="246" cy="215" r="5" fill="#ffffff" />
+  <circle cx="246" cy="215" r="2" fill="#000000" />
+  <circle cx="266" cy="215" r="5" fill="#ffffff" />
+  <circle cx="266" cy="215" r="2" fill="#000000" />
+  
+  <!-- Beak (Orange Triangle) -->
+  <polygon points="250,225 262,225 256,238" fill="#f97316" />
+  
+  <!-- Wattle (Red shape hanging from beak) -->
+  <path d="M256 230 C 264 230, 266 250, 260 252 C 254 254, 252 240, 256 230 Z" fill="#dc2626" />
+  
+  <!-- Calendar Icon overlay on the bottom right -->
+  <g transform="translate(320, 320) scale(0.25)">
+    <rect x="0" y="0" width="300" height="300" rx="40" fill="#ffffff" stroke="#9a3412" stroke-width="25" />
+    <rect x="0" y="0" width="300" height="80" rx="20" fill="#ea580c" />
+    <!-- Calendar rings -->
+    <rect x="60" y="-30" width="30" height="60" rx="15" fill="#475569" />
+    <rect x="210" y="-30" width="30" height="60" rx="15" fill="#475569" />
+    <!-- Text/Grid placeholders inside calendar -->
+    <circle cx="80" cy="150" r="20" fill="#cbd5e1" />
+    <circle cx="150" cy="150" r="20" fill="#cbd5e1" />
+    <circle cx="220" cy="150" r="20" fill="#cbd5e1" />
+    <circle cx="80" cy="220" r="20" fill="#cbd5e1" />
+    <!-- Highlighted Day (Thanksgiving) -->
+    <circle cx="150" cy="220" r="25" fill="#f97316" />
+    <circle cx="220" cy="220" r="20" fill="#cbd5e1" />
+  </g>
+</svg>

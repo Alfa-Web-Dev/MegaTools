@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Balance sheet rectangle -->
+  <rect x="12" y="18" width="76" height="64" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2.5"/>
+  <!-- Assets column divider -->
+  <line x1="50" y1="28" x2="50" y2="72" stroke="#93C5FD" stroke-width="1.5"/>
+  <!-- Header rows -->
+  <rect x="18" y="24" width="28" height="8" rx="2" fill="#BFDBFE"/>
+  <rect x="54" y="24" width="28" height="8" rx="2" fill="#BBF7D0"/>
+  <!-- Asset bars -->
+  <rect x="18" y="36" width="22" height="5" rx="2" fill="#3B82F6"/>
+  <rect x="18" y="45" width="16" height="5" rx="2" fill="#3B82F6" opacity="0.6"/>
+  <!-- Liability bars -->
+  <rect x="54" y="36" width="18" height="5" rx="2" fill="#22C55E"/>
+  <rect x="54" y="45" width="12" height="5" rx="2" fill="#22C55E" opacity="0.6"/>
+  <!-- AFN arrow -->
+  <path d="M44 62 L56 62" stroke="#EF4444" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M53 58.5 L57 62 L53 65.5" stroke="#EF4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Dollar circle -->
+  <circle cx="75" cy="76" r="12" fill="#3B82F6"/>
+  <text x="75" y="81" text-anchor="middle" font-size="14" font-weight="bold" fill="white" font-family="Arial">$</text>
+</svg>

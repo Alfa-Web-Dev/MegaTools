@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#0D9488"/>
+  <!-- Larger Triangle -->
+  <polygon points="10,50 36,12 56,50" fill="#2DD4BF" fill-opacity="0.25" stroke="#FFFFFF" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Smaller Similar Triangle nested / shifted -->
+  <polygon points="26,50 42,26 56,50" fill="#FDE047" fill-opacity="0.4" stroke="#FDE047" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Similarity symbol tilde in center top -->
+  <path d="M20 18 Q 23 15, 26 18 T 32 18" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" fill="none"/>
+  <!-- Ticks / angle arc on corner -->
+  <path d="M16 48 A 6 6 0 0 1 18 43" stroke="#FFFFFF" stroke-width="1.5" fill="none"/>
+  <path d="M30 48 A 4 4 0 0 1 31 45" stroke="#FDE047" stroke-width="1.5" fill="none"/>
+</svg>

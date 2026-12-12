@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <circle cx="32" cy="34" r="22" stroke="#4F46E5" stroke-width="3" fill="#EEF2FF"/>
+  <text x="32" y="28" text-anchor="middle" font-size="13" fill="#4F46E5" font-weight="bold" font-family="Arial">∇·F</text>
+  <text x="32" y="42" text-anchor="middle" font-size="7" fill="#6366F1" font-family="Arial">∂P/∂x + ∂Q/∂y</text>
+  <path d="M14 58 Q32 50 50 58" stroke="#10B981" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M14 58 Q32 66 50 58" stroke="#EF4444" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="32" cy="58" r="2" fill="#6366F1"/>
+</svg>

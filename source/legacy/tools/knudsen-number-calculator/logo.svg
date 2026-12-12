@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="16" fill="#E0F2FE"/>
+  <circle cx="50" cy="40" r="22" stroke="#0284C7" stroke-width="3" fill="none"/>
+  <circle cx="50" cy="40" r="10" stroke="#0284C7" stroke-width="2" fill="none" stroke-dasharray="3 3"/>
+  <circle cx="50" cy="40" r="3" fill="#0284C7"/>
+  <line x1="35" y1="72" x2="65" y2="72" stroke="#0284C7" stroke-width="2.5"/>
+  <polygon points="65,70 72,72 65,74" fill="#0284C7"/>
+  <polygon points="35,70 28,72 35,74" fill="#0284C7"/>
+  <text x="50" y="88" text-anchor="middle" font-size="9" fill="#0369A1" font-family="sans-serif" font-weight="600">Kn = λ/L</text>
+</svg>

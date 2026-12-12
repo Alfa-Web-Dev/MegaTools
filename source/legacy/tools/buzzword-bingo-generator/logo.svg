@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect x="15" y="10" width="70" height="80" rx="6" fill="#EFF6FF" stroke="#3B82F6" stroke-width="2"/>
+  <text x="50" y="32" text-anchor="middle" font-size="12" font-weight="bold" fill="#3B82F6">B</text>
+  <text x="50" y="48" text-anchor="middle" font-size="12" font-weight="bold" fill="#3B82F6">I</text>
+  <text x="50" y="64" text-anchor="middle" font-size="12" font-weight="bold" fill="#3B82F6">N</text>
+  <text x="50" y="80" text-anchor="middle" font-size="12" font-weight="bold" fill="#3B82F6">G</text>
+  <text x="50" y="96" text-anchor="middle" font-size="12" font-weight="bold" fill="#3B82F6">O</text>
+  <rect x="22" y="36" width="12" height="8" rx="1" fill="#3B82F6" opacity="0.3"/>
+  <rect x="38" y="44" width="12" height="8" rx="1" fill="#3B82F6" opacity="0.5"/>
+  <rect x="54" y="36" width="12" height="8" rx="1" fill="#3B82F6" opacity="0.3"/>
+  <rect x="70" y="44" width="12" height="8" rx="1" fill="#3B82F6" opacity="0.5"/>
+  <rect x="38" y="60" width="12" height="8" rx="1" fill="#F59E0B" opacity="0.6"/>
+  <rect x="54" y="60" width="12" height="8" rx="1" fill="#3B82F6" opacity="0.3"/>
+  <rect x="46" y="68" width="12" height="8" rx="1" fill="#F59E0B" opacity="0.6"/>
+  <line x1="20" y1="18" x2="80" y2="18" stroke="#3B82F6" stroke-width="1.5"/>
+  <line x1="20" y1="26" x2="80" y2="26" stroke="#3B82F6" stroke-width="1.5"/>
+  <line x1="20" y1="34" x2="80" y2="34" stroke="#3B82F6" stroke-width="1.5"/>
+</svg>

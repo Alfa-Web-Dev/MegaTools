@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+    <rect width="48" height="48" rx="8" fill="#E11D48"/>
+    <!-- Ground line -->
+    <line x1="4" y1="40" x2="44" y2="40" stroke="#FDA4AF" stroke-width="2" stroke-linecap="round"/>
+    <!-- Cycloid arch curve -->
+    <path d="M 6 40 C 14 40, 16 14, 24 14 C 32 14, 34 40, 42 40" stroke="#FFFFFF" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- Generating Rolling Circle -->
+    <circle cx="24" cy="27" r="13" stroke="#FEE2E2" stroke-width="1.5" stroke-dasharray="2 2" fill="#F43F5E" fill-opacity="0.3"/>
+    <!-- Point on rim -->
+    <circle cx="24" cy="14" r="3" fill="#FDE047"/>
+</svg>

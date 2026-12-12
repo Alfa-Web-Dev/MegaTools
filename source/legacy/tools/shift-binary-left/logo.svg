@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <!-- Definitions for gradients -->
+  <defs>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#4c1d95" />
+    </linearGradient>
+    <linearGradient id="violetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" />
+      <stop offset="100%" stop-color="#6d28d9" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Shield/Circle -->
+  <rect width="512" height="512" rx="128" fill="url(#purpleGrad)" />
+
+  <!-- Double Left Chevron (<<) representing Shift Left -->
+  <path d="M 220,150 L 110,256 L 220,362 M 350,150 L 240,256 L 350,362" fill="none" stroke="url(#violetGrad)" stroke-width="36" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Central Binary digits flowing left -->
+  <g fill="#ffffff" font-family="monospace, sans-serif" font-weight="900" font-size="80" text-anchor="middle" opacity="0.9">
+    <text x="410" y="276">0</text>
+    <text x="460" y="276" font-size="50" opacity="0.6">0</text>
+  </g>
+</svg>

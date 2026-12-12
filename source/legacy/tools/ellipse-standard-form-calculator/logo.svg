@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+    <rect width="120" height="120" rx="24" fill="#EEF2FF"/>
+    <!-- Coordinate axes -->
+    <line x1="60" y1="16" x2="60" y2="104" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="3 3"/>
+    <line x1="16" y1="60" x2="104" y2="60" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="3 3"/>
+    <!-- Ellipse curve -->
+    <ellipse cx="60" cy="60" rx="44" ry="26" fill="#DBEAFE" stroke="#2563EB" stroke-width="3.5"/>
+    <!-- Foci -->
+    <circle cx="34" cy="60" r="3.5" fill="#1E40AF"/>
+    <circle cx="86" cy="60" r="3.5" fill="#1E40AF"/>
+    <!-- Major vertices -->
+    <circle cx="16" cy="60" r="3" fill="#059669"/>
+    <circle cx="104" cy="60" r="3" fill="#059669"/>
+    <!-- Center -->
+    <circle cx="60" cy="60" r="4.5" fill="#DC2626"/>
+    <circle cx="60" cy="60" r="1.5" fill="#FFFFFF"/>
+</svg>
