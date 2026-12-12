@@ -10,13 +10,15 @@ const RULES = [
 ];
 const CYCLE = ['left', 'up', 'right', 'down'];
 const ALT = ['left', 'right'];
+// Tool pages hold a heavy tool (often in a frame), so there we only use a very light fade-up: no blur, no sideways slide, no zoom.
+const TOOL_PAGE = !!document.querySelector('.tool-box');
 const els = [];
 for (const [sel, kind] of RULES) {
   const count = new Map(); // position of each element among its matching siblings (counted once per parent, so thousands of cards stay fast)
   document.querySelectorAll(sel).forEach((el) => {
     const n = count.get(el.parentElement) || 0; count.set(el.parentElement, n + 1);
     if (el.dataset.r) return;
-    el.dataset.r = kind === 'cycle' ? CYCLE[n % 4] : kind === 'alt' ? ALT[n % 2] : kind;
+    el.dataset.r = TOOL_PAGE ? 'soft' : kind === 'cycle' ? CYCLE[n % 4] : kind === 'alt' ? ALT[n % 2] : kind;
     el.style.setProperty('--d', (n % 6) * 45 + 'ms');
     els.push(el);
   });
