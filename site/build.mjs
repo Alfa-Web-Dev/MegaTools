@@ -27,11 +27,11 @@ const tools = fs.readdirSync(path.join(SRC, 'tools')).filter((d) => fs.existsSyn
 });
 // Tools that are not rewritten yet run their existing code inside a sandboxed frame (temporary bridge).
 const nativeSlugs = new Set(tools.map((t) => t.slug));
-const legacyRoot = path.join(here, cfg.legacyRoot || '..');
+const legacyDir = path.join(here, 'legacy'); // old tool code kept only until each tool is rewritten (see PLAN.md)
 const legacy = [];
 if (cfg.legacyBridge !== false) {
   for (const t of inv) {
-    if (nativeSlugs.has(t.slug) || !fs.existsSync(path.join(legacyRoot, t.slug, 'index.html'))) continue;
+    if (nativeSlugs.has(t.slug) || !fs.existsSync(path.join(legacyDir, 'hosts', t.slug + '.html'))) continue;
     legacy.push({ slug: t.slug, name: t.name, title: `${t.name} – Free Online Tool`, description: t.description || `Free online ${t.name.toLowerCase()}.`, categories: t.categories || [], aliases: [t.name.toLowerCase()], legacy: true, draft: true });
   }
   tools.push(...legacy);
@@ -50,19 +50,9 @@ for (const f of fs.readdirSync(path.join(SRC, 'assets/fonts'))) fs.copyFileSync(
 const cats = {};
 for (const t of tools) for (const c of t.categories) (cats[c] ||= []).push(t);
 
-function hostPage(slug) {
-  const html = fs.readFileSync(path.join(legacyRoot, slug, 'index.html'), 'utf8');
-  const fix = (u) => u.replace(/^\/[^/]+\/build\//, '../../build/');
-  const links = [...html.matchAll(/<link rel="stylesheet" href="([^"]+)"[^>]*>/g)].map((m) => (m[1].includes('/build/') ? `<link rel="stylesheet" href="${fix(m[1])}">` : m[0].replace(' data-navigate-track="reload"', '')));
-  const scripts = [...html.matchAll(/<script type="module" src="([^"]+\/build\/[^"]+)"/g)].map((m) => `<script type="module" src="${fix(m[1])}"></script>`);
-  const ext = [...html.matchAll(/<script defer src="(https:\/\/cdn\.jsdelivr\.net[^"]+)"[^>]*>/g)].map((m) => `<script defer src="${m[1]}" crossorigin="anonymous"></script>`);
-  const root = (html.match(/<div id="tool-root"[\s\S]*?data-props='[\s\S]*?'>/) || [''])[0];
-  if (!root) return null;
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">${links.join('')}<style>html,body{margin:0;background:transparent}</style></head><body>${root}</div>${scripts.join('')}${ext.join('')}<script>new ResizeObserver(function(){parent.postMessage({tool:'${slug}',h:document.documentElement.scrollHeight},'*')}).observe(document.documentElement)</script></body></html>`;
-}
 let hosts = 0;
-for (const t of legacy) { const h = hostPage(t.slug); if (h) { fs.mkdirSync(path.join(OUT, 'assets/legacy'), { recursive: true }); fs.writeFileSync(path.join(OUT, 'assets/legacy', t.slug + '.html'), h); hosts++; } else t.hostMissing = true; }
-if (legacy.length) copyDir(path.join(legacyRoot, 'build'), path.join(OUT, 'build'));
+for (const t of legacy) { fs.mkdirSync(path.join(OUT, 'assets/legacy'), { recursive: true }); fs.copyFileSync(path.join(legacyDir, 'hosts', t.slug + '.html'), path.join(OUT, 'assets/legacy', t.slug + '.html')); hosts++; }
+if (legacy.length) copyDir(path.join(legacyDir, 'build'), path.join(OUT, 'build'));
 
 // Version stamp for cache busting: changes whenever any shared asset changes.
 const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'reveal.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).digest('hex').slice(0, 8);

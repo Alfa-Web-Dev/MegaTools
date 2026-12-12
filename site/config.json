@@ -3,8 +3,8 @@
   "tagline": "Free online calculators, converters and tools",
   "siteUrl": "",
   "basePath": "",
-  "iconsDir": "../tools",
-  "inventory": "../data/inventory.json",
+  "iconsDir": "legacy/tools",
+  "inventory": "data/inventory.json",
   "featured": [
     "mortgage-calculator-with-taxes-and-insurance",
     "50-30-20-rule-budget-calculator",
@@ -32,8 +32,7 @@
     "meter-to-mile-converter"
   ],
   "homeTools": 24,
-  "legacyRoot": "..",
-  "catIconsDir": "../categories",
+  "catIconsDir": "legacy/categories",
   "suggestUrl": "https://github.com/Alfa-Web-Dev/MegaTools/issues",
   "contactEmail": ""
 }
