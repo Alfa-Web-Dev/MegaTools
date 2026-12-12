@@ -8,6 +8,9 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
   const short = (s, n = 68) => (s.length > n + 2 ? s.slice(0, n).replace(/\s+\S*$/, '') + '…' : s);
   const topCats = () => Object.entries(cats).sort((a, b) => b[1].length - a[1].length);
   const by = Object.fromEntries(tools.map((x) => [x.slug, x]));
+  // Never show the exact total: round down to a friendly "5,000+".
+  const step = tools.length >= 1000 ? 1000 : tools.length >= 100 ? 100 : 10;
+  const many = (Math.floor(tools.length / step) * step).toLocaleString('en-US') + '+';
   const arrow = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
   const searchBox = '<div class="search"><input type="search" placeholder="Search tools…" autocomplete="off" aria-label="Search tools"><div class="results"></div></div>';
   const searchIcon = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>';
@@ -18,7 +21,7 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <button class="nav-toggle" type="button" aria-label="Open or close menu" aria-controls="menu" aria-expanded="false"><svg class="i-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <nav id="menu" class="menu" aria-label="Main"><a href="${rel}categories/">Categories</a><a href="${rel || './'}#popular">Popular</a><a href="${rel}about/">About</a><a class="btn small" href="${cfg.suggestUrl}" rel="noopener">Suggest a tool</a></nav>
 </div>
-<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Search all tools"><div class="sheet-top"><button class="sheet-close" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="search"><input type="search" placeholder="Search all ${tools.length.toLocaleString('en-US')} tools…" autocomplete="off" aria-label="Search tools"><div class="results"></div></div></div></div></header>`;
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Search all tools"><div class="sheet-top"><button class="sheet-close" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="search"><input type="search" placeholder="Search all ${many} tools…" autocomplete="off" aria-label="Search tools"><div class="results"></div></div></div></div></header>`;
 
   const footer = (rel) => `<footer class="site"><div class="wrap">
 <div class="foot-top">
@@ -28,7 +31,7 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <div><p class="foot-h">Help us grow</p><ul><li><a href="${cfg.suggestUrl}" rel="noopener">Suggest a tool</a></li><li><a href="${cfg.suggestUrl}" rel="noopener">Report a problem</a></li></ul></div>
 </div>
 <p class="wordmark" aria-hidden="true">${esc(cfg.siteName)}</p>
-<div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(cfg.siteName)}. All rights reserved.</span><span>${tools.length.toLocaleString('en-US')} free tools</span></div>
+<div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(cfg.siteName)}. All rights reserved.</span><span>${many} free tools</span></div>
 </div></footer>`;
 
   const layout = ({ rel, head, body, heroSearch, bare }) => `<!doctype html>
@@ -113,7 +116,7 @@ ${script}`;
     const mosaic = shown.slice(0, 6);
     const cardsTools = shown.slice(6, 12);
     const searches = shown.map((x) => x.aliases?.[0]).filter(Boolean).slice(0, 10);
-    const nTools = tools.length.toLocaleString('en-US');
+    const nTools = many;
     const cList = topCats();
     const body = `
 <section class="hero wrap"><span class="sticker">Free · No sign-up · Works on phone</span>
