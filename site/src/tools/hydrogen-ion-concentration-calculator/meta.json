@@ -3,7 +3,7 @@
   "title": "pH and Hydrogen Ion Concentration Calculator",
   "description": "Convert between pH, pOH, hydrogen ion concentration [H+] and hydroxide concentration [OH-] at 25 °C.",
   "categories": [
-    "chemistry-calculators"
+    "physics-chemistry"
   ],
   "aliases": [
     "ph calculator",
