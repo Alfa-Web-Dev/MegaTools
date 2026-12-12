@@ -7,16 +7,21 @@ const slow = c.saveData || /(^|-)2g$/.test(c.effectiveType || '');
 const secure = location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname);
 if ('serviceWorker' in navigator && secure) navigator.serviceWorker.register(root + 'sw.js').catch(() => {});
 
-// Big downloads (every tool page) on any decent connection, mobile data included. Skipped only on 2G/3G-class speeds or Data Saver.
-const fast = !c.saveData && (c.effectiveType === undefined || c.effectiveType === '4g');
-const idle = (fn) => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 4000 }) : setTimeout(fn, 1500));
+// Gentle by design: one file at a time, only while the visitor is not scrolling or tapping, so it never competes with what is on screen.
+let busy = 0;
+const touch = () => { busy = Date.now(); };
+['scroll', 'touchstart', 'touchmove', 'pointerdown', 'keydown'].forEach((t) => addEventListener(t, touch, { passive: true, capture: true }));
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const idle = (fn) => setTimeout(fn, 5000);
 
 async function pull(urls, n) {
   let i = 0;
   await Promise.all(Array.from({ length: n }, async () => {
     while (i < urls.length) {
+      while (Date.now() - busy < 1500 || document.hidden) await sleep(500);
       const u = urls[i++];
       try { await fetch(root + u, { priority: 'low' }); } catch (e) { /* offline or blocked: skip */ }
+      await sleep(80);
     }
   }));
 }
@@ -28,10 +33,10 @@ async function run() {
   try { done = JSON.parse(localStorage.getItem('mt-pf') || '{}'); } catch (e) {}
   if (done.v !== m.v) done = { v: m.v };
   for (const tier of m.tiers) {
-    if (tier.fastOnly && !fast) continue;
-    if (done[tier.name]) continue;
+    if (tier.onlyOn && !document.querySelector(tier.onlyOn)) continue;
+    if (done[tier.name] && !tier.onlyOn) continue;
     await pull(tier.urls, tier.threads || 4);
-    done[tier.name] = 1;
+    if (!tier.onlyOn) done[tier.name] = 1;
     try { localStorage.setItem('mt-pf', JSON.stringify(done)); } catch (e) {}
   }
 }

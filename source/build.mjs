@@ -64,11 +64,10 @@ const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'asse
   const feat = (cfg.featured || []).filter((s) => slugs.includes(s));
   const toolFiles = (s) => { const t = tools.find((x) => x.slug === s); return [`${s}/`, t.legacy ? `assets/legacy/${s}.html` : `assets/tools/${s}/tool.js`]; };
   const manifest = { v: ver, tiers: [
-    { name: 'core', threads: 4, urls: ['', 'categories/', 'all-tools/', 'favorites/', 'tool-requests/', 'about/', 'assets/search-index.json', 'assets/logo.svg', 'assets/hero-shapes.svg', 'assets/fonts/dm-sans.woff', '404.html', ...catKeys.map((c) => `assets/cats/${c}.svg`)] },
-    { name: 'categories', threads: 4, urls: catPages },
-    { name: 'popular', threads: 4, urls: feat.flatMap((s) => [...toolFiles(s), `assets/icons/${s}.svg`]) },
-    { name: 'icons', threads: 6, urls: slugs.map((s) => `assets/icons/${s}.svg`) },
-    { name: 'pages', fastOnly: true, threads: 4, urls: slugs.flatMap((s) => toolFiles(s)) },
+    { name: 'core', threads: 1, urls: ['', 'categories/', 'all-tools/', 'favorites/', 'tool-requests/', 'about/', 'assets/search-index.json', 'assets/logo.svg', 'assets/hero-shapes.svg', 'assets/fonts/dm-sans.woff', '404.html', ...catKeys.map((c) => `assets/cats/${c}.svg`)] },
+    { name: 'categories', threads: 1, urls: catPages },
+    { name: 'popular', threads: 1, urls: feat.flatMap((s) => [...toolFiles(s), `assets/icons/${s}.svg`]) },
+    { name: 'icons', onlyOn: '.all-grid', threads: 2, urls: slugs.map((s) => `assets/icons/${s}.svg`) },
   ] };
   fs.writeFileSync(path.join(OUT, 'assets/prefetch.json'), JSON.stringify(manifest));
   fs.writeFileSync(path.join(OUT, 'sw.js'), fs.readFileSync(path.join(SRC, 'sw.js'), 'utf8').split('__VER__').join(ver));
