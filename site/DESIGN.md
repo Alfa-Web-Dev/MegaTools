@@ -36,3 +36,7 @@ All sizes/weights live in `src/styles/tokens.css`; never hard-code a font size i
 | Label | `--fs-label` | Kickers ("TOPIC"), badges, counts |
 
 Weights: 400 body, 500 medium, 700 bold (card titles), 800 headings. To change the whole site's font, replace the .woff file and the `--font` token.
+
+## Scroll animations
+`src/core/reveal.js` holds one list, `RULES`: CSS selector -> animation (`up`, `down`, `left`, `right`, `blur`, `blur-up`, `zoom`, `cycle`, `alt`). To animate a new block, add one line there; no template change needed.
+The look (distance, speed, blur) is in `site.css` under "Scroll animations". Animations are skipped for visitors with "reduce motion" on, and everything shows normally if JS fails (the head script removes `js-anim` after 4 s if reveal.js never ran).

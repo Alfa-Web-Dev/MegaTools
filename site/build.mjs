@@ -65,7 +65,7 @@ for (const t of legacy) { const h = hostPage(t.slug); if (h) { fs.mkdirSync(path
 if (legacy.length) copyDir(path.join(legacyRoot, 'build'), path.join(OUT, 'build'));
 
 // Version stamp for cache busting: changes whenever any shared asset changes.
-const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).digest('hex').slice(0, 8);
+const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'reveal.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).digest('hex').slice(0, 8);
 const T = makeTemplates({ cfg, tools, cats, title, esc, abs, ver });
 const write = (p, s) => { fs.mkdirSync(path.dirname(path.join(OUT, p)), { recursive: true }); fs.writeFileSync(path.join(OUT, p), s); };
 for (const t of tools) write(`${t.slug}/index.html`, T.toolPage(t));

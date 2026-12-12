@@ -193,3 +193,15 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:.4em 0}
 @media(max-width:900px){.row{grid-template-columns:60px minmax(0,1fr) auto}}
 
 input,select,textarea,button{font-family:inherit}
+
+/* Scroll animations (rules live in src/core/reveal.js). Only active when JS is on and the visitor has not asked for reduced motion. */
+html.js-anim [data-r]{opacity:0;transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .75s cubic-bezier(.2,.7,.2,1) var(--d,0s),filter .75s ease var(--d,0s);will-change:opacity,transform}
+html.js-anim [data-r=up]{transform:translateY(34px)}
+html.js-anim [data-r=down]{transform:translateY(-34px)}
+html.js-anim [data-r=left]{transform:translateX(-48px)}
+html.js-anim [data-r=right]{transform:translateX(48px)}
+html.js-anim [data-r=blur]{filter:blur(10px);transform:translateY(12px)}
+html.js-anim [data-r=blur-up]{filter:blur(12px);transform:translateY(26px)}
+html.js-anim [data-r=zoom]{transform:scale(.88)}
+html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
+@media(prefers-reduced-motion:reduce){[data-r]{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}

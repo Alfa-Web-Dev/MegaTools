@@ -41,6 +41,7 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${head}
 <link rel="icon" href="${rel}assets/logo.svg">
+<script>if(!matchMedia("(prefers-reduced-motion:reduce)").matches){document.documentElement.classList.add("js-anim");setTimeout(function(){if(!window.__reveal)document.documentElement.classList.remove("js-anim")},4000)}</script>
 <link rel="preload" href="${rel}assets/fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="${rel}assets/site.css?v=${ver}">
 </head>
@@ -49,6 +50,7 @@ ${header(rel, heroSearch)}
 <main id="main">${bare ? body : `<div class="wrap page">${body}</div>`}</main>
 ${footer(rel)}
 <script type="module" src="${rel}assets/core/search.js?v=${ver}"></script>
+<script type="module" src="${rel}assets/core/reveal.js?v=${ver}"></script>
 <script src="${rel}assets/core/nav.js?v=${ver}" defer></script>
 </body></html>`;
 
