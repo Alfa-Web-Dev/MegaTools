@@ -17,10 +17,11 @@ function score(t, words) {
   return s;
 }
 async function run(input, box) {
+  const full = !!input.closest('#sheet');
   const q = norm(input.value);
-  if (!q) { box.style.display = 'none'; return; }
+  if (!q) { if (full) { box.innerHTML = '<p class="hint">Type any tool name, e.g. “percentage”, “inch to cm”, “json”…</p>'; } else box.style.display = 'none'; return; }
   const words = q.split(' ');
-  const hits = (await load()).map((t) => [score(t, words), t]).filter((x) => x[0]).sort((a, b) => b[0] - a[0]).slice(0, 8);
+  const hits = (await load()).map((t) => [score(t, words), t]).filter((x) => x[0]).sort((a, b) => b[0] - a[0]).slice(0, full ? 60 : 8);
   box.replaceChildren(...hits.map(([, t]) => {
     const a = document.createElement('a');
     a.href = root + t.s + '/';
@@ -38,13 +39,13 @@ document.querySelectorAll('.search').forEach((wrap) => {
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter') { const a = box.querySelector('a'); if (a) location.href = a.href; } });
 });
 document.addEventListener('click', (e) => {
-  document.querySelectorAll('.search').forEach((w) => { if (!w.contains(e.target)) w.querySelector('.results').style.display = 'none'; });
+  document.querySelectorAll('.search').forEach((w) => { if (!w.closest('#sheet') && !w.contains(e.target)) w.querySelector('.results').style.display = 'none'; });
 });
 // Header search icon opens a search bar under the header, on every page.
 const sheet = document.getElementById('sheet'), sbtn = document.querySelector('.search-btn');
 if (sheet && sbtn) {
   const sIn = sheet.querySelector('input');
-  const toggle = (open) => { sheet.hidden = !open; if (open) { document.body.classList.remove('menu-open'); sIn.focus(); } };
+  const toggle = (open) => { sheet.hidden = !open; document.body.classList.toggle('sheet-open', open); if (open) { document.body.classList.remove('menu-open'); sIn.focus(); run(sIn, sheet.querySelector('.results')); } };
   sbtn.addEventListener('click', () => toggle(sheet.hidden));
   sheet.querySelector('.sheet-close').addEventListener('click', () => toggle(false));
   document.addEventListener('keydown', (e) => {

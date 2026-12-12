@@ -18,7 +18,7 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <button class="nav-toggle" type="button" aria-label="Open or close menu" aria-controls="menu" aria-expanded="false"><svg class="i-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <nav id="menu" class="menu" aria-label="Main"><a href="${rel}categories/">Categories</a><a href="${rel || './'}#popular">Popular</a><a href="${rel}about/">About</a><a class="btn small" href="${cfg.suggestUrl}" rel="noopener">Suggest a tool</a></nav>
 </div>
-<div id="sheet" class="sheet" hidden><div class="wrap"><div class="sheet-row">${searchBox}<button class="sheet-close" type="button" aria-label="Close search">Close</button></div></div></div></header>`;
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Search all tools"><div class="sheet-top"><button class="sheet-close" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="search"><input type="search" placeholder="Search all ${tools.length.toLocaleString('en-US')} tools…" autocomplete="off" aria-label="Search tools"><div class="results"></div></div></div></div></header>`;
 
   const footer = (rel) => `<footer class="site"><div class="wrap">
 <div class="foot-top">

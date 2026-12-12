@@ -37,12 +37,18 @@ header.site{background:var(--bg);position:sticky;top:0;z-index:10;border-bottom:
 .nav-toggle .i-close{display:none}.menu-open .nav-toggle .i-open{display:none}.menu-open .nav-toggle .i-close{display:block}
 .search-btn{margin-left:14px;background:#fff;border:2px solid var(--ink);border-radius:999px;width:42px;height:42px;display:grid;place-items:center;color:var(--ink);cursor:pointer;box-shadow:2px 2px 0 var(--ink)}
 .search-btn:hover{background:var(--sun)}
-.sheet{border-top:2px solid var(--ink);background:var(--bg);padding:14px 0 18px}
+.sheet{position:fixed;inset:0;z-index:100;background:var(--bg);display:flex;flex-direction:column}
 .sheet[hidden]{display:none}
-.sheet-row{display:flex;gap:12px;align-items:flex-start}
-.sheet .search{flex:1;width:auto;max-width:640px;margin:0 auto}
-.sheet .search input{padding:13px 20px;font-size:1.05rem}
-.sheet-close{background:none;border:2px solid var(--ink);border-radius:999px;padding:11px 16px;font:inherit;font-weight:800;color:var(--ink);cursor:pointer}
+.sheet-top{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:2px solid var(--ink);background:var(--bg)}
+.sheet-close{flex:none;background:none;border:0;width:44px;height:44px;display:grid;place-items:center;color:var(--ink);cursor:pointer;border-radius:50%}
+.sheet-close:hover{background:var(--sun)}
+.sheet .search{flex:1;width:auto;position:static}
+.sheet .search input{padding:12px 18px;font-size:1.05rem}
+.sheet .results{position:fixed;left:0;right:0;top:75px;bottom:0;max-height:none;border:0;border-radius:0;box-shadow:none;background:var(--bg);display:block;padding:6px 0 30px;max-width:760px;margin:0 auto}
+.sheet .results a{padding:13px 18px;border-bottom:1px solid #0000001a;font-size:1.02rem}
+.sheet .results img{width:36px;height:36px}
+.sheet .hint{padding:28px 20px;color:var(--muted);margin:0}
+body.sheet-open{overflow:hidden}
 .search{position:relative;width:260px}
 .search input{width:100%;padding:9px 16px;border:2px solid var(--ink);border-radius:999px;background:#fff;color:var(--ink);font:inherit}
 .search input:focus{outline:3px solid var(--sun)}
