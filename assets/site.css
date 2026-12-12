@@ -244,3 +244,12 @@ html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 .fav-btn{margin-left:auto;flex:none;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.7);color:var(--ink);display:grid;place-items:center;cursor:pointer;transition:transform .15s,background .15s}
 .fav-btn:hover{transform:scale(1.08);background:#fff}
 .fav-btn[aria-pressed=true]{color:#e5322d}.fav-btn[aria-pressed=true] svg{fill:currentColor}
+
+/* Heart "like" animation */
+.fav-btn.pop{animation:fav-pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes fav-pop{0%{transform:scale(1)}35%{transform:scale(1.45) rotate(-8deg)}70%{transform:scale(.92)}100%{transform:scale(1)}}
+.heart-burst{position:fixed;z-index:200;width:110px;height:110px;margin:-55px 0 0 -55px;color:#ff3b5c;pointer-events:none;filter:drop-shadow(0 6px 14px rgba(255,59,92,.45));animation:heart-big 1s cubic-bezier(.2,.9,.3,1) forwards}
+.heart-burst svg,.heart-bit svg{width:100%;height:100%;display:block}
+@keyframes heart-big{0%{transform:scale(0) rotate(-12deg);opacity:0}20%{transform:scale(1.25) rotate(6deg);opacity:1}38%{transform:scale(.95) rotate(0)}55%{transform:scale(1.05);opacity:1}100%{transform:translateY(-60px) scale(1.15);opacity:0}}
+.heart-bit{position:fixed;z-index:200;width:20px;height:20px;margin:-10px 0 0 -10px;color:#ff6b81;pointer-events:none;animation:heart-bit .85s ease-out forwards}
+@keyframes heart-bit{0%{transform:translate(0,0) scale(0);opacity:1}25%{transform:translate(calc(var(--dx)*.4),calc(var(--dy)*.4)) scale(var(--s));opacity:1}100%{transform:translate(var(--dx),calc(var(--dy) - 40px)) scale(calc(var(--s)*.6));opacity:0}}
