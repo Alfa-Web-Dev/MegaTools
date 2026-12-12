@@ -12,14 +12,17 @@ const CYCLE = ['left', 'up', 'right', 'down'];
 const ALT = ['left', 'right'];
 // Tool pages hold a heavy tool (often in a frame), so there we only use a very light fade-up: no blur, no sideways slide, no zoom.
 const TOOL_PAGE = !!document.querySelector('.tool-box');
+// Tool pages: only a barely-there left/right drift (no blur, no zoom) so the tool underneath stays smooth.
+const TOOL_RULES = [['.crumbs', 'left'], ['.head', 'right'], ['.page > .lead, .lead', 'left'], ['h2', 'alt'], ['details', 'alt'], ['.tile', 'alt'], ['.foot-bottom', 'right']];
 const els = [];
-for (const [sel, kind] of TOOL_PAGE ? [] : RULES) { // tool pages: no animation at all, keep them light
+for (const [sel, kind] of TOOL_PAGE ? TOOL_RULES : RULES) {
   const count = new Map(); // position of each element among its matching siblings (counted once per parent, so thousands of cards stay fast)
   document.querySelectorAll(sel).forEach((el) => {
     const n = count.get(el.parentElement) || 0; count.set(el.parentElement, n + 1);
     if (el.dataset.r) return;
     el.dataset.r = kind === 'cycle' ? CYCLE[n % 4] : kind === 'alt' ? ALT[n % 2] : kind;
     el.style.setProperty('--d', (n % 6) * 45 + 'ms');
+    if (TOOL_PAGE) el.style.setProperty('--rx', '8px');
     els.push(el);
   });
 }

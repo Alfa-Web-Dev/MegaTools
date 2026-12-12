@@ -198,12 +198,11 @@ input,select,textarea,button{font-family:inherit}
 html.js-anim [data-r]{opacity:0;transition:opacity .55s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .55s cubic-bezier(.2,.7,.2,1) var(--d,0s),filter .55s ease var(--d,0s);will-change:opacity,transform}
 html.js-anim [data-r=up]{transform:translateY(20px)}
 html.js-anim [data-r=down]{transform:translateY(-20px)}
-html.js-anim [data-r=left]{transform:translateX(-28px)}
-html.js-anim [data-r=right]{transform:translateX(28px)}
+html.js-anim [data-r=left]{transform:translateX(calc(var(--rx,28px)*-1))}
+html.js-anim [data-r=right]{transform:translateX(var(--rx,28px))}
 html.js-anim [data-r=blur]{filter:blur(5px);transform:translateY(8px)}
 html.js-anim [data-r=blur-up]{filter:blur(7px);transform:translateY(16px)}
 html.js-anim [data-r=zoom]{transform:scale(.94)}
-html.js-anim [data-r=soft]{transform:translateY(10px);transition-duration:.35s;will-change:auto}
 html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 @media(prefers-reduced-motion:reduce){[data-r]{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
 
