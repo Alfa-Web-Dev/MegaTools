@@ -21,7 +21,7 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <button class="nav-toggle" type="button" aria-label="Open or close menu" aria-controls="menu" aria-expanded="false"><svg class="i-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 <nav id="menu" class="menu" aria-label="Main"><a href="${rel}categories/">Categories</a><a href="${rel || './'}#popular">Popular</a><a href="${rel}favorites/">Favorites</a><a href="${rel}about/">About</a><a class="btn small" href="${rel}tool-requests/">Suggest a tool</a></nav>
 </div>
-<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Search all tools"><div class="sheet-top"><button class="sheet-close" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="search"><input type="search" placeholder="Search all ${many} tools…" autocomplete="off" aria-label="Search tools"><div class="results"></div></div></div></div></header>`;
+<div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Search all tools"><div class="sheet-top"><button class="sheet-close" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="search"><input type="search" placeholder="Search all ${many} tools…" autocomplete="off" aria-label="Search tools"><div class="results"></div></div></div><div class="scope-bar" hidden><span class="scope-label"></span><button type="button" class="scope-toggle"></button></div></div></header>`;
 
   const footer = (rel) => `<footer class="site"><div class="wrap">
 <div class="foot-top">
@@ -34,8 +34,8 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <div class="foot-bottom"><span>© ${new Date().getFullYear()} ${esc(cfg.siteName)}. All rights reserved.</span><span>${many} free tools</span></div>
 </div></footer>`;
 
-  const layout = ({ rel, head, body, heroSearch, bare }) => `<!doctype html>
-<html lang="en" data-root="${rel}">
+  const layout = ({ rel, head, body, heroSearch, bare, scope }) => `<!doctype html>
+<html lang="en" data-root="${rel}"${scope ? ` data-scope="${scope}" data-scope-name="${esc(title(scope))}"` : ''}>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -98,7 +98,7 @@ ${script}`;
       const t = { title: `${name}${p > 1 ? ` – Page ${p}` : ''} – ${cfg.siteName}`, description: `Free online ${name.toLowerCase()} tools.`, path: p === 1 ? `category/${c}/` : `category/${c}/page/${p}/`, draft: false };
       const pager = pages > 1 ? `<nav class="pager" aria-label="Pages">${Array.from({ length: pages }, (_, i) => i + 1).map((n) => (n === p ? `<span class="on">${n}</span>` : `<a href="${n === 1 ? (p === 1 ? './' : '../../') : (p === 1 ? `page/${n}/` : `../${n}/`)}">${n}</a>`)).join('')}</nav>` : '';
       const body = `<nav class="crumbs"><a href="${rel}">Home</a> › <a href="${rel}categories/">Categories</a> › ${esc(name)}</nav><h1>${esc(name)}</h1><p class="lead">Free online ${esc(name.toLowerCase())} tools. <span class="count">${list.length} tools</span></p><div class="grid">${list.slice((p - 1) * PER_PAGE, p * PER_PAGE).map((x) => tile(x, rel)).join('')}</div>${pager}`;
-      out.push({ path: p === 1 ? `category/${c}/index.html` : `category/${c}/page/${p}/index.html`, html: layout({ rel, head: meta(t), body }) });
+      out.push({ path: p === 1 ? `category/${c}/index.html` : `category/${c}/page/${p}/index.html`, html: layout({ rel, head: meta(t), body, scope: c }) });
     }
     return out;
   }

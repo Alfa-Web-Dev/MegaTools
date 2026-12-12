@@ -263,3 +263,9 @@ html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 .reqform .btn{justify-self:start;cursor:pointer;font:inherit;font-weight:800}
 .req-msg{margin:0;padding:12px 14px;border-radius:14px;border:2px solid var(--ink);font-weight:600}
 .req-msg.ok{background:var(--mint)}.req-msg.err{background:var(--coral)}
+
+/* Scoped search bar (category pages) */
+.scope-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:8px 16px;background:var(--soft);border-bottom:1px solid rgba(0,0,0,.08);font-size:var(--fs-small)}
+.scope-bar[hidden]{display:none}
+.scope-label{font-weight:700}
+.scope-toggle{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}

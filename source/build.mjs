@@ -67,7 +67,7 @@ for (const pg of T.pages()) write(pg.path, pg.html);
 for (const c of Object.keys(cats)) for (const pg of T.categoryPages(c)) { write(pg.path, pg.html); catPages++; }
 write('index.html', T.homePage());
 write('404.html', T.notFound());
-write('assets/search-index.json', JSON.stringify(tools.map((t) => ({ s: t.slug, n: t.name, d: t.description.slice(0, 60), a: t.aliases }))));
+write('assets/search-index.json', JSON.stringify(tools.map((t) => ({ s: t.slug, n: t.name, d: t.description.slice(0, 60), a: t.aliases, c: t.categories }))));
 write('robots.txt', `User-agent: *\nAllow: /\n${cfg.siteUrl ? `Sitemap: ${cfg.siteUrl.replace(/\/$/, '')}/sitemap.xml\n` : ''}`);
 if (cfg.siteUrl) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', ...tools.filter((t) => !t.draft).map((t) => t.slug + '/'), 'categories/', 'about/', 'privacy/', 'contact/', 'disclaimer/', 'tool-requests/', ...Object.keys(cats).map((c) => `category/${c}/`)].map((p) => `<url><loc>${abs(p)}</loc></url>`).join('\n')}\n</urlset>\n`);
 console.log(`${tools.filter((t) => t.draft).length} tools still have draft copy (noindex until draft is removed from meta.json)`);
