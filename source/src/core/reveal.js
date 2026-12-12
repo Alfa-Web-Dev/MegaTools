@@ -17,7 +17,7 @@ for (const [sel, kind] of RULES) {
     const n = count.get(el.parentElement) || 0; count.set(el.parentElement, n + 1);
     if (el.dataset.r) return;
     el.dataset.r = kind === 'cycle' ? CYCLE[n % 4] : kind === 'alt' ? ALT[n % 2] : kind;
-    el.style.setProperty('--d', (n % 6) * 70 + 'ms');
+    el.style.setProperty('--d', (n % 6) * 45 + 'ms');
     els.push(el);
   });
 }

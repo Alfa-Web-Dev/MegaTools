@@ -228,14 +228,14 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:.4em 0}
 input,select,textarea,button{font-family:inherit}
 
 /* Scroll animations (rules live in src/core/reveal.js). Only active when JS is on and the visitor has not asked for reduced motion. */
-html.js-anim [data-r]{opacity:0;transition:opacity .75s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .75s cubic-bezier(.2,.7,.2,1) var(--d,0s),filter .75s ease var(--d,0s);will-change:opacity,transform}
-html.js-anim [data-r=up]{transform:translateY(34px)}
-html.js-anim [data-r=down]{transform:translateY(-34px)}
-html.js-anim [data-r=left]{transform:translateX(-48px)}
-html.js-anim [data-r=right]{transform:translateX(48px)}
-html.js-anim [data-r=blur]{filter:blur(10px);transform:translateY(12px)}
-html.js-anim [data-r=blur-up]{filter:blur(12px);transform:translateY(26px)}
-html.js-anim [data-r=zoom]{transform:scale(.88)}
+html.js-anim [data-r]{opacity:0;transition:opacity .55s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .55s cubic-bezier(.2,.7,.2,1) var(--d,0s),filter .55s ease var(--d,0s);will-change:opacity,transform}
+html.js-anim [data-r=up]{transform:translateY(20px)}
+html.js-anim [data-r=down]{transform:translateY(-20px)}
+html.js-anim [data-r=left]{transform:translateX(-28px)}
+html.js-anim [data-r=right]{transform:translateX(28px)}
+html.js-anim [data-r=blur]{filter:blur(5px);transform:translateY(8px)}
+html.js-anim [data-r=blur-up]{filter:blur(7px);transform:translateY(16px)}
+html.js-anim [data-r=zoom]{transform:scale(.94)}
 html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 @media(prefers-reduced-motion:reduce){[data-r]{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
 
@@ -271,4 +271,5 @@ html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 .scope-toggle{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
 /* All tools page: same cards as category pages; the browser skips drawing off-screen cards, so thousands stay fast */
 .all-grid .tile{content-visibility:auto;contain-intrinsic-size:auto 116px}
+.all-grid{overscroll-behavior-y:auto}
 html.js-anim .all-grid [data-r]{will-change:auto}
