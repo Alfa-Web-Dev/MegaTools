@@ -19,3 +19,20 @@ Rules that keep this easy:
 3. Tool forms come from `src/core/ui.js`; change that file once to restyle all of them.
 
 Scale checks (6,000 tools, test data): build 2.3 s, home page 12 KB, category page 16 KB (48 tools per page, paginated), search index loaded only when the search box is used.
+
+## Typography (one font, one scale)
+Font: **DM Sans** (SIL Open Font License), bundled in `src/assets/fonts/dm-sans.woff` (Latin subset, ~33 KB), so no Google request is needed.
+All sizes/weights live in `src/styles/tokens.css`; never hard-code a font size in a component.
+
+| Role | Token | Used for |
+|---|---|---|
+| Display | `--fs-display` | Home hero headline only |
+| H1 | `--fs-h1` | Page title, exactly one per page |
+| H2 | `--fs-h2` | Section titles ("About this tool", "How to use") |
+| H3 | `--fs-h3` | Card / sub-section titles |
+| Lead | `--fs-lead` | Intro line under a title |
+| Body | `--fs-body` | Normal text |
+| Small | `--fs-small` | Descriptions inside cards, breadcrumbs |
+| Label | `--fs-label` | Kickers ("TOPIC"), badges, counts |
+
+Weights: 400 body, 500 medium, 700 bold (card titles), 800 headings. To change the whole site's font, replace the .woff file and the `--font` token.

@@ -45,6 +45,8 @@ for (const t of tools) {
 }
 fs.copyFileSync(siteLogo, path.join(OUT, 'assets/logo.svg'));
 fs.copyFileSync(path.join(SRC, 'assets/hero-shapes.svg'), path.join(OUT, 'assets/hero-shapes.svg'));
+fs.mkdirSync(path.join(OUT, 'assets/fonts'), { recursive: true });
+for (const f of fs.readdirSync(path.join(SRC, 'assets/fonts'))) fs.copyFileSync(path.join(SRC, 'assets/fonts', f), path.join(OUT, 'assets/fonts', f));
 const cats = {};
 for (const t of tools) for (const c of t.categories) (cats[c] ||= []).push(t);
 

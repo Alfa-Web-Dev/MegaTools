@@ -41,6 +41,7 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 ${head}
 <link rel="icon" href="${rel}assets/logo.svg">
+<link rel="preload" href="${rel}assets/fonts/dm-sans.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="${rel}assets/site.css?v=${ver}">
 </head>
 <body>

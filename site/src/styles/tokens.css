@@ -15,6 +15,18 @@
   --lilac:#e2d8ff;
   --soft:#f6f7fb;
   --radius:18px;
-  --font:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;
-  --shadow:6px 6px 0 var(--ink)
+  --font:"DM Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --shadow:6px 6px 0 var(--ink);
+  /* Typography scale: ONE font (DM Sans), 4 weights. Change sizes here and every page follows. */
+  --w-regular:400;--w-medium:500;--w-bold:700;--w-black:800;
+  --fs-display:clamp(2.2rem,6.4vw,3.5rem);  /* home hero headline */
+  --fs-h1:clamp(1.8rem,4.6vw,2.5rem);       /* page title: one per page */
+  --fs-h2:clamp(1.4rem,3.4vw,1.75rem);      /* section title */
+  --fs-h3:1.125rem;                         /* card / sub-section title */
+  --fs-lead:1.125rem;                       /* intro paragraph under a title */
+  --fs-body:1rem;                           /* normal text */
+  --fs-small:.875rem;                       /* descriptions inside cards */
+  --fs-label:.75rem;                        /* kickers, badges, counts */
+  --lh-tight:1.15;--lh-snug:1.3;--lh-body:1.65;
+  --track-tight:-.03em;--track-label:.1em
 }
