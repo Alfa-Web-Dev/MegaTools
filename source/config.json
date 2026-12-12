@@ -34,5 +34,6 @@
   "homeTools": 24,
   "catIconsDir": "legacy/categories",
   "suggestUrl": "https://github.com/Alfa-Web-Dev/MegaTools/issues",
-  "contactEmail": ""
+  "contactEmail": "",
+  "requestEndpoint": ""
 }

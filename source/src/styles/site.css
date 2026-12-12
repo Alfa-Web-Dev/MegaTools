@@ -220,3 +220,13 @@ html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 @keyframes heart-big{0%{transform:scale(0) rotate(-12deg);opacity:0}20%{transform:scale(1.25) rotate(6deg);opacity:1}38%{transform:scale(.95) rotate(0)}55%{transform:scale(1.05);opacity:1}100%{transform:translateY(-60px) scale(1.15);opacity:0}}
 .heart-bit{position:fixed;z-index:200;width:20px;height:20px;margin:-10px 0 0 -10px;color:#ff6b81;pointer-events:none;animation:heart-bit .85s ease-out forwards}
 @keyframes heart-bit{0%{transform:translate(0,0) scale(0);opacity:1}25%{transform:translate(calc(var(--dx)*.4),calc(var(--dy)*.4)) scale(var(--s));opacity:1}100%{transform:translate(var(--dx),calc(var(--dy) - 40px)) scale(calc(var(--s)*.6));opacity:0}}
+
+/* Request form */
+.reqform{display:grid;gap:16px;max-width:560px;margin-top:8px}
+.reqform label{display:grid;gap:6px;font-weight:700;font-size:var(--fs-small)}
+.reqform input,.reqform select,.reqform textarea{width:100%;padding:12px 14px;border:2px solid var(--ink);border-radius:14px;background:#fff;font:inherit;font-weight:400;color:var(--ink)}
+.reqform input:focus,.reqform select:focus,.reqform textarea:focus{outline:3px solid var(--sun)}
+.reqform .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.reqform .btn{justify-self:start;cursor:pointer;font:inherit;font-weight:800}
+.req-msg{margin:0;padding:12px 14px;border-radius:14px;border:2px solid var(--ink);font-weight:600}
+.req-msg.ok{background:var(--mint)}.req-msg.err{background:var(--coral)}
