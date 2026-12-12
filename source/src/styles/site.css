@@ -236,3 +236,25 @@ html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 .scope-bar[hidden]{display:none}
 .scope-label{font-weight:700}
 .scope-toggle{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
+
+/* All tools A-Z page */
+.az-tools{display:flex;gap:10px;margin:8px 0 14px}
+.az-tools input{flex:1;min-width:0;padding:11px 16px;border:2px solid var(--ink);border-radius:999px;background:#fff;font:inherit;color:var(--ink)}
+.az-tools input:focus{outline:3px solid var(--sun)}
+.az-sort{flex:none;border:2px solid var(--ink);border-radius:999px;background:var(--sun);padding:0 18px;font:inherit;font-weight:800;color:var(--ink);cursor:pointer;box-shadow:2px 2px 0 var(--ink)}
+.az-bar{position:sticky;top:67px;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:8px 0;margin:0 0 6px;background:#ffffffd9;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);scrollbar-width:none}
+.az-bar::-webkit-scrollbar{display:none}
+.az-bar[hidden]{display:none}
+.az-bar a{flex:none;min-width:36px;height:36px;padding:0 8px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:50%;border-radius:999px;font-weight:800;color:var(--ink);background:#fff}
+.az-bar a:hover{background:var(--sun);text-decoration:none}
+.az-sec{scroll-margin-top:124px}
+.az-sec[hidden],.az-list li[hidden]{display:none}
+.az-sec h2{display:flex;align-items:center;gap:10px;margin:22px 0 10px}
+.az-n{font-size:var(--fs-label);font-weight:800;background:var(--soft);border-radius:999px;padding:2px 10px;color:var(--muted)}
+.az-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 18px}
+.az-list a{display:flex;align-items:center;gap:10px;padding:7px 6px;border-radius:12px;color:var(--ink);font-weight:500}
+.az-list a:hover{background:var(--soft);text-decoration:none}
+.az-list img{flex:none;width:28px;height:28px;border-radius:8px}
+.az-list span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:900px){.az-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.az-list{grid-template-columns:1fr}}

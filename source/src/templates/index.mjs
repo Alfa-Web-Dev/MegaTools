@@ -19,14 +19,14 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
 <a class="brand" href="${rel || './'}" aria-label="${esc(cfg.siteName)} home"><img src="${rel}assets/logo.svg" alt="" width="30" height="30"><span>${esc(cfg.siteName)}</span></a>
 <button class="search-btn" type="button" aria-label="Search all tools" aria-controls="sheet">${searchIcon}</button>
 <button class="nav-toggle" type="button" aria-label="Open or close menu" aria-controls="menu" aria-expanded="false"><svg class="i-open" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="i-close" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-<nav id="menu" class="menu" aria-label="Main"><a href="${rel}categories/">Categories</a><a href="${rel || './'}#popular">Popular</a><a href="${rel}favorites/">Favorites</a><a href="${rel}about/">About</a><a class="btn small" href="${rel}tool-requests/">Suggest a tool</a></nav>
+<nav id="menu" class="menu" aria-label="Main"><a href="${rel}all-tools/">All tools</a><a href="${rel}categories/">Categories</a><a href="${rel}favorites/">Favorites</a><a href="${rel}about/">About</a><a class="btn small" href="${rel}tool-requests/">Suggest a tool</a></nav>
 </div>
 <div id="sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-label="Search all tools"><div class="sheet-top"><button class="sheet-close" type="button" aria-label="Back"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button><div class="search"><input type="search" placeholder="Search all ${many} tools…" autocomplete="off" aria-label="Search tools"><div class="results"></div></div></div><div class="scope-bar" hidden><span class="scope-label"></span><button type="button" class="scope-toggle"></button></div></div></header>`;
 
   const footer = (rel) => `<footer class="site"><div class="wrap">
 <div class="foot-top">
 <div class="foot-brand"><a class="brand light" href="${rel || './'}"><img src="${rel}assets/logo.svg" alt="" width="30" height="30"><span>${esc(cfg.siteName)}</span></a><p>${esc(cfg.tagline)}. Fast, simple and free, with no sign-up.</p></div>
-<div><p class="foot-h">Topics</p><ul>${topCats().slice(0, 6).map(([c]) => `<li><a href="${rel}category/${c}/">${esc(title(c))}</a></li>`).join('')}<li><a href="${rel}categories/">All categories</a></li></ul></div>
+<div><p class="foot-h">Topics</p><ul>${topCats().slice(0, 6).map(([c]) => `<li><a href="${rel}category/${c}/">${esc(title(c))}</a></li>`).join('')}<li><a href="${rel}categories/">All categories</a></li><li><a href="${rel}all-tools/">All tools A–Z</a></li></ul></div>
 <div><p class="foot-h">Site</p><ul><li><a href="${rel}about/">About</a></li><li><a href="${rel}favorites/">Favorites</a></li><li><a href="${rel}privacy/">Privacy</a></li><li><a href="${rel}disclaimer/">Disclaimer</a></li><li><a href="${rel}contact/">Contact</a></li></ul></div>
 <div><p class="foot-h">Help us grow</p><ul><li><a href="${rel}tool-requests/">Suggest a tool</a></li><li><a href="${rel}tool-requests/">Report a problem</a></li></ul></div>
 </div>
@@ -110,6 +110,24 @@ ${script}`;
     const body = `<nav class="crumbs"><a href="../">Home</a> › Categories</nav><h1>All categories</h1><p class="lead">Pick a topic to see its tools.</p><ul class="rows">${topCats().map(([c, l], i) => catRow(c, l, i, rel)).join('')}</ul>`;
     return layout({ rel, head: meta(t), body });
   }
+
+  function allToolsPage() {
+    const rel = '../';
+    const t = { title: `All tools A to Z – ${cfg.siteName}`, description: `Every ${cfg.siteName} calculator, converter and tool in one alphabetical list. Sort A to Z or Z to A and filter by name.`, path: 'all-tools/' };
+    const key = (n) => { const c = n.trim()[0] || '#'; return /[a-z]/i.test(c) ? c.toUpperCase() : /[0-9]/.test(c) ? '0-9' : '#'; };
+    const groups = {};
+    for (const x of [...tools].sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true, sensitivity: 'base' }))) (groups[key(x.name)] ||= []).push(x);
+    const order = Object.keys(groups).sort((a, b) => (a === '0-9' ? -1 : b === '0-9' ? 1 : a === '#' ? 1 : b === '#' ? -1 : a < b ? -1 : 1));
+    const id = (k) => 'l-' + (k === '0-9' ? 'num' : k === '#' ? 'sym' : k.toLowerCase());
+    const bar = order.map((k) => `<a href="#${id(k)}">${k}</a>`).join('');
+    const secs = order.map((k) => `<section class="az-sec" id="${id(k)}"><h2>${k} <span class="az-n">${groups[k].length}</span></h2><ul class="az-list">${groups[k].map((x) => `<li><a href="${rel}${x.slug}/"><img src="${rel}assets/icons/${x.slug}.svg" alt="" width="28" height="28" loading="lazy"><span>${esc(x.name)}</span></a></li>`).join('')}</ul></section>`).join('');
+    const body = `<nav class="crumbs"><a href="../">Home</a> › All tools</nav><h1>All tools</h1><p class="lead">Every tool in one list, sorted by name.</p>
+<div class="az-tools"><input id="az-q" type="search" placeholder="Filter this list…" autocomplete="off" aria-label="Filter the list of tools"><button id="az-sort" class="az-sort" type="button" aria-label="Change sort order">A → Z</button></div>
+<nav class="az-bar" id="az-bar" aria-label="Jump to letter">${bar}</nav>
+<div id="az">${secs}</div><p id="az-none" class="muted" hidden>No tool matches that name.</p>
+<script type="module" src="${rel}assets/core/alltools.js?v=${ver}"></script>`;
+    return layout({ rel, head: meta(t), body });
+  }
   const catRow = (c, l, i, rel) => `<li><a class="row c-${COLORS[i % 5]}" href="${rel}category/${c}/"><span class="row-icon"><img src="${catIcon(c, rel)}" alt="" width="34" height="34" loading="lazy"></span><span class="row-main"><span class="row-kicker">Topic</span><span class="row-name">${esc(title(c))}</span></span><span class="row-text">${esc(short(l.slice(0, 3).map((x) => x.name).join(', '), 70))}</span><span class="row-count"><b>${l.length.toLocaleString('en-US')}</b> tools</span></a></li>`;
 
   function homePage() {
@@ -131,7 +149,7 @@ ${searchBox}
 <img class="hero-art" src="assets/hero-shapes.svg" alt="" width="360" height="270">
 </section>
 <section id="popular" class="wrap block"><h2 class="vh">Popular tools</h2><div class="mosaic">${mosaic.map((x, i) => `<a class="m-tile c-${COLORS[i % 5]}" href="${x.slug}/"><img src="assets/icons/${x.slug}.svg" alt="" width="96" height="96" loading="lazy"><span class="m-cap"><b>${esc(x.name)}</b><small>${esc(title(x.categories[0] || 'tools'))}</small></span><span class="m-go" aria-hidden="true">${arrow}</span></a>`).join('')}</div>
-<p class="center"><a class="btn ghost" href="categories/">See all categories ${arrow}</a></p></section>
+<p class="center"><a class="btn ghost" href="all-tools/">See all tools ${arrow}</a></p></section>
 <section class="soft"><div class="wrap block"><div class="head2"><div><h2>Find tools by <span class="pill p-sun">topic</span></h2><p class="lead">Every tool sits in a clear topic, so you can browse when you do not know the exact name.</p></div><a class="link" href="categories/">All categories ${arrow}</a></div>
 <ul class="rows">${cList.slice(0, 6).map(([c, l], i) => catRow(c, l, i, rel)).join('')}</ul></div></section>
 <section class="wrap block split"><div class="split-art"><img src="assets/hero-shapes.svg" alt="" width="420" height="315" loading="lazy"><span class="sticker alt">Built to be simple</span></div>
@@ -161,5 +179,5 @@ ${searchBox}
   ];
 
   const notFound = () => layout({ rel: '/', head: '<title>Page not found</title>', body: '<h1>Page not found</h1><p><a href="/">Back to home</a></p>' });
-  return { toolPage, categoryPages, categoriesPage, homePage, pages, notFound };
+  return { toolPage, categoryPages, categoriesPage, allToolsPage, homePage, pages, notFound };
 }
