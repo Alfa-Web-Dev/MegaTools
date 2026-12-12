@@ -7,8 +7,8 @@ const slow = c.saveData || /(^|-)2g$/.test(c.effectiveType || '');
 const secure = location.protocol === 'https:' || ['localhost', '127.0.0.1'].includes(location.hostname);
 if ('serviceWorker' in navigator && secure) navigator.serviceWorker.register(root + 'sw.js').catch(() => {});
 
-// Big downloads (every tool page) only on a fast, unmetered connection such as Wi-Fi.
-const fast = c.effectiveType === '4g' && c.type !== 'cellular' && (c.downlink === undefined || c.downlink >= 5);
+// Big downloads (every tool page) on any decent connection, mobile data included. Skipped only on 2G/3G-class speeds or Data Saver.
+const fast = !c.saveData && (c.effectiveType === undefined || c.effectiveType === '4g');
 const idle = (fn) => ('requestIdleCallback' in window ? requestIdleCallback(fn, { timeout: 4000 }) : setTimeout(fn, 1500));
 
 async function pull(urls, n) {
