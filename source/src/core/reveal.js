@@ -13,7 +13,7 @@ const ALT = ['left', 'right'];
 const els = [];
 for (const [sel, kind] of RULES) {
   document.querySelectorAll(sel).forEach((el) => {
-    if (el.dataset.r) return;
+    if (el.dataset.r || el.closest('[data-noreveal]')) return;
     const sibs = el.parentElement ? [...el.parentElement.children].filter((c) => c.matches(sel)) : [el];
     const i = Math.max(0, sibs.indexOf(el));
     el.dataset.r = kind === 'cycle' ? CYCLE[i % 4] : kind === 'alt' ? ALT[i % 2] : kind;

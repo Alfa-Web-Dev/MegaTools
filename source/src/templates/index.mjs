@@ -113,19 +113,11 @@ ${script}`;
 
   function allToolsPage() {
     const rel = '../';
-    const t = { title: `All tools A to Z – ${cfg.siteName}`, description: `Every ${cfg.siteName} calculator, converter and tool in one alphabetical list. Sort A to Z or Z to A and filter by name.`, path: 'all-tools/' };
-    const key = (n) => { const c = n.trim()[0] || '#'; return /[a-z]/i.test(c) ? c.toUpperCase() : /[0-9]/.test(c) ? '0-9' : '#'; };
-    const groups = {};
-    for (const x of [...tools].sort((a, b) => a.name.localeCompare(b.name, 'en', { numeric: true, sensitivity: 'base' }))) (groups[key(x.name)] ||= []).push(x);
-    const order = Object.keys(groups).sort((a, b) => (a === '0-9' ? -1 : b === '0-9' ? 1 : a === '#' ? 1 : b === '#' ? -1 : a < b ? -1 : 1));
-    const id = (k) => 'l-' + (k === '0-9' ? 'num' : k === '#' ? 'sym' : k.toLowerCase());
-    const bar = order.map((k) => `<a href="#${id(k)}">${k}</a>`).join('');
-    const secs = order.map((k) => `<section class="az-sec" id="${id(k)}"><h2>${k} <span class="az-n">${groups[k].length}</span></h2><ul class="az-list">${groups[k].map((x) => `<li><a href="${rel}${x.slug}/"><img src="${rel}assets/icons/${x.slug}.svg" alt="" width="28" height="28" loading="lazy"><span>${esc(x.name)}</span></a></li>`).join('')}</ul></section>`).join('');
-    const body = `<nav class="crumbs"><a href="../">Home</a> › All tools</nav><h1>All tools</h1><p class="lead">Every tool in one list, sorted by name.</p>
-<div class="az-tools"><input id="az-q" type="search" placeholder="Filter this list…" autocomplete="off" aria-label="Filter the list of tools"><button id="az-sort" class="az-sort" type="button" aria-label="Change sort order">A → Z</button></div>
-<nav class="az-bar" id="az-bar" aria-label="Jump to letter">${bar}</nav>
-<div id="az">${secs}</div><p id="az-none" class="muted" hidden>No tool matches that name.</p>
-<script type="module" src="${rel}assets/core/alltools.js?v=${ver}"></script>`;
+    const t = { title: `All tools A to Z – ${cfg.siteName}`, description: `Every ${cfg.siteName} calculator, converter and tool in one alphabetical list.`, path: 'all-tools/' };
+    const sortKey = (n) => n.replace(/^[^a-z0-9]+/i, ''); // ".htaccess" sorts under H
+    const sorted = [...tools].sort((a, b) => sortKey(a.name).localeCompare(sortKey(b.name), 'en', { numeric: true, sensitivity: 'base' }));
+    const body = `<nav class="crumbs"><a href="../">Home</a> › All tools</nav><h1>All tools</h1>
+<div class="grid all-grid" data-noreveal>${sorted.map((x) => tile(x, rel)).join('')}</div>`;
     return layout({ rel, head: meta(t), body });
   }
   const catRow = (c, l, i, rel) => `<li><a class="row c-${COLORS[i % 5]}" href="${rel}category/${c}/"><span class="row-icon"><img src="${catIcon(c, rel)}" alt="" width="34" height="34" loading="lazy"></span><span class="row-main"><span class="row-kicker">Topic</span><span class="row-name">${esc(title(c))}</span></span><span class="row-text">${esc(short(l.slice(0, 3).map((x) => x.name).join(', '), 70))}</span><span class="row-count"><b>${l.length.toLocaleString('en-US')}</b> tools</span></a></li>`;
