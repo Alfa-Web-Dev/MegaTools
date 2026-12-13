@@ -46,6 +46,7 @@ for (const t of tools) {
 fs.copyFileSync(siteLogo, path.join(OUT, 'assets/logo.svg'));
 fs.copyFileSync(path.join(SRC, 'assets/hero-shapes.svg'), path.join(OUT, 'assets/hero-shapes.svg'));
 fs.copyFileSync(path.join(SRC, 'assets/quick-answer.svg'), path.join(OUT, 'assets/quick-answer.svg'));
+fs.copyFileSync(path.join(SRC, 'assets/loader.gif'), path.join(OUT, 'assets/loader.gif'));
 fs.mkdirSync(path.join(OUT, 'assets/fonts'), { recursive: true });
 for (const f of fs.readdirSync(path.join(SRC, 'assets/fonts'))) fs.copyFileSync(path.join(SRC, 'assets/fonts', f), path.join(OUT, 'assets/fonts', f));
 const cats = {};
@@ -65,7 +66,7 @@ const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'asse
   const feat = (cfg.featured || []).filter((s) => slugs.includes(s));
   const toolFiles = (s) => { const t = tools.find((x) => x.slug === s); return [`${s}/`, t.legacy ? `assets/legacy/${s}.html` : `assets/tools/${s}/tool.js`]; };
   const manifest = { v: ver, tiers: [
-    { name: 'core', threads: 1, urls: ['', 'categories/', 'all-tools/', 'favorites/', 'tool-requests/', 'about/', 'assets/search-index.json', 'assets/logo.svg', 'assets/hero-shapes.svg', 'assets/fonts/dm-sans.woff', '404.html', ...catKeys.map((c) => `assets/cats/${c}.svg`)] },
+    { name: 'core', threads: 1, urls: ['', 'categories/', 'all-tools/', 'favorites/', 'tool-requests/', 'about/', 'assets/search-index.json', 'assets/logo.svg', 'assets/hero-shapes.svg', 'assets/loader.gif', 'assets/fonts/dm-sans.woff', '404.html', ...catKeys.map((c) => `assets/cats/${c}.svg`)] },
     { name: 'categories', threads: 1, urls: catPages },
     { name: 'popular', threads: 1, urls: feat.flatMap((s) => [...toolFiles(s), `assets/icons/${s}.svg`]) },
   ] };
