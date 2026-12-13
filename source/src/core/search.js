@@ -111,3 +111,18 @@ if (sheet && sbtn) {
     if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); toggle(true); }
   });
 }
+
+// Home "Popular searches": a fresh random set of phrases people might type, every time the page opens (the server-built chips stay as the fallback).
+const strip = document.getElementById('rand-searches');
+if (strip) load().then((all) => {
+  const pool = all.filter((t) => t.a && t.a[0] && t.a[0].length <= 26);
+  if (pool.length < 10) return;
+  const label = strip.querySelector('.strip-label');
+  const colors = ['coral', 'sky', 'sun', 'mint', 'lilac'];
+  const chips = pick(pool, 10).map((t, i) => {
+    const a = el('a', 'chip c-' + colors[i % 5], t.a[0]);
+    a.href = root + t.s + '/';
+    return a;
+  });
+  strip.replaceChildren(label, ...chips);
+});
