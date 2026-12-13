@@ -52,6 +52,7 @@ ${footer(rel)}
 <script type="module" src="${rel}assets/core/search.js?v=${ver}"></script>
 <script type="module" src="${rel}assets/core/reveal.js?v=${ver}"></script>
 <script type="module" src="${rel}assets/core/favorites.js?v=${ver}"></script>
+<script type="module" src="${rel}assets/core/loader.js?v=${ver}"></script>
 <script type="module" src="${rel}assets/core/prefetch.js?v=${ver}"></script>
 <script src="${rel}assets/core/nav.js?v=${ver}" defer></script>
 </body></html>`;
