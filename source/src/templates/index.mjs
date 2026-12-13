@@ -131,6 +131,15 @@ ${script}`;
     const feat = (cfg.featured || []).map((s) => by[s]).filter(Boolean);
     const shown = (feat.length ? feat : tools).slice(0, 24);
     const mosaic = shown.slice(0, 6);
+    const homeFaq = [
+  ['Are the tools really free?', 'Yes. Every tool on MegaTools is free to use, with no sign-up, no subscription and no limit on how often you use it.'],
+  ['Do I need to create an account?', 'No. Open a tool and use it straight away. The only thing we save is your list of favourites, and that stays in your own browser.'],
+  ['Is my data safe?', 'Most tools run entirely in your browser, so the numbers and text you type stay on your device. A few tools may need to fetch something online; those say so on their page.'],
+  ['How accurate are the results?', 'Each tool explains its formula so you can check the working yourself. Results are meant for everyday use and learning. For medical, legal, tax or financial decisions, please confirm with a qualified professional.'],
+  ['Does it work on my phone?', 'Yes. The site is built for phones first, and pages you have opened once can open again even with a weak connection.'],
+  ['How do I find a tool quickly?', 'Tap the search icon at the top and type a few words, like “tip” or “inch to cm”. You can also browse by topic, or open the A–Z list of all tools.'],
+  ['A tool I need is missing. What can I do?', 'Tell us. Use the “Suggest a tool” button and describe what you need. We add new tools regularly.']
+];
     const cardsTools = shown.slice(6, 12);
     const searches = shown.map((x) => x.aliases?.[0]).filter(Boolean).slice(0, 10);
     const nTools = many;
@@ -154,8 +163,10 @@ ${script}`;
 <section class="wrap block"><div class="strip" id="rand-searches"><p class="strip-label">Popular searches</p>${searches.map((s, i) => `<a class="chip c-${COLORS[i % 5]}" href="${shown.find((x) => x.aliases?.[0] === s).slug}/">${esc(s)}</a>`).join('')}</div></section>
 <section class="wrap block"><div class="head2"><div><h2>How to <span class="pill p-coral">use it</span></h2><p class="lead">Four quick steps, no sign-up needed.</p></div><a class="link" href="favorites/">Your favorites ${arrow}</a></div>
 <div class="feats steps"><article class="feat c-coral"><span class="step-n">1</span><h3>Find your tool</h3><p>Tap the search icon, or pick a topic. Type a few words like “tip” or “inch to cm”.</p></article><article class="feat c-sky"><span class="step-n">2</span><h3>Enter your numbers</h3><p>Fill in the fields. Results update as you type, so there is no button to wait for.</p></article><article class="feat c-sun"><span class="step-n">3</span><h3>Read the answer</h3><p>Every tool shows the result with its formula and examples, so you can check it yourself.</p></article><article class="feat c-mint"><span class="step-n">4</span><h3>Save your favourites</h3><p>Tap the heart on a tool to keep it in Favorites and open it fast next time.</p></article></div></section>
+<section class="wrap block"><div class="head2"><div><h2>Questions? <span class="pill p-sky">Answers</span></h2><p class="lead">The things people ask us most.</p></div></div>
+<div class="faq">${homeFaq.map(([q, a]) => `<details class="qa"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></section>
 <section class="wrap block"><div class="cta"><span class="shape s1" aria-hidden="true"></span><span class="shape s2" aria-hidden="true"></span><div><h2>Missing a tool? Tell us.</h2><p>We add new tools every week. Suggest the one you need and we will build it.</p></div><div class="cta-actions"><a class="btn" href="tool-requests/">Suggest a tool ${arrow}</a></div></div></section>`;
-    return layout({ rel, head: meta(t), body, heroSearch: true, bare: true });
+    return layout({ rel, head: meta(t, ld({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: homeFaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) })), body, heroSearch: true, bare: true });
   }
 
   const textPage = (path, name, desc, html) => {

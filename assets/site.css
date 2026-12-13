@@ -310,3 +310,12 @@ html.js-anim .all-grid [data-r]{will-change:auto}
 .tile>*,.m-tile>*,.row>*,.feat>*{position:relative;z-index:1}
 .tile:hover,.m-tile:hover,.row:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(30,30,60,.12);text-decoration:none}
 @media(max-width:560px){.mosaic{gap:12px}.m-tile{height:176px;padding:14px;border-radius:18px}.m-tile .m-cap{max-width:100%;padding-right:22px}.m-cap b{font-size:.98rem;-webkit-line-clamp:3}.m-cap small{font-size:.78rem}.m-tile img{width:54px;height:54px;margin:0}.m-tile::after{width:90%;height:70%;right:-30%;bottom:-30%}.m-tile>.m-go{width:30px;height:30px;right:10px;top:10px}.m-go svg{width:16px;height:16px}}
+
+/* Home FAQ */
+.faq{display:grid;gap:10px;max-width:820px;margin:0 auto}
+.qa{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 2px 10px rgba(30,30,60,.05);padding:0}
+.qa summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px;font-weight:var(--w-bold)}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+";flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--soft);font-size:1.1rem;font-weight:var(--w-bold);transition:transform .2s}
+.qa[open] summary::after{content:"\2212";background:var(--coral)}
+.qa p{margin:0;padding:0 18px 18px;color:var(--muted)}
