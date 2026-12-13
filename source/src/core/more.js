@@ -16,6 +16,7 @@ if (tpl && grid) {
     grid.appendChild(frag);
     if (window.__revealAdd) window.__revealAdd(part);
     if (i >= rest.length) io.disconnect();
+    else { io.unobserve(sentinel); io.observe(sentinel); } // look again: if the end is still close, add the next chunk right away
   }, { rootMargin: '0px 0px 2500px 0px' });
   io.observe(sentinel);
 }
