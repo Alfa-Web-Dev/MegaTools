@@ -33,7 +33,7 @@ async function discover(box, inScope) {
   if (cats.length > 1) {
     section('What are you looking for?');
     const row = el('div', 'disc-chips');
-    pick(cats, 10).forEach((c, i) => {
+    pick(cats, 6).forEach((c, i) => {
       const a = el('a', 'disc-chip c-' + ['coral', 'sky', 'sun', 'mint', 'lilac'][i % 5]); a.href = root + 'category/' + c + '/';
       const img = new Image(); img.alt = ''; img.width = 28; img.height = 28; img.src = root + 'assets/cats/' + c + '.svg';
       a.append(img, el('span', '', nice(c))); row.appendChild(a);
@@ -49,7 +49,7 @@ async function discover(box, inScope) {
   frag.appendChild(strip);
   section('Worth a try today');
   const list = el('div', 'disc-list');
-  pick(all, 3).forEach((t, i) => {
+  pick(all, 4).forEach((t, i) => {
     const a = el('a', 'disc-row c-' + ['sky', 'mint', 'coral', 'lilac'][i % 4]); a.href = root + t.s + '/';
     const img = icon(t.s); img.width = 44; img.height = 44;
     const txt = el('span', 'disc-txt'); txt.append(el('b', '', t.n), el('small', '', (t.d || '').slice(0, 90)));
