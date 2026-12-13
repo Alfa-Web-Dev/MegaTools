@@ -145,7 +145,7 @@ ${searchBox}
 <p class="center"><a class="btn ghost" href="all-tools/">See all tools ${arrow}</a></p></section>
 <section class="soft"><div class="wrap block"><div class="head2"><div><h2>Find tools by <span class="pill p-sun">topic</span></h2><p class="lead">Every tool sits in a clear topic, so you can browse when you do not know the exact name.</p></div><a class="link" href="categories/">All categories ${arrow}</a></div>
 <ul class="rows">${cList.slice(0, 6).map(([c, l], i) => catRow(c, l, i, rel)).join('')}</ul></div></section>
-<section class="wrap block split"><div class="split-art"><img src="assets/hero-shapes.svg" alt="" width="420" height="315" loading="lazy"><span class="sticker alt">Built to be simple</span></div>
+<section class="wrap block split"><div class="split-art"><img src="assets/quick-answer.svg" alt="" width="420" height="263" loading="lazy"><span class="sticker alt">Built to be simple</span></div>
 <div><h2>Made for quick answers, <span class="pill p-mint">not clutter.</span></h2><p class="big">No sign-up, no popups and no waiting. Open a tool, type your numbers and read the result.</p><p class="muted">Calculations run in your browser, so what you type stays on your device. Every tool explains its formula so you can trust the answer.</p>
 <div class="facts"><div><b>${nTools}</b><span>free tools</span></div><div><b>${cList.length}</b><span>topics</span></div><div><b>0</b><span>sign-ups needed</span></div></div></div></section>
 <section class="wrap block"><div class="head2"><div><h2>Why people <span class="pill p-lilac">use it</span></h2></div></div>
