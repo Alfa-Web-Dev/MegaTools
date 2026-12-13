@@ -11,7 +11,7 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
     answer: '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
     save: '<path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20z"/>'
   };
-  const glyph = (k) => `<svg class="feat-ic" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${GLYPH[k]}</svg>`;
+  const glyph = (k) => `<svg class="feat-ic" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${GLYPH[k]}</svg>`;
 
   const hash = (s) => [...s].reduce((a, c) => a + c.charCodeAt(0), 0);
   const tint = (slug) => 'tint' + (hash(slug) % 5);
