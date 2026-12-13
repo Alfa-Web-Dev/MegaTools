@@ -164,7 +164,7 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:.4em 0}
 
 @media(min-width:1000px){.hero{padding-bottom:60px}.hero-art{display:block;position:absolute;width:250px;left:-6px;top:90px;transform:rotate(-6deg);opacity:.95}}
 @media(max-width:900px){
-  .mosaic,.cards,.feats,.feats.steps{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:26px}.split-art{padding:16px}.split-art img{width:100%;max-width:300px;height:auto;max-height:190px;object-fit:contain}.foot-top{grid-template-columns:1fr 1fr}
+  .mosaic,.cards,.feats,.feats.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr;gap:26px}.split-art{padding:16px}.split-art img{width:100%;max-width:300px;height:auto;max-height:190px;object-fit:contain}.foot-top{grid-template-columns:1fr 1fr}
   .row{grid-template-columns:60px 1fr auto}.row .row-text{display:none!important}
 }
 @media(max-width:760px){
@@ -173,7 +173,7 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:.4em 0}
   .menu-open .menu{display:flex}.menu .search{width:100%}
 }
 @media(max-width:620px){
-  h1{font-size:1.65rem}.hero h1{font-size:2.05rem}.hero{padding-top:30px}.cards,.feats,.feats.steps{grid-template-columns:1fr}
+  h1{font-size:1.65rem}.hero h1{font-size:2.05rem}.hero{padding-top:30px}.cards,.feats,.feats.steps{grid-template-columns:minmax(0,1fr)}
   .card{box-shadow:4px 4px 0 var(--ink);padding:16px}.head img{width:54px;height:54px}.cta{padding:26px}.foot-top{grid-template-columns:1fr}.facts{gap:20px}
 }
 
@@ -302,7 +302,7 @@ html.js-anim .all-grid [data-r]{will-change:auto}
 .empty img{width:88px;height:88px}
 .empty.big{padding:70px 0;gap:16px}.empty.big img{width:120px;height:120px}
 .cta-art{width:250px;height:auto;flex:none;margin:-14px 0 -26px;position:relative;z-index:1}
-@media(max-width:720px){.cta-art{width:185px;margin:0 auto -18px}}
+@media(max-width:720px){.cta-art{width:min(300px,100%);margin:0 auto -18px}}
 @media(min-width:721px){.cta{flex-wrap:nowrap}.cta>div:first-child{order:1;flex:1}.cta-art{order:2}.cta-actions{order:3}}
 
 /* Black glyph on the coloured curve of feature and step cards */
