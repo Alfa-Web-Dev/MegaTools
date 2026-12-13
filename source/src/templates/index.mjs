@@ -3,15 +3,15 @@ export function makeTemplates({ cfg, tools, cats, title, esc, abs, ver }) {
   const PER_PAGE = 48;
   const COLORS = ['coral', 'sky', 'sun', 'mint', 'lilac'];
   const GLYPH = {
-    fast: '<path d="M13.5 2 4 14h6.2l-1.2 8L20 9.5h-6.4z"/>',
-    private: '<path fill-rule="evenodd" d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm0 2.4A2.6 2.6 0 0 1 14.6 7v3H9.4V7A2.6 2.6 0 0 1 12 4.4zM12 13.5a1.8 1.8 0 0 1 1 3.3V18h-2v-1.2a1.8 1.8 0 0 1 1-3.3z"/>',
-    clear: '<path fill-rule="evenodd" d="M12 5C6.5 5 2.7 9 1.5 12c1.2 3 5 7 10.5 7s9.3-4 10.5-7C21.3 9 17.5 5 12 5zm0 2.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2.3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4z"/>',
-    find: '<path fill-rule="evenodd" d="M10.5 3a7.5 7.5 0 1 0 4.6 13.4l4.5 4.5 1.9-1.9-4.5-4.5A7.5 7.5 0 0 0 10.5 3zm0 3a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9z"/>',
-    enter: '<g><circle cx="6" cy="6" r="2.2"/><circle cx="12" cy="6" r="2.2"/><circle cx="18" cy="6" r="2.2"/><circle cx="6" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="18" cy="12" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="12" cy="18" r="2.2"/><circle cx="18" cy="18" r="2.2"/></g>',
-    answer: '<path fill-rule="evenodd" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.7 7.3-5.6 6.6-3.7-3.4 1.4-1.5 2.1 1.9 4.2-5z"/>',
-    save: '<path d="M12 21.2s-8.6-5.5-8.6-11.6A4.9 4.9 0 0 1 12 6.9a4.9 4.9 0 0 1 8.6 2.7c0 6.1-8.6 11.6-8.6 11.6z"/>'
+    fast: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    private: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3M12 15v2"/>',
+    clear: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    find: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',
+    enter: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7M9 12h.01M12 12h.01M15 12h.01M9 16h.01M12 16h.01M15 16h.01"/>',
+    answer: '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
+    save: '<path d="M12 20s-8-4.8-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.2 12 20 12 20z"/>'
   };
-  const glyph = (k) => `<svg class="feat-ic" viewBox="0 0 24 24" width="48" height="48" aria-hidden="true">${GLYPH[k]}</svg>`;
+  const glyph = (k) => `<svg class="feat-ic" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${GLYPH[k]}</svg>`;
 
   const hash = (s) => [...s].reduce((a, c) => a + c.charCodeAt(0), 0);
   const tint = (slug) => 'tint' + (hash(slug) % 5);

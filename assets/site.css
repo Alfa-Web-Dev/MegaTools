@@ -339,5 +339,5 @@ html.js-anim .all-grid [data-r]{will-change:auto}
 @media(min-width:721px){.cta{flex-wrap:nowrap}.cta>div:first-child{order:1;flex:1}.cta-art{order:2}.cta-actions{order:3}}
 
 /* Black glyph on the coloured curve of feature and step cards */
-.feat-ic{position:absolute;right:16px;top:14px;width:46px;height:46px;fill:#111;z-index:2}
-.feat h3{padding-right:62px}
+.feat-ic{position:absolute;right:28px;top:24px;width:28px;height:28px;color:var(--ink);z-index:2}
+.feat h3{padding-right:56px}
