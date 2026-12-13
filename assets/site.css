@@ -295,3 +295,33 @@ html.js-anim .all-grid [data-r]{will-change:auto}
 .stat b{font-size:var(--fs-h1);font-weight:var(--w-black);line-height:1.05;letter-spacing:var(--track-tight)}
 .stat span{font-size:var(--fs-small);font-weight:var(--w-medium);text-align:center;line-height:1.25}
 @media(max-width:560px){.stats{gap:8px}.stat{padding:12px 6px;border-radius:18px;box-shadow:3px 3px 0 var(--ink)}.stat b{font-size:1.45rem}.stat span{font-size:.78rem}}
+
+/* ===== Card style v2 (trial): white cards, thin soft border, a pastel curve on the right with the icon on it. =====
+   Applies to tool cards (.tile), popular tiles (.m-tile), topic rows (.row) and feature cards (.feat).
+   To go back to the old coloured look, delete this whole block. */
+.c-coral{--blob:var(--coral)}.c-sky{--blob:var(--sky)}.c-sun{--blob:var(--sun)}.c-mint{--blob:var(--mint)}.c-lilac{--blob:var(--lilac)}
+.tint0{--blob:var(--coral)}.tint1{--blob:var(--sky)}.tint2{--blob:var(--sun)}.tint3{--blob:var(--mint)}.tint4{--blob:var(--lilac)}
+.tile,.m-tile,.row,.feat{background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(30,30,60,.06);position:relative;overflow:hidden;transition:box-shadow .2s,transform .2s}
+.tile::after,.m-tile::after,.row::after,.feat::after{content:"";position:absolute;z-index:0;background:var(--blob);opacity:.55;border-radius:50%;pointer-events:none}
+.tile>*,.m-tile>*,.row>*,.feat>*{position:relative;z-index:1}
+.tile:hover,.m-tile:hover,.row:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(30,30,60,.12);text-decoration:none}
+/* tool card: text left, icon right on the curve */
+.tile{flex-direction:row-reverse;justify-content:space-between;border-radius:16px;padding:14px 18px}
+.tile::after{width:130px;height:190%;right:-46px;top:-45%}
+.tile img{background:none!important;border:0;padding:0;width:52px;height:52px;margin-right:6px}
+/* popular tile */
+.m-tile{border-radius:20px}
+.m-tile::after{width:70%;height:90%;right:-26%;bottom:-34%}
+.m-tile img{background:none;border:0;padding:0;width:84px;height:84px;align-self:flex-end;margin:0 8px 0 0;order:2}
+.m-tile .m-cap{order:1;max-width:62%}
+.m-go{background:#fff;border:1px solid var(--line);box-shadow:0 1px 4px rgba(30,30,60,.1)}
+/* topic row */
+.row{border-radius:18px}
+.row::after{width:150px;height:240%;right:-52px;top:-70%}
+.row-icon{border:1px solid var(--line);box-shadow:0 1px 4px rgba(30,30,60,.08)}
+.row-count{border:1px solid var(--line)}
+/* feature card */
+.feat{border-radius:20px}
+.feat::after{width:130px;height:130px;right:-40px;top:-40px}
+@media(max-width:560px){.m-tile{min-height:150px}.m-tile::after{width:60%;right:-20%}.m-tile img{width:72px;height:72px}}
+.m-tile>.m-go{position:absolute;z-index:2}
