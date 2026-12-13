@@ -19,11 +19,51 @@ function score(t, words) {
 const scope = document.documentElement.dataset.scope || '';
 const scopeName = document.documentElement.dataset.scopeName || '';
 let scoped = !!scope; // on a category page, search that category first; the visitor can switch to all tools
+// Empty search = a fresh random mix every time it opens (like a store's search home): topics, tools to try, and a few picks with a line about them.
+const pick = (arr, n) => { const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a.slice(0, n); };
+const nice = (slug) => slug.replace(/-/g, ' ').replace(/^./, (c) => c.toUpperCase());
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+const icon = (slug) => { const i = new Image(); i.alt = ''; i.width = 24; i.height = 24; i.src = root + 'assets/icons/' + slug + '.svg'; return i; };
+async function discover(box, inScope) {
+  const all = (await load()).filter((t) => !inScope || (t.c || []).includes(scope));
+  if (!all.length) return;
+  const cats = [...new Set(all.flatMap((t) => t.c || []))];
+  const frag = document.createDocumentFragment();
+  const section = (title) => { const h = el('h3', 'disc-h', title); frag.appendChild(h); };
+  if (cats.length > 1) {
+    section('What are you looking for?');
+    const row = el('div', 'disc-chips');
+    pick(cats, 8).forEach((c, i) => {
+      const a = el('a', 'disc-chip c-' + ['coral', 'sky', 'sun', 'mint', 'lilac'][i % 5]); a.href = root + 'category/' + c + '/';
+      const img = new Image(); img.alt = ''; img.width = 28; img.height = 28; img.src = root + 'assets/cats/' + c + '.svg';
+      a.append(img, el('span', '', nice(c))); row.appendChild(a);
+    });
+    frag.appendChild(row);
+  }
+  section('Suggested for you');
+  const strip = el('div', 'disc-strip');
+  pick(all, 10).forEach((t) => {
+    const a = el('a', 'disc-app'); a.href = root + t.s + '/';
+    const img = icon(t.s); img.width = 64; img.height = 64; a.append(img, el('b', '', t.n)); strip.appendChild(a);
+  });
+  frag.appendChild(strip);
+  section('Worth a try today');
+  const list = el('div', 'disc-list');
+  pick(all, 4).forEach((t, i) => {
+    const a = el('a', 'disc-row c-' + ['sky', 'mint', 'coral', 'lilac'][i % 4]); a.href = root + t.s + '/';
+    const img = icon(t.s); img.width = 44; img.height = 44;
+    const txt = el('span', 'disc-txt'); txt.append(el('b', '', t.n), el('small', '', (t.d || '').slice(0, 90)));
+    a.append(txt, img); list.appendChild(a);
+  });
+  frag.appendChild(list);
+  box.replaceChildren(frag);
+  box.style.display = 'block';
+}
 async function run(input, box) {
   const full = !!input.closest('#sheet');
   const inScope = full && scoped;
   const q = norm(input.value);
-  if (!q) { if (full) { box.innerHTML = '<p class="hint">Type any tool name, e.g. “percentage”, “inch to cm”, “json”…</p>'; } else box.style.display = 'none'; return; }
+  if (!q) { if (full) discover(box, inScope); else box.style.display = 'none'; return; }
   const words = q.split(' ');
   const hits = (await load()).filter((t) => !inScope || (t.c || []).includes(scope)).map((t) => [score(t, words), t]).filter((x) => x[0]).sort((a, b) => b[0] - a[0]).slice(0, full ? 60 : 8);
   box.replaceChildren(...hits.map(([, t]) => {
