@@ -95,6 +95,8 @@ body.sheet-open{overflow:hidden}
 
 /* features, strip, cards */
 .feats{grid-auto-rows:1fr;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feats.steps{grid-template-columns:repeat(4,1fr)}
+.step-n{display:grid;place-items:center;width:34px;height:34px;margin-bottom:12px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 1px 4px rgba(30,30,60,.1);font-weight:var(--w-black)}
 .feat{border-radius:20px;padding:24px}.feat p{margin:0}
 .feat::after{width:130px;height:130px;right:-40px;top:-40px}
 .strip{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}
@@ -162,7 +164,7 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:.4em 0}
 
 @media(min-width:1000px){.hero{padding-bottom:60px}.hero-art{display:block;position:absolute;width:250px;left:-6px;top:90px;transform:rotate(-6deg);opacity:.95}}
 @media(max-width:900px){
-  .mosaic,.cards,.feats{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:26px}.split-art{padding:16px}.split-art img{width:100%;max-width:300px;height:auto;max-height:190px;object-fit:contain}.foot-top{grid-template-columns:1fr 1fr}
+  .mosaic,.cards,.feats,.feats.steps{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr;gap:26px}.split-art{padding:16px}.split-art img{width:100%;max-width:300px;height:auto;max-height:190px;object-fit:contain}.foot-top{grid-template-columns:1fr 1fr}
   .row{grid-template-columns:60px 1fr auto}.row .row-text{display:none!important}
 }
 @media(max-width:760px){
@@ -171,7 +173,7 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:.4em 0}
   .menu-open .menu{display:flex}.menu .search{width:100%}
 }
 @media(max-width:620px){
-  h1{font-size:1.65rem}.hero h1{font-size:2.05rem}.hero{padding-top:30px}.cards,.feats{grid-template-columns:1fr}
+  h1{font-size:1.65rem}.hero h1{font-size:2.05rem}.hero{padding-top:30px}.cards,.feats,.feats.steps{grid-template-columns:1fr}
   .card{box-shadow:4px 4px 0 var(--ink);padding:16px}.head img{width:54px;height:54px}.cta{padding:26px}.foot-top{grid-template-columns:1fr}.facts{gap:20px}
 }
 
