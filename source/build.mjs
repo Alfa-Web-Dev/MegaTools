@@ -47,6 +47,7 @@ fs.copyFileSync(siteLogo, path.join(OUT, 'assets/logo.svg'));
 fs.copyFileSync(path.join(SRC, 'assets/hero-shapes.svg'), path.join(OUT, 'assets/hero-shapes.svg'));
 fs.copyFileSync(path.join(SRC, 'assets/quick-answer.svg'), path.join(OUT, 'assets/quick-answer.svg'));
 fs.copyFileSync(path.join(SRC, 'assets/loader.gif'), path.join(OUT, 'assets/loader.gif'));
+copyDir(path.join(SRC, 'assets/art'), path.join(OUT, 'assets/art'));
 fs.mkdirSync(path.join(OUT, 'assets/fonts'), { recursive: true });
 for (const f of fs.readdirSync(path.join(SRC, 'assets/fonts'))) fs.copyFileSync(path.join(SRC, 'assets/fonts', f), path.join(OUT, 'assets/fonts', f));
 const cats = {};

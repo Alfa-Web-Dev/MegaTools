@@ -328,3 +328,12 @@ html.js-anim .all-grid [data-r]{will-change:auto}
 .loader-box img{width:150px;height:150px}
 .tool-box.waiting{position:relative;min-height:260px}
 .loader-box.in-box{position:absolute;left:50%;top:130px;transform:translate(-50%,-50%);pointer-events:none}
+
+/* Illustrations: black tool glyphs (empty states) and the toolbox on the call-to-action card */
+.empty{display:grid;justify-items:center;gap:12px;text-align:center;padding:30px 0}
+.empty[hidden]{display:none}
+.empty img{width:88px;height:88px}
+.empty.big{padding:70px 0;gap:16px}.empty.big img{width:120px;height:120px}
+.cta-art{width:210px;height:auto;flex:none;margin:-14px 0 -26px;position:relative;z-index:1}
+@media(max-width:720px){.cta-art{width:150px;margin:0 auto -18px}}
+@media(min-width:721px){.cta{flex-wrap:nowrap}.cta>div:first-child{order:1;flex:1}.cta-art{order:2}.cta-actions{order:3}}
