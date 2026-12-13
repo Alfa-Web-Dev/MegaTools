@@ -160,7 +160,7 @@ ${script}`;
 <section class="hero wrap"><span class="sticker">Free · No sign-up · Works on phone</span>
 <h1>Every <span class="pill p-coral">calculator</span> and <span class="pill p-sky">converter</span> you need, in one place.</h1>
 <p class="lead">Tap the search icon on top and type what you need, like “inches to meters” or “tip before tax”, and get the answer straight away.</p>
-<div class="stats"><div class="stat c-coral"><b>${nTools}</b><span>free tools</span></div><div class="stat c-sky"><b>${cList.length}</b><span>topics</span></div><div class="stat c-mint"><b>0</b><span>sign-ups needed</span></div></div>
+<div class="stats"><div class="stat c-coral"><img class="stat-ic" src="${rel}assets/art/tools-cross.svg" alt="" width="34" height="34"><b>${nTools}</b><span>free tools</span></div><div class="stat c-sky"><svg class="stat-ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2.5"/><rect x="13" y="3" width="8" height="8" rx="2.5"/><rect x="3" y="13" width="8" height="8" rx="2.5"/><rect x="13" y="13" width="8" height="8" rx="2.5"/></svg><b>${cList.length}</b><span>topics</span></div><div class="stat c-mint"><svg class="stat-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.2 8 11 4.6-1.8 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><b>0</b><span>sign-ups needed</span></div></div>
 <div class="actions"><a class="btn" href="categories/">Browse categories ${arrow}</a><a class="link" href="#popular">See popular tools</a></div>
 <img class="hero-art" src="assets/hero-shapes.svg" alt="" width="360" height="270">
 </section>
