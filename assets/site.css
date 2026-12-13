@@ -153,11 +153,11 @@ body.sheet-open{overflow:hidden}
 /* lists and tool pages */
 .card{background:var(--card);border:2px solid var(--ink);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-.tile{display:flex;flex-direction:row-reverse;justify-content:space-between;gap:14px;align-items:center;height:116px;box-sizing:border-box;padding:14px 18px;border-radius:16px;color:var(--ink)}
-.tile img{width:52px;height:52px;flex-shrink:0;margin-right:6px}
-.tile::after{width:130px;height:190%;right:-46px;top:-45%}
-.tile b{display:block;font-size:var(--fs-body);font-weight:var(--w-bold);line-height:var(--lh-snug)}
-.tile span{font-size:var(--fs-small);color:var(--muted);display:block;line-height:1.4;margin-top:2px}
+.tile{display:flex;flex-direction:row-reverse;justify-content:space-between;gap:14px;align-items:center;height:88px;box-sizing:border-box;padding:10px 16px;border-radius:14px;color:var(--ink)}
+.tile img{width:42px;height:42px;flex-shrink:0;margin-right:4px}
+.tile::after{width:110px;height:200%;right:-40px;top:-50%}
+.tile b{display:block;font-size:.98rem;font-weight:var(--w-bold);line-height:var(--lh-snug)}
+.tile span{font-size:.8rem;color:var(--muted);display:block;line-height:1.35;margin-top:1px}
 .head{display:flex;gap:16px;align-items:center;margin-top:8px}
 .head img{width:68px;height:68px;border-radius:16px;padding:9px;border:2px solid var(--ink);background:var(--sun)}
 .head h1{margin:0}
@@ -210,7 +210,8 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:.4em 0}
 
 /* equal-size cards: titles and descriptions are clamped to 2 lines */
 .tile>div{min-width:0}
-.tile b,.tile span,.pcard h3,.pcard p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
+.tile b,.pcard h3,.pcard p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
+.tile span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;line-clamp:1;overflow:hidden}
 .pcard h3{min-height:2.6em;line-height:1.3}.pcard p{min-height:2.8em}
 .pcard{height:100%;box-sizing:border-box}
 
@@ -271,7 +272,7 @@ html.js-anim [data-r].in{opacity:1;transform:none;filter:none;will-change:auto}
 .scope-label{font-weight:700}
 .scope-toggle{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:4px 14px;font:inherit;font-weight:700;color:var(--ink);cursor:pointer}
 /* All tools page: same cards as category pages; the browser skips drawing off-screen cards, so thousands stay fast */
-.all-grid .tile{content-visibility:auto;contain-intrinsic-size:auto 116px}
+.all-grid .tile{content-visibility:auto;contain-intrinsic-size:auto 88px}
 .all-grid{overscroll-behavior-y:auto}
 html.js-anim .all-grid [data-r]{will-change:auto}
 
