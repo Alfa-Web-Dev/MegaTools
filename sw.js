@@ -1,6 +1,6 @@
 // Service worker: keeps pages, icons and scripts on the device so the site opens instantly and works with a weak connection.
 // The version marker below is replaced at build time, so every new build starts a fresh cache and removes the old one.
-const VER = '67b50af7';
+const VER = 'df1815a4';
 const CACHE = 'mt-' + VER;
 const MAX = 15000;
 
@@ -12,7 +12,9 @@ self.addEventListener('activate', (e) => {
   })());
 });
 
-async function trim(cache) {
+let puts = 0;
+async function trim(cache) { // checked only now and then: listing the whole cache after every single save made big pages freeze
+  if (++puts % 400) return;
   const keys = await cache.keys();
   if (keys.length > MAX) for (const k of keys.slice(0, 500)) await cache.delete(k);
 }

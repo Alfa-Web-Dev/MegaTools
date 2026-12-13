@@ -12,7 +12,9 @@ self.addEventListener('activate', (e) => {
   })());
 });
 
-async function trim(cache) {
+let puts = 0;
+async function trim(cache) { // checked only now and then: listing the whole cache after every single save made big pages freeze
+  if (++puts % 400) return;
   const keys = await cache.keys();
   if (keys.length > MAX) for (const k of keys.slice(0, 500)) await cache.delete(k);
 }

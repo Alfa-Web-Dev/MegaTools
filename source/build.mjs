@@ -56,7 +56,7 @@ for (const t of legacy) { fs.mkdirSync(path.join(OUT, 'assets/legacy'), { recurs
 if (legacy.length) copyDir(path.join(legacyDir, 'build'), path.join(OUT, 'build'));
 
 // Version stamp for cache busting: changes whenever any shared asset changes.
-const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'reveal.js', 'favorites.js', 'request.js', 'prefetch.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).update(fs.readFileSync(path.join(SRC, 'sw.js'))).digest('hex').slice(0, 8);
+const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'assets/site.css'))).update(['search.js', 'reveal.js', 'more.js', 'favorites.js', 'request.js', 'prefetch.js', 'nav.js', 'ui.js', 'util.js'].map((f) => fs.readFileSync(path.join(OUT, 'assets/core', f))).join('')).update(fs.readFileSync(path.join(SRC, 'sw.js'))).digest('hex').slice(0, 8);
 // Background-download manifest and service worker (see src/core/prefetch.js and src/sw.js)
 {
   const slugs = tools.map((t) => t.slug);
@@ -68,7 +68,6 @@ const ver = crypto.createHash('md5').update(fs.readFileSync(path.join(OUT, 'asse
     { name: 'core', threads: 1, urls: ['', 'categories/', 'all-tools/', 'favorites/', 'tool-requests/', 'about/', 'assets/search-index.json', 'assets/logo.svg', 'assets/hero-shapes.svg', 'assets/fonts/dm-sans.woff', '404.html', ...catKeys.map((c) => `assets/cats/${c}.svg`)] },
     { name: 'categories', threads: 1, urls: catPages },
     { name: 'popular', threads: 1, urls: feat.flatMap((s) => [...toolFiles(s), `assets/icons/${s}.svg`]) },
-    { name: 'icons', onlyOn: '.all-grid', threads: 2, urls: slugs.map((s) => `assets/icons/${s}.svg`) },
   ] };
   fs.writeFileSync(path.join(OUT, 'assets/prefetch.json'), JSON.stringify(manifest));
   fs.writeFileSync(path.join(OUT, 'sw.js'), fs.readFileSync(path.join(SRC, 'sw.js'), 'utf8').split('__VER__').join(ver));

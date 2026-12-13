@@ -26,11 +26,14 @@ for (const [sel, kind] of TOOL_PAGE ? TOOL_RULES : RULES) {
     els.push(el);
   });
 }
+let io = null;
 window.__reveal = 1;
+// Lists that grow while scrolling (the all-tools page) hand their new cards here.
+window.__revealAdd = (nodes) => nodes.forEach((el, n) => { el.dataset.r = ALT[n % 2]; el.style.setProperty('--d', (n % 6) * 45 + 'ms'); if (io) io.observe(el); else el.classList.add('in'); });
 if (!('IntersectionObserver' in window)) {
   els.forEach((el) => el.classList.add('in'));
 } else {
-  const io = new IntersectionObserver((entries) => {
+  io = new IntersectionObserver((entries) => {
     for (const e of entries) if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
   els.forEach((el) => io.observe(el));
