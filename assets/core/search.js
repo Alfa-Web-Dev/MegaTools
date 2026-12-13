@@ -126,3 +126,35 @@ if (strip) load().then((all) => {
   });
   strip.replaceChildren(label, ...chips);
 });
+
+// Home page: the six popular tools and the six topics are a fresh random pick on every visit.
+// The page ships with a normal set (works without scripts); here the same six cards are refilled in place, so layout and animation stay as they are.
+const mosaic = document.querySelector('#popular .mosaic');
+const rows = document.querySelectorAll('.soft .rows .row');
+if (mosaic || rows.length) Promise.all([load(), fetch(root + 'assets/cats.json').then((r) => r.json()).catch(() => ({}))]).then(([all, names]) => {
+  const label = (c) => names[c] || nice(c);
+  if (mosaic) {
+    const good = all.filter((t) => t.n.length <= 42 && t.c && t.c[0]);
+    const tiles = mosaic.querySelectorAll('.m-tile');
+    pick(good, tiles.length).forEach((t, i) => {
+      const a = tiles[i];
+      a.href = root + t.s + '/';
+      a.querySelector('img').src = root + 'assets/icons/' + t.s + '.svg';
+      a.querySelector('b').textContent = t.n;
+      a.querySelector('small').textContent = label(t.c[0]);
+    });
+  }
+  if (rows.length) {
+    const byCat = {};
+    all.forEach((t) => (t.c || []).forEach((c) => (byCat[c] = byCat[c] || []).push(t)));
+    const slugs = Object.keys(byCat).filter((c) => byCat[c].length >= 20);
+    pick(slugs, rows.length).forEach((c, i) => {
+      const a = rows[i], list = byCat[c];
+      a.href = root + 'category/' + c + '/';
+      a.querySelector('.row-icon img').src = root + 'assets/cats/' + c + '.svg';
+      a.querySelector('.row-name').textContent = label(c);
+      a.querySelector('.row-text').textContent = pick(list, 3).map((t) => t.n).join(', ').slice(0, 70);
+      a.querySelector('.row-count').innerHTML = '<b>' + list.length.toLocaleString('en-US') + '</b> tools';
+    });
+  }
+});
