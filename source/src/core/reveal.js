@@ -2,7 +2,7 @@
 // To change the look, edit RULES below (selector -> animation) or the CSS under "Scroll animations" in site.css.
 // Animations: up | down | left | right | blur | blur-up | zoom | cycle (left, up, right, down in turn) | alt (left, right in turn)
 const RULES = [
-  ['.hero .sticker', 'zoom'], ['.hero h1', 'blur-up'], ['.hero .lead', 'up'], ['.hero .search', 'zoom'], ['.hero .actions', 'up'], ['.hero-art', 'right'],
+  ['.hero .sticker', 'zoom'], ['.hero h1', 'blur-up'], ['.hero .lead', 'up'], ['.hero .stat', 'zoom'], ['.hero .actions', 'up'], ['.hero-art', 'right'],
   ['.crumbs', 'down'], ['.page > h1', 'blur-up'], ['.page > .lead', 'up'], ['.head', 'down'], ['.page h2', 'left'], ['details', 'up'],
   ['.m-tile', 'cycle'], ['.head2', 'down'], ['.row', 'alt'], ['.tile', 'blur'], ['.pcard', 'up'], ['.pager', 'up'],
   ['.split-art', 'left'], ['.split > div:last-child', 'right'], ['.facts > div', 'up'], ['.feat', 'cycle'], ['.chip', 'zoom'], ['.strip-label', 'down'],

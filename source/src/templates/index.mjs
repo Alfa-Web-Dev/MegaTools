@@ -136,8 +136,8 @@ ${script}`;
     const body = `
 <section class="hero wrap"><span class="sticker">Free · No sign-up · Works on phone</span>
 <h1>Every <span class="pill p-coral">calculator</span> and <span class="pill p-sky">converter</span> you need, in one place.</h1>
-<p class="lead">Type what you are looking for, like “inches to meters” or “tip before tax”, and get the answer straight away.</p>
-${searchBox}
+<p class="lead">Tap the search icon on top and type what you need, like “inches to meters” or “tip before tax”, and get the answer straight away.</p>
+<div class="stats"><div class="stat c-coral"><b>${nTools}</b><span>free tools</span></div><div class="stat c-sky"><b>${cList.length}</b><span>topics</span></div><div class="stat c-mint"><b>0</b><span>sign-ups needed</span></div></div>
 <div class="actions"><a class="btn" href="categories/">Browse categories ${arrow}</a><a class="link" href="#popular">See popular tools</a></div>
 <img class="hero-art" src="assets/hero-shapes.svg" alt="" width="360" height="270">
 </section>
@@ -146,8 +146,7 @@ ${searchBox}
 <section class="soft"><div class="wrap block"><div class="head2"><div><h2>Find tools by <span class="pill p-sun">topic</span></h2><p class="lead">Every tool sits in a clear topic, so you can browse when you do not know the exact name.</p></div><a class="link" href="categories/">All categories ${arrow}</a></div>
 <ul class="rows">${cList.slice(0, 6).map(([c, l], i) => catRow(c, l, i, rel)).join('')}</ul></div></section>
 <section class="wrap block split"><div class="split-art"><img src="assets/quick-answer.svg" alt="" width="420" height="263" loading="lazy"><span class="sticker alt">Built to be simple</span></div>
-<div><h2>Made for quick answers, <span class="pill p-mint">not clutter.</span></h2><p class="big">No sign-up, no popups and no waiting. Open a tool, type your numbers and read the result.</p><p class="muted">Calculations run in your browser, so what you type stays on your device. Every tool explains its formula so you can trust the answer.</p>
-<div class="facts"><div><b>${nTools}</b><span>free tools</span></div><div><b>${cList.length}</b><span>topics</span></div><div><b>0</b><span>sign-ups needed</span></div></div></div></section>
+<div><h2>Made for quick answers, <span class="pill p-mint">not clutter.</span></h2><p class="big">No sign-up, no popups and no waiting. Open a tool, type your numbers and read the result.</p><p class="muted">Calculations run in your browser, so what you type stays on your device. Every tool explains its formula so you can trust the answer.</p></div></section>
 <section class="wrap block"><div class="head2"><div><h2>Why people <span class="pill p-lilac">use it</span></h2></div></div>
 <div class="feats"><article class="feat c-sky"><h3>Fast</h3><p>Pages are light and results appear as you type, even on a slow phone.</p></article><article class="feat c-sun"><h3>Private</h3><p>Your numbers are processed in the browser and are not sent to a server.</p></article><article class="feat c-mint"><h3>Clear</h3><p>Each tool shows the formula and gives examples, so you know how the answer was found.</p></article></div></section>
 <section class="wrap block"><div class="strip"><p class="strip-label">Popular searches</p>${searches.map((s, i) => `<a class="chip c-${COLORS[i % 5]}" href="${shown.find((x) => x.aliases?.[0] === s).slug}/">${esc(s)}</a>`).join('')}</div></section>
