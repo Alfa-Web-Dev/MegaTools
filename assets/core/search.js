@@ -33,7 +33,7 @@ async function discover(box, inScope) {
   if (cats.length > 1) {
     section('What are you looking for?');
     const row = el('div', 'disc-chips');
-    pick(cats, 6).forEach((c, i) => {
+    pick(cats, 8).forEach((c, i) => {
       const a = el('a', 'disc-chip c-' + ['coral', 'sky', 'sun', 'mint', 'lilac'][i % 5]); a.href = root + 'category/' + c + '/';
       const img = new Image(); img.alt = ''; img.width = 28; img.height = 28; img.src = root + 'assets/cats/' + c + '.svg';
       a.append(img, el('span', '', nice(c))); row.appendChild(a);
