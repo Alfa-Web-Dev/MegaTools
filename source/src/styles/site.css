@@ -76,11 +76,12 @@ body.sheet-open{overflow:hidden}
 
 /* mosaic */
 .mosaic{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:24px}
-.m-tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:230px;border:2px solid var(--ink);border-radius:22px;padding:18px;color:var(--ink);overflow:hidden;transition:transform .12s,box-shadow .12s}
-.m-tile:hover{text-decoration:none;transform:translate(-3px,-3px);box-shadow:7px 7px 0 var(--ink)}
-.m-tile img{width:96px;height:96px;background:#fff;border:2px solid var(--ink);border-radius:20px;padding:12px}
+.m-tile{display:flex;flex-direction:column;justify-content:space-between;min-height:230px;border-radius:20px;padding:18px;color:var(--ink)}
+.m-tile img{width:84px;height:84px;align-self:flex-end;margin:0 8px 0 0;order:2}
+.m-tile .m-cap{order:1;max-width:62%}
+.m-tile::after{width:70%;height:90%;right:-26%;bottom:-34%}
 .m-cap b{display:block;font-size:1.15rem;line-height:1.25}.m-cap small{color:rgba(31,26,23,.7);font-weight:600}
-.m-go{position:absolute;right:16px;top:16px;width:38px;height:38px;border-radius:50%;background:#fff;border:2px solid var(--ink);display:grid;place-items:center}
+.m-tile>.m-go{position:absolute;z-index:2;right:16px;top:16px;width:38px;height:38px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 1px 4px rgba(30,30,60,.1);display:grid;place-items:center}
 
 /* category rows */
 .rows{list-style:none;margin:0;padding:0;display:grid;gap:14px}
@@ -94,7 +95,8 @@ body.sheet-open{overflow:hidden}
 
 /* features, strip, cards */
 .feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.feat{border:2px solid var(--ink);border-radius:22px;padding:24px;box-shadow:var(--shadow)}.feat p{margin:0}
+.feat{border-radius:20px;padding:24px}.feat p{margin:0}
+.feat::after{width:130px;height:130px;right:-40px;top:-40px}
 .strip{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}
 .strip-label{width:100%;text-align:center;font-weight:800;margin:0 0 4px}
 .chip{border:2px solid var(--ink);border-radius:999px;padding:5px 16px;font-weight:700;color:var(--ink);font-size:.92rem}
@@ -118,10 +120,9 @@ body.sheet-open{overflow:hidden}
 /* lists and tool pages */
 .card{background:var(--card);border:2px solid var(--ink);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-.tile{display:flex;gap:14px;align-items:center;height:116px;box-sizing:border-box;overflow:hidden;padding:14px 16px;background:var(--card);border:2px solid var(--ink);border-radius:var(--radius);color:var(--ink);transition:transform .12s,box-shadow .12s}
-.tile:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink);text-decoration:none}
-.tile img{width:46px;height:46px;border-radius:12px;flex-shrink:0;padding:6px;border:2px solid var(--ink)}
-.tint0 img{background:var(--coral)}.tint1 img{background:var(--sky)}.tint2 img{background:var(--sun)}.tint3 img{background:var(--mint)}.tint4 img{background:var(--lilac)}
+.tile{display:flex;flex-direction:row-reverse;justify-content:space-between;gap:14px;align-items:center;height:116px;box-sizing:border-box;padding:14px 18px;border-radius:16px;color:var(--ink)}
+.tile img{width:52px;height:52px;flex-shrink:0;margin-right:6px}
+.tile::after{width:130px;height:190%;right:-46px;top:-45%}
 .tile b{display:block;font-size:var(--fs-body);font-weight:var(--w-bold);line-height:var(--lh-snug)}
 .tile span{font-size:var(--fs-small);color:var(--muted);display:block;line-height:1.4;margin-top:2px}
 .head{display:flex;gap:16px;align-items:center;margin-top:8px}
@@ -181,14 +182,14 @@ footer ul{list-style:none;padding:0;margin:0}footer li{margin:.4em 0}
 .pcard{height:100%;box-sizing:border-box}
 
 /* Topic (category) rows: pastel-filled with a count pill, clearly different from the cream tool cards */
-.row{display:grid;grid-template-columns:60px minmax(0,1fr) minmax(0,1.5fr) auto;gap:16px;align-items:center;min-height:88px;box-sizing:border-box;border:2px solid var(--ink);border-radius:999px;padding:14px 18px 14px 14px;color:var(--ink);transition:transform .12s,box-shadow .12s}
-.row:hover{text-decoration:none;transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--ink)}
-.row-icon{width:60px;height:60px;border-radius:50%;background:#fff;border:2px solid var(--ink);display:grid;place-items:center}
+.row{display:grid;grid-template-columns:60px minmax(0,1fr) minmax(0,1.5fr) auto;gap:16px;align-items:center;min-height:88px;box-sizing:border-box;border-radius:18px;padding:14px 18px 14px 14px;color:var(--ink)}
+.row::after{width:150px;height:240%;right:-52px;top:-70%}
+.row-icon{width:60px;height:60px;border-radius:50%;background:#fff;border:1px solid var(--line);box-shadow:0 1px 4px rgba(30,30,60,.08);display:grid;place-items:center}
 .row-main{display:flex;flex-direction:column;min-width:0;line-height:1.2}
 .row-kicker{font-size:var(--fs-label);font-weight:var(--w-black);letter-spacing:var(--track-label);text-transform:uppercase;opacity:.6}
 .row-name{font-weight:800;font-size:1.12rem;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
 .row-text{color:var(--ink);opacity:.7;font-size:.9rem;min-width:0;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden}
-.row-count{white-space:nowrap;background:#fff;border:2px solid var(--ink);border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--ink)}.row-count b{font-weight:800}
+.row-count{white-space:nowrap;background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;color:var(--ink)}.row-count b{font-weight:800}
 @media(max-width:520px){.row{padding-right:12px;gap:12px}.row-count{padding:5px 10px;font-size:.8rem}}
 @media(max-width:900px){.row{grid-template-columns:60px minmax(0,1fr) auto}}
 
@@ -258,37 +259,18 @@ html.js-anim .all-grid [data-r]{will-change:auto}
 
 /* Home highlights: three big numbers under the headline */
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:620px;margin:6px auto 4px}
-.stat{border:2px solid var(--ink);border-radius:22px;padding:14px 10px;box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column;align-items:center;gap:2px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 10px;box-shadow:0 2px 10px rgba(30,30,60,.06);position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:center;gap:2px}
+.stat::after{content:"";position:absolute;width:70px;height:70px;right:-24px;top:-24px;border-radius:50%;background:var(--blob);opacity:.55}.stat>*{position:relative;z-index:1}
 .stat b{font-size:var(--fs-h1);font-weight:var(--w-black);line-height:1.05;letter-spacing:var(--track-tight)}
 .stat span{font-size:var(--fs-small);font-weight:var(--w-medium);text-align:center;line-height:1.25}
-@media(max-width:560px){.stats{gap:8px}.stat{padding:12px 6px;border-radius:18px;box-shadow:3px 3px 0 var(--ink)}.stat b{font-size:1.45rem}.stat span{font-size:.78rem}}
+@media(max-width:560px){.stats{gap:8px}.stat{padding:12px 6px;border-radius:18px}.stat b{font-size:1.45rem}.stat span{font-size:.78rem}}
 
-/* ===== Card style v2 (trial): white cards, thin soft border, a pastel curve on the right with the icon on it. =====
-   Applies to tool cards (.tile), popular tiles (.m-tile), topic rows (.row) and feature cards (.feat).
-   To go back to the old coloured look, delete this whole block. */
+/* ===== Cards: white, thin soft border, a pastel curve on the right (set by each card's colour class) =====
+   Used by tool cards (.tile), popular tiles (.m-tile), topic rows (.row), feature cards (.feat). Size and layout of each are defined with the component above. */
 .c-coral{--blob:var(--coral)}.c-sky{--blob:var(--sky)}.c-sun{--blob:var(--sun)}.c-mint{--blob:var(--mint)}.c-lilac{--blob:var(--lilac)}
 .tint0{--blob:var(--coral)}.tint1{--blob:var(--sky)}.tint2{--blob:var(--sun)}.tint3{--blob:var(--mint)}.tint4{--blob:var(--lilac)}
 .tile,.m-tile,.row,.feat{background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(30,30,60,.06);position:relative;overflow:hidden;transition:box-shadow .2s,transform .2s}
 .tile::after,.m-tile::after,.row::after,.feat::after{content:"";position:absolute;z-index:0;background:var(--blob);opacity:.55;border-radius:50%;pointer-events:none}
 .tile>*,.m-tile>*,.row>*,.feat>*{position:relative;z-index:1}
 .tile:hover,.m-tile:hover,.row:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(30,30,60,.12);text-decoration:none}
-/* tool card: text left, icon right on the curve */
-.tile{flex-direction:row-reverse;justify-content:space-between;border-radius:16px;padding:14px 18px}
-.tile::after{width:130px;height:190%;right:-46px;top:-45%}
-.tile img{background:none!important;border:0;padding:0;width:52px;height:52px;margin-right:6px}
-/* popular tile */
-.m-tile{border-radius:20px}
-.m-tile::after{width:70%;height:90%;right:-26%;bottom:-34%}
-.m-tile img{background:none;border:0;padding:0;width:84px;height:84px;align-self:flex-end;margin:0 8px 0 0;order:2}
-.m-tile .m-cap{order:1;max-width:62%}
-.m-go{background:#fff;border:1px solid var(--line);box-shadow:0 1px 4px rgba(30,30,60,.1)}
-/* topic row */
-.row{border-radius:18px}
-.row::after{width:150px;height:240%;right:-52px;top:-70%}
-.row-icon{border:1px solid var(--line);box-shadow:0 1px 4px rgba(30,30,60,.08)}
-.row-count{border:1px solid var(--line)}
-/* feature card */
-.feat{border-radius:20px}
-.feat::after{width:130px;height:130px;right:-40px;top:-40px}
 @media(max-width:560px){.m-tile{min-height:150px}.m-tile::after{width:60%;right:-20%}.m-tile img{width:72px;height:72px}}
-.m-tile>.m-go{position:absolute;z-index:2}
