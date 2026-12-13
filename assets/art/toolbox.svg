@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250">
-<ellipse cx="160" cy="238" rx="120" ry="8" fill="#000" opacity=".1"/>
-<rect x="56" y="92" width="188" height="30" rx="6" fill="#c2410c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250"><style>g>*,rect,path{stroke:#fff;stroke-width:3;paint-order:stroke}</style>
+
+<rect x="56" y="92" width="188" height="30" rx="6" fill="#111"/>
 <g><!-- screwdriver -->
-<rect x="92" y="44" width="5" height="70" rx="2" fill="#aeb6bf"/><rect x="87" y="86" width="15" height="48" rx="7" fill="#1d4ed8"/><rect x="92" y="96" width="5" height="22" rx="2" fill="#93c5fd"/></g>
+<rect x="92" y="44" width="5" height="70" rx="2" fill="#fff"/><rect x="87" y="86" width="15" height="48" rx="7" fill="#111"/><rect x="92" y="96" width="5" height="22" rx="2" fill="#fff"/></g>
 <g><!-- pliers -->
-<path d="M126 56l9-6 8 6-4 40h-9z" fill="#9ca3af"/><path d="M128 92l-12 44h10l14-44zM140 92l8 44h10l-6-44z" fill="#1d4ed8"/><path d="M122 120l6 16h-12z M156 120l-6 16h12z" fill="#facc15"/></g>
+<path d="M126 56l9-6 8 6-4 40h-9z" fill="#111"/><path d="M128 92l-12 44h10l14-44zM140 92l8 44h10l-6-44z" fill="#111"/><path d="M122 120l6 16h-12z M156 120l-6 16h12z" fill="#111"/></g>
 <g transform="rotate(8 175 90)"><!-- hammer -->
-<rect x="170" y="52" width="11" height="90" rx="3" fill="#92400e"/><rect x="170" y="68" width="11" height="10" fill="#7c2d12"/>
-<path d="M148 40h44c6 0 14 4 20 10l-6 6c-4-3-8-4-12-4h-46z" fill="#374151"/><rect x="146" y="36" width="20" height="18" rx="3" fill="#4b5563"/></g>
+<rect x="170" y="52" width="11" height="90" rx="3" fill="#111"/><rect x="170" y="68" width="11" height="10" fill="#fff"/>
+<path d="M148 40h44c6 0 14 4 20 10l-6 6c-4-3-8-4-12-4h-46z" fill="#111"/><rect x="146" y="36" width="20" height="18" rx="3" fill="#111"/></g>
 <g><!-- utility knife -->
-<rect x="208" y="48" width="16" height="84" rx="3" fill="#facc15"/><rect x="212" y="52" width="8" height="30" fill="#374151"/><path d="M212 40l8 0 0 12-8 0z" fill="#d1d5db"/></g>
+<rect x="208" y="48" width="16" height="84" rx="3" fill="#111"/><rect x="212" y="52" width="8" height="30" fill="#111"/><path d="M212 40l8 0 0 12-8 0z" fill="#fff"/></g>
 <g transform="rotate(12 244 90)"><!-- wrench -->
-<rect x="236" y="58" width="10" height="76" rx="5" fill="#9ca3af"/><path d="M229 58a12 12 0 1 1 24 0 12 12 0 0 1-8 11h-8a12 12 0 0 1-8-11z" fill="#9ca3af"/><rect x="237" y="38" width="8" height="14" fill="#c2410c"/></g>
-<g transform="rotate(-38 270 100)"><!-- sponge --><rect x="236" y="72" width="38" height="62" rx="3" fill="#facc15"/><rect x="236" y="72" width="38" height="8" fill="#fde047"/></g>
-<rect x="50" y="116" width="200" height="108" rx="8" fill="#ea580c"/>
-<rect x="44" y="108" width="212" height="22" rx="5" fill="#9a3412"/>
-<rect x="128" y="152" width="44" height="12" rx="6" fill="#7c2d12"/>
-<rect x="50" y="196" width="200" height="8" fill="#c2410c"/>
+<rect x="236" y="58" width="10" height="76" rx="5" fill="#111"/><path d="M229 58a12 12 0 1 1 24 0 12 12 0 0 1-8 11h-8a12 12 0 0 1-8-11z" fill="#111"/><rect x="237" y="38" width="8" height="14" fill="#111"/></g>
+<g transform="rotate(-38 270 100)"><!-- sponge --><rect x="236" y="72" width="38" height="62" rx="3" fill="#111"/><rect x="236" y="72" width="38" height="8" fill="#fff"/></g>
+<rect x="50" y="116" width="200" height="108" rx="8" fill="#111"/>
+<rect x="44" y="108" width="212" height="22" rx="5" fill="#111"/>
+<rect x="128" y="152" width="44" height="12" rx="6" fill="#fff"/>
+<rect x="50" y="196" width="200" height="8" fill="#111"/>
 <g><!-- tape measure -->
-<rect x="14" y="176" width="58" height="52" rx="12" fill="#1f2937"/><circle cx="43" cy="200" r="17" fill="#facc15"/><circle cx="43" cy="200" r="9" fill="#f59e0b"/><circle cx="43" cy="200" r="4" fill="#1f2937"/>
-<path d="M72 222h38" stroke="#facc15" stroke-width="5"/><path d="M80 218v8M90 218v8M100 218v8" stroke="#1f2937" stroke-width="1.5"/></g>
+<rect x="14" y="176" width="58" height="52" rx="12" fill="#111"/><circle cx="43" cy="200" r="17" fill="#111"/><circle cx="43" cy="200" r="9" fill="#fff"/><circle cx="43" cy="200" r="4" fill="#111"/>
+<path d="M72 222h38" stroke="#111" stroke-width="5"/><path d="M80 218v8M90 218v8M100 218v8" stroke="#111" stroke-width="1.5"/></g>
 </svg>

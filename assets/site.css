@@ -334,8 +334,8 @@ html.js-anim .all-grid [data-r]{will-change:auto}
 .empty[hidden]{display:none}
 .empty img{width:88px;height:88px}
 .empty.big{padding:70px 0;gap:16px}.empty.big img{width:120px;height:120px}
-.cta-art{width:210px;height:auto;flex:none;margin:-14px 0 -26px;position:relative;z-index:1}
-@media(max-width:720px){.cta-art{width:150px;margin:0 auto -18px}}
+.cta-art{width:250px;height:auto;flex:none;margin:-14px 0 -26px;position:relative;z-index:1}
+@media(max-width:720px){.cta-art{width:185px;margin:0 auto -18px}}
 @media(min-width:721px){.cta{flex-wrap:nowrap}.cta>div:first-child{order:1;flex:1}.cta-art{order:2}.cta-actions{order:3}}
 
 /* Black glyph on the coloured curve of feature and step cards */
